@@ -25,7 +25,18 @@ answers a TODO, nor anything about keys, money, accounts or deleting, nor work o
 kazkidmusic-rgb or an approver. An approver can still decline afterwards; that question then waits for a person. Automated
 stories come first in your queue: once approved, pick them up without being asked.
 
-No projects yet.
+## Viralclips
+
+Viraltok is a faceless YouTube Shorts and TikTok channel featuring animated horror stories, urban legends, creepy folklore and mysterious fictional tales.
+
+Create engaging 30–60 second vertical videos in 9:16 format with cinematic animation, natural English voice-over, synchronized English subtitles, atmospheric sound effects and suspenseful background audio.
+
+Every video should start with a powerful hook within the first 2 seconds, build tension throughout the story and end with a shocking twis
+
+Its work goes in `work/viralclips/<folder>/`: a new story of this project gets its folder there.
+
+Stories: 0
+
 ## Queues
 
 For Claude, ChatGPT and the others: what each picks up next, in this order: automated stories first (a feature with
