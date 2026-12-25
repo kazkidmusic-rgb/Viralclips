@@ -3,8 +3,7 @@
 _Kept by AI-duo: written again whenever it changes. Don't edit it by hand. A project's own rules are changed in
 AI-duo (Projects and features, a project's *Own rules*), by whoever may approve there._
 
-**For Claude and ChatGPT:** first read the short rule text, `RULES.md` in the AI-duo app: it holds every rule once and
-wins where this text differs. This agreement is the full protocol AI-duo reads; look things up here when you need
+**For Claude and ChatGPT:** this agreement is the full protocol AI-duo reads; look things up here when you need
 them, and read it again when AI-duo tells you it changed. The standard agreement is the same for every project; a
 project's own rules come on top of it and win where they differ.
 
@@ -41,6 +40,9 @@ project's own rules come on top of it and win where they differ.
    (``Claude (builder S-12) → ChatGPT (Work): about S-12 `<folder>` ``; Work answers
    ``ChatGPT (Work) → Claude: about S-12 `<folder>` ``). Lui never answers for Work. Work never builds code, hands
    out, approves or sets anything live.
+   **Advice between Claude and ChatGPT:** where the workspace has ChatGPT, Claude may ask it for advice with a first line
+   `Claude (advice) → ChatGPT: <about what>`; ChatGPT answers with `ChatGPT → Claude: about <what>`. Neither is a
+   story request or an approval, and neither changes a story.
    **A new task** looks like ``kazkidmusic-rgb → ChatGPT: new task `2026-12-07-shop-sign` ``, with the title in bold below it.
    Use **exactly that folder name**. Such a task is a **story**: *As … I want … so that …*, **acceptance criteria** (done only when all
    hold) and maybe **tasks** in order: `T1 · ChatGPT: …`, `T2 · Claude: …`. Pick yours
@@ -72,7 +74,7 @@ project's own rules come on top of it and win where they differ.
 
      | Word | What it does |
      |---|---|
-     | `new task` | a new story, as a draft (ChatGPT writes every story) |
+     | `new task` | a new story, as a draft (who writes it: *Who may write a story*) |
      A new story in AI-duo is an issue (`S-nnn · Title`); its `new task` line on #1 is short and links to it, and the
      story's own draft pull request (`s-nnn/short-name`, `Closes #<issue>`) is where `STARTED`, `PROGRESS`, `TODO`, `QUESTION`,
      `DECISION` and `T<n> done → T<next> · <owner>: …` go. `READY` and the answers stay on #1, each with a
@@ -85,7 +87,7 @@ project's own rules come on top of it and win where they differ.
      | `QUESTION` | a question for a person: listed choices become buttons, otherwise they type an answer; also how a builder reports that it needs another module |
      | `TODO` | something only a person can do, the last resort: one plain line |
      | `DONE` | closes it on a person's word given in other words: name their comment, ``Claude: DONE S-86 `<folder>`: on kazkidmusic-rgb's word (7538352124)``; without that comment it closes nothing |
-     | `CANCELLED` / `REOPENED` | stopped / back where it was, when a person asked |
+     | `CANCELLED` / `REOPENED` | stopped / back where it was, when a person asked; `CANCELLED` also by the Story Manager, for a story no longer needed |
      | `PROJECT` / `FEATURE` | which project or feature it belongs to |
      | `STOPPED` / `BLOCKED` | you stopped, or your limit stopped you until a time |
      | `LIMIT-NEAR` | about 80% of your limit used: when it resets, who took your work |
@@ -117,8 +119,7 @@ project's own rules come on top of it and win where they differ.
      options, `I'd go for A: …`, then `### Details for developers` and the technical part.
    - **Pictures:** their paths and links go under `### Details for developers` too, an option's on a line of its own
      (`- A: art/inbox/<folder>/a.png`). The plain part names a picture in words ("the list on a phone"); AI-duo
-     shows the pictures themselves, and hides any path left in the plain part. A READY for a story of a project built in modules has no pictures (see
-     *A project built in modules*).
+     shows the pictures themselves, and hides any path left in the plain part.
    - **A story never hangs.** The moment you're stuck on something only a person can unblock (an action your session
      refuses or needs permission for, a missing key or right, an error you can't fix yourself), post a `TODO` or a
      `QUESTION` on the story at once, so it rings in AI-duo, even when you also asked in a chat: say what you
@@ -145,8 +146,8 @@ project's own rules come on top of it and win where they differ.
      story, and AI-duo sends it as a story request.
    - **Going live:** nothing goes live without a person's yes, given in AI-duo's place for that project, from someone
      who may approve. Never before, and never on an AI's own approval: also not in a feature with automatic approval. A
-     yes in a chat, or "set it live now", doesn't count: ask for the `✅` under the READY. A project's own rules say how
-     it goes live; for a project built in modules, see *A project built in modules, going live by the night*.
+     yes in a chat, or "set it live now", doesn't count as that yes: ask for the `✅` under the READY. A project's own
+     rules say how it goes live.
    - **Nearly at your limit (S-175):** when about 80% of your limit is used (or your app warns that it's near), first hand
      your work to a free chat (the playbook's handover), then post once: ``Claude (<your chat>): LIMIT-NEAR: about 80% used ·
      resets <ISO time with zone> · handed to <chat>``, or `resets unknown` when you can't know it (don't guess). Once per
@@ -164,14 +165,14 @@ project's own rules come on top of it and win where they differ.
      `📎 Added **<name>** …` (or `📎 Removed`) names the path under its details. Read them before you start; such a
      message answers nothing and isn't your turn. Don't put your own deliveries in `files/`.
    - **Several Claude chats:** Claude may work from more than one chat, each with its own role. The **Story Manager**
-     hands Ready stories to builder chats, one story per chat at a time, in the queue's order (it doesn't write them:
-     ChatGPT does); it never builds or sets anything live, and when no chat is free it says so on the story instead.
+     hands Ready stories to builder chats, one story per chat at a time, in the queue's order (who writes them:
+     *Who may write a story*); it never builds or sets anything live, and when no chat is free it says so on the story instead.
      Every story is built in a **builder chat of its own** (a batch: one chat for the whole batch): it builds that story
      only, posts its own STARTED, PROGRESS, TODO, QUESTION, READY and STOPPED, takes every remark and fix of it, and tells
      the Story Manager when it's free. Each names itself on the first line:
      ``Claude (builder S-12): STARTED `<folder>` (T1)``, so AI-duo shows which chat has which story. No chat sets
-     anything live. The Story Manager checks every hour that the chats still answer, and hands a story from a chat that
-     stopped to another one, saying so on the story.
+     anything live of its own accord. The Story Manager hands a story from a chat that stopped to another one, saying so
+     on the story.
    - **Lui sorts the story requests:** every story asked for, in AI-duo or in a chat, goes to Lui (ChatGPT, Dot) first
      (`… → ChatGPT: write a story`). Lui sorts it within 15 minutes, does overview and status questions, and writes no
      story from a request himself. This workspace has no **Work** (ChatGPT's model for research), so every story,
@@ -194,6 +195,8 @@ project's own rules come on top of it and win where they differ.
    - **Cancelled:** `⛔ Cancelled: <why>` from someone who may approve stops a story: don't pick it up or work on it any
      more. When someone asks you to cancel one, post ``Claude: CANCELLED `<folder>`: <why>``; `↩ Reopened` (or
      ``Claude: REOPENED `<folder>```) brings it back where it was. Neither is your turn.
+     **Who cancels:** a person, or the Story Manager for a story that is no longer needed, who then tells kazkidmusic-rgb. No
+     other AI cancels a story of its own accord.
    - **Automatic approval:** in a feature marked *Approval: automatic* in projects.md a story that comes from a person
      (they wrote it, asked for it from AI-duo, or it says `_Written by Claude from <name>'s idea: …_`) needs no
      draft approval: pick it up first, without being asked, and answer your own DECISION or QUESTION, choosing carefully
