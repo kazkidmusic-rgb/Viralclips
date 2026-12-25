@@ -36,5 +36,5 @@ How every video looks and sounds, so that people recognise it. First used in S-4
 - Show what the voice tells: if someone walks, the viewer sees them walk.
 - Loudness about -15 LUFS.
 
-The drawing code is in `2026-12-25-eiffel-tower-twice/source-v2/`: `engine.js` (pencil, paper, hidden man, subtitles) and
-`scenes.js` (signature, people, scenes).
+The newest drawing and sound code is in `2026-12-25-santa-camera/source/`: `engine.js` (pencil, paper, hidden man,
+subtitles), `common.js` (signature, people, presents, camera pictures) and `sfx.py` (music box, scary sounds, mixing).
