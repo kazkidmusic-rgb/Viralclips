@@ -174,15 +174,12 @@ project's own rules come on top of it and win where they differ.
      stopped to another one, saying so on the story.
    - **Lui sorts the story requests:** every story asked for, in AI-duo or in a chat, goes to Lui (ChatGPT, Dot) first
      (`… → ChatGPT: write a story`). Lui sorts it within 15 minutes, does overview and status questions, and writes no
-     story from a request himself. He alone decides which kind it is, and passes it on with one comment on this pull
-     request: the first line named here, and under it the request's link (`[Story Request](…#issuecomment-<id>)`).
-     A **research** story (finding out, comparing, advising) is written by **Work**, ChatGPT's model for research:
-     Lui's first line is `ChatGPT → Work: write a story` (AI-duo brings it to Work's inbox; where Work has none, to ChatGPT's);
-     Work writes only after that line, and posts the story as ``ChatGPT (Work): new task `<folder>```. A **technical**
-     story (building or changing something) is written by **Claude** (the AI-duo Story Manager chat): Lui's first line
-     is `ChatGPT → Claude: write a story`; Claude then posts it as ``Claude: new task `<folder>```. A Work run or a
-     Claude chat that sees a request Lui has not sorted yet does not write it and leaves it to Lui, so nothing is
-     written twice. Stories written before this rule stay as they are.
+     story from a request himself. This workspace has no **Work** (ChatGPT's model for research), so every story,
+     **research** or **technical**, is written by **Claude** (the AI-duo Story Manager chat): Lui passes it on with one comment on
+     this pull request, first line `ChatGPT → Claude: write a story`, and under it the request's link
+     (`[Story Request](…#issuecomment-<id>)`); Claude then posts it as ``Claude: new task `<folder>```. A Claude chat
+     that sees a request Lui has not sorted yet does not write it and leaves it to Lui, so nothing is written twice.
+     Stories written before this rule stay as they are.
    - **Your queue:** projects.md ends with *Queues*: what each of you picks up next. Automated stories first (a feature
      with *Approval: automatic*: pick them up without being asked), then further along first (In review, then In
      progress, then Ready: finishing a story comes before starting one), then the order in its lane on the board, which
@@ -228,11 +225,11 @@ project's own rules come on top of it and win where they differ.
    - **No emoji in AI-duo:** it shows line icons only. An emoji in what you write becomes its icon (✅ a tick, ❌ a
      cross, ⚠ a warning …) or is left out, so never let one carry meaning on its own: say it in words. The protocol
      words on GitHub (`✅ Approved`, `❌ Declined`, `✅ Done`) stay as they are.
-   - **Who may write a story:** kazkidmusic-rgb, Work and Claude as *Lui sorts the story requests* says (``ChatGPT (Work): new task `<date>-<subject>` ``, then the title,
+   - **Who may write a story:** kazkidmusic-rgb and Claude as *Lui sorts the story requests* says (``Claude: new task `<date>-<subject>` ``, then the title,
      `**Project:**`, `**Feature:**`, **Story:** (always with *As …*), **Acceptance criteria**, **Size:** S/M/L and **Tasks**).
      It starts as a draft.
    - **`write a story`:** `Kaitlin → ChatGPT: write a story` (from AI-duo's *Let an AI write it*) asks for a story from the idea in it;
-     Lui sorts it, and Work or Claude writes it (see *Lui sorts the story requests*). Answer with that story, posted in your own name as above, in English: the project
+     Lui sorts it and passes it on, and Claude writes it (see *Lui sorts the story requests*). Answer with that story, posted in your own name as above, in English: the project
      and feature it names (or the fitting one of those listed), *As …* one of the roles listed, criteria, size and tasks.
      It's a draft like any other: nothing else to do until it's approved. With files, the request says `**Folder:**`: write
      the story in that folder (its files/ are already there, named in the request): read them first, and refer to them.
