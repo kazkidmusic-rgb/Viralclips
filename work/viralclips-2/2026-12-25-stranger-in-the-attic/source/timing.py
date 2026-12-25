@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+2.2,3);dur=round(end+2.7,2)
+cuts=[('open',0),('none',s(1)),('gruber',s(2)),('prints',s(2,-3.1)),('attic',s(3)),('wrong',s(4)),('knew',s(5)),('six',s(6)),('found',s(7)),('more',s(8)),('signs',s(9)),('cow',s(10)),('food',s(11)),('stayed',s(12)),('today',s(13)),('file',s(13,-2.1)),('end',end)]
+sp=["Imagine finding|footprints in the snow,|leading directly|to your house.","But none|leading back out.","In 1922,|a German farmer|named Andreas Gruber|reportedly noticed|exactly that.","He also told people|he had heard|strange noises,|coming from his attic|at night.","Something was wrong.","But nobody knew what.","Days later, six people|living on the farm|were murdered.","When neighbors|discovered the bodies,|investigators began|searching the property.","And what they found,|made the case|even more disturbing.","There were signs|that someone|had remained on the farm,|after the murders.","The animals|had been cared for.","Someone appeared|to have eaten food|in the house.","Whoever had done it,|might have stayed there,|while the victims|lay dead.","More than|a hundred years later,|the identity of the killer|remains unknown."]
+exec(open('src/chunks.py').read())
