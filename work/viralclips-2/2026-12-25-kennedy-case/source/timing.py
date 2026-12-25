@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+1.3,3);dur=round(end+2.7,2)
+cuts=[('open',0)]+[(n,s(i+1)) for i,n in enumerate('clock tv name warren millions second power years probably sound noplot decades ask'.split())]+[('end',end)]
+sp=["In 1963,|the president of|the United States|was assassinated|in front of hundreds|of witnesses.","But less than|48 hours later,|something happened|that made the story|even stranger.","The man accused|of killing|President Kennedy|was himself killed|on live television.","His name was|Lee Harvey Oswald.","The official|Warren Commission|concluded that Oswald|acted alone.","But millions of people|questioned|that conclusion.","Was there|a second person|involved?","Did powerful organizations|know more|than they revealed?","Years later,|another congressional|investigation reached|a different conclusion.","It suggested Kennedy|was probably killed|as the result|of a conspiracy.","But that finding|relied heavily on|acoustic evidence|that was later disputed.","And no wider plot|has been conclusively|established.","Decades later,|the assassination remains|one of America's|most debated|historical events.","What do you think|made this case|so difficult for people|to let go?"]
+exec(open('src/chunks.py').read())
