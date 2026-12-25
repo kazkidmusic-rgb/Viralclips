@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+1.3,3);dur=round(end+2.7,2)
+cuts=[('open',0)]+[(n,s(i+1)) for i,n in enumerate('disc hide photo ice but greek shadows sat test cities curve trust'.split())]+[('end',end)]
+sp=["What if everything|you were taught|about Earth was a lie?","Some people believe|our planet is actually|a flat disc.","They claim|space agencies have been|hiding its true shape|for decades.","According to this theory,|photographs of Earth|from space|are manipulated.","Some believers even think|Antarctica forms|a massive ice wall|around the edge|of the world.","But here's where things|get interesting.","Humans estimated|Earth's circumference|more than two thousand|years ago.","Ancient observers|studied shadows, stars,|and the shape of|Earth's shadow|during lunar eclipses.","Today, satellite|observations|and measurements confirm|that Earth is|nearly spherical.","And you don't need to|trust a space agency|to test that.","You can compare|the shadows of|vertical objects|in different cities|at the same time.","The measurements reveal|Earth's curvature|when the geometry|is accounted for.","The extraordinary part|of this conspiracy|is how a question|about our planet|became a question|about whom people trust."]
+exec(open('src/chunks.py').read())
