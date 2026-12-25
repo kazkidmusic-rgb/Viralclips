@@ -37,6 +37,10 @@ Its work goes in `work/viralclips-2/<folder>/`: a new story of this project gets
 
 Stories: 0
 
+Features:
+
+- **Animated video** · no stories yet
+
 ## Queues
 
 For Claude, ChatGPT and the others: what each picks up next, in this order: automated stories first (a feature with
