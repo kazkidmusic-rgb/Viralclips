@@ -31,7 +31,10 @@ How every video looks and sounds, so that people recognise it. First used in S-4
 - Voice: always the voice of the demo video, with the same settings: Kokoro `af_heart` (Apache 2.0 licence), speed 0.93,
   with the same slight room sound. Never speed it up to fit a script; shorten the script instead.
 - Background music is soft and calm, never busy: no drums, no accordion. About 23 dB under the voice.
-- Effects are made for each video and stay about 18 dB under the voice. Loudness about -15 LUFS.
+- Effects are made for each video and stay about 15 to 18 dB under the voice while it speaks. In a horror video they are
+  properly scary (growls, whispers, breathing, scratching) and come forward in the pauses, with one scare at the end.
+- Show what the voice tells: if someone walks, the viewer sees them walk.
+- Loudness about -15 LUFS.
 
 The drawing code is in `2026-12-25-eiffel-tower-twice/source-v2/`: `engine.js` (pencil, paper, hidden man, subtitles) and
 `scenes.js` (signature, people, scenes).
