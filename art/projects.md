@@ -40,6 +40,7 @@ Stories: 0
 Features:
 
 - **Animated video** · no stories yet
+- **Demo video**: Demo video · no stories yet
 
 ## Queues
 
