@@ -11,4 +11,4 @@ Based on a true story. Source: Smithsonian Magazine. Details of the second attem
 
 #truestory #history #scam #eiffeltower #animation
 
-The hidden man (don't give it away): the small train window on the left, about 38 to 40 seconds in.
+The hidden man (don't give it away): the small train window on the left, about 40 to 43 seconds in.
