@@ -1,7 +1,7 @@
 # The Stranger in the Attic (S-497)
 
 **Newest file:** `video-v1.mp4` (version 1): 1080 × 1920, 60.8 seconds, 24 frames per second, H.264 and AAC.
-It belongs to the project Viralclips, feature Animated video. Follow-up to S-493.
+It belongs to the project Viralclips, feature Animated video. Follow-up to S-496.
 
 ## Files
 
