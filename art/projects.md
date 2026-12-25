@@ -35,11 +35,11 @@ Every video should start with a powerful hook within the first 2 seconds, build 
 
 Its work goes in `work/viralclips-2/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 12
+Stories: 16
 
 Features:
 
-- **Animated video** · S-492, S-493, S-494, S-495, S-496, S-497, S-498, S-499, S-500, S-501, S-502
+- **Animated video** · S-492, S-493, S-494, S-495, S-496, S-497, S-498, S-499, S-500, S-501, S-502, S-503, S-504, S-505, S-506
 - **Demo video**: Demo video · S-491
 
 ## Queues
@@ -51,7 +51,7 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-25-woman-without-a-name` (now) · `2026-12-25-boy-who-came-back` (now) · `2026-12-25-woman-in-the-closet` (now) · `2026-12-25-girl-from-the-sky` (now) · `2026-12-25-elevator-footage` (now) · `2026-12-25-stranger-in-the-attic` (now) · `2026-12-25-seventh-guest` (now) · `2026-12-25-santa-camera` (now) · `2026-12-25-black-present` (now) · `2026-12-25-christmas-visitor` (now) · `2026-12-25-eiffel-tower-twice` (now) · `2026-12-25-drawing-style-demo` (now)
+- **Claude:** `2026-12-25-elevator-footage` (now) · `2026-12-25-woman-without-a-name` (now) · `2026-12-25-boy-who-came-back` (now) · `2026-12-25-woman-in-the-closet` (now) · `2026-12-25-girl-from-the-sky` (now) · `2026-12-25-stranger-in-the-attic` (now) · `2026-12-25-seventh-guest` (now) · `2026-12-25-santa-camera` (now) · `2026-12-25-black-present` (now) · `2026-12-25-christmas-visitor` (now) · `2026-12-25-eiffel-tower-twice` (now) · `2026-12-25-drawing-style-demo` (now)
 - **ChatGPT:** nothing
 
 ## Ask the Story Manager
