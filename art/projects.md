@@ -33,7 +33,7 @@ Create engaging 30–60 second vertical videos in 9:16 format with cinematic ani
 
 Every video should start with a powerful hook within the first 2 seconds, build tension throughout the story and end with a shocking twis
 
-Its work goes in `work/viralclips/<folder>/`: a new story of this project gets its folder there.
+Its work goes in `work/viralclips-2/<folder>/`: a new story of this project gets its folder there.
 
 Stories: 0
 
