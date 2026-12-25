@@ -35,12 +35,12 @@ Every video should start with a powerful hook within the first 2 seconds, build 
 
 Its work goes in `work/viralclips-2/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 0
+Stories: 1
 
 Features:
 
 - **Animated video** · no stories yet
-- **Demo video**: Demo video · no stories yet
+- **Demo video**: Demo video · S-491
 
 ## Queues
 
