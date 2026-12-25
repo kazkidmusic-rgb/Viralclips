@@ -51,7 +51,7 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** 1. `2026-12-25-drawing-style-demo` (waits)
+- **Claude:** `2026-12-25-drawing-style-demo` (now)
 - **ChatGPT:** nothing
 
 ## Ask the Story Manager
