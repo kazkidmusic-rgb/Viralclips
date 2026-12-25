@@ -16,6 +16,7 @@ How every video looks and sounds, so that people recognise it. First used in S-4
 - Colours: paper `#eee7d8`, pencil `#26262b`, red `#b3362c` as the main accent. Small touches only: yellow `#d9a520`,
   ochre `#b98a2c`, blue `#4a6684`.
 - Lines are redrawn 8 times a second, so nothing stands still. Most scenes sketch themselves in within half a second.
+- Night scenes get a cool grey-blue tint and denser shading; warm rooms get a yellow one.
 - People: large round eyes, simple faces, white round hands. Each main character has one thing you know them by.
 - Words in the picture: red, in Gochi Hand, three words at most.
 
