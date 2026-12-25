@@ -8,3 +8,4 @@ them counts as kazkidmusic-rgb’s only where this list says they may approve; a
 not kazkidmusic-rgb’s word. Someone not on this list has no say at all.
 
 - **kazkidmusic-rgb** · owner · everything
+- **Calvin** · member · projects: Viralclips
