@@ -1,0 +1,67 @@
+[
+[
+"Imagine hearing a low mechanical rumble every night.",
+"tell",
+1.29
+],
+[
+"You check the refrigerator.",
+"tell",
+1.29
+],
+[
+"You turn off the electricity.",
+"tell",
+1.29
+],
+[
+"You ask someone beside you whether they hear it too.",
+"tell",
+0.99
+],
+[
+"They hear nothing.",
+"tell",
+1.49
+],
+[
+"People in different parts of the world have reported experiences like this, sometimes called the Hum.",
+"tell",
+0.99
+],
+[
+"One famous location is Taos, New Mexico.",
+"tell",
+0.99
+],
+[
+"The sound is often described as distant machinery or an engine that never stops.",
+"tell",
+0.99
+],
+[
+"Researchers have explored possible external sources, environmental factors, and forms of tinnitus.",
+"tell",
+0.89
+],
+[
+"Different cases may have different explanations.",
+"tell",
+0.89
+],
+[
+"There is no established evidence of one mysterious worldwide signal.",
+"tell",
+0.89
+],
+[
+"But for the people who experience it, the sound can be deeply disruptive.",
+"tell",
+0.89
+],
+[
+"What would you think was happening if nobody else could hear what kept you awake?",
+"tell",
+0
+]
+]
