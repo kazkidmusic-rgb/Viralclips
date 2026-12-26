@@ -1,56 +1,51 @@
 [
 [
-"On a November evening in 1987, television viewers in Chicago saw their regular programming interrupted.",
+"Somebody takes over live TV. Twice in one night. It is 1987. A family in Chicago watches the news. Suddenly, the picture breaks.",
 "tell",
 1.25
 ],
 [
-"A figure wearing a strange mask appeared on screen.",
+"A stranger in a mask is on the screen.",
 "tell",
-1.45
+1.35
 ],
 [
-"The mask resembled the fictional television character Max Headroom.",
-"tell",
-1.15
-],
-[
-"The figure moved against a distorted background and spoke in a bizarre, confusing manner.",
-"tell",
-1.15
-],
-[
-"The interruption ended.",
-"tell",
-1.45
-],
-[
-"Then, later that same evening, another broadcast was interrupted by a similar figure.",
+"The mask looks like Max Headroom, a famous TV character.",
 "tell",
 1.25
 ],
 [
-"Viewers were left wondering what they had just watched.",
+"After about half a minute, it stops. What was that?",
+"tell",
+1.45
+],
+[
+"Then, two hours later, it happens again. On another channel.",
+"tell",
+1.25
+],
+[
+"Now the mask talks. It laughs. It makes no sense. This time, it lasts ninety seconds.",
 "tell",
 1.15
 ],
 [
-"The incident became one of television's most famous unsolved broadcast intrusions.",
+"How did they do it? A TV station sends its show to an antenna. Someone sent a stronger signal. So their picture won.",
+"tell",
+1.25
+],
+[
+"Investigators search. But they never find who did it.",
 "tell",
 1.15
 ],
 [
-"Investigators looked into the event, but the people responsible have never been publicly confirmed.",
+"And the people at home only have questions. Who was that?",
 "tell",
 1.15
 ],
 [
-"Imagine seeing it before the internet existed.",
-"tell",
-1.15
-],
-[
-"There was no instant explanation waiting on your phone.",
+"Somebody out there knows the answer. Maybe they are watching this video.",
 "tell",
 0
 ]

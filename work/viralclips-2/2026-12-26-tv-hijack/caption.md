@@ -4,8 +4,8 @@
 
 **Caption:**
 
-A masked face took over the screen, twice in one night. The person behind it was never found. 🎭
+A masked face took over the screen, twice in one night. Maybe that person is watching this. 🎭
 
-Someone was standing next to the frame. Did you spot him? 👀
+Someone was standing behind the couch. Did you spot him? 👀
 
 #maxheadroom #unsolved #1980s #creepy #animation

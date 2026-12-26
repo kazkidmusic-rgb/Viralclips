@@ -1,57 +1,52 @@
 [
 [
 "open",
-"On a November evening in 1987,|television viewers in Chicago|saw their regular programming|interrupted.",
+"Somebody takes over|live TV.|Twice in one night.|It is 1987.|A family in Chicago|watches the news.|Suddenly,|the picture breaks.",
 0.5
 ],
 [
 "figure",
-"A figure|wearing a strange mask|appeared on screen.",
-0.7
+"A stranger|in a mask|is on the screen.",
+0.6
 ],
 [
 "mask",
-"The mask resembled|the fictional television character|Max Headroom.",
-0.4
-],
-[
-"moved",
-"The figure moved|against a distorted background|and spoke in a bizarre,|confusing manner.",
-0.4
+"The mask looks like|Max Headroom,|a famous TV character.",
+0.5
 ],
 [
 "ended",
-"The interruption ended.",
+"After about half a minute,|it stops.|What was that?",
 0.7
 ],
 [
 "again",
-"Then, later that same evening,|another broadcast was interrupted|by a similar figure.",
+"Then, two hours later,|it happens again.|On another channel.",
 0.5
 ],
 [
-"wonder",
-"Viewers were left wondering|what they had just watched.",
+"moved",
+"Now the mask talks.|It laughs.|It makes no sense.|This time,|it lasts ninety seconds.",
 0.4
 ],
 [
-"famous",
-"The incident became|one of television's most famous|unsolved broadcast intrusions.",
-0.4
+"how",
+"How did they do it?|A TV station|sends its show|to an antenna.|Someone sent|a stronger signal.|So their picture won.",
+0.5
 ],
 [
 "invest",
-"Investigators|looked into the event,|but the people responsible|have never been|publicly confirmed.",
+"Investigators search.|But they never find|who did it.",
 0.4
 ],
 [
-"imagine",
-"Imagine seeing it|before the internet existed.",
+"wonder",
+"And the people at home|only have questions.|Who was that?",
 0.4
 ],
 [
 "last",
-"There was no|instant explanation|waiting on your phone.",
+"Somebody out there|knows the answer.|Maybe they are watching|this video.",
 0
 ]
 ]
