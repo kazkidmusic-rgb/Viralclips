@@ -1,0 +1,11 @@
+exec(open('src/sfx.py').read())
+music(551,'odd',.45,2)
+drone([(0,.1),(C['title'],.07),(C['about'],.12),(C['claim'],.15),(C['real'],.02),(C['army'],.04),(C['but'],.09),(C['page'],.08),(C['last'],.05),(C['end'],.01),(D,0)])
+scr(0,1.1,.09);[scr(C[k],.35,.045) for k in('title','army','idea','last')];page(.9,.7);[tick(at('open','has become')+i*.16,2.4,1700+i*120) for i in range(7)];scr(at('title','Analysis'),1,.18);scr(at('title','of the'),1,.18)
+def two(a,d,g=.022):
+    x=X(d);e=np.sin(np.linspace(0,np.pi,len(x)))
+    put(fx,np.sin(2*np.pi*196*x)*e,a,g);put(fx,np.sin(2*np.pi*(196*x+3*np.cumsum(1-np.arange(len(x))/len(x))/sr))*e,a,g);put(fx,np.sin(2*np.pi*294*x)*e*(.6+.4*np.sin(2*np.pi*.4*x)),a,g*.6)
+two(C['about'],C['real']-C['about']);breath(C['about']+1,.06,1.5);breath(C['claim']+1,.07,1.6);breath(C['claim']+3,.06,1.5);wind([(C['claim']-.1,.01),(C['claim']+1.5,.25),(C['real'],.01),(D,0)])
+thud(C['real']+.62,1.2,115,15);typew(C['army']+.1,18,.11,.4);door(at('army','and later')-.1,.35,.8);page(at('army','and later')+.4,.6);creak(at('but','do not'),.8,60,95,.4);scr(at('idea','can record'),.6,.28);scr(at('idea','without')+.3,.5,.28)
+thud(at('page','can turn')+.1,1.2,110,15);[tick(at('page','can turn')+.5+i*.3,2,1500+i*150) for i in range(6)];clock(C['last']+.2,C['end']-.3,.6)
+done('odd')
