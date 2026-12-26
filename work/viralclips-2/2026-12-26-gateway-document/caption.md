@@ -1,6 +1,6 @@
 # Title and caption
 
-**Title:** The Army Document the Internet Is Obsessed With 📄
+**Title:** The Army Report About Leaving Your Body Is Real 📄
 
 **Caption:**
 

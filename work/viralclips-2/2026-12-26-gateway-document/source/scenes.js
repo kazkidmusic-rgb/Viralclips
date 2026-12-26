@@ -40,7 +40,7 @@ const bust=(x,y,s,o)=>figS(x,y,s,{...o}),backP=(x,y,s,i,o={})=>figS(x,y,s,{...PP
 // a label on a piece of paper, always wide enough for its text
 function lab(t,x,y,s,o={}){const{c=INK,r=0,k=1,p='#fdfbf4'}=o;if(k<=0)return;ctx.font=s+'px Patrick';const w=ctx.measureText(t).width+s*.7;cnt++;at_(x,y,r,lerp(1.3,1,ease(k)),()=>{sg(-w/2,-s*.78,w,s*1.3,p,{h:0,w:9});txt(t,0,s*.24,s,{f:'Patrick',c,a:1})})}
 const zoom=(u,d,z=.05,y=870)=>cam(1.03+ease(u/d)*z,540,y);
-function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
+let HKON=0;function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(HKON)return;if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
 function fin(u,T,f){cam(1,540,900);bg(.1,34);f&&f();const p=ease((u-.25)/1.15);const w=sign(540,1240,230,p,-.05);const x=540-w/2+w*p;const o=ease((u-1.45)/.5);pencil(p<1?x+Math.sin(T*34)*9:x+70+o*420,p<1?1210-(x-540)*.05+Math.cos(T*29)*34:1180+o*330,Math.sin(T*23)*.04*(p<1?1:0))}
 function ground(y,c,sp=22,a=.28){const b=box(-150,y,1400,2100-y);F(b,c,1,false);Hh(b,{sm:false,sp,a,ang:.05});L(-150,y,1240,y,{w:9})}
 const poly=(p,c,o={})=>{F([...p,p[0]],c,1,false);if(o.h)Hh([...p,p[0]],{sm:false,sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{s:false,w:o.w||9})},blob=(p,c,o={})=>{F([...p,p[0]],c);if(o.h)Hh([...p,p[0]],{sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{w:o.w||9})},oval=(x,y,a,b,c,o={})=>{const e=ell(x,y,a,b);F(e,c,o.a??1);if(o.h)Hh(e,{sp:o.sp||14,a:o.h});if(o.w!==0)P(e,{w:o.w||8})};
