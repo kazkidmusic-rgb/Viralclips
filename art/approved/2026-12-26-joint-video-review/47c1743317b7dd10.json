@@ -1,0 +1,50 @@
+{
+ "v": 1,
+ "folder": "2026-12-26-joint-video-review",
+ "key": "47c1743317b7dd10",
+ "approved": {
+  "key": "47c1743317b7dd10",
+  "yes": "8092895305",
+  "at": "2026-12-26T12:24:28Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Lui and Claude check every video that isn't approved yet**\n\n**Project:** Viralclips\n**Feature:** Animated video\n**Size:** L\n\n**Story:** As a user, I want Lui and Claude to go through all videos I haven't approved yet and tell me per video what would make it better, so that I can choose which improvements are worth making.\n\n**How it would go**\n\n1. I list every video that is waiting for you, with its newest version.\n2. I check each video, and Lui gives a second opinion on the opening and the script.\n3. You get one short list: per video what is already good, what to change, and why.\n4. You choose which changes to make. Only then do I make a new version.\n\n**Acceptance criteria**\n\n1. The list holds every video that waits for approval or was declined, with its newest version. Approved and skipped videos are left alone.\n2. Each video is checked on: the first 3 seconds, the story and its ending, the facts, whether the drawings show what the voice says, the speed, the voice and subtitles, the sound balance, the title and caption, and how original it is.\n3. Every improvement names the moment in the video, what to change and why. \"It's fine as it is\" is also an answer.\n4. Lui's second opinion is in the list. Where Lui and I disagree, you see both views.\n5. The list starts with the changes that help most. Nobody promises that a video will go viral.\n6. Nothing is changed before you approve that change, and older versions stay available.\n7. Nothing is posted online.\n\n**Tasks**\n\n- T1 · Claude: list the videos and check each one\n- T2 · ChatGPT: give a second opinion on the openings and scripts\n- T3 · Claude: put both views in one list for you\n- T4 · Claude: make new versions of the videos whose changes you choose\n\nThis is a draft: I start once it has your approval. The remakes you already asked for, with a clearer story and more acted-out, simply go on meanwhile. This check then uses those newest versions.\n\n### Details for developers\n\n- Asked for in [this message](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8092690454), passed on by Lui in [this comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8092728175)\n- Delivery folder: `work/viralclips-2/2026-12-26-joint-video-review/` on the branch `Video`, with the review list and a `notes.md`\n- T2 uses `Claude (advice) → ChatGPT:`; Claude checks the footage itself (frames, speech, loudness), Lui judges scripts, captions and stills\n- Style guide: `work/viralclips-2/style.md`",
+ "parts": {
+  "title": "Lui and Claude check every video that isn't approved yet",
+  "story": "As a user, I want Lui and Claude to go through all videos I haven't approved yet and tell me per video what would make it better, so that I can choose which improvements are worth making.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Viralclips",
+   "**Feature:** Animated video",
+   "**Size:** L",
+   "**How it would go**",
+   "1. I list every video that is waiting for you, with its newest version.",
+   "2. I check each video, and Lui gives a second opinion on the opening and the script.",
+   "3. You get one short list: per video what is already good, what to change, and why.",
+   "4. You choose which changes to make. Only then do I make a new version.",
+   "**Acceptance criteria**",
+   "1. The list holds every video that waits for approval or was declined, with its newest version. Approved and skipped videos are left alone.",
+   "2. Each video is checked on: the first 3 seconds, the story and its ending, the facts, whether the drawings show what the voice says, the speed, the voice and subtitles, the sound balance, the title and caption, and how original it is.",
+   "3. Every improvement names the moment in the video, what to change and why. \"It's fine as it is\" is also an answer.",
+   "4. Lui's second opinion is in the list. Where Lui and I disagree, you see both views.",
+   "5. The list starts with the changes that help most. Nobody promises that a video will go viral.",
+   "6. Nothing is changed before you approve that change, and older versions stay available.",
+   "7. Nothing is posted online.",
+   "**Tasks**",
+   "- T1 · Claude: list the videos and check each one",
+   "- T2 · ChatGPT: give a second opinion on the openings and scripts",
+   "- T3 · Claude: put both views in one list for you",
+   "- T4 · Claude: make new versions of the videos whose changes you choose",
+   "This is a draft: I start once it has your approval. The remakes you already asked for, with a clearer story and more acted-out, simply go on meanwhile. This check then uses those newest versions.",
+   "### Details for developers",
+   "- Asked for in [this message](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8092690454), passed on by Lui in [this comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8092728175)",
+   "- Delivery folder: `work/viralclips-2/2026-12-26-joint-video-review/` on the branch `Video`, with the review list and a `notes.md`",
+   "- T2 uses `Claude (advice) → ChatGPT:`; Claude checks the footage itself (frames, speech, loudness), Lui judges scripts, captions and stills",
+   "- Style guide: `work/viralclips-2/style.md`"
+  ]
+ }
+}
