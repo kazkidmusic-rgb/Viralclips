@@ -42,6 +42,14 @@ Features:
 - **Animated video** · S-492, S-493, S-494, S-495, S-496, S-497, S-498, S-499, S-500, S-501, S-502, S-503, S-504, S-505, S-506, S-508, S-509, S-510, S-511, S-514, S-515, S-516, S-517, S-518, S-519, S-520, S-521, S-522, S-523, S-524, S-525, S-526, S-527, S-528, S-529, S-530, S-531, S-532, S-533, S-534, S-535, S-536, S-537, S-538, S-539, S-540, S-541, S-542, S-543, S-544, S-545, S-546, S-547, S-548, S-549, S-550, S-551, S-552, S-553, S-554, S-555, S-556, S-557, S-558, S-559, S-560, S-561, S-562, S-563, S-564, S-565, S-566, S-567, S-575
 - **Demo video**: Demo video · S-491
 
+## Youtube longform content
+
+I want to create a faceless YouTube channel featuring entertaining Top 10 countdown videos on a wide range of topics, including gaming, history, mysteries, animals, science, pop culture, and unusual facts.
+
+Each video should be 10–20 minutes long, with engaging narration, dynamic storytelling, and colorful anime-style illustrations inspired by the adventure aesthetic of Pokémon. The videos should feature expressive characters, cinematic scenes, smooth transitions, and consistent visual designs.
+
+Stories: 0
+
 ## Queues
 
 For Claude, ChatGPT and the others: what each picks up next, in this order: automated stories first (a feature with
