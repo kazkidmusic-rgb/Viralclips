@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "folder": "2026-12-26-top10flipbook-alien-places",
+ "key": "d40de23ecae99891",
+ "approved": {
+  "key": "d40de23ecae99891",
+  "yes": "8101081674",
+  "at": "2026-12-26T19:12:27Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Top10Flipbook — 10 Real Places That Look Like Another Planet**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook creator, I want a researched English countdown script, scene plan and branded thumbnail so that I can produce a compelling and factually reliable first episode.\n\n**Acceptance criteria**\n- S-Top10.1 — Ten distinct real locations are ranked with a reason for each placement, location and pronunciation guidance. Meaningful factual claims have credible primary or authoritative sources.\n- S-Top10.2 — An original 1,300–1,600-word English narration targets 10–12 minutes, with a 15–25-second hook, calm male delivery, countdown from 10 to 1, context, explanation, surprising payoff and honest transitions.\n- S-Top10.3 — A timed shot plan maps narration to moving flat-cartoon scenes, number cards, occasional licensed real photographs and restrained neon accents. Clearly label illustrations and document image rights and attribution.\n- S-Top10.4 — A 16:9 thumbnail draft integrates an original Top10Flipbook mark with 10, play button and turning pages in navy, yellow and cyan. Use one real location as the visual hook, readable short copy and truthful curiosity.\n- S-Top10.5 — Include a reusable title, thumbnail and visual brief for future episodes, with a distinctive logo-integrated thumbnail for each video. No publication or handle registration.\n\n**Size:** L\n\n**Tasks**\n- T1 · ChatGPT (Work): Research the ten places, sources and pronunciations.\n- T2 · ChatGPT (Work): Write the narration and timed visual plan.\n- T3 · ChatGPT (Work): Prepare the thumbnail and reusable visual brief.\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8100264415)\n\nDraft awaiting Justin's approval. No full video production or publishing is authorized.",
+ "parts": {
+  "title": "Top10Flipbook — 10 Real Places That Look Like Another Planet",
+  "story": "As a Top10Flipbook creator, I want a researched English countdown script, scene plan and branded thumbnail so that I can produce a compelling and factually reliable first episode.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "S-Top10.1 — Ten distinct real locations are ranked with a reason for each placement, location and pronunciation guidance. Meaningful factual claims have credible primary or authoritative sources."
+   },
+   {
+    "n": null,
+    "text": "S-Top10.2 — An original 1,300–1,600-word English narration targets 10–12 minutes, with a 15–25-second hook, calm male delivery, countdown from 10 to 1, context, explanation, surprising payoff and honest transitions."
+   },
+   {
+    "n": null,
+    "text": "S-Top10.3 — A timed shot plan maps narration to moving flat-cartoon scenes, number cards, occasional licensed real photographs and restrained neon accents. Clearly label illustrations and document image rights and attribution."
+   },
+   {
+    "n": null,
+    "text": "S-Top10.4 — A 16:9 thumbnail draft integrates an original Top10Flipbook mark with 10, play button and turning pages in navy, yellow and cyan. Use one real location as the visual hook, readable short copy and truthful curiosity."
+   },
+   {
+    "n": null,
+    "text": "S-Top10.5 — Include a reusable title, thumbnail and visual brief for future episodes, with a distinctive logo-integrated thumbnail for each video. No publication or handle registration."
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Acceptance criteria**",
+   "**Size:** L",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): Research the ten places, sources and pronunciations.",
+   "- T2 · ChatGPT (Work): Write the narration and timed visual plan.",
+   "- T3 · ChatGPT (Work): Prepare the thumbnail and reusable visual brief.",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8100264415)",
+   "Draft awaiting Justin's approval. No full video production or publishing is authorized."
+  ]
+ }
+}
