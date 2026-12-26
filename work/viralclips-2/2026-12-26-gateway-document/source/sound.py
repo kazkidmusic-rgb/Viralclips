@@ -1,0 +1,11 @@
+exec(open('src/sfx.py').read())
+music(551,'odd',.45,2)
+dr(open=.08,order=.05,about=.12,army=.05,title=.07,free=.02,claim=.15,but=.08,page=.08,last=.05)
+scr(0,1.1,.09);[scr(C[k],.35,.045) for k in('order','title','page')];page(.9,.7);[tick(at('open','And the internet')+i*.16,2.4,1700+i*120) for i in range(7)];murmur(at('order','Find out'),1.4,.25);thud(C['order']+1.2,.7,120,18)
+def two(a,d,g=.022):
+    x=X(d);e=np.sin(np.linspace(0,np.pi,len(x)))
+    put(fx,np.sin(2*np.pi*196*x)*e,a,g);put(fx,np.sin(2*np.pi*(196*x+3*np.cumsum(1-np.arange(len(x))/len(x))/sr))*e,a,g);put(fx,np.sin(2*np.pi*294*x)*e*(.6+.4*np.sin(2*np.pi*.4*x)),a,g*.6)
+tick(C['about']+.9,3,900);two(C['about']+1,C['army']-C['about']-.8);two(C['claim'],C['but']-C['claim']);breath(C['about']+1.5,.06,1.5);breath(C['claim']+2,.07,1.6);wind([(0,0),(C['claim']-.1,.01),(C['claim']+1.5,.25),(C['but'],.01),(D,0)])
+typew(C['army']+.1,22,.12,.35);scr(at('title','the Gateway')-.1,.9,.2);door(C['free']-.1,.4,.8);page(C['free']+.4,.6);breath(C['but']+.3,.07,1.5);page(at('but','The report'),.4);thud(at('but','The report')+.55,1.2,112,15)
+thud(at('page','But a government')+.1,1.2,110,15);[tick(at('page','But a government')+.5+i*.3,2,1500+i*150) for i in range(5)];clock(C['last']+.2,C['end']-.3,.6)
+done('odd')

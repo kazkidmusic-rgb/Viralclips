@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+1.3,3);dur=round(end+2.7,2)
+cuts=[('open',0)]+[(n,s(i+1)) for i,n in enumerate('memories child now paper future worlds outnumber you unsettling evidence assume think convince'.split())]+[('end',end)]
+sp=["What if everyone|you've ever known|exists inside|a computer?","Your memories.","Your childhood.","Even this|exact moment.","In 2003,|philosopher Nick Bostrom|published an argument|that challenged how|we think about reality.","Imagine a future|civilization so advanced|that it could simulate|entire human lives.","Now imagine it creates|millions of|simulated worlds.","If those simulations|contain conscious people,|simulated humans|could vastly outnumber|the original humans.","So where would|that leave you?","Here's the|unsettling part.","If your entire reality|were simulated,|even the evidence you use|to prove it's real|might be part|of the simulation.","Bostrom's argument|depends on|several assumptions,|and there is|no verified evidence|that we live|in a simulation.","But think|about this.","What would|convince you|that your reality|was truly real?"]
+exec(open('src/chunks.py').read())

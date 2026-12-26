@@ -1,0 +1,40 @@
+{
+ "v": 1,
+ "folder": "2026-12-26-youtube-video",
+ "key": "d5d6d82d1ea6fd43",
+ "approved": {
+  "key": "d5d6d82d1ea6fd43",
+  "yes": "8094150236",
+  "at": "2026-12-26T13:26:47Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Youtube video**\n\n**Project:** Youtube longform content (I want to create a faceless YouTube channel featuring entertaining Top 10 countdown videos on a wide range of topics, including gaming, history, mysteries, animals, science, pop culture, and unusual facts. Each video should be 10–20 minutes long, with engaging narration, dynamic storytelling, and colorful anime-style illustrations inspired by the adventure aesthetic of Pokémon. The videos should feature expressive characters, cinematic scenes, smooth transitions, and consistent visual designs.)\n**Feature:** Youtube\n\n**Story:** As an user, I want Een demo video van 30 seconden om de stijl te checken voor de top 10 lijsten., so that Mensen blijven kijken tot het einde.\n\n**Acceptance criteria** (done only when all of them hold):\n- [ ] Easy to enjoy\n- [ ] Informative\n\n**Notes:**\nEtyle anime as pokemon (drawing style)\n\n**Tasks** (in this order; pick yours up when the ones before it are done, and say \"T1 done\" when it is):\n- [ ] T1 · ChatGPT: Test it\n\nPut it in `work/youtube-longform-content-3/2026-12-26-youtube-video/`, with a `notes.md`, and announce it with READY.",
+ "parts": {
+  "title": "Youtube video",
+  "story": "As an user, I want Een demo video van 30 seconden om de stijl te checken voor de top 10 lijsten., so that Mensen blijven kijken tot het einde.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "Easy to enjoy"
+   },
+   {
+    "n": null,
+    "text": "Informative"
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content (I want to create a faceless YouTube channel featuring entertaining Top 10 countdown videos on a wide range of topics, including gaming, history, mysteries, animals, science, pop culture, and unusual facts. Each video should be 10–20 minutes long, with engaging narration, dynamic storytelling, and colorful anime-style illustrations inspired by the adventure aesthetic of Pokémon. The videos should feature expressive characters, cinematic scenes, smooth transitions, and consistent visual designs.)",
+   "**Feature:** Youtube",
+   "**Acceptance criteria** (done only when all of them hold):",
+   "**Notes:**",
+   "Etyle anime as pokemon (drawing style)",
+   "**Tasks** (in this order; pick yours up when the ones before it are done, and say \"T1 done\" when it is):",
+   "- [ ] T1 · ChatGPT: Test it",
+   "Put it in `work/youtube-longform-content-3/2026-12-26-youtube-video/`, with a `notes.md`, and announce it with READY."
+  ]
+ }
+}

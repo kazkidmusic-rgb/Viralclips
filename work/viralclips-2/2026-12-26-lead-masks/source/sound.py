@@ -1,0 +1,11 @@
+exec(open('src/sfx.py').read())
+music(563,'odd',.42,2)
+dr(open=.16,bus=.05,shop=.1,climb=.16,note=.13,spirit=.2,ufo=.18,cause=.07,masks=.2,last=.16)
+wind([(0,.25),(C['bus'],.04),(C['shop'],.01),(C['climb'],.3),(C['note'],.02),(C['ufo'],.28),(C['cause'],.02),(C['masks'],.3),(C['last'],.4),(C['end'],.02),(D,0)]);crickets([span('open',.12),span('climb',.13),span('masks',.06),span('last',.12)])
+scr(0,1.1,.09);[scr(C[k],.35,.045) for k in('note','cause')];Q=at('open','With them')
+[(thud(Q+.05+i*.35,.9,210,20),tone(Q+.05+i*.35,1.2,.018,523-i*60)) for i in range(2)];bow(Q+.8,1.8,.013,277,262,4)
+motor(C['bus']+.1,C['shop']-C['bus']-.3,.08,62);[thud(C['shop']+.35+i*.25,.6,150,26) for i in range(2)];tick(at('shop','and a bottle')+.1,2.4,1700);clock(at('shop','The woman'),C['climb']-.1,1);breath(at('shop','is very')+.2,.06,1.1);swell(at('shop','He keeps'),1.8,.08)
+[crunch(C['climb']+.2+i*.42,.4) for i in range(6)];page(C['note']+.3,.6);scr(C['note']+.6,1.3,.14);clock(at('note','take the'),C['spirit']-.1,.8);whisper(at('note','and wait'),1.4,.3);page(at('spirit','At home')+.2,.5);W=at('spirit','Maybe they');whisper(W+.4,1.8,.25);bell(W+.2,60,.05);bell(W+2,60,.04)
+x=X(C['cause']-C['ufo']);put(fx,np.sin(2*np.pi*np.cumsum(430+70*np.sin(2*np.pi*.35*x)+9*np.sin(2*np.pi*6*x))/sr)*fade(len(x),.6,.6),C['ufo'],.016)
+page(C['cause']+.3,.5);thud(at('cause','was never')+.25,1.1,112,15);swell(C['masks']+.2,2,.08);[thud(at('masks','The men made')-.1+i*.5,.8,210,20) for i in range(2)]
+done('odd')

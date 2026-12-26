@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+1.3,3);dur=round(end+2.7,2)
+cuts=[('open',0)]+[(n,s(i+1)) for i,n in enumerate('tell real fake mall neverh strange report details fabric later term rebuild certain think howmuch told'.split())]+[('end',end)]
+sp=["What if one|of your childhood memories|never actually happened?","In a famous|psychology experiment,|researchers told people|stories about|their childhood.","Most of the stories|came from real|family experiences.","But one story|was deliberately|made up.","The researchers|told participants|they had gotten lost|in a shopping mall|as children.","The event had supposedly|never happened.","Then something|strange happened.","Some participants|began reporting memories|of the incident.","They remembered details|about being lost.","Even though the story|had been fabricated.","A later study found|a similar effect.","Psychologists call this|a false memory.","Your brain can sometimes|reconstruct an event|using suggestions|and information|from other people.","And feeling certain|about a memory|doesn't automatically|make it accurate.","So think about|your earliest|childhood memory.","How much of it|do you actually remember?","And how much did|someone else tell you?"]
+exec(open('src/chunks.py').read())

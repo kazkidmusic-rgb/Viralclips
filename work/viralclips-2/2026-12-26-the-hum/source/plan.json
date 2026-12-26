@@ -1,0 +1,62 @@
+[
+[
+"open",
+"Every night,|Tom hears a low hum.|Like an engine|outside his house.",
+0.8
+],
+[
+"fridge",
+"He checks|the refrigerator.|That is not it.",
+0.8
+],
+[
+"power",
+"He turns off|the electricity.|The hum is still there.",
+0.8
+],
+[
+"window",
+"He looks outside.|The street is empty.",
+0.6
+],
+[
+"ask",
+"So he wakes his wife.|Do you hear that?",
+0.5
+],
+[
+"nothing",
+"She hears nothing.",
+1.0
+],
+[
+"world",
+"Tom's story is made up.|But all over the world,|real people describe|this same low sound.|They call it|the Hum.",
+0.5
+],
+[
+"taos",
+"One famous place|is Taos, New Mexico.|About two in every hundred people|there heard it.",
+0.5
+],
+[
+"research",
+"Researchers came|with microphones.|They could not find|where it came from.",
+0.4
+],
+[
+"cases",
+"Sometimes it can be|a real machine, far away.|Sometimes it can be|the ear itself|making a sound.",
+0.4
+],
+[
+"signal",
+"Nobody has proof|of one secret signal|for the whole world.",
+0.4
+],
+[
+"last",
+"But for the people|who hear it,|the Hum is very real.|What would you do,|if it started tonight?",
+0
+]
+]

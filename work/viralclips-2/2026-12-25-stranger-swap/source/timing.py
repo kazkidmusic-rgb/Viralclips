@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+1.3,3);dur=round(end+2.7,2)
+cuts=[('open',0)]+[(n,s(i+1)) for i,n in enumerate('replaced notice real asks door block swap cont wrong never differ term blink question much'.split())]+[('end',end)]
+sp=["Imagine talking|to a stranger,","and halfway|through the conversation,|that stranger is replaced|by someone else.","Would you notice?","Psychologists|actually tested this|in real life.","An experimenter|approached pedestrians|and asked for directions.","While they were talking,|two workers|carrying a large door|walked between them.","For a moment,|the door blocked|their view.","During that moment,|the experimenter|secretly switched places|with another man.","The conversation|continued.","But something|was wrong.","Several pedestrians|never realized|they were talking to|a completely|different person.","The new man|even looked|and sounded different.","This is known as|change blindness.","Your brain can miss|major changes|when your view|is briefly interrupted.","Which raises|an uncomfortable question.","How much of what happens|around you|do you actually notice?"]
+exec(open('src/chunks.py').read())

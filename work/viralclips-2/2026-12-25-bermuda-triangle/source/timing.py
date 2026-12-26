@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+1.3,3);dur=round(end+2.7,2)
+cuts=[('open',0)]+[(n,s(i+1)) for i,n in enumerate('called between famous five none rescue wonder aliens portal science twist noaa why legend'.split())]+[('end',end)]
+sp=["There is a place|in the Atlantic Ocean|where ships and planes|are said to disappear|without a trace.","It's called|the Bermuda Triangle.","Between Florida,|Bermuda, and Puerto Rico,|countless stories|describe mysterious|disappearances.","One of the most famous|happened in 1945.","Five military aircraft|took off from Florida|on a routine|training mission.","None of them|returned.","A rescue aircraft|sent to search for them|also disappeared.","People began wondering|whether something|supernatural|was happening.","Some theories|blamed aliens.","Others believed|a strange portal|was opening|beneath the ocean.","But scientists point to|violent storms,|navigation difficulties,|and dangerous seas.","And here's|the twist.","According to NOAA,|there's no evidence|that mysterious|disappearances|happen more often here|than in other|heavily traveled|ocean regions.","So why does|the Bermuda Triangle|sound so terrifying?","Perhaps the real mystery|is how a legend|became bigger|than the evidence."]
+exec(open('src/chunks.py').read())

@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+2.4,3);dur=round(end+2.7,2)
+cuts=[('open',0),('call',s(1)),('spain',s(2)),('changed',s(3)),('name',s(4)),('fly',s(5)),('claim',s(6)),('welcome',s(7)),('months',s(8)),('doubt',s(9)),('older',s(10)),('accent',s(11)),('puzzle',s(12)),('fbi',s(13)),('scan',s(14)),('not',round(q[15]['start']-.75,3)),('man',s(16)),('dark',s(17)),('still',s(18)),('end',end)]
+sp=["A 13-year-old boy|disappeared.","Three years later,|his family got a call.","He had been found|alive in Spain.","But something about him|had changed.","His name was|Nicholas Barclay.","His older sister|flew to Spain|to bring him home.","The boy claimed|he had been kidnapped|and taken overseas.","His family welcomed him|back to Texas.","For months,|he lived with them.","But investigators|began questioning|his story.","The boy looked older|than expected.","He spoke with|a French accent.","And parts of his story|didn't add up.","Then the FBI checked|his fingerprints.","The results revealed|something shocking.","He wasn't|Nicholas Barclay.","He was a 23-year-old|French man named|Frédéric Bourdin.","And the darkest part?","The real Nicholas|was still missing."]
+exec(open('src/chunks.py').read())
