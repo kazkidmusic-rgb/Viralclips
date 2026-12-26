@@ -1,66 +1,61 @@
 [
 [
-"Imagine hearing a low mechanical rumble every night.",
+"Every night, Tom hears a low hum. Like an engine outside his house.",
 "tell",
-1.29
+1.24
 ],
 [
-"You check the refrigerator.",
+"He checks the refrigerator. That is not it.",
 "tell",
-1.29
+1.24
 ],
 [
-"You turn off the electricity.",
+"He turns off the electricity. The hum is still there.",
 "tell",
-1.29
+1.24
 ],
 [
-"You ask someone beside you whether they hear it too.",
+"He looks outside. The street is empty.",
 "tell",
-0.99
+1.04
 ],
 [
-"They hear nothing.",
+"So he wakes his wife. Do you hear that?",
 "tell",
-1.49
+0.94
 ],
 [
-"People in different parts of the world have reported experiences like this, sometimes called the Hum.",
+"She hears nothing.",
 "tell",
-0.99
+1.44
 ],
 [
-"One famous location is Taos, New Mexico.",
+"Tom's story is made up. But all over the world, real people describe this same low sound. They call it the Hum.",
 "tell",
-0.99
+0.94
 ],
 [
-"The sound is often described as distant machinery or an engine that never stops.",
+"One famous place is Taos, New Mexico. About two in every hundred people there heard it.",
 "tell",
-0.99
+0.94
 ],
 [
-"Researchers have explored possible external sources, environmental factors, and forms of tinnitus.",
+"Researchers came with microphones. They could not find where it came from.",
 "tell",
-0.89
+0.84
 ],
 [
-"Different cases may have different explanations.",
+"Sometimes it can be a real machine, far away. Sometimes it can be the ear itself making a sound.",
 "tell",
-0.89
+0.84
 ],
 [
-"There is no established evidence of one mysterious worldwide signal.",
+"Nobody has proof of one secret signal for the whole world.",
 "tell",
-0.89
+0.84
 ],
 [
-"But for the people who experience it, the sound can be deeply disruptive.",
-"tell",
-0.89
-],
-[
-"What would you think was happening if nobody else could hear what kept you awake?",
+"But for the people who hear it, the Hum is very real. What would you do, if it started tonight?",
 "tell",
 0
 ]
