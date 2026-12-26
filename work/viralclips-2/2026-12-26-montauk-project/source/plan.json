@@ -1,5 +1,10 @@
 [
 [
+"hook",
+"Is there a secret lab|under this radar tower?",
+0.5
+],
+[
 "open",
 "On the coast|near Montauk, New York,|stands a giant radar.|Some people say|there is a secret lab|beneath it.",
 0.5

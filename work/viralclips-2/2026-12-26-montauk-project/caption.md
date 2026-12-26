@@ -1,6 +1,6 @@
 # Title and caption
 
-**Title:** The Secret Lab Under the Radar Tower 📡
+**Title:** Is There a Secret Lab Under the Radar Tower? 📡
 
 **Caption:**
 

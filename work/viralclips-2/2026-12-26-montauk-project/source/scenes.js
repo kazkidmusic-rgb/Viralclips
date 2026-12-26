@@ -40,7 +40,7 @@ const bust=(x,y,s,o)=>figS(x,y,s,{...o}),backP=(x,y,s,i,o={})=>figS(x,y,s,{...PP
 // a label on a piece of paper, always wide enough for its text
 function lab(t,x,y,s,o={}){const{c=INK,r=0,k=1,p='#fdfbf4'}=o;if(k<=0)return;ctx.font=s+'px Patrick';const w=ctx.measureText(t).width+s*.7;cnt++;at_(x,y,r,lerp(1.3,1,ease(k)),()=>{sg(-w/2,-s*.78,w,s*1.3,p,{h:0,w:9});txt(t,0,s*.24,s,{f:'Patrick',c,a:1})})}
 const zoom=(u,d,z=.05,y=870)=>cam(1.03+ease(u/d)*z,540,y);
-function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
+let HKON=0;function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(HKON)return;if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
 function fin(u,T,f){cam(1,540,900);bg(.1,34);f&&f();const p=ease((u-.25)/1.15);const w=sign(540,1240,230,p,-.05);const x=540-w/2+w*p;const o=ease((u-1.45)/.5);pencil(p<1?x+Math.sin(T*34)*9:x+70+o*420,p<1?1210-(x-540)*.05+Math.cos(T*29)*34:1180+o*330,Math.sin(T*23)*.04*(p<1?1:0))}
 function ground(y,c,sp=22,a=.28){const b=box(-150,y,1400,2100-y);F(b,c,1,false);Hh(b,{sm:false,sp,a,ang:.05});L(-150,y,1240,y,{w:9})}
 const poly=(p,c,o={})=>{F([...p,p[0]],c,1,false);if(o.h)Hh([...p,p[0]],{sm:false,sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{s:false,w:o.w||9})},blob=(p,c,o={})=>{F([...p,p[0]],c);if(o.h)Hh([...p,p[0]],{sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{w:o.w||9})},oval=(x,y,a,b,c,o={})=>{const e=ell(x,y,a,b);F(e,c,o.a??1);if(o.h)Hh(e,{sp:o.sp||14,a:o.h});if(o.w!==0)P(e,{w:o.w||8})};
@@ -187,3 +187,13 @@ S.closed=(u,d,T)=>{const v=tw('And people',u,T);zoom(u,d,.05);nsky(T,'#4f5f7a');
 S.but=(u,d,T)=>{const v=tw('No lab',u,T),w=tw('There is no',u,T);zoom(u,d);full('#a9bcc4',.18,20);sg(-60,640,1200,900,'#8a6a4c',{h:.3,w:14});L(-60,640,1140,640,{w:16,a:1});tower(300,645,.4,T);sg(420,640,330,560,'#3a2c26',{h:.25,w:14});figO(590,900,.46,'work',{look:[Math.sin(T*2)*.8,.3],worry:.6,smile:-.2,lh:[-230,130],rh:[230,130],blink:bk(T)});figO(890,410,.36,'lab',{fem:1,glasses:1,look:[-.7,.7],worry:.5,smile:-.1,blink:bk(T+1)});if(v>0)lab('no lab',220,900,96,{c:RED,k:v/.2});if(w>0)lab('no proof',880,900,80,{c:RED,k:w/.2})};
 S.park=(u,d,T)=>{const v=tw('Families',u,T);zoom(u,d,.05);Zday(T,980,{sx:900});tower(650,1000,.9,0,{v:0});poly([[200,1500],[420,1010],[520,1010],[620,1500]],'#cdb98a',{h:.1,w:10});at_(890,1130,0,.62,()=>{sg(-16,-60,32,220,'#6b4a34',{h:.3,w:11});sg(-190,-190,380,140,'#4a6a4a',{h:.2,w:13});txt('STATE PARK',0,-98,84,{f:'Patrick',c:'#fdfbf4',a:1})});const x=lerp(-60,330,cl(u/d));figS(x,830,.44,{...LADY,cc:'#a9606a',step:T*3,look:[.7,-.4],smile:.5,blink:bk(T)});figS(x+150,900,.32,{...PPL[1],step:T*4,look:[.7,-.7],smile:.7,wide:.5,blink:bk(T+1)});figS(x+290,830,.44,{...MANA,cc:'#5f7a94',step:T*3+1,look:[.7,-.4],smile:.4,rh:[190,-40],blink:bk(T+2)})};
 {const o=S.last;S.last=(u,d,T)=>{const v=tw('The secret',u,T),w=tw('But on',u,T);if(w<0){zoom(u,d);Zsplit(()=>{Zday(T,1000,{sx:140});tower(275,1020,.62,T)},()=>{full('#6a5a80',.25,18);if(v>-.2)portal(810,800,170,T)},'real','a story',(u-.4)/.2,v/.2)}else o(w,d-u+w,T)}}
+
+const HK=[{"s": "open", "a": "beneath", "b": "secret", "x": 0.1}];
+// cold open: pieces of later scenes under the first sentence (HK comes from hook.json)
+function hkO(p){const c=CUT.find(c=>c.scene===p.s);if(!c)return null;if(p.o!=null)return{at:c.at,o:p.o};
+ const a=CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.a)),b=CH.find(x=>x.t.includes(p.b));if(!a||!b)throw Error('hook words '+p.a+'/'+p.b);return{at:c.at,o:Math.max(0,a.a-c.at-b.a+(p.x||0)),abs:1}}
+S.hook=(u,d,T)=>{let p=HK[0],st=0;for(const q of HK)if(q.w){const v=tw(q.w,u,T);if(v>-.12){p=q;st=u-v-.12}}
+ const c=hkO(p);TONE.hook=TONE[p.s]||p.tone;ctx.save();
+ if(!c)S[p.s](u-st,d,T);else{const i=CUT.findIndex(c=>c.scene===p.s),dd=CUT[i+1].at-c.at,k=Math.min(p.m!=null?p.m:1e9,p.e?CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.e)).a-c.at-.45:1e9,c.o+(c.abs?u:u-st));S[p.s](k,dd,c.at+k)}
+ ctx.restore();pen(u,T)};
+{const o=S.open;S.open=(u,d,T)=>{HKON=1;o(u,d,T);HKON=0}}
