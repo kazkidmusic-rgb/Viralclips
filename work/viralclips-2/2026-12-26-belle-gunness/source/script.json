@@ -1,56 +1,56 @@
 [
 [
-"In the early 1900s, a woman named Belle Gunness lived on a farm in Indiana.",
+"Indiana, the early 1900s. Belle Gunness is a widow with a big farm.",
 "tell",
-1.25
+0.7
 ],
 [
-"She advertised for potential husbands.",
+"She puts an ad in the newspaper. She is looking for a new husband.",
 "tell",
-1.25
+0.7
 ],
 [
-"Several men who traveled to meet her later disappeared.",
+"A man named Andrew gets letter after letter from her. Come to me, she writes. And bring your money.",
 "tell",
-1.35
+0.7
 ],
 [
-"Then, in 1908, a fire destroyed her farmhouse.",
+"In January 1908, he travels to her farm. He is never seen again. And he was not the first.",
 "tell",
-1.25
+0.7
 ],
 [
-"Investigators searching the property discovered human remains.",
+"Then, one night in April, her farmhouse burns down.",
 "tell",
-1.25
+0.7
 ],
 [
-"A body believed to be Gunness was also found. But its identification became the subject of intense debate.",
+"In the ruins, they find a woman's body. But the head is missing. So is it really Belle?",
 "tell",
-1.25
+0.7
 ],
 [
-"Some people believed she had died in the fire. Others suspected she had escaped and started a new life elsewhere.",
+"Days later, Andrew's brother comes looking for him. Dig in the yard, he says.",
 "tell",
-1.25
+0.7
 ],
 [
-"The case became a national sensation.",
+"They dig, and they find Andrew. Then they find more and more bodies.",
 "tell",
-1.25
+0.7
 ],
 [
-"Reports of possible sightings continued afterward.",
+"Some people say Belle died in the fire. Others say she faked it all, and ran away.",
 "tell",
-1.25
+0.7
 ],
 [
-"The mystery was never fully resolved.",
+"A hundred years later, scientists tested the body's DNA. The answer was not clear.",
 "tell",
-1.25
+0.7
 ],
 [
-"Did Belle Gunness die that night, or did the woman connected to so many disappearances vanish herself?",
+"So did Belle die that night? Or did she get away with it?",
 "tell",
 0
 ]

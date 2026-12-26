@@ -4,8 +4,8 @@
 
 **Caption:**
 
-Indiana, early 1900s. Men came to her farm with suitcases. Then the farm burned down. 🔥
+Indiana, 1908. Men came to her farm with suitcases. Then the farm burned down. 🔥
 
-Did she die that night, or did she vanish too?
+Did she die that night, or did she get away with it?
 
 #bellegunness #truecrime #history #unsolved #animation
