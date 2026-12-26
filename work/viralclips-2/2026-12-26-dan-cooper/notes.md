@@ -1,7 +1,11 @@
 # The Man Who Vanished From a Plane (S-527)
 
-**Newest file:** `video-v1.mp4` (version 1): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
+
+## Version 2
+
+After the review of version 1: FBI agents wear FBI jackets and caps, and more is acted out (the note handed to a flight attendant, the money being brought, Cooper alone in the cabin, the jump up close, a search with a dog and a helicopter).
 
 ## Files
 
