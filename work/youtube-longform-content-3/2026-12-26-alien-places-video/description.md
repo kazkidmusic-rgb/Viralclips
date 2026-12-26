@@ -12,16 +12,16 @@ Which one would you put at number one? Tell us in the comments.
 
 CHAPTERS
 0:00 Earth or space?
-0:20 #10 Bisti/De-Na-Zin, New Mexico, USA
-1:29 #9 Wadi Rum, Jordan
-2:32 #8 Landmannalaugar, Iceland
-3:39 #7 Pamukkale, Türkiye
-4:44 #6 Grand Prismatic Spring, Wyoming, USA
-5:48 #5 Lençóis Maranhenses, Brazil
-6:46 #4 Wulingyuan, China
-7:45 #3 Deadvlei, Namibia
-8:42 #2 Socotra, Yemen
-9:47 #1 Salar de Uyuni, Bolivia
+0:24 #10 Bisti/De-Na-Zin, New Mexico, USA
+1:32 #9 Wadi Rum, Jordan
+2:35 #8 Landmannalaugar, Iceland
+3:43 #7 Pamukkale, Türkiye
+4:47 #6 Grand Prismatic Spring, Wyoming, USA
+5:52 #5 Lençóis Maranhenses, Brazil
+6:49 #4 Wulingyuan, China
+7:49 #3 Deadvlei, Namibia
+8:46 #2 Socotra, Yemen
+9:50 #1 Salar de Uyuni, Bolivia
 
 The drawings are simplified illustrations. The photos on the number cards are real.
 
@@ -69,6 +69,6 @@ https://science.nasa.gov/earth/earth-observatory/an-expanse-of-white-in-bolivia-
 
 ## Files
 
-- Video: `video-v1.mp4`
+- Video: `video-v2.mp4`
 - Thumbnail: `thumbnail-v1.jpg` (1280 × 720)
-- English subtitles: `video-v1.srt`
+- English subtitles: `video-v2.srt`

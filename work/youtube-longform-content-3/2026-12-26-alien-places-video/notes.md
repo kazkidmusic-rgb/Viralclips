@@ -1,5 +1,20 @@
 # S-579 `2026-12-26-alien-places-video`: 10 Real Places That Look Like Another Planet
 
+## Whole video, version 2
+
+- `video-v2.mp4`: 11:05, 1920 x 1080, 24 fps, 94 MB. `video-v2.srt` and the chapters in `description.md` are moved by 3.25 s for the opening.
+- `intro-v2.mp4`: the first 12 seconds only. `preview-v3.webp` (no sound), `still-v3.jpg`. Thumbnail unchanged.
+
+**Changed after version 1 (owner)**
+- New 4-second logo opening that flows into the first scene.
+- Soft sound effects that match the animations: 347 single sounds in 164 moments (about 15 a minute).
+- Both are now the standard for every YouTube video: see `../style/`.
+- Picture after the opening, voice and script are unchanged; music and nature sounds were not edited.
+
+**Checks**
+- Effects peak on average about 10 dB below the voice. Speech recognition still follows 98% of the script. Loudness -15.8 LUFS, peak -2.4 dBFS.
+- The opening was viewed frame by frame in stills. The sound was not listened to.
+
 ## Whole video, version 1 (T3 + T4)
 
 - `video-v1.mp4`: 11:01, 1920 × 1080, 24 fps. `video-v1.srt`: English subtitles (timing within a sentence is estimated).
