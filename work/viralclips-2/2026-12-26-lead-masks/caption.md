@@ -4,8 +4,8 @@
 
 **Caption:**
 
-Found on a hill in Brazil in 1966. Nobody has ever explained why they went there. ⛰️
+The note said: take the capsules, and wait for a signal. ⛰️
 
-What do you think they wanted to do?
+What do you think they expected to see?
 
 #leadmasks #unsolved #brazil #mystery #animation

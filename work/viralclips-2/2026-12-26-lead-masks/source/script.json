@@ -1,66 +1,51 @@
 [
 [
-"In 1966, two Brazilian electronics technicians were found dead on a hill near Niterói.",
+"Two men are found dead on a hill in Brazil. With them: two masks, made of lead.",
 "tell",
-1.21
+1.25
 ],
 [
-"They were wearing formal clothing.",
+"It is 1966. Three days earlier, they take a bus to the city of Niterói.",
 "tell",
-1.11
+1.25
 ],
 [
-"But something about their appearance was extremely unusual.",
+"They buy raincoats, and a bottle of water. The woman in the bar sees that one man is very nervous. He keeps looking at his watch.",
 "tell",
-1.11
+1.25
 ],
 [
-"Both men had homemade lead masks covering their eyes.",
+"Then they walk up the hill. Nobody sees them alive again.",
 "tell",
-1.31
+1.25
 ],
 [
-"Investigators discovered a note referring to a schedule and capsules.",
+"The police find a note with them. It says: take the capsules, and wait for a signal.",
 "tell",
-1.21
+1.25
 ],
 [
-"The meaning was unclear.",
+"What signal? At home, the men had books about spirits. Maybe they wanted to contact another world.",
 "tell",
-1.11
+1.25
 ],
 [
-"Some theories suggested the men had been involved in an unusual spiritual experiment.",
+"Other people say they waited for a UFO. But there is no proof.",
 "tell",
-1.11
+1.25
 ],
 [
-"Others connected the masks to stories about UFOs.",
+"Doctors find no injuries. How the men died was never explained.",
 "tell",
-1.11
+1.25
 ],
 [
-"The cause of death was never conclusively established.",
+"Only the masks are left. The men made them by hand.",
 "tell",
-1.21
+1.25
 ],
 [
-"The masks became the most recognizable part of the mystery.",
-"tell",
-1.11
-],
-[
-"They were real objects found at a real scene.",
-"tell",
-1.11
-],
-[
-"But they offered no proof of an extraterrestrial encounter.",
-"tell",
-1.11
-],
-[
-"The question of what the men intended to do remains unresolved.",
+"So what did they think they were going to see?",
 "tell",
 0
 ]
