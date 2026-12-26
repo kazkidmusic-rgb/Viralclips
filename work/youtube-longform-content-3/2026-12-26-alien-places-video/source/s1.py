@@ -148,7 +148,11 @@ class Dm:
         k=1-sm((t-1.7)/2.0);c.save();cam_(c,1.12-.022*t,960,540);mirror(c,t+20,SUN,k,k,'FFD9C7',('5B3FA0',.14),'7A5FB0');c.drawCircle(1500,430,60,pt('FFF1C4'));c.drawCircle(1500,650,60,pt('FFF1C4',.85));f=s.m.F[i];c.save();c.translate(0,1320);c.scale(1,-1);c.saveLayerAlpha(None,185);man.draw(c,f,s.m);c.restore();c.restore();rings(c,s.m,t,660);man.draw(c,f,s.m);c.restore()
 # ---------------------------------------------------------------- number card
 class Card:
+    def credit(s,c,cr,x,y):
+        if not hasattr(Card,'tf'):Card.tf=skia.Typeface.MakeFromFile('../fnt/bcs.ttf')
+        f=skia.Font(Card.tf,29);f.setSubpixel(True);c.drawString(cr,x-f.measureText(cr),y,f,pt('46507A'))
     def __init__(s,D,n='10',name='BISTI BADLANDS',place='NEW MEXICO, USA',num=10,credit=''):
+        import json;C_=json.load(open('cred.json')) if glob.glob('cred.json') else {};credit=credit or C_.get(str(num),'')
         s.a=(n,name,place,credit);p=sorted(glob.glob(f'photos/{num:02d}-*.jpg'));s.im=skia.Image.open(p[0]) if p else None;s.real=bool(p)
         if not p and num==10:sf=skia.Surface(W,H);v_hood(sf.getCanvas());s.im=sf.makeImageSnapshot()
     def draw(s,c,t,i):
@@ -159,7 +163,7 @@ class Card:
         e=sm((t-.55)/.4)
         if e>0 and s.im:
             c.save();c.translate(1330,470+(1-e)*900);c.rotate(3.2+(1-e)*14+.4*sin(t*1.2));w,h=960,620;c.drawRect(skia.Rect.MakeXYWH(-w/2+14,-h/2+18,w,h+60),pt(NV,.25));c.drawRect(skia.Rect.MakeXYWH(-w/2,-h/2,w,h+60),pt('FFFFFF'));iw,ih=s.im.width(),s.im.height();aw,ah=w-48,h-40;zz_=min(iw/aw,ih/ah)/(1.03+.02*t);sw,sh_=aw*zz_,ah*zz_;c.drawImageRect(s.im,skia.Rect.MakeXYWH((iw-sw)/2,(ih-sh_)/2,sw,sh_),skia.Rect.MakeXYWH(-aw/2,-h/2+24,aw,ah),skia.SamplingOptions(skia.CubicResampler.Mitchell()))
-            if s.real:text(c,'REAL PHOTO',-aw/2,h/2+38,38,NV,al='l');text(c,cr,aw/2,h/2+36,25,'5A6488',al='r',w=600)
+            if s.real:text(c,'REAL PHOTO',-aw/2,h/2+38,38,NV,al='l');s.credit(c,cr,aw/2,h/2+37)
             c.restore()
         e=sm((t-.9)/.35)
         if e>0:x=-1500*(1-e);c.save();c.translate(x,0);c.drawPath(poly([(0,868),(1130,868),(1080,1032),(0,1032)]),pt(NV));text(c,name,90,948,104,'FFFFFF',al='l');text(c,place,92,1008,50,CY,al='l',w=600);c.restore()
