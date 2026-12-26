@@ -4,9 +4,9 @@
 
 **Caption:**
 
-It started with one message online. Then posters appeared in real cities. 🌍
+It started with one picture online. Then posters appeared in real cities. 🌍
 
-Someone was watching the codes. Did you spot him? 👀
+Someone was standing near the poster. Did you spot him? 👀
 
 Would you have joined the hunt?
 
