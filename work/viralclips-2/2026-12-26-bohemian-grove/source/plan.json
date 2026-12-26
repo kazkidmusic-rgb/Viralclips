@@ -1,52 +1,57 @@
 [
 [
 "open",
-"For more than a century,|influential men|have gathered|at a private retreat|in California.",
+"Every summer,|powerful men|disappear|into a forest|in California.",
 0.5
 ],
 [
 "name",
-"The location is called|Bohemian Grove.",
-0.5
-],
-[
-"theories",
-"Its exclusive gatherings|have inspired countless|conspiracy theories.",
+"The place is called|Bohemian Grove.|It is private.|Outsiders|are not allowed in.",
 0.5
 ],
 [
 "owl",
-"One reason is|a theatrical ceremony|involving a massive|owl statue.",
+"And on the first night,|something strange happens.|Men in robes gather|by a lake.|In front of them|stands a giant owl.",
 0.6
 ],
 [
+"burn",
+"Then they burn|a wooden figure.",
+0.5
+],
+[
+"sneak",
+"In the year 2000,|a man sneaks in|with a hidden camera.",
+0.5
+],
+[
 "footage",
-"Footage of the ceremony|spread online,|and some viewers|interpreted it as evidence|of a sinister secret ritual.",
+"He films it all.|The video spreads online.",
 0.5
 ],
 [
-"real",
-"The gathering|and ceremony are real.",
-0.5
-],
-[
-"claims",
-"Claims that they prove|a supernatural conspiracy|are unsupported.",
+"theories",
+"And people are shocked.|Is it a cult?|Is it a sacrifice?",
 0.5
 ],
 [
 "theatre",
-"The ceremony|has been described|as a theatrical performance.",
+"The club says|it is theatre.|The figure is a doll.|Its name|is Dull Care.",
 0.5
 ],
 [
-"combo",
-"Yet the combination|of powerful attendees,|privacy, and unusual imagery|makes the event|an ideal subject|for conspiracy stories.",
+"care",
+"It stands for|their worries.|They burn their worries,|and the holiday begins.",
+0.5
+],
+[
+"claims",
+"So the owl is real.|The fire is real.|But there is no proof|of a secret cult.",
 0.5
 ],
 [
 "last",
-"The mystery grows|whenever a dramatic fragment|is shared|without its wider context.",
+"Still, powerful men,|closed gates,|and a giant owl?|Of course|people will talk.",
 0
 ]
 ]

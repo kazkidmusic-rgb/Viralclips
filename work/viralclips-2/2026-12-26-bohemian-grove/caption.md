@@ -4,8 +4,10 @@
 
 **Caption:**
 
-The gathering is real. The owl is real. But is it a secret ritual or a show? 🎭
+The gathering is real. The owl is real. So what are they burning? 🔥
 
 Someone was sitting in the audience. Did you spot him? 👀
 
-#bohemiangrove #conspiracy #owl #mystery #animation
+Cult or theatre? Tell us what you think.
+
+#bohemiangrove #conspiracy #mystery #secretclub #animation

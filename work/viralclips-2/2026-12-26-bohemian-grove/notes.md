@@ -1,7 +1,11 @@
 # Why Do Powerful Men Meet Around a Giant Owl? (S-552)
 
-**Newest file:** `video-v1.mp4` (version 1): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
+
+## Version 2
+
+At the owner's request (clear explanation, clearer acting-out): the narration now tells the evening in order and explains what is burned and why; most scenes are new.
 
 ## Files
 
