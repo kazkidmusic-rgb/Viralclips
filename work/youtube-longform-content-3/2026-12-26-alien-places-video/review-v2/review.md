@@ -1,0 +1,467 @@
+# S-579 version 2: review sheet
+
+All times are in the finished video (the 4 s opening included).
+
+## Spoken text
+
+- 0:03.8–0:09.0 Imagine standing on a plain where the sky seems to continue beneath your feet.
+- 0:09.4–0:11.7 No spaceship, no special effects.
+- 0:12.1–0:14.4 Just Earth doing something extraordinary.
+- 0:14.8–0:23.5 Today we're counting down ten real places that could pass for another planet, and the last one makes the horizon almost disappear.
+- 0:27.3–0:30.4 Our first stop is a wilderness in New Mexico.
+- 0:30.8–0:34.7 From a distance, Bisti looks like a quiet stretch of pale hills.
+- 0:35.2–0:39.7 Move closer and the ground becomes a collection of strange stone shapes.
+- 0:40.1–0:41.6 Some rise like towers.
+- 0:42.0–0:46.6 Others look as though a broad stone hat has been balanced on a narrow stem.
+- 0:47.4–0:52.6 The landscape is made of sedimentary layers, including sandstone and mudstone.
+- 0:53.0–0:56.5 These materials do not all wear away at the same rate.
+- 0:56.9–1:03.3 Where a harder layer protects softer material beneath it, erosion can leave a narrow column standing.
+- 1:03.7–1:06.9 Geologists call many of these formations hoodoos.
+- 1:07.8–1:11.6 The surprising part is how ordinary the ingredients are.
+- 1:12.0–1:16.8 There is no need to imagine a forgotten civilization carving these forms.
+- 1:17.2–1:21.4 Water and weather have had plenty of opportunity to work on the rock.
+- 1:21.8–1:28.1 Bisti opens our list because the shapes are remarkable, even if the colors still feel familiar.
+- 1:28.6–1:31.5 Next, the entire landscape shifts toward the red.
+- 1:35.3–1:41.4 In southern Jordan, Wadi Rum rises from a desert floor in enormous walls of rock.
+- 1:41.8–1:47.0 Picture a small traveler beneath a cliff, with a natural arch crossing the frame.
+- 1:47.4–1:52.7 The warm sandstone colors make it easy to imagine a journey across Mars.
+- 1:53.6–1:56.2 Yet the landscape has a long human history.
+- 1:56.7–2:06.6 Rock inscriptions and carvings record traces of earlier communities, and the protected area contains evidence of how people used this environment.
+- 2:07.0–2:12.4 A landscape that looks empty from a distance can hold a remarkable cultural record.
+- 2:13.3–2:17.4 Weathering helps explain the cliffs, narrow gorges and arches.
+- 2:17.9–2:25.1 Different parts of the rock respond differently to exposure, creating a patchwork of hollows and sharp edges.
+- 2:25.5–2:28.5 Our number nine earns its place through scale and color.
+- 2:28.9–2:34.5 The next stop trades that single red palette for a whole collection of volcanic tones.
+- 2:38.3–2:44.9 In Iceland's interior, Landmannalaugar offers a landscape that seems to have been painted in layers.
+- 2:45.4–2:50.4 Pale slopes meet darker lava, while mountains display bands of muted color.
+- 2:50.9–2:55.5 Nearby, warm pools sit in a region shaped by volcanic activity.
+- 2:56.3–3:00.4 Much of the distinctive rock here includes rhyolite and obsidian.
+- 3:00.8–3:09.0 Obsidian is volcanic glass, and its dark surface can look very different from the softer colors of the surrounding mountains.
+- 3:09.4–3:16.8 The contrast is especially striking when you imagine moving from one texture to the next within a single scene.
+- 3:17.6–3:20.8 What makes this place unusual is the combination.
+- 3:21.3–3:27.9 Instead of one dramatic object against an empty background, the whole valley invites a closer look.
+- 3:28.3–3:32.7 Even the warm water has a geological connection to the landscape.
+- 3:33.2–3:37.8 At number eight, we have a world that feels volcanic and strangely colorful.
+- 3:38.2–3:42.0 Our next scene looks frozen until you learn what made it white.
+- 3:45.9–3:51.5 In southwestern Türkiye, Pamukkale resembles a staircase cut into a white hillside.
+- 3:51.9–3:59.0 Shallow pools occupy curved terraces, and the bright surfaces can look like snow or ice in strong light.
+- 3:59.4–4:02.4 The name is often translated as Cotton Palace.
+- 4:03.3–4:06.2 The white material comes from mineral-rich spring water.
+- 4:06.7–4:12.6 As water moves and conditions change, calcium carbonate can be deposited on the slope.
+- 4:13.0–4:17.6 Over time, these deposits help build the terraces known as travertine.
+- 4:18.0–4:23.5 The effect is a landscape that looks icy while being associated with thermal springs.
+- 4:24.3–4:27.3 There is another surprise just above the terraces.
+- 4:27.7–4:35.9 The ancient city of Hierapolis grew beside these waters, leaving ruins that connect the natural setting with human history.
+- 4:36.4–4:41.1 We rank Pamukkale seventh because its visual contradiction is so clear.
+- 4:41.5–4:46.8 But our next location adds colors that look almost too bright to belong outdoors.
+- 4:50.7–4:59.8 In Yellowstone National Park in Wyoming, Grand Prismatic Spring looks like a blue center surrounded by rings of orange and yellow.
+- 5:00.2–5:03.4 From above, the pattern resembles an enormous eye.
+- 5:03.8–5:08.2 Steam can drift across it, changing how much of the color you can see.
+- 5:09.0–5:14.8 The outer colors are associated with communities of heat-loving microorganisms.
+- 5:15.2–5:23.3 Different organisms thrive at different temperatures, so the changing temperature of the water helps shape the bands around the spring.
+- 5:23.7–5:32.3 The blue center and the colorful margins have different explanations, and the whole scene is part of an active hydrothermal system.
+- 5:33.1–5:42.3 The surprise is that a landscape which looks like an alien painting is partly a picture of living communities too small to see individually.
+- 5:42.7–5:45.8 Yellowstone takes sixth place for that vivid reveal.
+- 5:46.2–5:51.2 At number five, water creates a different illusion by appearing among dunes.
+- 5:55.0–6:01.2 On Brazil's northeastern coast, Lençóis Maranhenses spreads into sweeping pale dunes.
+- 6:01.6–6:08.6 During the rainy season, pools form between them, creating blue and green lagoons against the sand.
+- 6:09.0–6:14.4 Seen from above, the pattern can look like a world covered in scattered pieces of sky.
+- 6:15.3–6:19.5 The dunes are shaped by wind, with sand supplied along the coast.
+- 6:19.9–6:24.8 Rain fills the spaces between the dunes, and many lagoons are temporary.
+- 6:25.3–6:32.7 Their shapes and depths vary, so a view from one season does not tell you exactly what another season will look like.
+- 6:33.6–6:39.1 The payoff is that a landscape resembling a desert can hold so much seasonal water.
+- 6:39.5–6:42.4 The contrast earns this place fifth in our countdown.
+- 6:42.9–6:48.4 Next we leave the open dunes for a skyline where the buildings seem to be made of stone.
+- 6:52.2–6:58.2 In China's Hunan Province, Wulingyuan rises in a forest of narrow rock pillars.
+- 6:58.6–7:06.3 UNESCO describes more than three thousand quartz sandstone pillars and peaks, many exceeding two hundred meters in height.
+- 7:06.7–7:11.0 Trees cling to the tops, while mist can fill the spaces between them.
+- 7:11.8–7:17.0 The pillars are part of a landscape shaped by long geological processes.
+- 7:17.5–7:23.3 Weathering and erosion have helped separate rock into steep columns, ravines and gorges.
+- 7:23.7–7:27.5 Streams and waterfalls occupy parts of the valleys below.
+- 7:27.9–7:31.7 The result is a skyline that feels almost architectural.
+- 7:32.6–7:38.6 What looks like a set of separate towers is one landscape with a shared geological history.
+- 7:39.1–7:41.6 Its dense vertical forms earn fourth place.
+- 7:42.0–7:48.1 Yet the next location needs almost no towering rock to create an unforgettable image.
+- 7:52.0–7:56.6 In Namibia's Namib Desert, Deadvlei presents a stark composition.
+- 7:57.0–8:03.4 Dark, bare trees stand on a pale clay floor, framed by orange dunes and deep blue sky.
+- 8:03.9–8:07.9 The scene can look like a painting with only a handful of colors.
+- 8:08.8–8:11.6 The trees once grew where water could reach them.
+- 8:12.1–8:18.7 Changes in the river's course and the movement of sand left the area much drier, and the trees died.
+- 8:19.1–8:21.9 The arid setting helped preserve their remains.
+- 8:22.3–8:29.0 Their dark silhouettes now make the passage of time visible in a way that a bare dune alone could not.
+- 8:29.8–8:34.7 Deadvlei takes third place because its contrast is so simple and powerful.
+- 8:35.1–8:37.3 Our runner-up changes the rules again.
+- 8:37.8–8:45.1 Instead of a landscape that looks alien because life disappeared, it features living trees that look unfamiliar.
+- 8:48.9–8:54.7 The Socotra Archipelago belongs to Yemen and lies in the western Indian Ocean.
+- 8:55.1–8:58.8 Its dragon blood trees have broad, umbrella-shaped crowns.
+- 8:59.2–9:05.9 Seen against rocky slopes, their branching silhouettes can resemble plants designed for a fictional world.
+- 9:06.7–9:10.0 Socotra is known for species found nowhere else.
+- 9:10.4–9:17.1 UNESCO identifies the archipelago as exceptionally rich in endemic plants and animals.
+- 9:17.6–9:22.0 The dragon blood tree gets its name from the red resin it produces.
+- 9:22.5–9:29.0 That small biological detail gives an already unusual shape an even stranger story.
+- 9:29.8–9:36.1 The trees are part of a living ecosystem with local communities and a cultural history.
+- 9:36.5–9:42.5 Their appearance earns Socotra second place because the unfamiliarity comes from life itself.
+- 9:43.0–9:49.5 Our winner combines a real geological landscape with an illusion that can change the entire frame.
+- 9:53.4–9:57.7 Bolivia's Salar de Uyuni is the largest salt flat in the world.
+- 9:58.2–10:03.3 In the dry season, its pale salt crust stretches across an enormous plain.
+- 10:03.7–10:09.1 During the rainy season, water can cover parts of the surface and reflect the sky.
+- 10:09.5–10:15.6 Under the right conditions, the line between ground and horizon becomes difficult to find.
+- 10:16.4–10:21.7 The salt accumulated in a basin without an outlet as water evaporated.
+- 10:22.1–10:29.6 The flatness is so useful that scientists also use the landscape to help calibrate satellite instruments.
+- 10:30.0–10:37.2 A place that looks like a fantasy backdrop can serve as a reference surface for real observations from space.
+- 10:38.1–10:40.8 That is why Uyuni wins our visual countdown.
+- 10:41.3–10:50.4 The effect depends on weather and season, but when the reflection appears, a familiar sky becomes an unfamiliar world beneath your feet.
+- 10:50.8–10:53.6 Which of these places would you put at number one?
+- 10:54.0–10:58.7 Tell us in the comments, and join us for the next Top10Flipbook countdown.
+
+## Sound effects
+
+Opening: pages 0:00.2–0:00.7, stamp 0:01.1, rising notes 0:01.8, whoosh into the first scene 0:02.8.
+
+- 0:06.3 whoosh_long
+- 0:09.0 ufo
+- 0:10.1 swipe
+- 0:10.2 swipe
+- 0:10.4 unpop
+- 0:10.7 spark
+- 0:10.8 spark
+- 0:11.0 spark
+- 0:12.0 plop
+- 0:13.7 whoosh
+- 0:18.1 stamp
+- 0:18.2 chime
+- 0:24.4 stamp
+- 0:24.8 shutter
+- 0:25.0 swish
+- 0:28.3 tock
+- 0:28.6 pop
+- 0:40.2 whoosh_long
+- 0:44.3 swish
+- 0:47.6 thud
+- 0:48.1 thud
+- 0:48.5 thud
+- 0:48.9 thud
+- 0:49.3 thud
+- 0:49.7 thud
+- 0:51.3 pop
+- 0:52.1 pop
+- 0:53.5 thunder
+- 0:56.0 crumble
+- 0:57.2 pop
+- 0:58.7 pop
+- 0:59.2 crumble
+- 1:03.8 neon
+- 1:04.0 neon
+- 1:04.2 neon
+- 1:05.4 neon
+- 1:05.5 shimmer
+- 1:09.7 sand
+- 1:12.1 plop
+- 1:12.4 chip
+- 1:12.7 chip
+- 1:13.0 chip
+- 1:13.3 chip
+- 1:13.6 chip
+- 1:13.9 chip
+- 1:14.2 chip
+- 1:14.5 chip
+- 1:14.8 swipe
+- 1:14.9 swipe
+- 1:16.2 unpop
+- 1:17.4 clock
+- 1:18.4 clock
+- 1:19.4 clock
+- 1:20.4 clock
+- 1:29.2 swell
+- 1:32.9 stamp
+- 1:33.3 shutter
+- 1:33.5 swish
+- 1:47.8 swell
+- 1:48.3 plop
+- 1:52.6 pop
+- 1:52.6 spark
+- 1:54.0 chip
+- 1:54.4 chip
+- 1:54.8 chip
+- 1:55.2 chip
+- 1:55.6 chip
+- 1:56.1 chip
+- 1:56.5 chip
+- 1:56.9 chip
+- 1:57.3 chip
+- 1:57.7 chip
+- 1:59.8 neon
+- 1:59.8 shimmer
+- 2:00.2 tock
+- 2:00.7 tock
+- 2:01.2 tock
+- 2:01.8 tock
+- 2:02.3 tock
+- 2:02.8 tock
+- 2:03.3 tock
+- 2:03.8 tock
+- 2:04.4 tock
+- 2:04.9 tock
+- 2:07.7 plop
+- 2:08.2 swish
+- 2:13.8 thunder
+- 2:14.7 pop
+- 2:15.4 pop
+- 2:16.8 crumble
+- 2:19.7 crumble
+- 2:22.3 crumble
+- 2:30.7 brush
+- 2:31.6 brush
+- 2:35.9 stamp
+- 2:36.4 shutter
+- 2:36.5 swish
+- 2:38.6 brush
+- 2:39.3 brush
+- 2:40.1 brush
+- 2:41.2 brush
+- 2:52.0 drip
+- 2:52.8 bubbles
+- 2:56.4 thud
+- 2:56.7 pop
+- 2:58.0 glint
+- 2:58.3 pop
+- 3:01.7 glint
+- 3:02.2 pop
+- 3:02.7 glint
+- 3:03.7 glint
+- 3:05.8 shimmer
+- 3:21.0 plop
+- 3:22.3 plop
+- 3:23.6 plop
+- 3:28.3 rumble
+- 3:28.9 pop
+- 3:29.7 bubbles
+- 3:30.1 pop
+- 3:39.2 ice
+- 3:43.4 stamp
+- 3:43.9 shutter
+- 3:44.0 swish
+- 3:46.9 plop
+- 3:48.8 plop
+- 3:50.7 plop
+- 3:52.3 splash
+- 3:53.4 splash
+- 3:55.5 plop
+- 3:59.5 pop
+- 3:59.6 pop
+- 3:59.8 pop
+- 4:00.0 pop
+- 4:00.1 pop
+- 4:00.3 pop
+- 4:00.5 pop
+- 4:01.0 chime
+- 4:03.4 trickle
+- 4:04.3 pop
+- 4:08.3 pop
+- 4:08.7 ice
+- 4:13.2 mar
+- 4:13.6 mar
+- 4:14.0 mar
+- 4:14.3 mar
+- 4:14.7 mar
+- 4:15.1 pop
+- 4:15.1 mar
+- 4:18.1 ice
+- 4:18.4 pop
+- 4:20.6 up
+- 4:20.7 pop
+- 4:21.5 bubbles
+- 4:24.3 rumble
+- 4:37.0 whoosh_long
+- 4:48.3 stamp
+- 4:48.7 shutter
+- 4:48.8 swish
+- 4:50.7 puff
+- 5:00.1 swish
+- 5:01.6 plip
+- 5:02.3 plip
+- 5:05.5 swish
+- 5:06.0 swish
+- 5:06.5 swish
+- 5:06.9 swish
+- 5:08.7 plop
+- 5:09.7 bubbles
+- 5:10.6 pop
+- 5:15.8 mar
+- 5:16.0 pop
+- 5:16.1 mar
+- 5:16.5 mar
+- 5:16.8 mar
+- 5:17.2 mar
+- 5:17.5 mar
+- 5:18.4 down
+- 5:18.4 pop
+- 5:24.4 shimmer
+- 5:25.4 pop
+- 5:26.6 bubbles
+- 5:27.2 pop
+- 5:29.1 rumble
+- 5:29.2 pop
+- 5:37.7 whoosh_long
+- 5:40.0 bubbles
+- 5:42.5 neon
+- 5:43.3 stamp
+- 5:43.4 chime
+- 5:46.9 drip
+- 5:47.5 drip
+- 5:48.1 drip
+- 5:52.6 stamp
+- 5:53.0 shutter
+- 5:53.2 swish
+- 6:02.7 glug
+- 6:15.4 gust
+- 6:15.6 pop
+- 6:16.9 pop
+- 6:17.6 gust
+- 6:20.6 pop
+- 6:20.7 glug
+- 6:25.2 swish
+- 6:25.7 pop
+- 6:26.3 pop
+- 6:26.8 swish
+- 6:29.6 swish
+- 6:32.0 swish
+- 6:35.8 splash
+- 6:36.2 splash
+- 6:36.6 splash
+- 6:37.0 splash
+- 6:37.5 splash
+- 6:37.9 splash
+- 6:44.4 thud
+- 6:44.7 thud
+- 6:44.8 thud
+- 6:44.8 thud
+- 6:45.2 thud
+- 6:45.4 thud
+- 6:45.4 thud
+- 6:45.7 thud
+- 6:46.4 rustle
+- 6:46.7 thud
+- 6:49.8 stamp
+- 6:50.2 shutter
+- 6:50.4 swish
+- 6:52.4 swell
+- 6:58.7 count
+- 7:00.9 ding
+- 7:02.9 up
+- 7:03.6 pop
+- 7:12.0 crack
+- 7:12.3 crack
+- 7:12.4 pop
+- 7:12.5 crack
+- 7:12.7 crack
+- 7:14.0 crumble
+- 7:16.2 thunder
+- 7:17.6 pop
+- 7:19.0 crumble
+- 7:28.5 neon
+- 7:28.7 shimmer
+- 7:31.2 unpop
+- 7:35.0 shimmer
+- 7:35.9 pop
+- 7:42.5 rumble
+- 7:44.6 sand
+- 7:49.5 stamp
+- 7:50.0 shutter
+- 7:50.1 swish
+- 8:03.9 brush
+- 8:04.7 brush
+- 8:04.7 pop
+- 8:05.6 brush
+- 8:05.6 pop
+- 8:06.4 brush
+- 8:06.4 pop
+- 8:07.3 pop
+- 8:08.8 rustle
+- 8:09.5 chirp
+- 8:10.7 chirp
+- 8:12.2 trickle
+- 8:12.7 pop
+- 8:15.0 gust
+- 8:15.5 pop
+- 8:16.5 sand
+- 8:20.3 knock
+- 8:22.4 clock
+- 8:23.4 clock
+- 8:24.4 clock
+- 8:25.4 clock
+- 8:26.4 clock
+- 8:27.4 clock
+- 8:28.4 clock
+- 8:37.4 rustle
+- 8:38.4 shimmer
+- 8:38.5 swell
+- 8:46.5 stamp
+- 8:46.9 shutter
+- 8:47.1 swish
+- 8:50.2 whoosh_long
+- 8:50.7 tock
+- 8:50.8 pop
+- 8:55.4 rustle
+- 9:06.6 pop
+- 9:07.0 pop
+- 9:07.3 pop
+- 9:10.5 swish
+- 9:11.4 swish
+- 9:12.0 chirp
+- 9:12.3 swish
+- 9:13.5 pop
+- 9:18.8 pop
+- 9:21.2 drip
+- 9:22.5 flame
+- 9:23.1 flap
+- 9:25.1 flame
+- 9:25.8 shimmer
+- 9:26.2 swell
+- 9:29.9 bell
+- 9:31.5 bell
+- 9:33.3 bell
+- 9:36.6 rustle
+- 9:37.8 rustle
+- 9:39.5 swell
+- 9:45.0 whoosh_long
+- 9:50.9 stamp
+- 9:51.4 shutter
+- 9:51.5 swish
+- 9:54.8 stamp
+- 10:05.1 drip
+- 10:06.0 drip
+- 10:06.9 drip
+- 10:10.6 swell
+- 10:16.4 bubbles
+- 10:16.5 pop
+- 10:17.7 pop
+- 10:17.8 puff
+- 10:18.9 puff
+- 10:20.1 pop
+- 10:23.3 beep
+- 10:25.5 plip
+- 10:26.1 beep
+- 10:28.2 ok
+- 10:30.1 beep
+- 10:33.5 beep
+- 10:37.9 fanfare
+- 10:38.1 party
+- 10:43.4 drip
+- 10:44.2 drip
+- 10:47.2 shimmer
+- 10:47.3 swell
+- 10:50.6 mar
+- 10:50.7 mar
+- 10:50.8 mar
+- 10:50.9 mar
+- 10:51.0 mar
+- 10:51.0 mar
+- 10:51.1 mar
+- 10:51.2 mar
+- 10:51.3 mar
+- 10:51.4 mar
+- 10:53.9 stamp
+- 10:54.0 chime
+- 10:54.7 pop
+- 10:55.3 pop
