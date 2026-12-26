@@ -4,7 +4,7 @@
 
 **Caption:**
 
-Elizabeth Bathory was accused of terrible crimes. But the most famous part of her story came more than 100 years later. 📖
+A rich countess, a dark castle and missing girls. But the most famous part came more than 100 years later. 📖
 
 What do you believe?
 
