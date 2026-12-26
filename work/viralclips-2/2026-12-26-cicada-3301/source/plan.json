@@ -1,67 +1,62 @@
 [
 [
 "open",
-"In 2012,|a mysterious message|appeared on the internet.",
-0.5
+"In January 2012,|a strange picture appeared|on an online message board.",
+0.4
 ],
 [
-"invite",
-"It invited people|to solve an extremely|difficult puzzle.",
-0.5
+"msg",
+"It said: we are looking for|highly intelligent people.|There is a message|hidden in this image.|Find it.",
+0.4
 ],
 [
 "signed",
-"The message was signed|with a name|nobody recognized.",
+"It was signed|with just a number.|3301.",
 0.5
 ],
 [
-"cicada",
-"Cicada 3301.",
-0.7
+"duck",
+"People who cracked the code|only found|a picture of a duck.|It looked like a dead end.|But the duck|was hiding a clue too.",
+0.4
 ],
 [
-"clues",
-"Those who followed the clues|encountered codes,|hidden information,|and instructions|leading to locations|around the world.",
+"phone",
+"That trail led|to a real phone number,|and a recorded voice|with another riddle.",
+0.4
+],
+[
+"map",
+"Solve that,|and you got a list|of places around the world.",
+0.4
+],
+[
+"poster",
+"And there,|on real streets,|hung posters with a cicada|and a new code.",
 0.5
 ],
 [
-"posters",
-"Photographs showed|mysterious posters|appearing in real cities.",
-0.5
+"door",
+"The last clues led|to a secret website.|Only the first few|were let in.|Then it closed.",
+0.4
 ],
 [
-"nomore",
-"The puzzle|was no longer confined|to the internet.",
-0.5
-],
-[
-"who",
-"People began speculating|about secret societies,|intelligence agencies,|and underground|hacker groups.",
-0.5
+"inside",
+"One solver later said|they were asked to build|software that protects secrets.|Then that site|vanished too.",
+0.4
 ],
 [
 "more",
-"More puzzles appeared|in the following years.",
-0.5
+"New puzzles came|in 2013 and 2014.|The last one is a book|of strange symbols.|Most of it|is still unsolved.",
+0.4
 ],
 [
-"never",
-"But the organizers|never provided|a publicly verified explanation|of their ultimate purpose.",
-0.5
+"who",
+"Was it a secret society,|a spy agency,|or hackers?|Nobody has ever proved it.",
+0.4
 ],
 [
-"part",
-"The strangest part?",
-0.5
-],
-[
-"spread",
-"A challenge with|real physical clues|spread around the world,|while the people behind it|remained anonymous.",
-0.5
-],
-[
-"recruit",
-"Who were they|trying to recruit?",
+"last",
+"So who was testing|the smartest people|on the internet?|And what for?",
 0
 ]
 ]

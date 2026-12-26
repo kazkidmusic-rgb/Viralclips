@@ -1,66 +1,61 @@
 [
 [
-"In 2012, a mysterious message appeared on the internet.",
+"In January 2012, a strange picture appeared on an online message board.",
 "tell",
-0.59
+0.4
 ],
 [
-"It invited people to solve an extremely difficult puzzle.",
+"It said: we are looking for highly intelligent people. There is a message hidden in this image. Find it.",
 "tell",
-0.59
+0.4
 ],
 [
-"The message was signed with a name nobody recognized.",
+"It was signed with just a number. 3301.",
 "tell",
-0.59
+0.5
 ],
 [
-"Cicada 3301.",
+"People who cracked the code only found a picture of a duck. It looked like a dead end. But the duck was hiding a clue too.",
 "tell",
-0.79
+0.4
 ],
 [
-"Those who followed the clues encountered codes, hidden information, and instructions leading to locations around the world.",
+"That trail led to a real phone number, and a recorded voice with another riddle.",
 "tell",
-0.59
+0.4
 ],
 [
-"Photographs showed mysterious posters appearing in real cities.",
+"Solve that, and you got a list of places around the world.",
 "tell",
-0.59
+0.4
 ],
 [
-"The puzzle was no longer confined to the internet.",
+"And there, on real streets, hung posters with a cicada and a new code.",
 "tell",
-0.59
+0.5
 ],
 [
-"People began speculating about secret societies, intelligence agencies, and underground hacker groups.",
+"The last clues led to a secret website. Only the first few were let in. Then it closed.",
 "tell",
-0.59
+0.4
 ],
 [
-"More puzzles appeared in the following years.",
+"One solver later said they were asked to build software that protects secrets. Then that site vanished too.",
 "tell",
-0.59
+0.4
 ],
 [
-"But the organizers never provided a publicly verified explanation of their ultimate purpose.",
+"New puzzles came in 2013 and 2014. The last one is a book of strange symbols. Most of it is still unsolved.",
 "tell",
-0.59
+0.4
 ],
 [
-"The strangest part?",
+"Was it a secret society, a spy agency, or hackers? Nobody has ever proved it.",
 "tell",
-0.59
+0.4
 ],
 [
-"A challenge with real physical clues spread around the world, while the people behind it remained anonymous.",
-"tell",
-0.59
-],
-[
-"Who were they trying to recruit?",
+"So who was testing the smartest people on the internet? And what for?",
 "tell",
 0
 ]
