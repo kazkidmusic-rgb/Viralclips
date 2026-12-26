@@ -1,61 +1,51 @@
 [
 [
-"On Christmas morning in 1945, a fire destroyed the Sodder family's home in West Virginia.",
+"Five children disappear on Christmas night. It is 1945. A house is burning in West Virginia.",
 "tell",
-1.4
+1.35
 ],
 [
-"Several family members escaped.",
+"The parents get out, with four of their children. Five do not come out.",
 "tell",
-1.3
+1.25
 ],
 [
-"Five children were presumed dead.",
+"The father looks for his ladder. It is gone. He tries his trucks. They will not start. Not one of them.",
 "tell",
-1.5
+1.25
 ],
 [
-"But their parents believed something else had happened.",
+"The house is lost. The officials say the five children died.",
 "tell",
-1.3
+1.45
 ],
 [
-"They questioned the investigation and searched for signs that the children had survived.",
+"But nobody finds their bodies. So the parents ask one question. Are they still alive?",
 "tell",
-1.2
+1.25
 ],
 [
-"Reports of possible sightings kept their hopes alive.",
+"They search for many, many years.",
 "tell",
-1.2
+1.25
 ],
 [
-"The family publicized the case for years.",
+"Letters come in. People say they saw the children. But nothing is ever proven.",
 "tell",
-1.3
+1.25
 ],
 [
-"No confirmed evidence established that the children had escaped or been abducted.",
+"The family puts a big sign by the road. It stands there for almost forty years.",
 "tell",
-1.3
+1.25
 ],
 [
-"The fire became a lasting mystery because the parents never accepted the official explanation.",
+"Many experts think the children died in the fire. But there was never a final answer.",
 "tell",
-1.3
+1.25
 ],
 [
-"For them, the search did not end when the house burned down.",
-"tell",
-1.2
-],
-[
-"It continued through years of unanswered questions.",
-"tell",
-1.4
-],
-[
-"The tragedy is how long uncertainty can keep a family waiting.",
+"And the parents never stopped waiting for their children.",
 "tell",
 0
 ]

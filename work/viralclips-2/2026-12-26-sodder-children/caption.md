@@ -4,7 +4,7 @@
 
 **Caption:**
 
-Christmas 1945. Five children were never found, and their parents kept a sign along the road for almost forty years. ❄️
+Christmas 1945. The ladder was gone. The trucks would not start. And five children were never found. ❄️
 
 What do you think happened?
 
