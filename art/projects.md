@@ -48,7 +48,13 @@ I want to create a faceless YouTube channel featuring entertaining Top 10 countd
 
 Each video should be 10–20 minutes long, with engaging narration, dynamic storytelling, and colorful anime-style illustrations inspired by the adventure aesthetic of Pokémon. The videos should feature expressive characters, cinematic scenes, smooth transitions, and consistent visual designs.
 
+Its work goes in `work/youtube-longform-content-3/<folder>/`: a new story of this project gets its folder there.
+
 Stories: 0
+
+Features:
+
+- **Youtube** · no stories yet
 
 ## Queues
 
