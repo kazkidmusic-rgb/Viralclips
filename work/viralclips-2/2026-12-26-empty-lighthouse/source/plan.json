@@ -1,62 +1,52 @@
 [
 [
 "open",
-"In December 1900,|a ship arrived|at a remote lighthouse|in Scotland's Flannan Isles.",
+"Three men|keep a light burning|on a lonely island.|Then the light goes out.",
 0.5
 ],
 [
-"keepers",
-"Three keepers|were supposed|to be on duty.",
+"ship",
+"It is December 1900,|in Scotland.|A ship brings|a new keeper|to the island.|But nobody waves.",
 0.5
 ],
 [
 "nobody",
-"When the relief crew went ashore,|nobody came to greet them.",
+"He walks up|to the lighthouse.|He calls their names.|No answer.",
 0.5
 ],
 [
-"deserted",
-"The lighthouse was deserted.",
-0.7
-],
-[
 "inside",
-"Inside,|the station appeared orderly.",
-0.6
+"Inside,|everything looks tidy.|The lamp is clean.|The clock has stopped.|But all three men|are gone.",
+0.5
 ],
 [
 "outside",
-"Outside,|investigators found damage|consistent with powerful seas.",
-0.6
+"Outside,|a storm has bent|the iron rails|near the water.",
+0.5
 ],
 [
 "inquiry",
-"An official inquiry concluded|that the keepers|had probably been swept away|by a large wave|while working near a landing.",
-0.7
+"An inspector|thinks he knows|what happened.|The men went down|to save a box|with ropes.|Then a huge wave came.",
+0.6
 ],
 [
 "never",
-"Their bodies|were never recovered.",
+"Their bodies|were never found.|Not one of them.",
 0.6
 ],
 [
 "later",
-"Later stories|added mysterious details|that were absent|from the historical records.",
+"Later,|people added scary details.|A strange diary.|A sea monster.|But those|are only stories.",
 0.5
 ],
 [
 "haunt",
-"The real disappearance|was already haunting.",
-0.6
-],
-[
-"three",
-"Three men|had been responsible|for keeping a light burning|in one of the most|isolated places imaginable.",
+"And the true story|is scary enough.",
 0.5
 ],
 [
 "last",
-"Then all three were gone.",
+"Three men.|One light in the dark.|And then,|only the sea.",
 0
 ]
 ]
