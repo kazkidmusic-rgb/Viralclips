@@ -1,48 +1,53 @@
 [
 [
-"You may know this monster. He is tall. He has no face. He stands behind children.",
+"This monster was invented in 2009. Then the internet gave him a past.",
 "tell",
-1.25
+0.92
 ],
 [
-"But he is not old. He was made in 2009, for an online contest. Make a fake ghost photo.",
+"You may know this monster. He is tall. He has no face. He stands behind children.",
 "tell",
-1.25
+0.92
+],
+[
+"But he is not old. He was made for an online contest. Make a fake ghost photo.",
+"tell",
+0.92
 ],
 [
 "One man takes two old-looking photos. He adds a tall, thin figure in the background.",
 "tell",
-1.25
+0.92
 ],
 [
 "Then he writes a fake story with it. Like a real witness saw it with their own eyes.",
 "tell",
-1.15
+0.82
 ],
 [
 "He calls him Slender Man.",
 "tell",
-1.25
+0.92
 ],
 [
 "And everyone on the website joins in. They make new photos. New stories. Even games.",
 "tell",
-1.15
+0.82
 ],
 [
 "People make fake old drawings too. So it seems he was always there.",
 "tell",
-1.15
+0.82
 ],
 [
 "Then someone new finds the pictures. They do not know about the contest. They think he is an old legend.",
 "tell",
-1.15
+0.82
 ],
 [
 "But every part of him was invented.",
 "tell",
-1.35
+1.02
 ],
 [
 "Old monsters needed hundreds of years of stories. This one needed the internet.",

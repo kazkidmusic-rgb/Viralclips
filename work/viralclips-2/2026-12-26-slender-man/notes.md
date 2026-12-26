@@ -1,11 +1,15 @@
 # The Internet Built Its Own Monster (S-554)
 
-**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v3.mp4` (version 3): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
 
 ## Version 2
 
 At the owner's request (clear explanation, clearer acting-out): the narration now shows how one man made the figure and how others added to it; most scenes are new.
+
+## Version 3
+
+Chosen from the joint review (S-575, option A): new first sentence as a cold open over pieces of later scenes; the "made up" stamp is wider.
 
 ## Files
 

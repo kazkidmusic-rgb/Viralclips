@@ -1,12 +1,17 @@
 [
 [
+"hook",
+"This monster|was invented in 2009.|Then the internet|gave him a past.",
+0.5
+],
+[
 "open",
 "You may know this monster.|He is tall.|He has no face.|He stands behind children.",
 0.5
 ],
 [
 "contest",
-"But he is not old.|He was made|in 2009,|for an online contest.|Make a fake ghost photo.",
+"But he is not old.|He was made|for an online contest.|Make a fake ghost photo.",
 0.5
 ],
 [
