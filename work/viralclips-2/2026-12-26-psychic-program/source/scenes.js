@@ -40,7 +40,7 @@ const bust=(x,y,s,o)=>figS(x,y,s,{...o}),backP=(x,y,s,i,o={})=>figS(x,y,s,{...PP
 // a label on a piece of paper, always wide enough for its text
 function lab(t,x,y,s,o={}){const{c=INK,r=0,k=1,p='#fdfbf4'}=o;if(k<=0)return;ctx.font=s+'px Patrick';const w=ctx.measureText(t).width+s*.7;cnt++;at_(x,y,r,lerp(1.3,1,ease(k)),()=>{sg(-w/2,-s*.78,w,s*1.3,p,{h:0,w:9});txt(t,0,s*.24,s,{f:'Patrick',c,a:1})})}
 const zoom=(u,d,z=.05,y=870)=>cam(1.03+ease(u/d)*z,540,y);
-function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
+let HKON=0;function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(HKON)return;if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
 function fin(u,T,f){cam(1,540,900);bg(.1,34);f&&f();const p=ease((u-.25)/1.15);const w=sign(540,1240,230,p,-.05);const x=540-w/2+w*p;const o=ease((u-1.45)/.5);pencil(p<1?x+Math.sin(T*34)*9:x+70+o*420,p<1?1210-(x-540)*.05+Math.cos(T*29)*34:1180+o*330,Math.sin(T*23)*.04*(p<1?1:0))}
 function ground(y,c,sp=22,a=.28){const b=box(-150,y,1400,2100-y);F(b,c,1,false);Hh(b,{sm:false,sp,a,ang:.05});L(-150,y,1240,y,{w:9})}
 const poly=(p,c,o={})=>{F([...p,p[0]],c,1,false);if(o.h)Hh([...p,p[0]],{sm:false,sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{s:false,w:o.w||9})},blob=(p,c,o={})=>{F([...p,p[0]],c);if(o.h)Hh([...p,p[0]],{sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{w:o.w||9})},oval=(x,y,a,b,c,o={})=>{const e=ell(x,y,a,b);F(e,c,o.a??1);if(o.h)Hh(e,{sp:o.sp||14,a:o.h});if(o.w!==0)P(e,{w:o.w||8})};
@@ -189,3 +189,13 @@ S.hits=(u,d,T)=>{const v=tw('But many',u,T);zoom(u,d);full('#b4a88c',.2,20);cons
 {const o=S.later;S.later=(u,d,T)=>{o(u,d,T);lab('1995',300,520,100,{c:RED,k:(u-.3)/.2})}}
 S.last=(u,d,T)=>{const v=tw('But testing',u,T),w=tw('does not',u,T);zoom(u,d,.05);if(v<0){room('#a9b09c',1230);sg(330,430,420,470,'#6f7a84',{h:.2,w:14});for(let i=0;i<3;i++){sg(355,455+i*145,370,125,'#8a949c',{h:.15,w:10});sg(500,500+i*145,80,20,'#c5c7cb',{h:0,w:7})}figO(270,850,.54,'suit',{look:[.6,.3],smile:.1,rh:[260,250],blink:bk(T)});env2(620,960,.55,{open:1});stampT(660,1110,-.06,'really tested',GRN,580,cl((u-.6)/.15))}else{full('#8a84a4',.22,19);psy(300,850,.58,{blink:1,smile:.1,lh:[-90,20],rh:[90,20]});for(let i=0;i<3;i++){const r=130+((T*60+i*80)%240);P(ell(300,830,r,r*.95),{w:8,c:'#e0d4f8',a:.7*(1-(r-130)/240)})}figO(820,850,.54,'lab',{fem:1,glasses:1,look:[-.8,.1],smile:-.1,worry:.3,mouth:w>0?talk(T):0,lh:[-220,130],rh:[230,130],blink:bk(T)});if(w>0)Zsay('Where is|the proof?',640,560,430,780,740,{c:RED})}};
 {const o=S.fund;S.fund=(u,d,T)=>{o(u,d,T);lab('$20 million',540,480,96,{c:GRN,k:tw('About twenty',u,T)/.2})}}
+
+const HK=[{"s": "fund", "o": 2.6}, {"s": "asked", "o": 1.1, "e": "They sit", "w": "for psychic"}];
+// cold open: pieces of later scenes under the first sentence (HK comes from hook.json)
+function hkO(p){const c=CUT.find(c=>c.scene===p.s);if(!c)return null;if(p.o!=null)return{at:c.at,o:p.o};
+ const a=CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.a)),b=CH.find(x=>x.t.includes(p.b));if(!a||!b)throw Error('hook words '+p.a+'/'+p.b);return{at:c.at,o:Math.max(0,a.a-c.at-b.a+(p.x||0)),abs:1}}
+S.hook=(u,d,T)=>{let p=HK[0],st=0;for(const q of HK)if(q.w){const v=tw(q.w,u,T);if(v>-.12){p=q;st=u-v-.12}}
+ const c=hkO(p);TONE.hook=TONE[p.s]||p.tone;ctx.save();
+ if(!c)S[p.s](u-st,d,T);else{const i=CUT.findIndex(c=>c.scene===p.s),dd=CUT[i+1].at-c.at,k=Math.min(p.m!=null?p.m:1e9,p.e?CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.e)).a-c.at-.45:1e9,c.o+(c.abs?u:u-st));S[p.s](k,dd,c.at+k)}
+ ctx.restore();pen(u,T)};
+{const o=S.open;S.open=(u,d,T)=>{HKON=1;o(u,d,T);HKON=0}}
