@@ -4,8 +4,8 @@
 
 **Caption:**
 
-Spies who travel with their mind? The US really paid for research into it. Here is what they found. ✉️
+Can you spy with only your mind? The US paid about 20 million dollars to find out. ✉️
 
 Someone was standing behind the flying spy. Did you spot him? 👀
 
-#remoteviewing #stargate #coldwar #psychic #animation
+#stargate #remoteviewing #coldwar #truestory #animation
