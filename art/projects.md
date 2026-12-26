@@ -51,7 +51,7 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-26-oak-island` (now) · `2026-12-26-murder-castle` (now) · `2026-12-26-lost-colony` (now) · `2026-12-26-cicada-3301` (now) · `2026-12-26-tunguska` (now) · `2026-12-26-titanic-switch` (now) · `2026-12-26-bermuda-legend` (now) · `2026-12-26-wow-signal` (now) · `2026-12-26-jack-the-ripper` (now) · `2026-12-25-elevator-footage` (now) · `2026-12-25-girl-from-the-sky` (now) · `2026-12-25-seventh-guest` (now) · `2026-12-25-christmas-visitor` (now) · `2026-12-25-eiffel-tower-twice` (now) · `2026-12-25-drawing-style-demo` (now) · 1. `2026-12-26-mandela-effect` (waits) · 2. `2026-12-26-dan-cooper`
+- **Claude:** `2026-12-26-oak-island` (now) · `2026-12-26-murder-castle` (now) · `2026-12-26-lost-colony` (now) · `2026-12-26-cicada-3301` (now) · `2026-12-26-tunguska` (now) · `2026-12-26-titanic-switch` (now) · `2026-12-26-bermuda-legend` (now) · `2026-12-26-wow-signal` (now) · `2026-12-26-jack-the-ripper` (now) · `2026-12-25-elevator-footage` (now) · `2026-12-25-girl-from-the-sky` (now) · `2026-12-25-seventh-guest` (now) · `2026-12-25-christmas-visitor` (now) · `2026-12-25-eiffel-tower-twice` (now) · `2026-12-25-drawing-style-demo` (now) · 1. `2026-12-26-dan-cooper` · 2. `2026-12-26-mandela-effect`
 - **ChatGPT:** nothing
 
 ## Ask the Story Manager
