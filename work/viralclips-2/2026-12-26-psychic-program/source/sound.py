@@ -1,0 +1,12 @@
+exec(open('src/sfx.py').read())
+music(550,'odd',.5,0)
+drone([(0,.12),(C['could'],.16),(C['asked'],.07),(C['fund'],.05),(C['gate'],.17),(C['stories'],.1),(C['later'],.05),(C['stop'],.08),(C['surprise'],.05),(C['last'],.08),(C['end'],.01),(D,0)])
+scr(0,1.1,.09);[scr(C[k],.35,.045) for k in('asked','fund','later','last')];murmur(1,3,.2);clock(.3,C['could']-.2,.7)
+def dream(a,d,m,g=.02):
+    x=X(d)
+    for q in(0,7,12,16):put(fx,np.sin(2*np.pi*hz(m+q)*x)*(.7+.3*np.sin(2*np.pi*(.5+q*.05)*x))*np.sin(np.linspace(0,np.pi,len(x))),a,g)
+dream(C['could'],C['asked']-C['could'],57,.018);dream(C['gate'],C['later']-C['gate'],55,.018);dream(C['last'],4,57,.012)
+breath(C['could']+.6,.07,1.5);breath(C['could']+2.4,.07,1.4);wind([(C['gate']-.1,.03),(C['gate']+.4,.3),(C['stories'],.3),(C['later'],.02),(D,0)]);bell(at('name','remote'),79,.05)
+scr(C['asked']+.2,2.6,.2);page(at('asked','of places')+.1,.5);thud(at('asked','of places')+.55,.6,130,18);[page(C['fund']+.6+i*.4,.4) for i in range(4)];rev(at('gate','became')-1.1,1.1,.14);thud(at('gate','became')+.05,1.2,52,8)
+[(page(C['later']+.35+i*.385,.35),tick(C['later']+.5+i*.385,2,1500)) for i in range(8)];thud(at('later','did not')+.25,1.2,110,15);clock(C['stop']+.1,C['stop']+1.2,.7);thud(C['stop']+1.5,1,130,14);page(C['surprise']+.8,.7);bell(C['surprise']+1.3,76,.05);scr(C['last']+.6,.4,.24);tone(at('last','does not')+.2,.6,.03,330,262)
+done('odd')
