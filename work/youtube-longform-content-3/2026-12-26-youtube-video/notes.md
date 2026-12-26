@@ -1,6 +1,23 @@
-# S-577 — YouTube longform style test (v1)
+# S-577 — YouTube longform style test
 
-**Newest:** [video-v1.mp4](video-v1.mp4) — 29.999 seconds, 1280 × 720, 24 fps, H.264 + AAC.  
+**Newest:** [video-v2.mp4](video-v2.mp4) — 29.9 seconds, 1920 × 1080, 24 fps, H.264 + AAC.  
+[Overview](overview-v2.jpg) · [Animated preview, no sound](preview-v2.webp) · [Still](still-v2.jpg)
+
+## Version 2: animated, with a calm male narrator
+
+- The version 1 artwork, enlarged and sharpened. Explorer, octopus and axolotl were cut out, and the background behind them was painted in.
+- Movement by bending parts of the drawings: octopus arms (8, separately), axolotl tail, six gills and legs, hair, scarf, hands, mouths, blinking, turtle, fish, bird, jellyfish, plants, water and clouds. Not redrawn frame by frame, so characters cannot turn around or strike a completely new pose.
+- Shown on screen as it is told: three beating hearts, blood to the gills and to the body, and a lost leg growing back from bone to muscle to skin (a simplified picture).
+- Narrator: Kokoro, voice am_michael, speed 0.9. Music and all sounds are made by code for this video; nothing existing is used.
+- Script changes from version 1: shorter sentences to fit 30 seconds, "tiny" removed for the axolotl, and the line about scientists left out.
+- Checks: all spoken words recognised by Whisper (it spells axolotl oddly); no frozen stretch of 0.3 s or longer; −15.3 LUFS, peak −2.8 dBFS; subjects move independently of the camera in all six samples measured. Not listened to by a person.
+- Code: `source/v2/`. It also needs outside models (Real-ESRGAN, isnet-anime, LaMa, Kokoro) that are not in this folder.
+
+---
+
+# Version 1
+
+**Video:** [video-v1.mp4](video-v1.mp4) — 29.999 seconds, 1280 × 720, 24 fps, H.264 + AAC.  
 [Six-shot overview](overview-v1.jpg) · [Animated preview](preview-v1.webp) · [Original artwork](source/storyboard.jpg)
 
 ## Concept
