@@ -1,61 +1,61 @@
 [
 [
-"In 1845, two British ships sailed toward the Arctic.",
+"In 1845, two ships leave England.",
 "tell",
-0.5
+0.48
 ],
 [
-"Their mission was to find a passage through the frozen north.",
+"There are 129 men on board.",
 "tell",
-0.5
+0.48
 ],
 [
-"Aboard were 129 men.",
+"Their captain, John Franklin, must find a way through the ice to Asia.",
 "tell",
-0.5
+0.48
 ],
 [
-"None returned.",
+"But in 1846, both ships get stuck in the ice. They wait for spring. The ice does not let go.",
 "tell",
-0.8
+0.48
 ],
 [
-"Search expeditions later discovered graves, abandoned equipment, and evidence that the crew had endured terrible conditions.",
+"Franklin dies. More and more men die.",
 "tell",
-0.5
+0.48
 ],
 [
-"Inuit accounts described desperate survivors traveling through the Arctic.",
+"So in April 1848, the last 105 men leave the ships. They try to walk to safety.",
 "tell",
-0.5
+0.48
 ],
 [
-"Scientific examination eventually supported evidence of cannibalism among expedition members.",
+"Not one of them makes it. They were so hungry that some ate their dead.",
 "tell",
-0.7
+0.48
 ],
 [
-"For more than a century, the ships themselves remained missing.",
+"Local Inuit people had seen the starving men. They told searchers what happened, and where a ship went down.",
 "tell",
-0.5
+0.48
 ],
 [
-"Then, in 2014 and 2016, researchers located the wrecks of HMS Erebus and HMS Terror.",
+"But in England, many people did not believe them. The ships stayed lost for more than 160 years.",
 "tell",
-0.5
+0.48
 ],
 [
-"The discovery was extraordinary.",
+"Then divers found the Erebus, and two years later the Terror.",
 "tell",
-0.5
+0.48
 ],
 [
-"But the ships could not answer every question.",
+"The Inuit stories had pointed the way.",
 "tell",
-0.5
+0.48
 ],
 [
-"The final journeys of the men, and exactly how their expedition ended, remain subjects of investigation.",
+"The answer had been there all along. Somebody just had to listen.",
 "tell",
 0
 ]
