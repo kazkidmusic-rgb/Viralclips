@@ -1,6 +1,6 @@
 # The Man Who Vanished From a Plane (S-527)
 
-**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v4.mp4` (version 4): 1080 × 1920, 67 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
 
 ## Version 2
@@ -10,6 +10,10 @@ After the review of version 1: FBI agents wear FBI jackets and caps, and more is
 ## Version 3
 
 At the owner's request (clear explanation, clearer acting-out): the narration was rewritten as a step-by-step story, with new scenes for the ticket desk, tying on the money, the two possible endings and the closed file.
+
+## Version 4
+
+Chosen from the joint review (S-575, option A): new first sentence as a cold open over pieces of later scenes; new title.
 
 ## Files
 

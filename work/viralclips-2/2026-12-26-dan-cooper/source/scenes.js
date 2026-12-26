@@ -40,7 +40,7 @@ const bust=(x,y,s,o)=>figS(x,y,s,{...o}),backP=(x,y,s,i,o={})=>figS(x,y,s,{...PP
 // a label on a piece of paper, always wide enough for its text
 function lab(t,x,y,s,o={}){const{c=INK,r=0,k=1,p='#fdfbf4'}=o;if(k<=0)return;ctx.font=s+'px Patrick';const w=ctx.measureText(t).width+s*.7;cnt++;at_(x,y,r,lerp(1.3,1,ease(k)),()=>{sg(-w/2,-s*.78,w,s*1.3,p,{h:0,w:9});txt(t,0,s*.24,s,{f:'Patrick',c,a:1})})}
 const zoom=(u,d,z=.05,y=870)=>cam(1.03+ease(u/d)*z,540,y);
-function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
+let HKON=0;function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(HKON)return;if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
 function fin(u,T,f){cam(1,540,900);bg(.1,34);f&&f();const p=ease((u-.25)/1.15);const w=sign(540,1240,230,p,-.05);const x=540-w/2+w*p;const o=ease((u-1.45)/.5);pencil(p<1?x+Math.sin(T*34)*9:x+70+o*420,p<1?1210-(x-540)*.05+Math.cos(T*29)*34:1180+o*330,Math.sin(T*23)*.04*(p<1?1:0))}
 function ground(y,c,sp=22,a=.28){const b=box(-150,y,1400,2100-y);F(b,c,1,false);Hh(b,{sm:false,sp,a,ang:.05});L(-150,y,1240,y,{w:9})}
 const poly=(p,c,o={})=>{F([...p,p[0]],c,1,false);if(o.h)Hh([...p,p[0]],{sm:false,sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{s:false,w:o.w||9})},blob=(p,c,o={})=>{F([...p,p[0]],c);if(o.h)Hh([...p,p[0]],{sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{w:o.w||9})},oval=(x,y,a,b,c,o={})=>{const e=ell(x,y,a,b);F(e,c,o.a??1);if(o.h)Hh(e,{sp:o.sp||14,a:o.h});if(o.w!==0)P(e,{w:o.w||8})};
@@ -188,3 +188,13 @@ S.open=(u,d,T)=>{zoom(u,d,.06);room('#a9b0a4',1200);win(560,400,470,300,'#8fa4b8
 {const o=S.fbi;S.fbi=(u,d,T)=>{o(u,d,T);['no parachute','no body','no Cooper'].forEach((t,i)=>{const v=tw(t,u,T);lab(t,[270,800,540][i],[640,690,770][i],80,{c:RED,k:v/.2,r:(i-1)*.03})});if(u>.6&&u<2.9)man(985,1010,170,{smile:.8})}}
 S.how=(u,d,T)=>{const v=tw('Or did',u,T);zoom(u,d,.05);Zsplit(()=>{nsky(T,'#2c374e');treesN(1150,560,9,'#1f2a33');ground(1130,'#2c3a34');chute(270,760,.8,0);rain(T)},()=>{if(v>-.2){Zday(T,1020,{sx:930});Zhouse(860,1050,.55,{});figS(700,900,.44,{...MANA,cc:'#a9604a',hc:'#3a302e',step:T*4,smile:.6,look:[.6,0],blink:bk(T)});sg(740,1090,90,70,'#5a4032',{w:9})}else full('#8a8f94',.2,17)},'he died?','he got away?',(u-.4)/.2,(v-.2)/.2,RED,GRN)};
 {const o=S.never;S.never=(u,d,T)=>{const v=tw('Nobody',u,T);if(v<0){zoom(u,d);room('#8f9aa4',1200);sg(560,420,440,760,'#5b6670',{h:.2,w:15});for(let i=0;i<3;i++){sg(590,460+i*240,380,200,'#6f7a84',{h:.2,w:11});sg(740,540+i*240,80,24,'#c5c7cb',{h:0,w:8})}figO(300,820,.58,'fbi',{look:[.6,.4],smile:-.1,rh:[270,300],blink:bk(T)});at_(lerp(430,640,ease(u/1.6)),960,-.08,1,()=>{sg(-130,-90,260,190,'#c9a86a',{h:.12,w:12});txt('COOPER',0,20,76,{f:'Patrick',c:RED,a:1})});lab('2016',300,520,110,{c:RED,k:(u-.8)/.2})}else o(v,d-u+v,T)}}
+
+const HK=[{"s": "jump", "a": "And then", "b": "vanished", "x": -0.3}, {"s": "child", "o": 4.3, "w": "Years later"}];
+// cold open: pieces of later scenes under the first sentence (HK comes from hook.json)
+function hkO(p){const c=CUT.find(c=>c.scene===p.s);if(!c)return null;if(p.o!=null)return{at:c.at,o:p.o};
+ const a=CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.a)),b=CH.find(x=>x.t.includes(p.b));if(!a||!b)throw Error('hook words '+p.a+'/'+p.b);return{at:c.at,o:Math.max(0,a.a-c.at-b.a+(p.x||0)),abs:1}}
+S.hook=(u,d,T)=>{let p=HK[0],st=0;for(const q of HK)if(q.w){const v=tw(q.w,u,T);if(v>-.12){p=q;st=u-v-.12}}
+ const c=hkO(p);TONE.hook=TONE[p.s]||p.tone;ctx.save();
+ if(!c)S[p.s](u-st,d,T);else{const i=CUT.findIndex(c=>c.scene===p.s),dd=CUT[i+1].at-c.at,k=Math.min(p.m!=null?p.m:1e9,p.e?CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.e)).a-c.at-.45:1e9,c.o+(c.abs?u:u-st));S[p.s](k,dd,c.at+k)}
+ ctx.restore();pen(u,T)};
+{const o=S.open;S.open=(u,d,T)=>{HKON=1;o(u,d,T);HKON=0}}

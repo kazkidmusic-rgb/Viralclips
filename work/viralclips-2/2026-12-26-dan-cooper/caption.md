@@ -1,6 +1,6 @@
 # Title and caption
 
-**Title:** The Man Who Vanished From a Plane ✈️
+**Title:** He Vanished From a Plane. His Money Didn't. ✈️
 
 **Caption:**
 
