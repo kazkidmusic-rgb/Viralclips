@@ -1,67 +1,57 @@
 [
 [
 "open",
-"In 1971,|a man calling himself|Dan Cooper|boarded a passenger flight|in the United States.",
-0.5
+"November 1971.|A man in a dark suit|buys a plane ticket.|He says his name|is Dan Cooper.",
+0.4
 ],
 [
 "note",
-"During the journey,|he claimed|to have a bomb|and demanded ransom money|and parachutes.",
-0.5
+"In the air,|he hands a note|to the flight attendant.|It says: I have a bomb.|He wants two hundred thousand dollars|and four parachutes.",
+0.4
 ],
 [
 "met",
-"After the plane|landed in Seattle,|his demands were met.",
+"The plane lands in Seattle.|The FBI brings him the money.",
 0.4
 ],
 [
 "released",
-"The passengers|were released.",
+"In return,|he lets the passengers go.",
 0.4
 ],
 [
 "remain",
-"But Cooper|remained aboard|as the aircraft|took off again.",
+"Then he orders the pilots|to take off again.",
 0.4
 ],
 [
 "jump",
-"At some point|during the flight,|he jumped from the plane|and disappeared|into the night.",
-0.7
-],
-[
-"fbi",
-"The FBI launched|a massive investigation.",
-0.5
-],
-[
-"child",
-"Then, more than|eight years later,|a child discovered|bundles of deteriorated|ransom cash|near the Columbia River.",
-0.5
-],
-[
-"real",
-"The money was real.",
+"High above the dark forest,|he opens the back stairs.|He has tied the money|to his body.|And then he jumps.",
 0.4
 ],
 [
-"nowhere",
-"But Cooper|was nowhere to be found.",
-0.5
+"fbi",
+"The FBI searches the woods|for weeks.|They find no parachute,|no body,|and no Cooper.",
+0.4
 ],
 [
-"survive",
-"Did he survive|the jump?",
+"child",
+"More than eight years later,|a boy is digging in the sand|by a river.|He finds old bundles of cash.",
+0.4
+],
+[
+"real",
+"The serial numbers match.|This is Cooper's money.",
 0.4
 ],
 [
 "how",
-"And if he did,|how did he disappear|so completely?",
+"So did he die|in that forest?|Or did he walk away|and start a new life?",
 0.5
 ],
 [
 "never",
-"His identity|has never been|publicly established.",
+"The FBI closed the hunt in 2016.|Nobody knows|who Dan Cooper really was.",
 0
 ]
 ]

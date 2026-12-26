@@ -7,6 +7,10 @@ It belongs to the project Viralclips, feature Animated video. Follow-up to S-498
 
 After the review of version 1: FBI agents wear FBI jackets and caps, and more is acted out (the note handed to a flight attendant, the money being brought, Cooper alone in the cabin, the jump up close, a search with a dog and a helicopter).
 
+## Version 3
+
+At the owner's request (clear explanation, clearer acting-out): the narration was rewritten as a step-by-step story, with new scenes for the ticket desk, tying on the money, the two possible endings and the closed file.
+
 ## Files
 
 - `caption.md`: title and caption for posting. `../style.md`: the style guide it follows.
