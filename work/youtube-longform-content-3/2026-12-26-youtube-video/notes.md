@@ -1,7 +1,19 @@
 # S-577 — YouTube longform style test
 
-**Newest:** [video-v3.mp4](video-v3.mp4) — ten numbered styles, 49 seconds, 1920 × 1080, 24 fps, H.264 + AAC.  
-[Overview](overview-v3.jpg) · [Animated preview, no sound](preview-v3.webp) · [Still](still-v3.jpg) · [Separate clips](styles-v3/)
+**Newest:** [video-v4.mp4](video-v4.mp4) — flat cartoon, 29.9 seconds, 1920 × 1080, 24 fps, H.264 + AAC.  
+[Overview](overview-v4.jpg) · [Animated preview, no sound](preview-v4.webp) · [Still](still-v4.jpg)
+
+## Version 4: the chosen style, flat cartoon (option E)
+
+- Newly drawn as vector animation (Skia, by code) instead of 3D renders. Same look, sharper edges, and every frame is drawn fresh. No AI video generator.
+- Eight shots: reef from far away, close-up of the diver, octopus jetting in, three hearts, axolotl walking, leg growing back, swimming up past the other numbers, a huge unknown animal.
+- Movement: octopus arms, hair and gills are soft chains simulated in water. The tank and straps are drawn in the body's own frame, so they cannot bend or slide. Measured: planted axolotl feet slide 0 px; octopus arms keep their length.
+- Simplified on purpose: hearts, gills and blood vessels are a schematic; the leg grows bone, then muscle, then skin in four seconds. Octopus blood is blue, as in the real animal.
+- The animals at numbers 8 to 4 are only decoration, not a chosen list.
+- Render time: 46 seconds for the 30 seconds on a 4-core machine. That is about 15 minutes for 10 minutes of video, not counting the drawing of new characters and scenes. The 9 hours given in version 3 was for the 3D method.
+- Narrator: Kokoro, voice am_michael, same recording as version 2. Music and sounds are made by code.
+- Checks: no frozen stretch of 0.2 s or longer; −15.2 LUFS, peak −2.9 dBFS; words recognised by Whisper (it heard "pumped" for "pump"). Not listened to by a person.
+- Code: `source/v4/`. It also needs the voice recording and the Barlow Condensed font.
 
 ## Version 3: ten styles to choose from
 
