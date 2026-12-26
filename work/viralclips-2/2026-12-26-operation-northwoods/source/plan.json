@@ -1,5 +1,10 @@
 [
 [
+"hook",
+"A real US military memo|planned fake attacks.",
+0.5
+],
+[
 "open",
 "In 1962,|top American generals|want a war with Cuba.|But they need a reason.",
 0.5
@@ -31,7 +36,7 @@
 ],
 [
 "no",
-"It went all the way|to the top.|But President Kennedy|said no.",
+"It went all the way|to the top.|But it was|never approved.",
 0.6
 ],
 [
