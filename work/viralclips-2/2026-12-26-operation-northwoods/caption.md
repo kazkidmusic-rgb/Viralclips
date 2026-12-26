@@ -4,8 +4,8 @@
 
 **Caption:**
 
-In 1962, US officials wrote a plan full of fake incidents. It was real. It was rejected. And it stayed secret for decades. 🤐
+In 1962, top US generals wrote a plan for fake attacks. The plan was real. The president said no. 🤐
 
-Someone was standing behind the paper planes. Did you spot him? 👀
+Someone was hiding behind the table. Did you spot him? 👀
 
-#operationnorthwoods #history #coldwar #declassified #animation
+#operationnorthwoods #history #declassified #truestory #animation
