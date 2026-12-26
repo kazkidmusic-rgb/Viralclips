@@ -40,7 +40,7 @@ const bust=(x,y,s,o)=>figS(x,y,s,{...o}),backP=(x,y,s,i,o={})=>figS(x,y,s,{...PP
 // a label on a piece of paper, always wide enough for its text
 function lab(t,x,y,s,o={}){const{c=INK,r=0,k=1,p='#fdfbf4'}=o;if(k<=0)return;ctx.font=s+'px Patrick';const w=ctx.measureText(t).width+s*.7;cnt++;at_(x,y,r,lerp(1.3,1,ease(k)),()=>{sg(-w/2,-s*.78,w,s*1.3,p,{h:0,w:9});txt(t,0,s*.24,s,{f:'Patrick',c,a:1})})}
 const zoom=(u,d,z=.05,y=870)=>cam(1.03+ease(u/d)*z,540,y);
-function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
+let HKON=0;function pen(u,T,x0=330,y0=600,x1=780,y1=1050){if(HKON)return;if(u<1.5){const p=cl(u/1.1);pencil(lerp(x0,x1,p)+Math.sin(T*32)*20,lerp(y0,y1,p)+Math.cos(T*27)*30+ease((u-1.1)/.4)*1100,Math.sin(T*23)*.04)}}
 function fin(u,T,f){cam(1,540,900);bg(.1,34);f&&f();const p=ease((u-.25)/1.15);const w=sign(540,1240,230,p,-.05);const x=540-w/2+w*p;const o=ease((u-1.45)/.5);pencil(p<1?x+Math.sin(T*34)*9:x+70+o*420,p<1?1210-(x-540)*.05+Math.cos(T*29)*34:1180+o*330,Math.sin(T*23)*.04*(p<1?1:0))}
 function ground(y,c,sp=22,a=.28){const b=box(-150,y,1400,2100-y);F(b,c,1,false);Hh(b,{sm:false,sp,a,ang:.05});L(-150,y,1240,y,{w:9})}
 const poly=(p,c,o={})=>{F([...p,p[0]],c,1,false);if(o.h)Hh([...p,p[0]],{sm:false,sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{s:false,w:o.w||9})},blob=(p,c,o={})=>{F([...p,p[0]],c);if(o.h)Hh([...p,p[0]],{sp:o.sp||15,a:o.h,ang:o.ang??-.9});P([...p,p[0]],{w:o.w||9})},oval=(x,y,a,b,c,o={})=>{const e=ell(x,y,a,b);F(e,c,o.a??1);if(o.h)Hh(e,{sp:o.sp||14,a:o.h});if(o.w!==0)P(e,{w:o.w||8})};
@@ -193,3 +193,13 @@ S.maid=(u,d,T)=>{const v=tw('That same',u,T),w=tw('all six',u,T);zoom(u,d,.07);n
 S.school=(u,d,T)=>{const v=tw('The family',u,T);zoom(u,d,.04);if(v<0){room('#b4a988',1230);sg(170,410,740,300,'#33463e',{h:.15,w:16});txt('2 + 3 = 5',540,590,110,{f:'Patrick',c:'#fdfbf4',a:1});for(let i=0;i<3;i++){const e=i==1;if(!e)Zp([0,,4][i],210+i*330,900,.38,T,{back:0,look:[i?-.7:.7,.3],worry:.4,smile:-.1});sg(80+i*330,1080,260,36,'#8a6242',{h:.3,w:11});for(const q of[0,1])L(110+i*330+q*200,1116,110+i*330+q*200,1270,{w:16,a:1});if(e){at_(540,980,0,1,()=>{sg(-70,-120,140,220,'#7a5638',{h:.3,w:12})});txt('?',540,960,190,{c:RED,a:1})}}}else{full('#8a7a8a',.24,17);poly([[380,640],[380,420],[540,300],[700,420],[700,640]],'#c9a4b4',{h:.1,w:15});L(540,300,540,640,{w:9});L(380,480,700,480,{w:9});F([[380,640],[700,640],[900,1300],[180,1300]],'#ffe9c0',.15,false);for(let r=0;r<2;r++){sg(60,960+r*170,960,60,'#6b4a34',{h:.3,w:13});for(let i=0;i<5;i++)if(!(r==1&&i>1&&i<5))figS(150+i*195,860+r*170,.32,{...PPL[(i+r)%6],back:1,legs:0,feet:0,len:330})}sg(60,1130,960,190,'#6b4a34',{h:.3,w:13});lab('empty',740,1090,84,{c:RED,k:(v-.4)/.2})}};
 S.found=(u,d,T)=>{const v=tw('They find',u,T);zoom(u,d,.08);full('#7f8ca6',.24,18);treesN(720,280,10,'#26303f');ground(760,'#c3cfe0',24,.12);sg(560,480,460,640,'#6a5448',{h:.35,w:15});poly([[520,500],[790,300],[1060,500]],'#dfe5ee',{h:.1,w:14});sg(640,700,300,420,'#120f16',{h:0,w:14});const k=ease(cl((u-.4)/1.4));sg(640-300*k*.8,700,Math.max(40,300*(1-k*.75)),420,'#8a6242',{h:.3,w:13});[0,1,2].forEach(i=>figS(130+i*170,900+(i%2)*30,.5,{...MANA,cc:['#5f6a4a','#6a5448','#4f5a6e'][i],hc:['#6a4a34','#33302e','#8a8478'][i],look:[.8,.1],worry:v>0?1:.5,wide:v>0?1:.3,smile:-.4,mouth:v>0?.4:0,back:v<0&&i==1?1:0,blink:v>0?0:bk(T+i)}));lantern(560,1080,.6,T);lab('April 4',240,500,100,{c:RED,k:(u-.4)/.2});snow(T,30)};
 {const o=S.suspects,n=S.none;S.suspects=(u,d,T)=>{const v=tw('No one',u,T);v<0?o(u,d,T):n(v,d-u+v,T)}}
+
+const HK=[{"s": "prints", "a": "But none", "b": "None"}];
+// cold open: pieces of later scenes under the first sentence (HK comes from hook.json)
+function hkO(p){const c=CUT.find(c=>c.scene===p.s);if(!c)return null;if(p.o!=null)return{at:c.at,o:p.o};
+ const a=CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.a)),b=CH.find(x=>x.t.includes(p.b));if(!a||!b)throw Error('hook words '+p.a+'/'+p.b);return{at:c.at,o:Math.max(0,a.a-c.at-b.a+(p.x||0)),abs:1}}
+S.hook=(u,d,T)=>{let p=HK[0],st=0;for(const q of HK)if(q.w){const v=tw(q.w,u,T);if(v>-.12){p=q;st=u-v-.12}}
+ const c=hkO(p);TONE.hook=TONE[p.s]||p.tone;ctx.save();
+ if(!c)S[p.s](u-st,d,T);else{const i=CUT.findIndex(c=>c.scene===p.s),dd=CUT[i+1].at-c.at,k=Math.min(p.m!=null?p.m:1e9,p.e?CH.find(x=>x.a>=c.at-.1&&x.t.includes(p.e)).a-c.at-.45:1e9,c.o+(c.abs?u:u-st));S[p.s](k,dd,c.at+k)}
+ ctx.restore();pen(u,T)};
+{const o=S.open;S.open=(u,d,T)=>{HKON=1;o(u,d,T);HKON=0}}

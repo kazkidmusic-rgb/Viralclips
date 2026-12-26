@@ -1,11 +1,15 @@
 # Footsteps in the Attic (S-543)
 
-**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v3.mp4` (version 3): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
 
 ## Version 2
 
 At the owner's request (clear explanation, clearer acting-out): the narration now follows the farmer day by day, with new scenes for the attic search, the neighbours, the maid, the empty school desk and church pew, and the discovery.
+
+## Version 3
+
+Chosen from the joint review (S-575, option A): new first sentence as a cold open over pieces of later scenes.
 
 ## Files
 
