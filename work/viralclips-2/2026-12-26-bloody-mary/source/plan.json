@@ -1,62 +1,47 @@
 [
 [
 "open",
-"There is a horror legend|that turns|an ordinary bathroom mirror|into something terrifying.",
+"Late at night,|a girl walks|into the bathroom,|all alone.|She lights a candle.",
 0.5
 ],
 [
-"name",
-"It is called|Bloody Mary.",
-0.6
+"dare",
+"Her friends|have dared her.|Look in the mirror.|Say the name|three times.",
+0.5
 ],
 [
 "story",
-"According to the story,|if you stand in front of a mirror|and repeat a name,|a face may appear|in the reflection.",
+"So she whispers it.|Bloody Mary.|Bloody Mary.|Bloody Mary.|And in the legend,|a face appears|behind her.",
 0.6
 ],
 [
-"versions",
-"Different versions|describe different rituals.",
-0.4
-],
-[
-"ghost",
-"Some claim|the figure is a ghost.",
-0.4
-],
-[
 "women",
-"Others connect the story|to historical women.",
+"But who is Bloody Mary?|A witch?|A dead queen?|Nobody knows for sure.",
 0.4
 ],
 [
 "spread",
-"The legend spread|through sleepovers, schools,|and later the internet.",
+"The story spreads|from child to child,|at sleepovers,|at school,|and on the internet.",
 0.4
 ],
 [
-"origin",
-"There is no confirmed|single origin|for the supernatural character.",
-0.4
-],
-[
-"noev",
-"And no reliable evidence|that the ritual|summons a ghost.",
-0.4
-],
-[
-"setup",
-"But the setup|is remarkably effective.",
+"test",
+"Then a scientist|tests the mirror.|Not the name.|Only a mirror,|and very little light.",
 0.5
 ],
 [
 "dark",
-"A dark room,|a familiar reflection,|and the expectation|of something frightening|can make an ordinary moment|feel deeply unsettling.",
+"People stare|at their own face.|After about a minute,|many see something strange.|Their own face|becomes a stranger,|or a monster.",
+0.5
+],
+[
+"brain",
+"One idea is|that your brain gets tired,|and fills in|what it cannot see.",
 0.5
 ],
 [
 "last",
-"Would you stand alone|in that bathroom?",
+"So maybe|there is no ghost.|But would you|stand there alone,|in the dark?",
 0
 ]
 ]

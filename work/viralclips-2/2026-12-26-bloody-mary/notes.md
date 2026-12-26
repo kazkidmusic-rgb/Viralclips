@@ -1,7 +1,11 @@
 # Never Say Her Name to a Mirror? (S-558)
 
-**Newest file:** `video-v1.mp4` (version 1): 1080 × 1920, 61 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 61 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
+
+## Version 2
+
+At the owner's request (clear explanation, clearer acting-out): the narration now follows one girl and adds the real mirror study; several scenes are new.
 
 ## Files
 

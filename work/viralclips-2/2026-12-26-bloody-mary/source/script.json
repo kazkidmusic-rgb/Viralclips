@@ -1,61 +1,46 @@
 [
 [
-"There is a horror legend that turns an ordinary bathroom mirror into something terrifying.",
+"Late at night, a girl walks into the bathroom, all alone. She lights a candle.",
 "tell",
 1.25
 ],
 [
-"It is called Bloody Mary.",
+"Her friends have dared her. Look in the mirror. Say the name three times.",
+"tell",
+1.25
+],
+[
+"So she whispers it. Bloody Mary. Bloody Mary. Bloody Mary. And in the legend, a face appears behind her.",
 "tell",
 1.35
 ],
 [
-"According to the story, if you stand in front of a mirror and repeat a name, a face may appear in the reflection.",
-"tell",
-1.35
-],
-[
-"Different versions describe different rituals.",
+"But who is Bloody Mary? A witch? A dead queen? Nobody knows for sure.",
 "tell",
 1.15
 ],
 [
-"Some claim the figure is a ghost.",
+"The story spreads from child to child, at sleepovers, at school, and on the internet.",
 "tell",
 1.15
 ],
 [
-"Others connect the story to historical women.",
-"tell",
-1.15
-],
-[
-"The legend spread through sleepovers, schools, and later the internet.",
-"tell",
-1.15
-],
-[
-"There is no confirmed single origin for the supernatural character.",
-"tell",
-1.15
-],
-[
-"And no reliable evidence that the ritual summons a ghost.",
-"tell",
-1.15
-],
-[
-"But the setup is remarkably effective.",
+"Then a scientist tests the mirror. Not the name. Only a mirror, and very little light.",
 "tell",
 1.25
 ],
 [
-"A dark room, a familiar reflection, and the expectation of something frightening can make an ordinary moment feel deeply unsettling.",
+"People stare at their own face. After about a minute, many see something strange. Their own face becomes a stranger, or a monster.",
 "tell",
 1.25
 ],
 [
-"Would you stand alone in that bathroom?",
+"One idea is that your brain gets tired, and fills in what it cannot see.",
+"tell",
+1.25
+],
+[
+"So maybe there is no ghost. But would you stand there alone, in the dark?",
 "tell",
 0
 ]
