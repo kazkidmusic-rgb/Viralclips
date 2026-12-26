@@ -35,11 +35,11 @@ Every video should start with a powerful hook within the first 2 seconds, build 
 
 Its work goes in `work/viralclips-2/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 74
+Stories: 75
 
 Features:
 
-- **Animated video** · S-492, S-493, S-494, S-495, S-496, S-497, S-498, S-499, S-500, S-501, S-502, S-503, S-504, S-505, S-506, S-508, S-509, S-510, S-511, S-514, S-515, S-516, S-517, S-518, S-519, S-520, S-521, S-522, S-523, S-524, S-525, S-526, S-527, S-528, S-529, S-530, S-531, S-532, S-533, S-534, S-535, S-536, S-537, S-538, S-539, S-540, S-541, S-542, S-543, S-544, S-545, S-546, S-547, S-548, S-549, S-550, S-551, S-552, S-553, S-554, S-555, S-556, S-557, S-558, S-559, S-560, S-561, S-562, S-563, S-564, S-565, S-566, S-567
+- **Animated video** · S-492, S-493, S-494, S-495, S-496, S-497, S-498, S-499, S-500, S-501, S-502, S-503, S-504, S-505, S-506, S-508, S-509, S-510, S-511, S-514, S-515, S-516, S-517, S-518, S-519, S-520, S-521, S-522, S-523, S-524, S-525, S-526, S-527, S-528, S-529, S-530, S-531, S-532, S-533, S-534, S-535, S-536, S-537, S-538, S-539, S-540, S-541, S-542, S-543, S-544, S-545, S-546, S-547, S-548, S-549, S-550, S-551, S-552, S-553, S-554, S-555, S-556, S-557, S-558, S-559, S-560, S-561, S-562, S-563, S-564, S-565, S-566, S-567, S-575
 - **Demo video**: Demo video · S-491
 
 ## Queues
@@ -51,7 +51,7 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** 1. `2026-12-26-bloody-mary` (waits) · 2. `2026-12-26-dybbuk-box` (waits) · 3. `2026-12-26-black-eyed-children` (waits) · 4. `2026-12-26-ourang-medan` (waits) · 5. `2026-12-26-devils-footprints` (waits) · 6. `2026-12-26-lead-masks` (waits) · 7. `2026-12-26-empty-lighthouse` (waits) · 8. `2026-12-26-sodder-children` (waits) · 9. `2026-12-26-shag-harbour` (waits) · 10. `2026-12-26-tv-hijack` (waits) · 11. `2026-12-26-hinterkaifeck` (waits) · 12. `2026-12-26-dan-cooper` (waits) · 13. `2026-12-26-bermuda-legend` (waits) · 14. `2026-12-26-operation-northwoods` (waits) · 15. `2026-12-26-blood-countess` (waits) · 16. `2026-12-26-franklin-expedition` (waits) · 17. `2026-12-26-montauk-project` (waits) · 18. `2026-12-26-tuskegee-study` (waits) · 19. `2026-12-26-bohemian-grove` (waits) · 20. `2026-12-26-illuminati` (waits) · 21. `2026-12-26-psychic-program` (waits) · 22. `2026-12-26-gateway-document` (waits) · 23. `2026-12-26-slender-man` (waits) · 24. `2026-12-26-amityville-house` (waits) · 25. `2026-12-26-mothman` (waits) · 26. `2026-12-26-bell-witch` (waits)
+- **Claude:** 1. `2026-12-26-bloody-mary` (waits) · 2. `2026-12-26-dybbuk-box` (waits) · 3. `2026-12-26-black-eyed-children` (waits) · 4. `2026-12-26-ourang-medan` (waits) · 5. `2026-12-26-devils-footprints` (waits) · 6. `2026-12-26-lead-masks` (waits) · 7. `2026-12-26-empty-lighthouse` (waits) · 8. `2026-12-26-sodder-children` (waits) · 9. `2026-12-26-shag-harbour` (waits) · 10. `2026-12-26-tv-hijack` (waits) · 11. `2026-12-26-hinterkaifeck` (waits) · 12. `2026-12-26-dan-cooper` (waits) · 13. `2026-12-26-bermuda-legend` (waits) · 14. `2026-12-26-blood-countess` (waits) · 15. `2026-12-26-franklin-expedition` (waits) · 16. `2026-12-26-montauk-project` (waits) · 17. `2026-12-26-tuskegee-study` (waits) · 18. `2026-12-26-psychic-program` (waits) · 19. `2026-12-26-gateway-document` (waits) · 20. `2026-12-26-slender-man` (waits) · 21. `2026-12-26-amityville-house` (waits) · 22. `2026-12-26-mothman` (waits) · 23. `2026-12-26-bell-witch` (waits) · 24. `2026-12-26-operation-northwoods` (waits) · 25. `2026-12-26-bohemian-grove` (waits) · 26. `2026-12-26-illuminati` (waits)
 - **ChatGPT:** nothing
 
 ## Ask the Story Manager
