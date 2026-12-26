@@ -1,11 +1,11 @@
 # Title and caption
 
-**Title:** Bermuda Triangle: Legend vs. Evidence 🔎
+**Title:** The Truth Behind the Bermuda Triangle 🌊
 
 **Caption:**
 
-Five planes left Florida in 1945. None came back. But is the triangle really different? 🌊
+Five planes left Florida in 1945. None came back. 🛩️
 
-Weigh the evidence yourself. What's your verdict?
+Do you believe the legend?
 
-#bermudatriangle #flight19 #mystery #ocean #animation
+#bermudatriangle #flight19 #mystery #history #animation

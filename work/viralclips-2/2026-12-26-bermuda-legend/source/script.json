@@ -1,56 +1,51 @@
 [
 [
-"There is a region of the Atlantic Ocean where ships and aircraft are said to vanish without explanation.",
+"It is December 1945. Five navy planes leave Florida for a training flight.",
 "tell",
-0.7
+0.69
 ],
 [
-"It is known as the Bermuda Triangle.",
+"Their leader is Lieutenant Charles Taylor. Then both his compasses stop working.",
 "tell",
-0.7
+0.69
 ],
 [
-"One of its most famous mysteries began in 1945, when five military aircraft departed Florida on a training flight.",
+"He sees small islands below and thinks he is in the wrong place. So he turns, and leads everyone out over the open sea.",
 "tell",
-0.7
+0.69
 ],
 [
-"None returned.",
+"It gets dark. The weather gets worse. The fuel runs out. All five planes are gone.",
 "tell",
-0.7
+0.79
 ],
 [
-"A rescue aircraft sent to search for them also disappeared.",
+"A rescue plane goes to look for them. It disappears too.",
 "tell",
-0.7
+0.69
 ],
 [
-"The incident became the center of countless stories about supernatural forces, alien activity, and portals beneath the sea.",
+"Years later, writers draw a triangle on the map and give it a name. The Bermuda Triangle.",
 "tell",
-0.7
+0.69
 ],
 [
-"But the region is heavily traveled and experiences dangerous weather.",
+"They blame strange forces, aliens, even a portal under the sea.",
 "tell",
-0.7
+0.69
 ],
 [
-"Navigation errors and storms can make accidents especially difficult to investigate.",
+"But look at the real map. This is one of the busiest pieces of ocean, with sudden storms.",
 "tell",
-0.7
+0.69
 ],
 [
-"According to NOAA, there is no evidence that disappearances occur more frequently there than in other busy ocean regions.",
+"Experts compared the numbers. Ships and planes do not vanish here more often than in other busy seas.",
 "tell",
-0.8
+0.69
 ],
 [
-"The legend is enormous.",
-"tell",
-0.6
-],
-[
-"The evidence for a supernatural explanation is remarkably small.",
+"So the lost planes were real. The monster in the triangle was not.",
 "tell",
 0
 ]

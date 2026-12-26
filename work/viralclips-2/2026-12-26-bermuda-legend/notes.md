@@ -1,7 +1,11 @@
 # Bermuda Triangle: Legend vs. Evidence (S-528)
 
-**Newest file:** `video-v1.mp4` (version 1): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
+
+## Version 2
+
+At the owner's request (clear explanation, clearer acting-out): the narration now follows Flight 19 step by step and then explains how the legend grew; most scenes are new.
 
 ## Files
 

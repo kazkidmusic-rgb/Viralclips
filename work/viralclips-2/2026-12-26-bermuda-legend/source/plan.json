@@ -1,57 +1,52 @@
 [
 [
 "open",
-"There is a region|of the Atlantic Ocean|where ships and aircraft|are said to vanish|without explanation.",
-0.5
+"It is December 1945.|Five navy planes|leave Florida|for a training flight.",
+0.4
 ],
 [
-"name",
-"It is known as|the Bermuda Triangle.",
-0.5
+"taylor",
+"Their leader|is Lieutenant Charles Taylor.|Then both his compasses|stop working.",
+0.4
 ],
 [
-"five",
-"One of its most famous mysteries|began in 1945,|when five military aircraft|departed Florida|on a training flight.",
-0.5
+"lost",
+"He sees small islands below|and thinks he is|in the wrong place.|So he turns,|and leads everyone|out over the open sea.",
+0.4
 ],
 [
 "none",
-"None returned.",
+"It gets dark.|The weather gets worse.|The fuel runs out.|All five planes are gone.",
 0.5
 ],
 [
 "rescue",
-"A rescue aircraft|sent to search for them|also disappeared.",
-0.5
-],
-[
-"stories",
-"The incident became|the center of countless stories|about supernatural forces,|alien activity,|and portals beneath the sea.",
-0.5
-],
-[
-"busy",
-"But the region|is heavily traveled|and experiences|dangerous weather.",
-0.5
-],
-[
-"errors",
-"Navigation errors and storms|can make accidents|especially difficult|to investigate.",
-0.5
-],
-[
-"noaa",
-"According to NOAA,|there is no evidence|that disappearances|occur more frequently there|than in other|busy ocean regions.",
-0.6
-],
-[
-"legend",
-"The legend is enormous.",
+"A rescue plane|goes to look for them.|It disappears too.",
 0.4
 ],
 [
-"small",
-"The evidence|for a supernatural explanation|is remarkably small.",
+"name",
+"Years later,|writers draw a triangle|on the map|and give it a name.|The Bermuda Triangle.",
+0.4
+],
+[
+"stories",
+"They blame strange forces,|aliens,|even a portal|under the sea.",
+0.4
+],
+[
+"busy",
+"But look at the real map.|This is one of the busiest|pieces of ocean,|with sudden storms.",
+0.4
+],
+[
+"noaa",
+"Experts compared the numbers.|Ships and planes|do not vanish here|more often|than in other busy seas.",
+0.4
+],
+[
+"last",
+"So the lost planes were real.|The monster in the triangle|was not.",
 0
 ]
 ]
