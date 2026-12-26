@@ -1,51 +1,51 @@
 [
 [
-"In 1932, US public health researchers began a study involving Black men in Alabama.",
+"Alabama, 1932. Government doctors visit poor Black farmers.",
 "tell",
-0.85
+1.18
 ],
 [
-"The study examined the progression of syphilis.",
+"They offer free meals and free check-ups. About six hundred men join.",
 "tell",
-0.85
+1.18
 ],
 [
-"The participants were not adequately informed about what researchers were doing.",
+"You have bad blood, the doctors say. But most of the men really have syphilis, a dangerous disease. And nobody tells them.",
 "tell",
-0.85
+1.18
 ],
 [
-"Even after penicillin became an effective standard treatment, men with syphilis in the study were denied appropriate treatment.",
+"The doctors are not trying to cure them. They only want to see what the disease does.",
 "tell",
-0.85
+1.18
 ],
 [
-"The research continued for forty years.",
+"Then a real cure arrives. Penicillin. But the men with syphilis do not get it.",
 "tell",
-0.95
+1.18
 ],
 [
-"Public reporting finally helped expose the scandal in 1972.",
+"This goes on for forty years.",
 "tell",
-0.85
+1.28
 ],
 [
-"The consequences extended beyond the participants to their families and communities.",
+"Many men die. Some of their wives and children get sick too.",
 "tell",
-0.85
+1.18
 ],
 [
-"This was a documented abuse of medical trust.",
+"In 1972, a man named Peter Buxtun goes to the press. Now the whole country knows, and the study stops.",
 "tell",
-0.85
+1.18
 ],
 [
-"The disturbing question is how such an unethical study continued for so long.",
+"In 1997, the president finally says sorry.",
 "tell",
-0.85
+1.18
 ],
 [
-"Its history is one reason informed consent and independent ethical oversight matter so deeply in medical research.",
+"Today, researchers must tell you the truth. And you have the right to say no.",
 "tell",
 0
 ]
