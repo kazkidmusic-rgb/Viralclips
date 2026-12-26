@@ -1,10 +1,10 @@
 # Title and caption
 
-**Title:** The Ghost Ship That May Never Have Existed 🚢
+**Title:** The Ghost Ship That Nobody Can Find 🚢
 
 **Caption:**
 
-A last message, a silent deck, an explosion. But nobody can find the ship's name anywhere. 📖
+A last message: "I die." A silent deck. Then an explosion. But was there ever a ship? 📖
 
 Someone was standing next to the theories. Did you spot him? 👀
 

@@ -1,51 +1,46 @@
 [
 [
-"A famous sea legend describes a ship called the Ourang Medan.",
+"In the 1940s, people tell a story about a ship. The Ourang Medan.",
 "tell",
 1.25
 ],
 [
-"According to the story, a distress message was received from a vessel whose crew had died under mysterious circumstances.",
+"A radio man hears a call for help. All officers are dead. Maybe the whole crew. Then the last words: I die.",
 "tell",
 1.25
 ],
 [
-"A rescue team supposedly boarded the ship and discovered an eerie scene.",
+"Another ship goes to help. Sailors climb on board. The deck is dark, and completely silent. Nobody is alive.",
 "tell",
 1.25
 ],
 [
-"Later versions claim the ship exploded and sank.",
+"Then smoke comes from below. The sailors run back. They run, just in time, and the ship explodes and sinks.",
 "tell",
 1.35
 ],
 [
-"The story inspired theories involving strange cargo, paranormal forces, and unexplained deaths.",
+"What killed the crew? Poison gas? Ghosts? Pirates? Nobody knows.",
 "tell",
-1.15
+1.25
 ],
 [
-"But researchers have struggled to verify the vessel and the alleged incident through reliable records.",
+"So people look for the ship's name in the old records. But no such ship can be found.",
 "tell",
-1.15
+1.25
 ],
 [
-"Different versions disagree about important details.",
+"And the newspapers do not agree. One puts the ship here. Another puts it far away.",
 "tell",
-1.15
+1.25
 ],
 [
-"The ship's story may have developed from earlier newspaper reports and maritime folklore.",
+"So maybe someone made it up, and others told it again, and again, and again.",
 "tell",
-1.15
+1.25
 ],
 [
-"The mystery is unusual because even the existence of the central event remains uncertain.",
-"tell",
-1.15
-],
-[
-"What if the ghost ship was always a ghost story?",
+"Maybe the ghost ship was never a ship. It was always a ghost story.",
 "tell",
 0
 ]
