@@ -6,6 +6,6 @@
 
 A low hum, every night. You turn everything off. It keeps going. And nobody else hears it. 😳
 
-Have you ever heard the Hum?
+Someone was standing outside the window. Did you spot him? 👀 Have you ever heard the Hum?
 
 #thehum #mystery #sounds #unexplained #animation

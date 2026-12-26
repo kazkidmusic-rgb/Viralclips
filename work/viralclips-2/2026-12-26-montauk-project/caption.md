@@ -6,6 +6,6 @@
 
 Mind control, invisible creatures, time travel. The base is real. The rest? 👀
 
-Do you believe the Montauk story?
+Someone was watching from the cinema. Did you spot him? 👀 Do you believe the Montauk story?
 
 #montaukproject #camphero #conspiracy #mystery #animation
