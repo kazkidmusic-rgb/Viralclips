@@ -71,13 +71,25 @@ def g_paint(c,t,cam,s):
         for i in range(160):x=1412+g.uniform(-60,60);y=470+g.uniform(-34,34);an=g.uniform(0,6)+t*.8;L=g.uniform(1.6,3.4);v=np.array([cos(an),sin(an)])*L;p=np.array([x+.6*sin(t*2+i),y+.6*cos(t*2+i)]);c.drawPath(tube([p-v,p+v],1.1),pt(H_[i%5],a));c.drawPath(tube([p-v*.6-[.2,.3],p+v*.3-[.2,.3]],.25),pt('FFFFFF',a*.7))
     c.restore();c.restore()
 def g_dune(c,t,cam,s):
-    k=sm((t-.6)/3.);sky(c,LEN);clouds(c,t);dunes(c,[(-300,760,1100,150),(500,780,1300,190),(1300,770,1100,140)],'F3E3C2','D9BE93');dunes(c,[(-500,960,1500,200),(700,980,1700,240)],'F7EACF','DCC49C')
-    for i,(x,y,w) in enumerate(((560,905,300),(1500,930,360),(1000,1030,420))):
-        q=back(k*1.5-i*.2)
-        if q>0:pool(c,x,y,w*q,30*q,t)
+    # the spring shrinks to one drop, the drop falls, and the pools fill one by one
+    k=sm((t-.5)/1.6);sky(c,LEN);clouds(c,t*2.2);dunes(c,[(-300,760,1100,150),(500,780,1300,190),(1300,770,1100,140)],'F3E3C2','D9BE93',off=10*t);dunes(c,[(-500,960,1500,200),(700,980,1700,240)],'F7EACF','DCC49C')
+    for i,(x,y,w,a) in enumerate(((1000,1010,520,2.65),(520,905,330,3.55),(1500,925,390,4.35))):
+        q=sm((t-a)/1.3)
+        if q>0:
+            pool(c,x,y,w*q,32*q,t)
+            for d in(0,.35,.7):
+                u=(t-a-d)/1.1
+                if 0<u<1:c.drawPath(ell(x,y,w*.62*u,40*u),ln('FFFFFF',5*(1-u)+.5,.8*(1-u)))
+    for i in range(9):
+        u=(t*.42+i*.37)%1;x=-300+2500*u;y=742+(i*83)%300;c.drawPath(tube([[x+j*60,y+9*sin(t*3+i+j*.8)] for j in range(5)],[1,4,5,4,1]),pt('FFFFFF',.55*sin(pi*u)))
     for h,r in RG:
-        q=r*(1-k)*1.7
-        if q>6:c.drawPath(smooth(ring(r,q,t),160),pt(h,1-.4*k))
+        q=max(r*(1-k)*1.7,(r/RG[0][1])*26 if t<2.15 else 0)
+        if q>3 and t<2.15:c.drawPath(smooth(ring(r,q,t),160),pt(h,1-.25*k))
+    f=(t-2.15)/.5
+    if 0<=f<1:
+        y=540+470*f*f;c.drawPath(smooth([(960+40*f,y-38),(980+40*f,y+2),(976+40*f,y+22),(960+40*f,y+30),(944+40*f,y+22),(940+40*f,y+2)],40),pt('2FB6C9'));c.drawCircle(953+40*f,y+10,5,pt('FFFFFF'))
+    f=(t-2.65)/.6
+    if 0<f<1:[c.drawCircle(1000+(i-3)*46*f,1005-(150-18*abs(i-3))*4*f*(1-f),8*(1-f)+2,pt('5CC4D2')) for i in range(7)]
 def grand():
     A=dict(g=flat(930))
     return[(card(6),Cd(6,'GRAND PRISMATIC SPRING','WYOMING, USA')),(287.3,Q(g_air)),(296.8,Q(g_eye)),

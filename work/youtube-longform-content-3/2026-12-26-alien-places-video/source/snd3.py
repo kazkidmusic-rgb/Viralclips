@@ -4,7 +4,7 @@ from scipy.signal import butter,sosfilt,resample_poly,oaconvolve
 import run2,man
 SR=48000;SFX_DB=-4.5;D=run2.END;N=int(SR*D);rng=np.random.default_rng(3);T0=run2.T0;SHOTS=run2.SHOTS;C_=run2.CARDS
 flt=lambda x,k,*f:sosfilt(butter(2,f if len(f)>1 else f[0],k,fs=SR,output='sos'),x)
-vo,_=sf.read('vo.wav');vo=resample_poly(vo,2,1);vo=np.pad(vo,(0,max(0,N-len(vo))))[:N];vo=flt(vo,'hp',70);vo+=.25*flt(vo,'bp',90,220);vo/=abs(vo).max()
+vo,_=sf.read('vo3.wav');vo=resample_poly(vo,2,1);vo=np.pad(vo,(0,max(0,N-len(vo))))[:N];vo=flt(vo,'hp',70);vo+=.25*flt(vo,'bp',90,220);vo/=abs(vo).max()
 mus=np.zeros((N,2),np.float32);fx=np.zeros((N,2),np.float32);tt=np.arange(N)/SR
 def put(B,t,x,g=1.,p=0.):
     i=int(t*SR)
@@ -68,5 +68,5 @@ io=sfx.mix(int(5*SR),cues.INTRO)*SG*1.4;I[:len(io)]+=io
 for t,m,g in((1.05,50,.9),(1.05,62,.7),(1.3,66,.5),(1.55,69,.5),(1.8,74,.6),(2.05,78,.55),(2.12,81,.5),(2.12,74,.5)):x=piano(m,3.2)*g*mg*2.1;i=int(t*SR);I[i:i+len(x)]+=x[:,None]
 w=pad(38,3.6)+.7*pad(57,3.6);I[int(.7*SR):int(.7*SR)+len(w)]+=(w*mg*1.7)[:,None]
 I[O:]+=y
-sf.write('sfx_only.wav',(ss/abs(ss).max()*.9).astype(np.float32),SR);y=np.tanh(I*1.02)/1.02;sf.write('mix3.wav',(y/abs(y).max()*.9).astype(np.float32),SR)
+sf.write('sfx_only.wav',(ss/abs(ss).max()*.9).astype(np.float32),SR);y=np.tanh(I*1.02)/1.02;sf.write('mix4.wav',(y/abs(y).max()*.9).astype(np.float32),SR)
 np.savez_compressed('parts.npz',v=v[::6].astype(np.float32),s=ss[::6].astype(np.float32),b=(bg-ss)[::6].astype(np.float32));print('ok')

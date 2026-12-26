@@ -1,6 +1,33 @@
-# S-579 version 2: review sheet
+# S-579 version 3: review sheet
 
-All times are in the finished video (the 4 s opening included).
+All times are in the finished video (the opening included).
+
+## Where speech recognition heard something else
+
+- 0:03 script "plain", heard "plane"
+- 0:14 script "ten", heard ""
+- 0:30 script "bisti", heard "bistai"
+- 0:56 script "where", heard "or"
+- 0:56 script "it", heard "them"
+- 1:03 script "hoodoos", heard "hooters"
+- 1:21 script "bisti", heard "bistai"
+- 1:56 script "used", heard "use"
+- 2:38 script "landmannalaugar", heard "landmanaloygar"
+- 2:56 script "rhyolite", heard "ryolite"
+- 3:45 script "t rkiye pamukkale", heard "torquilla pamucale"
+- 4:36 script "pamukkale", heard "pomokale"
+- 5:55 script "len is maranhenses", heard "lensois marinensis"
+- 6:52 script "wulingyuan", heard "wuling un"
+- 6:58 script "three thousand quartz", heard "quart"
+- 6:58 script "two hundred", heard ""
+- 7:52 script "deadvlei", heard "dead flay"
+- 7:57 script "bare", heard "bear"
+- 8:29 script "deadvlei", heard "dead flay"
+- 8:48 script "socotra", heard "sakotra"
+- 9:06 script "socotra", heard "sakotra"
+- 9:17 script "resin it", heard "resonant"
+- 9:22 script "an", heard "and"
+- 9:36 script "socotra", heard "sekultra"
 
 ## Spoken text
 
@@ -62,7 +89,7 @@ All times are in the finished video (the 4 s opening included).
 - 5:23.7–5:32.3 The blue center and the colorful margins have different explanations, and the whole scene is part of an active hydrothermal system.
 - 5:33.1–5:42.3 The surprise is that a landscape which looks like an alien painting is partly a picture of living communities too small to see individually.
 - 5:42.7–5:45.8 Yellowstone takes sixth place for that vivid reveal.
-- 5:46.2–5:51.2 At number five, water creates a different illusion by appearing among dunes.
+- 5:46.9–5:51.9 At number five, water creates a different illusion by appearing among dunes.
 - 5:55.0–6:01.2 On Brazil's northeastern coast, Lençóis Maranhenses spreads into sweeping pale dunes.
 - 6:01.6–6:08.6 During the rainy season, pools form between them, creating blue and green lagoons against the sand.
 - 6:09.0–6:14.4 Seen from above, the pattern can look like a world covered in scattered pieces of sky.
@@ -115,8 +142,6 @@ All times are in the finished video (the 4 s opening included).
 - 10:54.0–10:58.7 Tell us in the comments, and join us for the next Top10Flipbook countdown.
 
 ## Sound effects
-
-Opening: pages 0:00.2–0:00.7, stamp 0:01.1, rising notes 0:01.8, whoosh into the first scene 0:02.8.
 
 - 0:06.3 whoosh_long
 - 0:09.0 ufo
@@ -307,9 +332,10 @@ Opening: pages 0:00.2–0:00.7, stamp 0:01.1, rising notes 0:01.8, whoosh into t
 - 5:42.5 neon
 - 5:43.3 stamp
 - 5:43.4 chime
-- 5:46.9 drip
-- 5:47.5 drip
-- 5:48.1 drip
+- 5:46.6 down
+- 5:48.7 plop
+- 5:49.6 drip
+- 5:50.4 drip
 - 5:52.6 stamp
 - 5:53.0 shutter
 - 5:53.2 swish
@@ -433,6 +459,8 @@ Opening: pages 0:00.2–0:00.7, stamp 0:01.1, rising notes 0:01.8, whoosh into t
 - 10:06.0 drip
 - 10:06.9 drip
 - 10:10.6 swell
+- 10:12.4 swish
+- 10:12.8 shutter
 - 10:16.4 bubbles
 - 10:16.5 pop
 - 10:17.7 pop

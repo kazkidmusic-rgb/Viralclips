@@ -1,5 +1,13 @@
 # S-579 `2026-12-26-alien-places-video`: 10 Real Places That Look Like Another Planet
 
+## Whole video, version 3 (after Lui's review)
+
+- `video-v3.mp4`: 11:05, 94 MB, with `video-v3.srt`, `preview-v4.webp` and `still-v4.jpg`. Review pack: `review-v3/`.
+- **10:12–10:16:** a real photo of the flooded Salar de Uyuni slides in next to the drawn mirror. Shown whole, with maker and licence on screen (sconstantine, CC BY-SA 3.0).
+- **5:46–5:52:** the spring now shrinks to a drop, the drop falls and three pools fill one by one. The spoken line starts 0.7 s later, so the pause after it is 3.1 s instead of 3.8 s.
+- Credits: Commons link added for Socotra; Wulingyuan crop named as CC BY-SA 2.0; mirror photo added.
+- The rest of the picture and the voice recording are unchanged; the mix settings are the same. Speech recognition: 98%. The sound was not listened to.
+
 ## Whole video, version 2
 
 - `video-v2.mp4`: 11:05, 1920 x 1080, 24 fps, 94 MB. `video-v2.srt` and the chapters in `description.md` are moved by 3.25 s for the opening.

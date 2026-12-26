@@ -189,10 +189,18 @@ def y_wet(c,t,cam,s):
         g=np.random.default_rng(3)
         for i in range(40):u=(t*1.6+g.uniform())%1;y=570+g.uniform()**.7*500;z=(y-540)/300;c.drawPath(ell(g.uniform(0,W),y,(10+70*u)*z,(3+16*u)*z),ln('FFFFFF',3*(1-u)+.4,(1-u)*r))
     rain(c,t,r,gy=760)
+def real_in(c,t):
+    """the real flooded salt flat, whole photo, slides in next to the drawing"""
+    if t<=0:return
+    if not hasattr(real_in,'im'):real_in.im=skia.Image.open('photos/01b-uyuni-mirror.jpg')
+    from s1 import Card
+    e=back(t/.5);w,h=824,618;c.save();c.translate(492-(1-e)*1100,520);c.rotate(-1.6-(1-e)*9+.35*sin(t*1.1));z=1+.012*t;c.scale(z,z)
+    c.drawRect(skia.Rect.MakeXYWH(-w/2-10,-h/2-6,w+48,h+88),pt(NV,.28));c.drawRect(skia.Rect.MakeXYWH(-w/2-24,-h/2-24,w+48,h+88),pt('FFFFFF'))
+    c.drawImageRect(real_in.im,skia.Rect.MakeXYWH(-w/2,-h/2,w,h),skia.SamplingOptions(skia.CubicResampler.Mitchell()));text(c,'REAL PHOTO',-w/2,h/2+46,38,NV,al='l');Card.credit(None,c,'Photo: sconstantine · CC BY-SA 3.0',w/2,h/2+45);c.restore()
 class Van:
     def __init__(s,D):s.m=Man(640,walk(0,800,-1,D+.5),flat(660),.8,pose=P(bl=(1.6,4.)),wind=(-60,40)).run(D)
     def draw(s,c,t,i):
-        k=1-sm((t-1.2)/2.6);c.save();cam_(c,1.18-.018*t,960,540);mirror(c,t+8,SUN,k,k,'FFD9C7',('5B3FA0',.10*k+.02),'7A5FB0');c.drawCircle(1500,410,64,pt('FFF1C4'));c.drawCircle(1500,670,64,pt('FFF1C4',.9));f=s.m.F[i];c.save();c.translate(0,1320);c.scale(1,-1);c.saveLayerAlpha(None,190);man.draw(c,f,s.m);c.restore();c.restore();rings(c,s.m,t,660);man.draw(c,f,s.m);c.restore()
+        k=1-sm((t-1.2)/2.6);c.save();cam_(c,1.18-.018*t,960,540);mirror(c,t+8,SUN,k,k,'FFD9C7',('5B3FA0',.10*k+.02),'7A5FB0');c.drawCircle(1500,410,64,pt('FFF1C4'));c.drawCircle(1500,670,64,pt('FFF1C4',.9));f=s.m.F[i];c.save();c.translate(0,1320);c.scale(1,-1);c.saveLayerAlpha(None,190);man.draw(c,f,s.m);c.restore();c.restore();rings(c,s.m,t,660);c.restore();real_in(c,t-3.1);c.save();cam_(c,1.18-.018*t,960,540);man.draw(c,f,s.m);c.restore()
 def y_basin(c,t,cam,s):
     k=sm((t-1.4)/3.6);uy_sky(c,t,UY);rect(c,-20,538,W+40,H,'C7B4AE');[c.drawPath(poly(spline([(-20,600+i*70),(600,585+i*70),(1300,612+i*70),(1960,596+i*70)],40),False),ln('B9A49E',12)) for i in range(4)];x=np.arange(-20,W+40,20.);b=np.where(abs(x-960)<600,860,860-460*sm_v((abs(x-960)-600)/330));Pp=poly(np.concatenate([np.stack([x,b],1),[[W+40,H],[-20,H]]]));L=lerp(600,846,k);c.save();c.clipRect(skia.Rect.MakeLTRB(120,L,1800,H));rect(c,0,L,W,400,mixc('3E9CCB','BFE0E8',k*.6));rect(c,0,L,W,7,'E2F6FB');c.restore()
     if k<.97:[c.drawCircle((i*211)%1240+340+10*sin(t+i),L+20+((i*67)%int(max(12,846-L))),6,pt('FFFFFF')) for i in range(34)];[c.drawPath(tube([[420+i*220+16*sin(t*3+i),L-30-((t*.5+i*.3)%1)*220],[420+i*220+16*sin(t*3+i+1),L-80-((t*.5+i*.3)%1)*220]],[5,2]),pt('FFFFFF',.8*(1-((t*.5+i*.3)%1)))) for i in range(6)]

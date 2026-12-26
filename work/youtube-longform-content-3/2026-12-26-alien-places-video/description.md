@@ -23,9 +23,9 @@ CHAPTERS
 8:46 #2 Socotra, Yemen
 9:50 #1 Salar de Uyuni, Bolivia
 
-The drawings are simplified illustrations. The photos on the number cards are real.
+The drawings are simplified illustrations. The photos marked REAL PHOTO are real.
 
-PHOTOS (cropped)
+PHOTOS (number cards: cropped to fit; no other changes)
 #10 "Chaco-Bisti-Mesa Verde NOV 06 888-A (3690687702)" by Sandy Horvath-Dori, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0)
 https://commons.wikimedia.org/wiki/File:Chaco-Bisti-Mesa_Verde_NOV_06_888-A_(3690687702).jpg
 #9 "Wadi Rum landscape (12465078394)" by Jorge Láscar, CC BY 2.0 (http://creativecommons.org/licenses/by/2.0)
@@ -40,12 +40,16 @@ https://commons.wikimedia.org/wiki/File:Grand_Prismatic_Spring,_Yellowstone_Nati
 https://commons.wikimedia.org/wiki/File:Lencois_Maranhenses_3.jpg
 #4 "Wulingyuan 1" by Filipe Fortes, CC BY-SA 2.0 (https://creativecommons.org/licenses/by-sa/2.0)
 https://commons.wikimedia.org/wiki/File:Wulingyuan_1.jpg
+The cropped version of this photo is shared under the same licence, CC BY-SA 2.0.
 #3 "Zkamenělé stromy na Deadvlei, poušť Namib - Namibie - panoramio (1)" by Pavel Špindler, CC BY 3.0 (https://creativecommons.org/licenses/by/3.0)
 https://commons.wikimedia.org/wiki/File:Zkamen%C4%9Bl%C3%A9_stromy_na_Deadvlei,_pou%C5%A1%C5%A5_Namib_-_Namibie_-_panoramio_(1).jpg
 #2 "Dragon blood tree (Dracaena cinnabari), Socotra, 25 February 2011" by Manuel Schwarz, CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
 https://www.inaturalist.org/photos/111803110
+https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_111803110.jpg
 #1 "Hexagons, Salar de Uyuni, Bolivia (2086104060)" by Pedro Szekely, CC BY 2.0 (http://creativecommons.org/licenses/by/2.0)
 https://commons.wikimedia.org/wiki/File:Hexagons,_Salar_de_Uyuni,_Bolivia_(2086104060).jpg
+#1, mirror photo (shown whole, not cropped): "Salar Di Uyuni - panoramio" by sconstantine, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0)
+https://commons.wikimedia.org/wiki/File:Salar_Di_Uyuni_-_panoramio.jpg
 
 SOURCES
 #10 https://muleapi.blm.gov/programs/national-conservation-lands/new-mexico/bisti-de-na-zin-wilderness
@@ -69,6 +73,6 @@ https://science.nasa.gov/earth/earth-observatory/an-expanse-of-white-in-bolivia-
 
 ## Files
 
-- Video: `video-v2.mp4`
+- Video: `video-v3.mp4`
 - Thumbnail: `thumbnail-v1.jpg` (1280 × 720)
-- English subtitles: `video-v2.srt`
+- English subtitles: `video-v3.srt`

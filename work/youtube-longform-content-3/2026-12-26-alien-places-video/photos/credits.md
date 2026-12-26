@@ -1,6 +1,6 @@
 # Photo credits
 
-Nine photos come from Wikimedia Commons through the Google Landmarks Dataset v2; maker and licence come from the attribution list of that dataset. Number 2 comes from the iNaturalist Open Data set, which lists the maker, the licence (CC-BY) and the coordinates (12.4716, 54.0124, on Socotra). The Commons and iNaturalist pages themselves could not be opened from the build machine. Each photo is cropped to fit its card; the maker and licence are shown on screen and in the YouTube description.
+Ten photos come from Wikimedia Commons through the Google Landmarks Dataset v2; maker and licence come from the attribution list of that dataset. Number 2 comes from the iNaturalist Open Data set, which lists the maker, the licence (CC-BY) and the coordinates (12.4716, 54.0124, on Socotra). The Commons and iNaturalist pages themselves could not be opened from the build machine. Each number-card photo is cropped to fit its card; the maker and licence are shown on screen and in the YouTube description.
 
 | Nr | File | Title | Maker | Licence | Source |
 |---|---|---|---|---|---|
@@ -14,3 +14,6 @@ Nine photos come from Wikimedia Commons through the Google Landmarks Dataset v2;
 | 3 | `03-deadvlei.jpg` | Zkamenělé stromy na Deadvlei, poušť Namib - Namibie - panoramio (1) | Pavel Špindler | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0) | [page](https://commons.wikimedia.org/wiki/File:Zkamen%C4%9Bl%C3%A9_stromy_na_Deadvlei,_pou%C5%A1%C5%A5_Namib_-_Namibie_-_panoramio_(1).jpg) |
 | 2 | `02-socotra.jpg` | Dragon blood tree (Dracaena cinnabari), Socotra, 25 February 2011 | Manuel Schwarz | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [page](https://www.inaturalist.org/photos/111803110) |
 | 1 | `01-uyuni.jpg` | Hexagons, Salar de Uyuni, Bolivia (2086104060) | Pedro Szekely | [CC BY 2.0](http://creativecommons.org/licenses/by/2.0) | [page](https://commons.wikimedia.org/wiki/File:Hexagons,_Salar_de_Uyuni,_Bolivia_(2086104060).jpg) |
+| 1, mirror | `01b-uyuni-mirror.jpg` | Salar Di Uyuni - panoramio | sconstantine | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0) | [page](https://commons.wikimedia.org/wiki/File:Salar_Di_Uyuni_-_panoramio.jpg) |
+
+The mirror photo is shown whole. The Socotra photo is also on [Commons](https://commons.wikimedia.org/wiki/File:Dracaena_cinnabari_111803110.jpg).
