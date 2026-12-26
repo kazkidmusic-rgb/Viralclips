@@ -4,7 +4,7 @@
 
 **Caption:**
 
-Strange hoof marks in the snow, over roofs and past high walls. What really made them? ❄️
+The trail went over a roof and past a high wall. What animal can do that? ❄️
 
 Someone was standing in the snow at the end. Did you spot him? 👀
 
