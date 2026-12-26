@@ -22,3 +22,10 @@ Optional real image inserts
 - Grand Prismatic: [USGS photo](https://www.usgs.gov/media/images/excelsior-geyser-and-grand-prismatic-spring-yellowstone), public domain per source. Credit “Jim Peaco / National Park Service, via USGS, 2006”. The image includes Excelsior in foreground, Grand Prismatic behind it. Label “Real photo”.
 - Uyuni: [NASA Earth Observatory](https://science.nasa.gov/earth/earth-observatory/a-salt-bath-in-bolivia-149502/) supplies satellite imagery, not ground-level photographs. Credit “NASA Earth Observatory images by Lauren Dauphin, using Landsat data from USGS” for the January 31 natural-color image. Check the specific downloaded asset and NASA image use guidance before insertion. Label “Satellite image”.
 - Other locations use original illustrations only. UNESCO and tourism page photos are not assumed licensed. Obtain a specific license and record creator, URL, license and modifications before adding any.
+
+## Pronunciation references
+- Wulingyuan: Mandarin pinyin wǔ líng yuán. [Audio dictionary](https://www.trainchinese.com/v2/wordDetails.php?rAp=0&tcLanguage=en&wordId=155407). Use the speaker recording for tones.
+- Socotra: English US /soʊˈkoʊtrə/, UK /səʊˈkəʊtrə/. [Cambridge](https://dictionary.cambridge.org/pronunciation/english/socotra).
+- Wadi Rum: Levantine Arabic /waː.di ramm/. [Dictionary transcription](https://en.wiktionary.org/wiki/%D9%88%D8%A7%D8%AF%D9%8A_%D8%B1%D9%85).
+- Deadvlei: [Afrikaans pronunciation reference](https://de.howtopronounce.com/afrikaans/deadvlei). The cue in the table is a simplified English reading.
+- Bisti/De-Na-Zin: the BLM page in the table supplies BIS-tie / deh-NAH-zin. For the other names use the linked native-language recordings where available. English cues are approximations, and a native speaker should confirm them before the final voice recording.
