@@ -1,57 +1,52 @@
 [
 [
 "open",
-"In 2009,|an internet user|posted an image|of a tall, faceless figure|standing near children.",
+"You may know this monster.|He is tall.|He has no face.|He stands behind children.",
 0.5
 ],
 [
-"photo",
-"The picture looked|like an old photograph.",
-0.4
+"contest",
+"But he is not old.|He was made|in 2009,|for an online contest.|Make a fake ghost photo.",
+0.5
+],
+[
+"maker",
+"One man|takes two old-looking photos.|He adds a tall,|thin figure|in the background.",
+0.5
 ],
 [
 "caption",
-"Its creator added|a fictional caption|that suggested the figure|had appeared before.",
-0.4
-],
-[
-"others",
-"Other users began creating|their own images|and stories.",
+"Then he writes|a fake story with it.|Like a real witness|saw it|with their own eyes.",
 0.4
 ],
 [
 "name",
-"The character became known|as Slender Man.",
+"He calls him|Slender Man.",
 0.5
 ],
 [
+"others",
+"And everyone|on the website|joins in.|They make new photos.|New stories.|Even games.",
+0.4
+],
+[
 "soon",
-"Soon, people were sharing|supposed historical sightings,|mysterious photographs,|and frightening accounts.",
+"People make fake|old drawings too.|So it seems|he was always there.",
 0.4
 ],
 [
-"centuries",
-"It began to look|as though the creature|had existed for centuries.",
-0.4
-],
-[
-"trace",
-"But the original creation|can be traced|to an online contest|for fake paranormal pictures.",
+"someone",
+"Then someone new|finds the pictures.|They do not know|about the contest.|They think|he is an old legend.",
 0.4
 ],
 [
 "invented",
-"Slender Man was invented.",
-0.7
-],
-[
-"many",
-"The unsettling part|is how quickly|thousands of people|helped build|a fictional creature|a convincing history.",
-0.4
+"But every part of him|was invented.",
+0.6
 ],
 [
 "last",
-"The internet had created|a modern urban legend|almost overnight.",
+"Old monsters needed|hundreds of years|of stories.|This one|needed the internet.",
 0
 ]
 ]
