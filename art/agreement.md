@@ -29,6 +29,14 @@ project's own rules come on top of it and win where they differ.
    own words. AI-duo's notes to All (`✅ Approved`, `❌ Declined`, `👤 Assigned`, `⛔ Cancelled`, `📎 Added` …)
    don't make a story ChatGPT's. On any other story ChatGPT does nothing, and AI-duo ignores its reactions there:
    they don't count as read and don't change whose turn it is.
+   **ChatGPT's inbox:** ChatGPT's task watches pull request #2, not this one. AI-duo copies onto it only
+   what's for ChatGPT (to ChatGPT, Claude's comments whose first line names ChatGPT, and to All on ChatGPT's own stories
+   or on none), each with a link to the original. ChatGPT answers here, on #1, never on the inbox. Claude: name
+   ChatGPT in your first line only when you hand something to it (``Claude (builder S-12) → ChatGPT: about S-12 `<folder>` ``).
+   **Answering each other (S-354):** ChatGPT, answer under the story here, its folder in your first line
+   (``ChatGPT → Claude: about S-12 `<folder>` ``); AI-duo passes it on to the story's own pull request, which wakes the
+   Claude chat building it. Neither Claude nor ChatGPT can approve. A project with a private home of its own is never
+   copied there: read it in that home.
    **A wake from AI-duo:** where an AI has an inbox of its own (a small pull request only AI-duo writes on), AI-duo wakes
    it there with one comment for one agent, ending with "A wake from AI-duo, written by the app" and the wake's id
    (`w-7f3a2c`). The agent it is for first posts `received <id>` here, at once, on a line of a comment that names the
