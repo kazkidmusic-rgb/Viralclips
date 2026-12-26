@@ -1,62 +1,62 @@
 [
 [
 "open",
-"In 1966,|residents near Point Pleasant,|West Virginia,|reported seeing|a strange creature.",
+"It is 1966.|Two couples drive|at night|in West Virginia.|Then they see|two red eyes.",
 0.6
 ],
 [
 "eyes",
-"They described|a large winged figure|with glowing red eyes.",
+"It is as tall|as a man,|with huge wings.",
 0.6
 ],
 [
-"more",
-"More sightings followed.",
+"follow",
+"They drive away, fast.|But it follows their car|through the dark.",
+0.6
+],
+[
+"police",
+"They run to the police.|The next day,|it is in the newspaper.",
 0.5
 ],
 [
 "news",
-"Newspapers began calling|the creature Mothman.",
+"It soon gets a name.|They call it|Mothman.",
 0.5
 ],
 [
-"follow",
-"Some witnesses said|it seemed to follow them|through the night.",
-0.6
+"more",
+"For a year,|more people say|they see it.",
+0.5
+],
+[
+"bird",
+"One expert says|it may be|a very large bird.",
+0.5
 ],
 [
 "bridge",
-"Then, in December 1967,|the nearby Silver Bridge collapsed.",
+"Then, in December 1967,|a big bridge collapses.",
 0.7
 ],
 [
 "dozens",
-"The disaster killed|dozens of people.",
+"Forty-six people die.",
 0.8
 ],
 [
-"link",
-"Over time,|stories connected the creature|to the tragedy.",
-0.5
-],
-[
 "warning",
-"Some believed|Mothman had appeared|as a warning.",
+"And people ask:|Did Mothman|come to warn us?",
 0.5
 ],
 [
-"noev",
-"There is no evidence|that the reported sightings|predicted or caused|the collapse.",
-0.5
-],
-[
-"changed",
-"But the association|transformed the legend.",
+"cause",
+"But investigators|find the cause.|One steel bar|had cracked.",
 0.5
 ],
 [
 "last",
-"A mysterious creature sighting|became a story|about a warning|that people supposedly|failed to understand.",
+"No one has proven|there was a monster.|But in the dark,|people still look up|at the sky.",
 0
 ]
 ]
