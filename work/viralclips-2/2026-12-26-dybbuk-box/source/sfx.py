@@ -142,4 +142,6 @@ def music(seed,mood='dark',B=.5,tr=0):
 def done(c=None,h=None):mix(h,C['end'],dict(dark=(62,65,69,74,77),sad=(57,64,69,72,76),odd=(59,64,67,71,76),warm=(60,64,67,72,79)).get(c,(60,67,72,75,79)))
 _w0=wind
 def wind(L):return _w0(gate([x for x in L if len(x)==3]) if any(len(x)==3 for x in L) else L)
-def at(scene,w):return next(c['a'] for c in t['chunks'] if c['a']>=C[scene]-.4 and w in c['t'])
+ALI={}
+def at(scene,w):return next(c['a'] for c in t['chunks'] if c['a']>=C[scene]-.4 and ALI.get(w,w) in c['t'])
+def dr(**k):drone([(0,k.pop('open',.1))]+[(C[a],g) for a,g in sorted(k.items(),key=lambda z:C[z[0]])]+[(C['end']-.3,.01),(D,0)])
