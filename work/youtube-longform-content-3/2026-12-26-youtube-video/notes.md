@@ -1,7 +1,35 @@
 # S-577 — YouTube longform style test
 
-**Newest:** [video-v2.mp4](video-v2.mp4) — 29.9 seconds, 1920 × 1080, 24 fps, H.264 + AAC.  
-[Overview](overview-v2.jpg) · [Animated preview, no sound](preview-v2.webp) · [Still](still-v2.jpg)
+**Newest:** [video-v3.mp4](video-v3.mp4) — ten numbered styles, 49 seconds, 1920 × 1080, 24 fps, H.264 + AAC.  
+[Overview](overview-v3.jpg) · [Animated preview, no sound](preview-v3.webp) · [Still](still-v3.jpg) · [Separate clips](styles-v3/)
+
+## Version 3: ten styles to choose from
+
+The same four seconds in every style: same octopus, diver, fish, movement and camera. Nothing is filmed or made by an AI video generator. It is a 3D scene, animated by a simulation written in code.
+
+- Movement: the octopus pushes itself forward with water jets, its arms trail behind as soft chains of constant length, and the hair drags through the water. The air tank and straps are one stiff piece fixed to the torso.
+- Rendered in Blender (Cycles, processor only) at 960–1920 px wide and enlarged to 1920 × 1080. Clay, paper, blocks and oil painting run at 12 pictures per second on purpose.
+- The octopus and diver are simple test models. A real episode needs new models for every subject.
+
+| No. | Style | Technique | Measured render time per picture | 10 minutes of video, all pictures rendered |
+|---|---|---|---|---|
+| 1 | Animated film | soft light, shiny skin, sun rays | 11.4 s | about 46 hours |
+| 2 | Clay | matt material, 12 pictures/s | 6.8 s | about 14 hours |
+| 3 | Felt puppets | thousands of short hairs | 9.1 s | about 36 hours |
+| 4 | Paper | flat layers with shadows, 12 pictures/s | 5.9 s | about 12 hours |
+| 5 | Flat cartoon | plain colours, no light | 2.2 s | about 9 hours |
+| 6 | Comic book | ink outlines, hard shadows, print dots | 5.0 s | about 20 hours |
+| 7 | Blocks | everything rebuilt from cubes, 12 pictures/s | 6.8 s | about 14 hours |
+| 8 | Oil painting | paint filter over the animated film | 11.4 s + filter | about 23 hours + filter at 12 pictures/s |
+| 9 | Glowing deep sea | light-emitting edges and dots | 5.9 s | about 24 hours |
+| 10 | Nature documentary | realistic skin, murky water, grain | 10.8 s | about 43 hours |
+
+Times are for this 4-core machine without a graphics card, at the sizes used here, and do not include making new models.
+
+- Narrator: Kokoro, voice am_michael. Music and sounds are made by code.
+- Checks: 49.0 s; no frozen stretch of 0.25 s or longer; −15.5 LUFS, peak −2.8 dBFS; spoken words recognised by Whisper (it wrote "eight" as "A"); pictures from the whole length of every clip inspected. Not listened to by a person.
+- Known: some arms touch the bottom edge of the picture; the diver is small and the fins are thin. To improve in the chosen style.
+- Code: `source/v3/`.
 
 ## Version 2: animated, with a calm male narrator
 
