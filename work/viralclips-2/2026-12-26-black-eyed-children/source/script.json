@@ -1,66 +1,61 @@
 [
 [
-"An internet legend tells of children who appear unexpectedly at someone's door.",
+"It is late. You are home alone. And someone knocks on the door.",
 "tell",
-1.23
+1.25
 ],
 [
-"They look ordinary at first.",
+"Two children stand outside. They are very quiet. They look at the ground.",
 "tell",
-1.23
+1.25
 ],
 [
-"They may ask to use a phone or request help getting home.",
+"Can we use your phone? We want to go home.",
 "tell",
-1.23
+1.25
 ],
 [
-"Then the person answering the door notices their eyes.",
+"But something feels wrong. Then they look up.",
 "tell",
-1.33
+1.35
 ],
 [
-"Completely black.",
+"Their eyes are completely black.",
 "tell",
-1.63
+1.65
 ],
 [
-"According to the legend, the visitors create an intense feeling of dread.",
+"Your heart beats fast. You want to run, but you cannot move.",
 "tell",
-1.23
+1.25
 ],
 [
-"Stories often describe the children asking for permission to enter.",
+"And they say: you must let us in.",
 "tell",
-1.23
+1.25
 ],
 [
-"Accounts spread online during the 1990s and afterward, usually as anonymous personal experiences.",
+"This legend became famous in the 1990s. A reporter in Texas wrote that two boys came to his car. They had black eyes.",
 "tell",
-1.13
+1.25
 ],
 [
-"There is no reliable evidence that these encounters occurred.",
+"He put his story online. Soon, others told the same story.",
 "tell",
-1.13
+1.15
 ],
 [
-"The legend works because it begins with an ordinary situation.",
+"But there is no proof. Not one real photo. Only stories.",
 "tell",
-1.13
+1.25
 ],
 [
-"Someone needs help at your door.",
+"So why does it scare us? Because one day, late at night, someone will knock.",
 "tell",
-1.13
+1.25
 ],
 [
-"Only after you look closer does the story become frightening.",
-"tell",
-1.23
-],
-[
-"What would you do if you saw those eyes?",
+"And if you hear it tonight, would you open the door?",
 "tell",
 0
 ]
