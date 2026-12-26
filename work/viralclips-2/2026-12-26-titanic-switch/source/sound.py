@@ -1,0 +1,12 @@
+exec(open('src/sfx.py').read())
+music(530,'sad',.5,1)
+drone([(0,.1),(C['swap'],.06),(C['scheme'],.12),(C['photos'],.04),(C['wreck'],.2),(C['insure'],.02),(C['real'],.08),(C['alike'],.03),(C['end'],0),(D,0)])
+waves([span('open',.45),span('swap',.16),span('points',.25),span('real',.45),span('alike',.15)])
+horn(.4,2.2,.14,82);scr(0,1.1,.09);scr(C['swap']+2.2,1,.25);[scr(C[k],.35,.045) for k in('scheme','photos','records','insure','end1')]
+horn(C['points']+.4,1.4,.07,110);thud(C['points']+3.3,1.7,55,6);creak(C['points']+3.3,1.4,34,60,.6)
+page(C['scheme']+.2,.5);[thud(C['scheme']+2.6+i*.14,.7,120,20) for i in range(2)];swell(C['scheme']+2,2,.05)
+[page(C['photos']+i*.18,.4) for i in range(4)];tick(C['photos']+2,2,1300);page(C['records']+.4,.5);page(C['records']+1.8,.5);bell(C['records']+2.1,79)
+hum([span('wreck',.3)],48);bubbles([span('wreck',1)],.05);[creak(C['wreck']+x,1.6,16,24,.45) for x in(.3,2.6)];gong(C['wreck']+1.1,52,.08)
+scr(C['insure']+.3,.7,.2);thud(C['insure']+1.3,.8,90,14);[bell(C['real']+.4+i*1.1,60+[0,3,7][i%3],.05) for i in range(4)];wind([(C['real']-.1,0),(C['real']+.4,.14),(C['alike'],.02),(D,0)])
+thud(C['end1']+1.2,1.4,70,10);horn(C['end']-.1,1.8,.05,82)
+done('sad')
