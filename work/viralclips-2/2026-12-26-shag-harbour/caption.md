@@ -4,7 +4,7 @@
 
 **Caption:**
 
-Boats, divers and a real search. But they never found what people saw. 🛸
+They sent boats. They sent divers. And they only found foam. 🛸
 
 Someone was standing among the UFO fans. Did you spot him? 👀
 
