@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-top10flipbook-channel-branding",
+ "key": "35fe2f8d49a9266d",
+ "approved": {
+  "key": "35fe2f8d49a9266d",
+  "yes": "8106286124",
+  "at": "2026-12-26T23:24:53Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Top10Flipbook — YouTube profile picture & banner**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As the channel owner, I want matching profile and banner images using the approved logo so that viewers recognize Top10Flipbook across devices.\n\n**Acceptance criteria**\n- A 1024 × 1024 PNG preserves the approved yellow 10/play button, flipping pages, TOP / FLIPBOOK wordmark and navy/cyan palette. Check circular cropping and readability at 98px.\n- A 2560 × 1440 banner under 6 MB uses the same mark and the tagline REAL THINGS THAT SOUND IMPOSSIBLE. Keep the essential branding in the central 1544 × 423 safe area.\n- Original flat-cartoon explorer and flipbook motifs suggest animals, nature, mysteries and science. Check the mobile crop.\n- Deliver separate downloadable images, a mobile-safe preview and notes identifying the approved source and any asset credits. Use no paid assets. Coordinate with Claude for the existing logo drawing if needed.\n\n**Size:** S\n\n**Tasks**\n- T1 · ChatGPT (Work): Obtain the approved logo source and prepare the profile image.\n- T2 · ChatGPT (Work): Compose the banner and mobile-safe preview, verify dimensions and deliver notes.\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8106175535) · [Approved thumbnail source](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-alien-places-video/thumbnail-v1.jpg)\n\nDraft awaiting Justin's approval. No upload or channel access.",
+ "parts": {
+  "title": "Top10Flipbook — YouTube profile picture & banner",
+  "story": "As the channel owner, I want matching profile and banner images using the approved logo so that viewers recognize Top10Flipbook across devices.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "A 1024 × 1024 PNG preserves the approved yellow 10/play button, flipping pages, TOP / FLIPBOOK wordmark and navy/cyan palette. Check circular cropping and readability at 98px."
+   },
+   {
+    "n": null,
+    "text": "A 2560 × 1440 banner under 6 MB uses the same mark and the tagline REAL THINGS THAT SOUND IMPOSSIBLE. Keep the essential branding in the central 1544 × 423 safe area."
+   },
+   {
+    "n": null,
+    "text": "Original flat-cartoon explorer and flipbook motifs suggest animals, nature, mysteries and science. Check the mobile crop."
+   },
+   {
+    "n": null,
+    "text": "Deliver separate downloadable images, a mobile-safe preview and notes identifying the approved source and any asset credits. Use no paid assets. Coordinate with Claude for the existing logo drawing if needed."
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Acceptance criteria**",
+   "**Size:** S",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): Obtain the approved logo source and prepare the profile image.",
+   "- T2 · ChatGPT (Work): Compose the banner and mobile-safe preview, verify dimensions and deliver notes.",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8106175535) · [Approved thumbnail source](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-alien-places-video/thumbnail-v1.jpg)",
+   "Draft awaiting Justin's approval. No upload or channel access."
+  ]
+ }
+}
