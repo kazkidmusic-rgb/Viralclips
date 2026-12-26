@@ -1,56 +1,51 @@
 [
 [
-"The Illuminati was a real secret society.",
+"The Illuminati was real. But it was not what you think.",
 "tell",
-0.5
+1.15
 ],
 [
-"It was founded in Bavaria in 1776 by a professor named Adam Weishaupt.",
+"It starts in Germany, in 1776. A professor, Adam Weishaupt, starts a secret club.",
 "tell",
-0.5
+1.15
 ],
 [
-"Its members promoted Enlightenment ideas and operated with secrecy.",
+"They talk about reason, science, and freedom. Ideas that powerful people do not like. So they use secret names.",
 "tell",
-0.5
+1.15
 ],
 [
-"Authorities eventually banned the organization.",
+"But the ruler finds out. Within ten years, the club is banned.",
 "tell",
-0.5
+1.15
 ],
 [
-"But the name refused to disappear.",
+"That should be the end. But the name does not die.",
 "tell",
-0.5
+1.15
 ],
 [
-"Centuries later, conspiracy theories claimed the Illuminati secretly controlled governments, financial institutions, and the entertainment industry.",
+"A few years later, France has a bloody revolution. And books say, the Illuminati did it!",
 "tell",
-0.4
+1.15
 ],
 [
-"People began searching music videos and celebrity photographs for hidden symbols.",
+"The story keeps growing. They control governments. They control the banks. They control the music!",
 "tell",
-0.4
+1.05
 ],
 [
-"The historical society really existed.",
+"Today, people look for secret signs everywhere. Even in a slice of pizza.",
 "tell",
-0.4
+1.05
 ],
 [
-"There is no credible evidence that it survives as a global organization controlling the world.",
+"But there is no good evidence that the club survived.",
 "tell",
-0.4
+1.05
 ],
 [
-"The strange twist is that a relatively small eighteenth-century society became the foundation for one of the internet's biggest conspiracy stories.",
-"tell",
-0.4
-],
-[
-"Its name survived far longer than the original organization.",
+"A small club lasted about nine years. Its story has lasted more than two hundred.",
 "tell",
 0
 ]
