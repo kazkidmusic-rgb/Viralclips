@@ -1,5 +1,10 @@
 [
 [
+"hook",
+"This old box|became famous|for being haunted.|But the seller|had a secret.",
+0.5
+],
+[
 "open",
 "It is 2003.|A man in Oregon|is selling|an old wooden cabinet|online.",
 0.5
@@ -11,7 +16,7 @@
 ],
 [
 "owners",
-"Lamps break|for no reason.|People get nightmares.|Bad things happen|to everyone who owns it.",
+"He says lamps break|for no reason.|People get nightmares.|Bad things happen|to everyone who owns it.",
 0.5
 ],
 [

@@ -1,11 +1,15 @@
 # The World's Most Haunted Box Was a Made-Up Story (S-559)
 
-**Newest file:** `video-v2.mp4` (version 2): 1080 × 1920, 61 seconds, 24 frames per second, H.264 and AAC.
+**Newest file:** `video-v3.mp4` (version 3): 1080 × 1920, 62 seconds, 24 frames per second, H.264 and AAC.
 It belongs to the project Viralclips, feature Animated video. Follow-up to S-498.
 
 ## Version 2
 
 At the owner's request (clear explanation, clearer acting-out): the narration now follows the seller from the sale to the admission; most scenes are new or extended.
+
+## Version 3
+
+Chosen from the joint review (S-575, option A): new first sentence as a cold open over pieces of later scenes; the incidents are attributed to the seller.
 
 ## Files
 
