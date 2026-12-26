@@ -1,52 +1,47 @@
 [
 [
 "open",
-"In 1974,|a family was murdered|inside a house|in Amityville, New York.",
-0.95
+"Amityville, New York.|In 1974,|a family is killed|in this house.|That part is true.",
+0.9
 ],
 [
 "moved",
-"A new family later moved|into the property.",
-0.85
+"A year later,|a new family moves in.|They bring their boxes|and their children.",
+0.7
 ],
 [
 "claimed",
-"They claimed|that within weeks,|they experienced|terrifying paranormal events.",
-0.85
+"And they tell|a terrifying story.|They hear strange noises.|Doors open|by themselves.|They feel|that something is there.",
+0.7
 ],
 [
-"sounds",
-"Their account described|strange sounds|and an overwhelming feeling|that something was wrong|inside the house.",
-0.95
+"flee",
+"After about a month,|they run away,|and leave|the house behind.",
+0.7
 ],
 [
 "book",
-"The story became|a bestselling book|and inspired|a successful film franchise.",
-0.85
+"Their story becomes|a bestselling book.|And then,|a famous horror film|in the cinema.",
+0.7
 ],
 [
-"critics",
-"But critics and investigators|challenged important parts|of the haunting account.",
-0.85
+"talk",
+"But then a lawyer speaks.|He says|they made the story up.|Together.|Over many bottles of wine.",
+0.7
 ],
 [
 "conflict",
-"Conflicting stories emerged|about how|the supernatural narrative|was created.",
-0.85
-],
-[
-"real",
-"The murders were real.",
-1.05
+"The family says no.|They say|it really happened.",
+0.7
 ],
 [
 "unver",
-"The alleged|paranormal events|remain unverified.",
-0.85
+"Nobody|has ever proven|the haunting.",
+0.8
 ],
 [
 "last",
-"One house became famous|for two very different stories,|and the second|spread around the world|through books and movies.",
+"So one house|now has|two very different stories.|One is a real tragedy.|The other|sold millions of books.",
 0
 ]
 ]
