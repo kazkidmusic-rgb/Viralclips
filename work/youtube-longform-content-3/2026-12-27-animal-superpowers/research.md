@@ -54,7 +54,7 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 ### 5. Pistol shrimp
 - **Established:** a plunger on the claw pushes water out in a jet of roughly 25 metres per second, which makes a bubble. [2017 simulation study](https://pmc.ncbi.nlm.nih.gov/articles/PMC5656667/) (full text, reporting Versluis). Other work gives 32 m/s, so the script gives no exact speed.
 - **Established:** the loud snap comes from the bubble collapsing, not from the claw closing. [Versluis et al., 2000](https://portal.fis.tum.de/en/publications/how-snapping-shrimp-snap-through-cavitating-bubbles/) (abstract).
-- **Established:** the collapse gives a short flash of light, which points to at least 5,000 kelvin inside the bubble. [Lohse et al., 2001](https://pubmed.ncbi.nlm.nih.gov/11586346/) (abstract). For comparison, the surface of the Sun is about 5,800 kelvin (general knowledge, [NASA](https://science.nasa.gov/sun/facts/); not opened here).
+- **Established:** the collapse gives a short flash of light, which points to at least 5,000 kelvin inside the bubble. [Lohse et al., 2001](https://pubmed.ncbi.nlm.nih.gov/11586346/) (abstract). For comparison, the surface of the Sun is about 5,800 kelvin (about 5,500 °C, [NASA](https://www.nasa.gov/wp-content/uploads/2009/12/sun_lithograph.pdf), summary).
 - **Established:** the shock wave can stun prey. [Yang et al., 2020](https://pmc.ncbi.nlm.nih.gov/articles/PMC7525291/) (full text).
 - **Careful:** the heat exists for a tiny moment in a tiny bubble. It does not boil the sea or the prey.
 
@@ -67,13 +67,15 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 ### 3. Wood frog
 - **Established:** the frog survives with about 65 to 70% of its body water as ice, outside the cells. (Summary of several papers.) The script says "around two thirds".
 - **Established:** Alaskan frogs survived freezing at −16 °C in the laboratory. Urea builds up before winter, and the liver releases glucose when freezing starts. Organs lose up to two thirds of their water. [Costanzo et al., 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4331536/) (full text).
-- **Established:** the heart stops completely and breathing stops. [Costanzo, NOVA](https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/) and [US National Park Service](https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm) (summary).
+- **Established:** wild frogs in Alaska stayed frozen for 193 days on average (plus or minus 11), and all survived. [Larson et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24737762/) (abstract). The script says "more than six months".
+- **Established:** the heart keeps beating for hours while the frog freezes, then stops completely and breathing stops. [Costanzo, NOVA](https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/) and [US National Park Service](https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm) (summary).
 
 ### 2. Immortal jellyfish
 - **Established:** when hurt, starved or old, the adult shrinks to a ball of simple cells (cyst) and becomes a polyp again. [Matsumoto et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6893190/) (full text).
 - **Established in the laboratory:** up to 100% of mature animals could do this, with no apparent limit to the number of cycles. [Pascual-Torner et al., 2022](https://pmc.ncbi.nlm.nih.gov/articles/PMC9459311/) (full text).
 - **Disputed:** that paper's comparison with a related species. [Miglietta, 2023](https://pmc.ncbi.nlm.nih.gov/articles/PMC10089194/) says the relative can do it too, at a lower rate (full text). The script therefore does not say "the only animal".
-- **Careful:** "immortal" means it can escape old age. It can still be eaten or die of disease.
+- **Careful:** "immortal" means it can escape old age. It can still be eaten. No claim about disease: I found no good source.
+- **Size:** about 4.5 mm wide. [Natural History Museum, London](https://www.nhm.ac.uk/discover/immortal-jellyfish-secret-to-cheating-death.html) (summary).
 
 ### 1. Tardigrades
 - **Established:** most are 0.1 to 1.2 mm long. Dried out, they shut down their metabolism. In that state they have survived from −273 °C to almost 100 °C and extreme pressure. [2017 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5492148/) and [Hashimoto et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5034306/) (full text).

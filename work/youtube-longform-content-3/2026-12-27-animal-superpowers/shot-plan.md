@@ -1,6 +1,6 @@
 # Timed picture plan: 10 Animals With Real-Life Superpowers
 
-About 11:24 in total. The times follow the narration and move with the recorded voice.
+About 11:30 in total. The times follow the narration and move with the recorded voice.
 
 ## Rules for every scene
 
@@ -27,7 +27,7 @@ About 11:24 in total. The times follow the narration and move with the recorded 
 |---|---|
 | 0:33 | Page turn, number card and real photo |
 | 0:36 | Night, a lit window seen from inside. A gecko runs up the glass, we see its feet from below. |
-| 0:50 | **Three-step zoom:** toe, hairs, split tips. A counter-free label at each step: TOE, HAIRS, TIPS. |
+| 0:50 | **Three-step zoom:** toe, hairs, split tips. One label at each step: TOE, HAIRS, TIPS. |
 | 1:05 | The tips meet the glass; tiny arrows pull. Label: VAN DER WAALS FORCE. |
 | 1:20 | Side view of one toe rolling off like tape: STICK, PEEL. The gecko grabs a moth and is gone. |
 
@@ -91,43 +91,43 @@ About 11:24 in total. The times follow the narration and move with the recorded 
 | 7:18 | A see-through axolotl with heart and brain softly lit. |
 | 7:33 | The camera pulls back: its lake becomes a narrow canal with a city around it. Quiet moment. |
 
-## 3 · Wood frog (7:47 to 8:46)
+## 3 · Wood frog (7:47 to 8:54)
 
 | Time | Picture and movement |
 |---|---|
 | 7:47 | Page turn, number card and real photo |
 | 7:50 | Snow falls on dead leaves. We sink below them and find the frog. A heart line goes flat. |
-| 8:04 | Cell view: ice grows between the cells, sugar arrives as small lanterns inside. Label: ICE OUTSIDE THE CELLS. |
-| 8:18 | The sun crosses the sky in fast forward. Drip. The heart line jumps once. Then again. |
-| 8:32 | Breath, stretch, hop. The leaf falls back where the frog was. |
+| 8:06 | Cell view: ice grows between the cells, sugar arrives as small lanterns inside. Label: ICE OUTSIDE THE CELLS. |
+| 8:22 | A calendar runs through the winter: MORE THAN 6 MONTHS. The sun returns. Drip. The heart line jumps once. Then again. |
+| 8:38 | Breath, stretch, hop. The leaf falls back where the frog was. |
 
-## 2 · Immortal jellyfish (8:46 to 9:46)
-
-| Time | Picture and movement |
-|---|---|
-| 8:46 | Page turn, number card and real photo |
-| 8:49 | A fingertip next to the jellyfish for size, then deep blue water. |
-| 9:04 | Normal life as a straight road: polyp, adult, end. Then a second road curls back. Label: LIFE CYCLE. |
-| 9:18 | The jellyfish sinks, folds into a ball, and a small branching polyp grows out. A butterfly becomes a caterpillar in a thought bubble. |
-| 9:32 | A fish swims up behind the proud jellyfish. Cut to black on "lunch". |
-
-## 1 · Tardigrade (9:46 to 10:57)
+## 2 · Immortal jellyfish (8:54 to 9:52)
 
 | Time | Picture and movement |
 |---|---|
-| 9:46 | Page turn, number card and real photo |
-| 9:49 | Rain on a mossy wall. We dive into one drop. A water bear strolls by. Label: SMALLER THAN 1 MM. |
-| 10:06 | The drop dries; it pulls in its legs and becomes a small barrel. A pause sign appears. |
-| 10:23 | **Three test rooms, one page flip each:** ice, heat, pressure. The barrel does nothing at all. |
-| 10:40 | Rocket, orbit, a lid opens to the stars. Back on Earth: one drop of water, a leg, eight legs, and it walks towards the camera. |
+| 8:54 | Page turn, number card and real photo |
+| 8:57 | A fingertip next to the jellyfish for size, then deep blue water. |
+| 9:11 | Normal life as a straight road: polyp, adult, end. Then a second road curls back. Label: LIFE CYCLE. |
+| 9:25 | The jellyfish sinks, folds into a ball, and a small branching polyp grows out. A butterfly becomes a caterpillar in a thought bubble. |
+| 9:38 | A fish swims up behind the proud jellyfish. Cut to black on "lunch". |
 
-## Ending (10:57 to 11:20)
+## 1 · Tardigrade (9:52 to 11:03)
 
 | Time | Picture and movement |
 |---|---|
-| 10:57 | All ten animals on one flipbook page, each doing its trick. |
-| 11:05 | The explorer tries powers on: sticks to a wall, changes colour, shrinks to dot size. |
-| 11:13 | The page turns to the logo, with room for two video cards. |
+| 9:52 | Page turn, number card and real photo |
+| 9:55 | Rain on a mossy wall. We dive into one drop. A water bear strolls by. Label: SMALLER THAN 1 MM. |
+| 10:12 | The drop dries; it pulls in its legs and becomes a small barrel. A pause sign appears. |
+| 10:29 | **Three test rooms, one page flip each:** ice, heat, pressure. The barrel does nothing at all. |
+| 10:46 | Rocket, orbit, a lid opens to the stars. Back on Earth: one drop of water, a leg, eight legs, and it walks towards the camera. |
+
+## Ending (11:03 to 11:26)
+
+| Time | Picture and movement |
+|---|---|
+| 11:03 | All ten animals on one flipbook page, each doing its trick. |
+| 11:11 | The explorer tries powers on: sticks to a wall, changes colour, shrinks to dot size. |
+| 11:18 | The page turns to the logo, with room for two video cards. |
 
 ## Comparisons used, and why they are fair
 
