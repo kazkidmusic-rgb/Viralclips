@@ -9,3 +9,4 @@ not kazkidmusic-rgb’s word. Someone not on this list has no say at all.
 
 - **kazkidmusic-rgb** · owner · everything
 - **Calvin** · member · may approve · the whole workspace
+- **Story Manager - Lui** · member · the whole workspace
