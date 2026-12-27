@@ -1,4 +1,4 @@
-# S-602 · Ranking checkpoint v3
+# S-602 · Ranking checkpoint v4
 
 Editorial ranking, 27 December 2026. Scores are qualitative judgments of visual variety, clarity and research feasibility. Demand and competition have not yet been measured. No observed CTR or retention is claimed.
 
