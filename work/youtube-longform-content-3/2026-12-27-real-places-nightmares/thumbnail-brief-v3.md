@@ -1,0 +1,3 @@
+# S-586 thumbnail brief v3
+
+16:9 canvas, 1280×720. Use a verified photograph of the actual Big Boiler vent as the background, steam visibly rising against dark rock. Crop to put the vent in the right two thirds. Left third: large cream uppercase “GROUND BREATHES?” on a dark translucent panel. Keep text inside 7% safe margins. No fabricated creature, no person off the boardwalk, no suggestion the ground is alive. At 160×90 check the vent silhouette and text contrast. If no verified image supports the composition, use a clearly labeled original geological illustration. Record creator, license URL and crop in description. This is a layout brief, no finished image or verified original pixels yet.
