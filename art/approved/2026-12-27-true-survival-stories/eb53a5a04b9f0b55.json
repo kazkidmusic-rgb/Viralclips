@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-true-survival-stories",
+ "key": "eb53a5a04b9f0b55",
+ "approved": {
+  "key": "eb53a5a04b9f0b55",
+  "yes": "8117141554",
+  "at": "2026-12-27T09:39:35Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**10 True Survival Stories That Sound Impossible**\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook viewer, I want to hear verified stories of people surviving extreme natural conditions so that I can understand the decisions and circumstances behind surprising rescues.\n**Size:** L\n\n**Acceptance criteria**\n1. Select ten documented distinct survival cases in nature, citing primary rescue, medical or official records where available. Distinguish confirmed facts from disputed retellings and keep descriptions non-graphic.\n2. Deliver an original English 1,300–1,600-word narration for 10–12 minutes, with a compelling accurate hook and a resolution for each case.\n3. Provide a scene and real-photo reveal plan with claim-level sources, commercial reuse licences and exact credit lines. Flag gaps.\n4. Provide a truthful distinct title and thumbnail, description and chapter plan with readable labels and natural pacing.\n\n**Tasks**\nT1 · ChatGPT (Work): Verify timelines and outcomes from reliable records, separating accounts from inference.\nT2 · ChatGPT (Work): Write narration and scene plan and verify image rights and credits.\nT3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.\n\nDraft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft.",
+ "parts": {
+  "title": "10 True Survival Stories That Sound Impossible",
+  "story": "As a Top10Flipbook viewer, I want to hear verified stories of people surviving extreme natural conditions so that I can understand the decisions and circumstances behind surprising rescues.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)",
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** L",
+   "**Acceptance criteria**",
+   "1. Select ten documented distinct survival cases in nature, citing primary rescue, medical or official records where available. Distinguish confirmed facts from disputed retellings and keep descriptions non-graphic.",
+   "2. Deliver an original English 1,300–1,600-word narration for 10–12 minutes, with a compelling accurate hook and a resolution for each case.",
+   "3. Provide a scene and real-photo reveal plan with claim-level sources, commercial reuse licences and exact credit lines. Flag gaps.",
+   "4. Provide a truthful distinct title and thumbnail, description and chapter plan with readable labels and natural pacing.",
+   "**Tasks**",
+   "T1 · ChatGPT (Work): Verify timelines and outcomes from reliable records, separating accounts from inference.",
+   "T2 · ChatGPT (Work): Write narration and scene plan and verify image rights and credits.",
+   "T3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.",
+   "Draft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft."
+  ]
+ }
+}
