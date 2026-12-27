@@ -20,10 +20,10 @@ def clues(c,t,T):
             if i==5:c.drawCircle(0,0,62,pt('C9CDD8'));[c.drawCircle(q,p,r_,pt('9AA0B0')) for q,p,r_ in((-20,-14,14),(24,10,18),(-6,30,9))]
             c.drawCircle(0,-92,12,pt('E0453A'));c.restore()
     if t>1.8:u=min(1,(t-1.8)/2.);P_=spline([(840,390),(1200,360),(1520,420),(1540,680),(1240,680),(880,670)],30);c.drawPath(poly(P_[:max(2,int(u*len(P_)))],False),ln('E0453A',6))
-    ex(c,('cl',1),t,330,g=1040,s=1.65,pose=P(arm=((40,-20),(1.,.5,(90,-120)),(4.,.4,(60,-60))),gaze=(1,-.6),bl=(1.4,3.6,6.)));label(c,'CLUES IN A MYSTERY',860,110,t-.4 if T<b else -1,72);label(c,'SOME START WITH SOMETHING REAL',860,110,T-b,68,bg=YE)
+    ex(c,('cl',1),t,330,g=1040,s=1.65,pose=P(curious=(0.,(.9,.5,1.)),head=(0.,(.9,.6,.12)),lean=(.05,(.9,.6,.14)),arm=((40,-20),(1.,.5,(90,-120)),(4.,.4,(60,-60))),gaze=(1,-.6),bl=(1.4,3.6,6.)));label(c,'CLUES IN A MYSTERY',860,110,t-.4 if T<b else -1,72);label(c,'SOME START WITH SOMETHING REAL',860,110,T-b,68,bg=YE)
 @shot(v(4)-.2)
 def original(c,t,T):
-    c.drawPaint(pt('4A3A4E'));[(rect(c,60+i*380,60,340,860,'6B4E3E'),[rect(c,60+i*380,150+j*150,340,16,'8A6750') for j in range(6)],[rr(c,76+i*380+q*52,60+j*150+(q*7+j*5+i)%16,42,88-(q*7+j*5+i)%16,4,pt(('B5483E','4C7A5E','C9973E','4A5A8A','E8DCC0','8A5A7A')[(q+j+i)%6])) for j in range(6) for q in range(6)]) for i in range(5)];rect(c,-20,920,1960,300,'33283C');k=back((t-.5)/.5);u=sm((t-.5)/.7);c.save();c.translate(1130,1000-460*u);sheet(c,0,0,1.02*max(.01,k),1,-4,t=t-.9);c.restore();ex(c,('or',1),t,560,g=1040,s=1.7,pose=P(arm=((40,-20),(.5,.5,(92,-110))),gaze=(1,-.4),bl=(1.5,)));label(c,'THE ORIGINAL RECORDS',820,110,t-.5,74,bg=YE)
+    c.drawPaint(pt('4A3A4E'));[(rect(c,60+i*380,60,340,860,'6B4E3E'),[rect(c,60+i*380,150+j*150,340,16,'8A6750') for j in range(6)],[rr(c,76+i*380+q*52,60+j*150+(q*7+j*5+i)%16,42,88-(q*7+j*5+i)%16,4,pt(('B5483E','4C7A5E','C9973E','4A5A8A','E8DCC0','8A5A7A')[(q+j+i)%6])) for j in range(6) for q in range(6)]) for i in range(5)];rect(c,-20,920,1960,300,'33283C');k=back((t-.5)/.5);u=sm((t-.5)/.7);c.save();c.translate(1130,1000-460*u);sheet(c,0,0,1.02*max(.01,k),1,-4,t=t-.9);c.restore();ex(c,('or',1),t,560,g=1040,s=1.7,pose=P(curious=(0.,(.5,.4,1.)),lean=(.05,(.6,.6,.18)),head=.08,arm=((40,-20),(.5,.5,(92,-110))),gaze=(1,-.4),bl=(1.5,)));label(c,'THE ORIGINAL RECORDS',820,110,t-.5,74,bg=YE)
 @shot(v(5)-.2)
 def tenclaims(c,t,T):
     dots(c,'1E7F8C','27909C',t);b=wd(5,'what research')-.1
@@ -91,7 +91,7 @@ def news(c,t,T):
     york(c,t);[dot_man(c,1000+250*i+26*t*(1 if i%2 else -1),940+30*i,2.5,h,t,0,step=t*5+i) for i,h in enumerate(('4A5A7A','7A4A5A','5E6E4E','8A6A4A'))];boy(c,t,540,1010,1.4);label(c,'NEW YORK, 1835',800,120,t-.3 if T<wd(20,'series') else -1,78,bg=YE);label(c,'“DISCOVERIES” ON THE MOON',800,120,T-wd(20,'series'),70);badge(c,'claim',T-wd(20,'series')-.3)
 @shot(v(21)-.2)
 def hersch(c,t,T):
-    b=v(22)-.1;f=.55*sm((T-b)/.4);sky(c,[(0,'141A3E'),(400,'26305E'),(760,'4A4A7A')]);stars(c,t,150);c.drawCircle(1450,300,130,pt('F2EAD0'));[c.drawCircle(1450+x,300+y,r,pt('D9CFAE')) for x,y,r in((-40,-30,26),(50,20,34),(-10,70,18))];wavy(c,860,'2E3A4E',10,.004,1.);scope(c,820,1000,1.5,-36+3*sin(t*.9));man_(c,'he',t,420,1010,1.4,ped('5A4A6A','C9B9A4'),pose=P(gaze=(1,-.6),lean=.1,arm=(70,-60),bl=(1.6,4.)))
+    b=v(22)-.1;f=.55*sm((T-b)/.4);sky(c,[(0,'141A3E'),(400,'26305E'),(760,'4A4A7A')]);stars(c,t,150);c.drawCircle(1450,300,130,pt('F2EAD0'));[c.drawCircle(1450+x,300+y,r,pt('D9CFAE')) for x,y,r in((-40,-30,26),(50,20,34),(-10,70,18))];wavy(c,860,'2E3A4E',10,.004,1.);scope(c,820,1000,1.5,-36+3*sin(t*.9));man_(c,'he',t,420,1010,1.4,ped('5A4A6A','C9B9A4'),pose=P(focus=.6,curious=(0.,(1.5,.5,1.)),gaze=(1,-.6),lean=.1,arm=(70,-60),bl=(1.6,4.)))
     k=back((t-1.6)/.4);T<b and k>0 and (c.save(),c.translate(1180,650),c.scale(k,k),rr(c,-250,-120,520,300,40,pt('FFFFFF')),clip_(c,-236,-106,492,272,30,lambda:(c.translate(-236,-120),c.scale(.26,.26),moonscape(c,t),batman_(c,800+260*sin(t*.8),480+60*sin(t*1.5),1.8,t),batman_(c,1250+200*sin(t*.7+2),660+50*sin(t*1.3),1.4,t+1))),c.restore())
     label(c,'CREDITED TO JOHN HERSCHEL',800,120,t-.4 if T<b else -1,70);T<b and badge(c,'claim',t-.7,1250);f>0 and (c.drawPaint(pt(NV,f)),stamp(c,'MADE UP',940,520,T-b-.1,210))
 @shot(v(23)-.2)
@@ -123,7 +123,7 @@ def chain(c,t,T):
 card(ve(29)+.45,8)
 @shot(v(30)-.2)
 def shape(c,t,T):
-    loch(c,t,.35,30*t);humps(c,1130+20*t,815,1.05,t,a=sm((t-.8)/1.2));c.drawPath(poly([(-20,1100),(-20,980),(700,960),(980,1100)]),pt('3E4A3A'));[man_(c,'lw%d'%i,t,260+220*i,1000,1.2,(VIS[1],VIS[2])[i],pose=P(gaze=(1,-.1),arm=((40,-20),(1.6+.5*i,.4,(96,-90))),bl=(1.,3.4))) for i in(0,1)];label(c,'REPORTS OF A STRANGE CREATURE',800,130,t-.4,70);badge(c,'claim',t-.7,y=1000) if 0 else (c.save(),c.translate(1080,0),badge(c,'claim',t-.7),c.restore())
+    loch(c,t,.35,30*t);humps(c,1130+20*t,815,1.05,t,a=sm((t-.8)/1.2));c.drawPath(poly([(-20,1100),(-20,980),(700,960),(980,1100)]),pt('3E4A3A'));[man_(c,'lw%d'%i,t,260+220*i,1000,1.2,(VIS[1],VIS[2])[i],pose=P(curious=(1.,(2.6+.4*i,.4,0.)),fear=(0.,(2.6+.4*i,.4,.7)),lean=(.12,(2.6+.4*i,.4,-.06)),gaze=(1,-.1),arm=((40,-20),(1.6+.5*i,.4,(96,-90))),bl=(1.,3.4))) for i in(0,1)];label(c,'REPORTS OF A STRANGE CREATURE',800,130,t-.4,70);badge(c,'claim',t-.7,y=1000) if 0 else (c.save(),c.translate(1080,0),badge(c,'claim',t-.7),c.restore())
 @shot(v(31)-.2)
 def team(c,t,T):
     b=wd(31,'environmental')-.1;loch(c,t,0,200+20*t);rboat(c,lerp(380,980,min(1,t/7)),880,1.25,t);label(c,'2019: UNIVERSITY OF OTAGO',800,130,t-.3 if T<b else -1,72,bg=YE);label(c,'ENVIRONMENTAL DNA IN THE LAKE',800,130,T-b,68);badge(c,'ev',T-b-.3)

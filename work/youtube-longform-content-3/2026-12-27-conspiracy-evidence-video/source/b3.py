@@ -5,7 +5,7 @@ card(ve(75)+.45,3)
 @shot(v(76)-.2)
 def dug(c,t,T):
     farm(c,t);c.drawPath(ell(960,960,520,110),pt('7A5032'));c.drawPath(ell(960,980,470,86),pt('5E3A24'));c.save();c.clipPath(ell(960,970,480,92),skia.ClipOp.kIntersect,True);giant(c,960,1000+90*(1-sm((t-1.)/2.)),.86);c.restore()
-    for i,x in enumerate((330,1590)):man_(c,'dg%d'%i,t,x,1010,1.25,OLD[i],f=1 if i==0 else -1,pose=P(gaze=(1,.6),arm=((60,-10),(1.+.4*i,.4,(84,-60)),(2.6,.5,(50,0))),bl=(1.4,4.)))
+    for i,x in enumerate((330,1590)):man_(c,'dg%d'%i,t,x,1010,1.25,OLD[i],f=1 if i==0 else -1,pose=P(awe=(0.,(1.+.4*i,.4,1.)),smile=.1,gaze=(1,.6),arm=((60,-10),(1.+.4*i,.4,(84,-60)),(2.6,.5,(50,0))),bl=(1.4,4.)))
     label(c,'CARDIFF, NEW YORK, 1869',800,120,t-.4 if T<wd(76,'was unc')+.6 else -1,72,bg=YE);label(c,'A HUGE FIGURE IN THE GROUND',800,120,T-wd(76,'was unc')-.6,68)
 @shot(v(77)-.2)
 def show(c,t,T):
@@ -51,7 +51,7 @@ def grant(c,t,T):
     rome(c,t);rr(c,1080,560,280,420,20,pt('B8863E'));rr(c,1110,590,220,300,16,pt('B5332F'));man_(c,'em',t,1220,1000,1.45,dict(ped('B5332F','C9B9A4'),tro='F3E7CF'),f=-1,pose=P(arm=((40,-20),(1.4,.6,(92,-60))),bl=(1.6,4.4)));c.save();c.translate(1220,1000-1.45*352);k_=1;[c.drawPath(ell(d*40*cos(q),-20*0-34*sin(q)+0,13,7,d*(50-30*q)),pt('7AA84E')) for d in(-1,1) for q in(.1,.6,1.1)];c.restore();q=sm((t-1.8)/.8);sheet(c,lerp(1040,760,q),620,.62,back((t-1.2)/.4),-4,t=t-1.4,seal=True);man_(c,'rc',t,360,1000,1.35,ped('F3E7CF','6B5644'),pose=P(arm=((40,-20),(2.6,.5,(88,-50))),gaze=(1,-.1),bl=(1.3,3.9)));label(c,'“A GIFT FROM THE EMPEROR”',800,110,t-.8,72);badge(c,'claim',t-1.,560)
 @shot(v(88)-.2)
 def valla(c,t,T):
-    b=wd(88,'by examining')-.1;study(c,t);man_(c,'va',t,640,1090,1.75,ped('4A2F5E','3A2A22'),pose=P(gaze=(1,.6),lean=(.05,(.8,.6,.12)),arm=((60,-30),(b-T+t+.3,.5,(92,-60))),bl=(1.4,4.,6.8)));sheet(c,1120,720,.72,1,3,t=9,seal=True);T>b and lens(c,1090+70*sin((T-b)*1.1),640+60*sin((T-b)*.7),100,lambda c:(c.drawPaint(pt('F2DFB4')),[rr(c,960+(i%2)*30,560+i*46,300-(i%3)*60,22,10,pt('8A6E4C')) for i in range(6)]),back((T-b)/.35),'C9973E',True);label(c,'LORENZO VALLA, CENTURIES LATER',800,1000 if 0 else 90,t-.4 if T<b else -1,64,bg=YE);label(c,'HE CHECKS THE LANGUAGE',800,90,T-b if T<wd(88,'historical') else -1,70,bg=YE);label(c,'AND THE HISTORICAL DETAILS',800,90,T-wd(88,'historical'),68,bg=YE);badge(c,'ev',T-b-.3,920)
+    b=wd(88,'by examining')-.1;study(c,t);man_(c,'va',t,640,1090,1.75,ped('4A2F5E','3A2A22'),pose=P(focus=(1.,(b-T+t+1.6,.5,0.)),curious=(0.,(b-T+t+1.6,.5,1.)),smile=.1,head=.1,gaze=(1,.6),lean=(.05,(.8,.6,.12)),arm=((60,-30),(b-T+t+.3,.5,(92,-60))),bl=(1.4,4.,6.8)));sheet(c,1120,720,.72,1,3,t=9,seal=True);T>b and lens(c,1090+70*sin((T-b)*1.1),640+60*sin((T-b)*.7),100,lambda c:(c.drawPaint(pt('F2DFB4')),[rr(c,960+(i%2)*30,560+i*46,300-(i%3)*60,22,10,pt('8A6E4C')) for i in range(6)]),back((T-b)/.35),'C9973E',True);label(c,'LORENZO VALLA, CENTURIES LATER',800,1000 if 0 else 90,t-.4 if T<b else -1,64,bg=YE);label(c,'HE CHECKS THE LANGUAGE',800,90,T-b if T<wd(88,'historical') else -1,70,bg=YE);label(c,'AND THE HISTORICAL DETAILS',800,90,T-wd(88,'historical'),68,bg=YE);badge(c,'ev',T-b-.3,920)
 @shot(v(89)-.2)
 def anach(c,t,T):
     b=v(90)-.1;d=wd(90,'and Valla')-.1;dots(c,'3E5A4A','486654',t);k=sm(t/1.);c.drawLine(220,600,220+1480*k,600,ln('FFFFFF',14))
@@ -151,7 +151,7 @@ def stands(c,t,T):
             if 0<u<1.1:x=lerp(-60 if i%2==0 else 1980,740 if i%2==0 else 1180,min(1,u/.5));y=560-60*(i%3);x=x if u<.5 else x+(-1 if i%2==0 else 1)*400*(u-.5);y=y if u<.5 else y+700*(u-.5)**2*1.6;c.save();c.translate(x,y);c.rotate(200*u);rr(c,-56,-56,112,112,20,pt('FFFFFF'));text(c,'?',0,34,96,NV);c.restore()
         label(c,'EVIDENCE THAT SURVIVES EVERY CHECK',800,120,t-.4,66,bg=YE)
     else:
-        u=T-b;dots(c,'F2C9D4','EBBBC8',t);n=int(min(3,max(0,(u-.5)/.9)));h=('E0517A','E8883A','8E7BEA','3E8FC9')[n];w=u*1.6;c.save();c.translate(1130+(70 if n%2 else 0),560);s_=1+.12*max(0,1-abs(((u-.5)/.9)%1-.0)*6);c.scale(s_,s_);fill(c,(ell(0,0,220,170),poly([(-220,150),(0,-210),(220,150)]),smooth([(-230,-60),(0,-200),(230,-60),(170,160),(-170,160)],50),ell(0,0,170,210))[n],h,18,.24);text(c,'CLAIM',0,30,100,'FFFFFF');c.restore();ex(c,('sd',1),t,470,g=1040,s=1.65,pose=P(arm=((40,-20),(b-T+t+.5,.4,(94,-110)),(b-T+t+4.,.4,(50,-130))),gaze=(1,-.4),bl=(1.4,)));z=T-wd(110,'ask what')+.1;label(c,'A CLAIM THAT KEEPS CHANGING',800,120,u-.1 if z<0 else -1,70);label(c,'WHAT WOULD EVER COUNT AGAINST IT?',800,120,z,66,bg=YE)
+        u=T-b;dots(c,'F2C9D4','EBBBC8',t);n=int(min(3,max(0,(u-.5)/.9)));h=('E0517A','E8883A','8E7BEA','3E8FC9')[n];w=u*1.6;c.save();c.translate(1130+(70 if n%2 else 0),560);s_=1+.12*max(0,1-abs(((u-.5)/.9)%1-.0)*6);c.scale(s_,s_);fill(c,(ell(0,0,220,170),poly([(-220,150),(0,-210),(220,150)]),smooth([(-230,-60),(0,-200),(230,-60),(170,160),(-170,160)],50),ell(0,0,170,210))[n],h,18,.24);text(c,'CLAIM',0,30,100,'FFFFFF');c.restore();ex(c,('sd',1),t,470,g=1040,s=1.65,pose=P(focus=.7,smile=.1,head=(0.,(b-T+t+4.,.5,.12)),arm=((40,-20),(b-T+t+.5,.4,(94,-110)),(b-T+t+4.,.4,(56,-100))),gaze=(1,-.4),bl=(1.4,)));z=T-wd(110,'ask what')+.1;label(c,'A CLAIM THAT KEEPS CHANGING',800,120,u-.1 if z<0 else -1,70);label(c,'WHAT WOULD EVER COUNT AGAINST IT?',800,120,z,66,bg=YE)
 # ================================================================ ending
 @shot(v(111)-.2)
 def most(c,t,T):
