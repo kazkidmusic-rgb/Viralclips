@@ -9,7 +9,7 @@
 | 1 | London beer flood 1814 | No exact anchor match |
 | 1 | London Great Stink 1858 | No exact anchor match |
 | 1 | Thames frost fair 1814 | No exact anchor match |
-| 1 | Year without a summer 1816 | No exact anchor match |
+| 1 | Great Exhibition Crystal Palace 1851 | No exact anchor match |
 | 1 | Great Smog London 1952 | No exact anchor match |
 | 1 | Chicago Columbian Exposition Ferris wheel 1893 | No exact anchor match |
 | 1 | Lisbon earthquake 1755 | No exact anchor match |
@@ -40,14 +40,14 @@
 | 4 | Zimmermann telegram 1917 | No exact anchor match |
 | 4 | Magna Carta 1215 | No exact anchor match |
 | 4 | Declaration of Sentiments 1848 | No exact anchor match |
-| 4 | Seneca Falls report 1848 | No exact anchor match |
+| 4 | 13th Amendment signed copy 1865 | No exact anchor match |
 | 4 | US Constitution convention notes Madison | No exact anchor match |
 | 4 | Dreyfus bordereau document | No exact anchor match |
 | 4 | Lincoln second inaugural manuscript | No exact anchor match |
 | 5 | Royal Game of Ur | No exact anchor match |
 | 5 | Senet New Kingdom | No exact anchor match |
 | 5 | Roman Ludus Latrunculorum | No exact anchor match |
-| 5 | Lewis chessmen rules context | No exact anchor match |
+| 5 | Hnefatafl board game | No exact anchor match |
 | 5 | Mancala Oware rules | No exact anchor match |
 | 5 | Medieval English tables game | No exact anchor match |
 | 5 | Japanese sugoroku board game | No exact anchor match |
@@ -96,7 +96,7 @@
 | 9 | Herschel reflecting telescope | No exact anchor match |
 | 10 | Tower Bridge bascules | No exact anchor match |
 | 10 | Gateshead Millennium Bridge tilt | No exact anchor match |
-| 10 | Falkirk Wheel rotating lift | No exact anchor match |
+| 10 | Pont Gustave Flaubert vertical lift | No exact anchor match |
 | 10 | Pont Jacques Chaban Delmas lift | No exact anchor match |
 | 10 | Magere Brug Amsterdam drawbridge | No exact anchor match |
 | 10 | Burnside Bridge bascule | No exact anchor match |
@@ -105,4 +105,4 @@
 | 10 | Ponte girevole Taranto swing | No exact anchor match |
 | 10 | Rolling Bridge Paddington | No exact anchor match |
 
-Video key: 1 alien places, 2 animal powers, 3 myths/hoaxes, 4 mind tricks, 5 US nightmare places, 6 survival. The candidate names retain the earlier working names where v5 replaced an item. Replacements to screen separately: Great Exhibition 1851, 13th Amendment, hnefatafl, Pont Gustave Flaubert. Review semantic overlap manually: photography and historical documents can intersect with S-596; scientific instruments can intersect with S-600. The title-level scan does not establish a definitive clearance. S-601's standing high jump and the 1904 Olympics were excluded from the lead list.
+Video key: 1 alien places, 2 animal powers, 3 myths/hoaxes, 4 mind tricks, 5 US nightmare places, 6 survival. The four replacements were checked manually against the same inventory: no exact title match. Check full scripts for semantic overlap. Review semantic overlap manually: photography and historical documents can intersect with S-596; scientific instruments can intersect with S-600. The title-level scan does not establish a definitive clearance. S-601's standing high jump and the 1904 Olympics were excluded from the lead list.
