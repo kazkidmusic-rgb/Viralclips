@@ -53,3 +53,10 @@ Gekozen door de eigenaar na de [test](unslop-test/README.md). De stijl van het k
 - **Geluid opnieuw controleren** als een beweging verandert.
 
 Gebaseerd op [unslop](https://github.com/heydamir/unslop) van Damir Sokolovsky (@heydamir), CC BY 4.0, aangepast voor tekenfilmvideo's.
+
+## 6. Extra controles (vanaf 27 december 2026)
+
+Gevraagd door de eigenaar.
+
+- **Playwright, bij elke video:** thumbnail op telefoonformaat, tekst weg van het logo, veilige randen, en bij illusies de echte maten, kleuren en timing. De resultaten gaan naar Lui. Zie [playwright-qa](playwright-qa/README.md). Werkt Playwright een keer niet, dan gebruiken we de bestaande controles en wacht de video niet.
+- **Teksten in drie stappen, vóór de stem wordt opgenomen:** Work gebruikt Westons unslop, Claude laat Humanizer verbeteringen voorstellen, en Lui controleert elke zin die verandert. Humanizer voegt nooit feiten toe. Zie de [eerste voorstellen](humanizer/suggestions-2026-12-27.md).

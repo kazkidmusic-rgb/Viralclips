@@ -1,0 +1,18 @@
+
+Running 8 tests using 1 worker
+
+  ✓  1 demo.spec.js:8:1 › screenshot: question and answer look like the reference pictures (382ms)
+{"left":{"pixels":19930,"width":160,"height":160},"right":{"pixels":19930,"width":160,"height":160},"grey1":[128,128,128],"grey2":[128,128,128]}
+  ✓  2 demo.spec.js:12:1 › circles are the same size and greys the same colour (171ms)
+  ✓  3 demo.spec.js:16:1 › text stays off the logo and inside the margins (111ms)
+  ✓  4 demo.spec.js:20:1 › the question stays up for 4 seconds before the answer (1.1s)
+  ✓  5 demo.spec.js:24:1 › faulty versions are caught: size, colour, time and logo (329ms)
+correct difference in width 0 px, in grey 0.00 of 255
+
+  ✓  6 demo.spec.js:31:41 › finished video: sizes, greys and reveal are right (2.7s)
+size difference in width 4 px, in grey 0.00 of 255
+  ✓  7 demo.spec.js:31:41 › finished video: faulty size is caught (1.9s)
+colour difference in width 0 px, in grey 5.00 of 255
+  ✓  8 demo.spec.js:31:41 › finished video: faulty colour is caught (1.9s)
+
+  8 passed (9.0s)
