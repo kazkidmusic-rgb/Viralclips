@@ -1,16 +1,16 @@
 # S-599 · Work checkpoint
 
-Wake w-614790. Formal approval record: art/approved/75a5a57a5727427a.json (owner yes 8125616284). Review from Lui: PR #1 comment 8131088657. Receipt: PR #1 comment 8131504280.
+Wakes w-614790 and w-8fc1e4. Formal owner approval: [record](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/art/approved/2026-12-27-post-office-investigations/75a5a57a5727427a.json), owner yes 8125616284. Receipt for w-8fc1e4: PR #1 comment 8131732426. Claude's feedback: PR #1 comment 8131704342.
 
-## Completed
-- case-outline-work-v5.md — ten distinct cases, source and agency attribution, overlap screen against existing slate and 72 Shorts scripts. Added the federal indictment for Ingenbleek, distinguishing allegations from the sentencing outcome.
-- narration-work-v4.md — original English narration; approximately 1,386 words, estimated 11m55s at 125 wpm with brief pauses. No timed recording checked.
-- storyboard-v1.md — ten original schematic visual briefs.
-- package-metadata-rights-v1.md — title, thumbnail concept, description, chapters and rights notes. No external images used.
-- All four files fetched from Video and checked after writing. Manual editorial pass retained contractions and factual qualifications.
+## Current deliverables
+- case-outline-work-v6.md — kept five strong cases and replaced five with Fahy, McClendon, Streich, Oldfield and Callahan. Agency sources and limits are recorded. Hartzell excluded because the postal role was unverified.
+- narration-work-v6.md — original English narration, about 1,274 spoken words by section count, approximately 10m37s at 120 wpm before pauses. Opening no longer reveals the frozen safe.
+- storyboard-v2.md — original scenes with people and actions, no copied images or crime mechanics. Its scene order remains compatible with narration v6.
+- package-metadata-rights-v2.md — revised title, thumbnail without the final reveal, description, provisional chapters and rights notes.
+- All four files fetched from Video after writing. Earlier versions retained for history.
 
-## Open checks
-Historical cases rely on USPIS retrospective accounts. Modern cases use DOJ releases and, for Ingenbleek, the indictment. Obtain original judgments and contemporary historical records where accessible, or have Lui decide whether the official agency accounts suffice. Do a timed read and review thematic overlap before production. Original illustration briefs need production review. No publication or owner approval given.
+## Review and outstanding checks
+The agency histories are retrospective. Modern court outcomes are sourced to DOJ releases, with the Ingenbleek indictment separately linked as allegations. Original historical court files and most judgments remain unverified. Exact-name screen against the 72 Shorts scripts found no match; conceptual overlap still needs editorial review. No timed recording or completed illustrations have been checked. No external image rights are claimed.
 
 ## Next action
-Lui reviews the revised selection and package; Claude can assess the visual briefs and timing. Incorporate feedback in these existing files. Do not treat this checkpoint as final approval.
+Lui reviews the revised selection and source sufficiency. Claude reviews the scene briefs and timing. Incorporate feedback in new versions in this folder. No owner approval or publication is implied.
