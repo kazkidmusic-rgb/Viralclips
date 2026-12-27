@@ -18,15 +18,15 @@ Which power would you choose? Tell us in the comments.
 CHAPTERS (estimates, final times come from the finished video)
 0:00 Impossible, but real
 0:36 #10 Gecko
-1:39 #9 Electric eel
-2:40 #8 Bombardier beetle
-3:44 #7 Octopus
-4:39 #6 Bar-tailed godwit
-5:44 #5 Pistol shrimp
-6:53 #4 Axolotl
-7:57 #3 Wood frog
-9:03 #2 Immortal jellyfish
-10:02 #1 Tardigrade
+1:40 #9 Electric eel
+2:41 #8 Bombardier beetle
+3:45 #7 Octopus
+4:41 #6 Bar-tailed godwit
+5:45 #5 Pistol shrimp
+6:55 #4 Axolotl
+7:58 #3 Wood frog
+9:05 #2 Immortal jellyfish
+10:03 #1 Tardigrade
 
 The drawings are simplified illustrations. The photos marked REAL PHOTO are real.
 
