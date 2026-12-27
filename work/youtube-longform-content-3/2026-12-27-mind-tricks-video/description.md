@@ -16,19 +16,19 @@ Headphones help with #10. Watch #7 on a larger screen if you can. If color diffe
 
 CHAPTERS
 0:00 What do you really see?
-0:34 #10 Two voices at once
-1:45 #9 Which circle is bigger?
-2:55 #8 Which gray is lighter?
-4:00 #7 Where is the flash?
-4:57 #6 The rubber hand
-5:56 #5 What do you hear?
-7:02 #4 Say the color
-8:16 #3 What did you see?
-9:08 #2 Two people talking
-10:10 #1 Count the passes
-11:15 Which one surprised you?
+0:36 #10 Two voices at once
+1:47 #9 Which circle is bigger?
+2:56 #8 Which gray is lighter?
+4:08 #7 Where is the flash?
+5:04 #6 The rubber hand
+6:04 #5 What do you hear?
+7:15 #4 Say the color
+8:29 #3 What did you see?
+9:22 #2 Two people talking
+10:23 #1 Count the passes
+11:38 Which one surprised you?
 
-The demonstrations are our own drawings and sounds, not recordings of the studies. Not everyone experiences each effect. The voice is computer-made.
+The demonstrations are our own drawings and sounds, not recordings of the studies. The drawn mouth in #5 is an illustration, not a tested speech experiment. Not everyone experiences each effect. The voice is computer-made.
 
 PHOTOS (examples, not from the studies; cropped to fit)
 #10 Lirazelf, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Headphones_on_desk.jpg
@@ -41,7 +41,8 @@ PHOTOS (examples, not from the studies; cropped to fit)
 #3 Tbatb, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Traffic_at_an_Intersection_in_downtown_Taichung_after_People_Getting_off_work.jpg
 #2 Luckytent, CC BY 4.0: https://commons.wikimedia.org/wiki/File:Hallway_05-03-2025.jpg
 #1 Aphaxia, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Basketball_court_view.jpg
-Licences: https://creativecommons.org/licenses/by-sa/3.0/, https://creativecommons.org/licenses/by-sa/2.5/, https://creativecommons.org/licenses/by-sa/4.0/, https://creativecommons.org/licenses/by/4.0/
+#8 also: production Nolanus, lighting assistance Danny B.
+The cropped CC BY-SA photos keep their own licence. Licences: https://creativecommons.org/licenses/by-sa/3.0/, https://creativecommons.org/licenses/by-sa/2.5/, https://creativecommons.org/licenses/by-sa/4.0/, https://creativecommons.org/licenses/by/4.0/
 
 STUDIES
 Cherry 1953: https://jontalle.web.engr.illinois.edu/Public/Cherry-2ear-speech.53.pdf
@@ -60,6 +61,6 @@ Simons and Chabris 1999: https://www.chabris.com/Simons1999.pdf
 
 ## Files
 
-- Video: `video-v1.mp4`
+- Video: `video-v2.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v1.srt`
+- English subtitles: `video-v2.srt`

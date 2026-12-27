@@ -15,7 +15,7 @@ for i in(21,22):q(v(i)-.2,'plop',.45,-.4 if i==21 else .4,0 if i==21 else -4)
 tick(ve(23),ve(23)+4.6);q(w(24,'Ebbinghaus')-.1,'chime',.4);q(v(25)+.1,'swish',.5);q(w(26,'same')-.1,'ok',.55);q(w(27,'put a ruler')-.2,'tock',.5)
 q(v(29),'swish',.35);q(w(31,'gap'),'neon',.35);q(w(32,'spreading'),'whoosh',.4);q(w(34,'show'),'swish',.4);q(w(34,'after'),'swish',.4)
 # 8
-tick(ve(37),ve(37)+4.4);q(w(36,'organization'),'swish',.35);q(w(38,'cover')-.1,'whoosh',.5);q(w(39,'identical'),'ok',.55);q(w(40,'you can compare'),'swish',.45);q(w(40,'directly'),'chime',.4);q(v(41)+.1,'whoosh',.4);q(v(43)+.3,'gust',.35)
+tick(ve(35),v(36)-.4);q(w(37,'organization'),'swish',.35);q(w(37,'the same patch'),'whoosh',.3);q(w(38,'cover')-.1,'whoosh',.5);q(w(39,'identical'),'ok',.55);q(w(40,'you can compare'),'swish',.45);q(w(40,'directly'),'chime',.4);q(v(41)+.1,'whoosh',.4);q(v(43)+.3,'gust',.35)
 for i in range(4):q(v(45)+.5+.55*i,'scratch',.35,.1,i%2)
 # 7: the flash has no sound, a sound could change what you see
 q(w(49,'even when')-.1,'swish',.45);q(w(49,'even when')+.5,'ok',.45);q(w(50,'stopped'),'tock',.4);q(w(50,'changed'),'swish',.4);q(w(51,'after'),'whoosh',.4)
@@ -42,13 +42,13 @@ q(v(99)+.6,'whoosh_long',.35)
 for a in(ve(100)+.1,v(103)+.1):q(a+2.6,'whoosh_long',.3)
 q(ve(100)+8.7,'swish',.4);tick(ve(101),ve(101)+4.5);q(v(106)+.3,'swish',.4);q(v(107)+.4,'chime',.4)
 from w import PY,PB
-for a0 in(ve(110)+.1,ve(113)+.2):
+for a0 in(ve(110)+.1,ve(114)+.2):
     for t,i,j in PY:q(a0+t+.02,'tock',.34,0.,3);q(a0+t+.62,'thud',.22,0.,5)
     for t,i,j in PB:q(a0+t+.02,'tock',.2,0.,-3);q(a0+t+.62,'thud',.14,0.,0)
-tick(ve(110)+15.2,v(111)-.4);q(v(111)+.6,'chime',.4);q(v(113),'swish',.4);q(v(115)-.05,'tock',.3)
-q(v(117)+.1,'chime',.4);q(v(118)+.4,'swish',.4);q(v(119)+.5,'swish',.35)
+tick(ve(110)+15.2,v(111)-.4);q(w(111,'nine')-.1,'chime',.45);q(v(114),'swish',.4);q(v(116)-.05,'tock',.3)
+q(v(118)+.1,'chime',.4);q(v(119)+.4,'swish',.4);q(v(120)+.5,'swish',.35)
 def cues(T0):return L+END
 import ending
-_e=ending.start(wd(120,'Join'))
+_e=ending.start(wd(121,'Join'))
 END=[(_e+.05,'whoosh',.6,0.,0),(_e+.35,'stamp',.5,0.,0),(_e+ending.JOIN+.3,'pop',.7,0.,0),(_e+ending.JOIN+.8,'swish',.4,-.4,0),(_e+ending.JOIN+1.,'swish',.4,.4,0)]
 INTRO=runpy.run_path('../f5/cues.py')['INTRO']

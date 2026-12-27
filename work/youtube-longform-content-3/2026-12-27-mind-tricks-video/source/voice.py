@@ -17,7 +17,7 @@ def rec(ix):
                     elif q.strip():x=K.tokenizer.phonemize(q,'en-us').strip();ph+=('' if x[:1] in ",.?!'" or not ph else ' ')+x
                 x=K.create(ph.strip(),voice='am_michael',speed=.92,is_phonemes=True)[0];e=np.where(np.abs(x)>.012)[0];out.append((ip,s,x[max(0,e[0]-600):e[-1]+1400],ph))
         import pickle;pickle.dump(out,open(f'v_{i}.pkl','wb'));print(i,S[i][0],len(out),flush=True)
-PAUSE={3:1.,17:8.,23:4.6,27:3.,37:4.4,40:3.,48:5.2,66:3.2,67:3.2,68:4.6,76:6.5,77:6.5,100:8.,101:4.4,110:18.5,115:1.,116:4.}
+PAUSE={3:1.,17:8.,23:4.6,27:3.,35:6.7,40:3.,48:5.2,66:3.2,67:3.2,68:4.6,76:6.5,77:6.5,100:8.,101:4.4,110:18.5,111:.6,116:1.,117:4.}
 def join():
     import pickle;o=[];T=0.;J=[]
     def sil(d):

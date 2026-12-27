@@ -15,4 +15,6 @@ Every photo was opened and checked for the maker and the licence before it went 
 | 2 | Luckytent | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | [page](https://commons.wikimedia.org/wiki/File:Hallway_05-03-2025.jpg) | an empty hallway, not from the study |
 | 1 | Aphaxia | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [page](https://commons.wikimedia.org/wiki/File:Basketball_court_view.jpg) | a basketball court, not from the study |
 
+Photo 8 also names Nolanus (production) and Danny B. (lighting assistance). The photos were cropped to fit; every cropped CC BY-SA photo keeps its own CC BY-SA licence. That does not change the licence of the rest of the video.
+
 **Font:** Barlow Condensed (SIL Open Font License). Drawings, music, sound effects and test sounds were made for this video.

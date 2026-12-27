@@ -118,7 +118,7 @@ def part_(c,t,T):
         a=T-wd(71,w_)
         if a>0:c.drawPath(poly(spline([(960+q*620,520),(960+q*460,440),(960+q*330,520)],20),False),ln(h,12,sm(a/.3)));label(c,s_,960+q*690,560,a,66,bg=h)
 @shot(v(72)-.2)
-def drawn(c,t,T):booth(c,t);face_(c,560,600,1.,.24,0,t);speaker(c,1400,540,.95,t,0.,YE);label(c,'DRAWN MOUTH',560,1000,T-v(72)-.1,58,bg=YE);label(c,'COMPUTER VOICE',1400,1000,T-wd(72,'a drawn')+.1,58,bg=YE)
+def drawn(c,t,T):booth(c,t);face_(c,560,600,1.,.24,0,t);speaker(c,1400,540,.95,t,0.,YE);label(c,'DRAWN MOUTH',560,1000,T-v(72)-.1,58);label(c,'COMPUTER VOICE',1400,1000,T-wd(72,'computer')+.1,58);label(c,'ILLUSTRATION, NOT A TESTED EXPERIMENT',800,100,T-wd(72,'only'),64,bg=YE)
 @shot(v(73)-.2)
 def gaba(c,t,T):booth(c,t);o,g=ga(T,[wd(73,'makes')+.1,BA3[0]]);face_(c,560,600,1.,o,g,t);speaker(c,1400,540,.95,t,0.,YE);label(c,'MOUTH: GA',560,1000,T-wd(73,'makes'),72,bg=YE);label(c,'SOUND: BA',1400,1000,T-wd(73,'the audio')+.5,72,bg=YE)
 @shot(v(74)-.2)
@@ -127,6 +127,7 @@ from b1 import head
 @shot(v(75)-.2)
 def vary(c,t,T):
     dots(c,'F7C9B8','F3B9A4',t)
+    label(c,'YOU MAY NOT NOTICE IT HERE',860,130,t-.4,76,bg=YE)
     for i,(s_,w_) in enumerate((('SPEAKER','speaker'),('SOUND','sound'),('SCREEN','viewing'))):
         a=T-wd(75,w_)+(.55 if i==2 else .15);k=back(a/.4);x=400+560*i
         if k>0:

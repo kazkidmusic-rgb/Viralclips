@@ -12,7 +12,7 @@ Look at the two circles on the page. Around one are small circles. Around the ot
 Let's move the middle circles together. They're the same size in this demonstration. Their rendered diameters match; we'll put a ruler across both. Their surroundings may have given you a different impression. Researchers have tested how the size and arrangement of the surrounding shapes affect that impression. The strength of the effect can change with the design. Look at the gap between each center circle and its neighbors. Now imagine spreading the outer circles farther apart. The layout changes even though the middle circle stays put. We'll use a ruler to show the actual diameter after you've had a moment to look.
 
 [Brightness and context]
-A gray patch can look lighter against a dark background and darker against a bright one. Edward Adelson studied how the organization of an image affects judgments of brightness. The same patch can take on a different appearance when the surrounding pattern changes.
+Which of these two gray squares looks lighter to you? A gray patch can look lighter against a dark background and darker against a bright one. Edward Adelson studied how the organization of an image affects judgments of brightness: the same patch can take on a different appearance when the surrounding pattern changes.
 
 Watch these two squares as we cover the rest of the picture. Their pixel values are identical in our drawing. Once we remove the backgrounds, you can compare the patches directly. With the surroundings visible, they may look different again. The visual system uses context when interpreting surfaces and lighting. Think of a white page held in the shade. You can usually recognize the paper as white even though less light reaches your eyes from it. That everyday ability makes a carefully drawn shadow especially interesting. 
 
@@ -29,7 +29,7 @@ The researchers also tested conditions where the strokes didn't line up. Timing 
 [Hearing a face]
 First listen to the short syllable with the picture hidden. Now hear exactly the same audio while watching the speaker's mouth. What syllable do you hear? In the McGurk effect, conflicting visual and auditory speech cues can change the syllable a listener reports hearing.
 
-Harry McGurk and John MacDonald described this interaction in a study of speech perception. The sound arriving at the ear is only one part of the information available when you see someone speaking. We'll use a drawn mouth and a computer voice. The mouth makes a GA movement while the audio says BA. Many listeners may hear something like DA, though the effect varies. Your experience may differ with the speaker, the sound and the viewing conditions.
+Harry McGurk and John MacDonald described this interaction in a study of speech perception. The sound arriving at the ear is only one part of the information available when you see someone speaking. Our drawn mouth and computer voice are only an illustration, not a tested speech experiment. The mouth makes a GA movement while the audio says BA. Many listeners may hear something like DA, though the effect varies. You may not notice it with our drawing, because it also depends on the speaker, the sound and the viewing conditions.
 
 [Color words]
 First name the ink colors of the neutral shapes. Now name the ink colors of the words, even when the word says a different color. The word can interfere with the answer you're trying to give.
@@ -47,7 +47,7 @@ Two people speak on a street. A large object passes between them, briefly blocki
 On the replay, one speaker has been replaced while the view was blocked. Some pedestrians in the study continued the conversation without reporting the switch. Detection differed with the circumstances. In our scene, watch the exchange once, then compare the two speakers on the replay. Knowing what to look for makes the task different from the one the pedestrians faced.
 
 [The unexpected event]
-For our final example, imagine counting passes between players in a busy scene. Count the passes by the designated team. Keep your count until the scene ends. Simons and Christopher Chabris studied how people noticed unexpected events while following a task.
+For our final example, imagine counting passes between players in a busy scene. Count the passes by the designated team. Keep your count until the scene ends. The yellow team made nine passes. Simons and Christopher Chabris studied how people noticed unexpected events while following a task.
 
 Their results showed that noticing depended in part on the difficulty of the task and the similarity of the unexpected object to the things being tracked. Now watch our original animation again without counting. An unexpected object crosses the scene. The scene hasn't changed. Your goal has. 
 

@@ -1,0 +1,725 @@
+1
+00:00:03,875 --> 00:00:05,756
+Look at a scene for a few seconds.
+
+2
+00:00:06,259 --> 00:00:08,391
+How much of it do you think you'd remember?
+
+3
+00:00:08,894 --> 00:00:13,855
+Now imagine someone changes a detail while
+your attention is somewhere else.
+
+4
+00:00:14,358 --> 00:00:15,277
+Would you spot it?
+
+5
+00:00:16,781 --> 00:00:20,943
+Your answer might depend on what you were
+trying to do in the first place.
+
+6
+00:00:21,446 --> 00:00:26,771
+We're going to explore ten experiments and
+effects that reveal how attention,
+
+7
+00:00:26,771 --> 00:00:29,744
+sound and context shape what we experience.
+
+8
+00:00:30,247 --> 00:00:32,857
+You can try some of the examples along the
+way.
+
+9
+00:00:33,360 --> 00:00:34,378
+Take your time.
+
+10
+00:00:38,831 --> 00:00:41,080
+Imagine two people talking at once.
+
+11
+00:00:41,583 --> 00:00:45,310
+You want to follow one voice, and the other
+keeps getting in the way.
+
+12
+00:00:45,813 --> 00:00:48,473
+In a classic study, researcher Colin Cherry
+
+13
+00:00:48,473 --> 00:00:51,071
+played different speech messages together.
+
+14
+00:00:51,574 --> 00:00:55,017
+In another condition, he sent one message to
+each ear.
+
+15
+00:00:56,071 --> 00:01:00,631
+Listeners could use differences between the
+messages to help separate them.
+
+16
+00:01:01,135 --> 00:01:03,595
+The way the voices were presented mattered.
+
+17
+00:01:04,099 --> 00:01:07,919
+That doesn't mean you can always follow
+every word in a busy room.
+
+18
+00:01:08,423 --> 00:01:11,567
+It means the information available to your
+ears
+
+19
+00:01:11,567 --> 00:01:14,777
+changes the problem your attention has to
+solve.
+
+20
+00:01:15,280 --> 00:01:19,723
+If you're listening on a phone speaker, you
+can still imagine the challenge.
+
+21
+00:01:20,226 --> 00:01:23,980
+A stereo version can place the voices on
+different sides.
+
+22
+00:01:32,484 --> 00:01:35,416
+We'll keep the volume comfortable and
+provide a
+
+23
+00:01:35,416 --> 00:01:38,411
+spoken description for anyone listening in
+mono.
+
+24
+00:01:38,915 --> 00:01:42,011
+The example is a demonstration of the task,
+
+25
+00:01:42,011 --> 00:01:45,178
+not a recreation of the original experiment.
+
+26
+00:01:49,631 --> 00:01:51,648
+Look at the two circles on the page.
+
+27
+00:01:52,151 --> 00:01:54,016
+Around one are small circles.
+
+28
+00:01:54,520 --> 00:01:57,122
+Around the other are much larger circles.
+
+29
+00:01:57,626 --> 00:01:59,322
+Which middle circle looks bigger?
+
+30
+00:02:04,425 --> 00:02:06,087
+In the Ebbinghaus illusion,
+
+31
+00:02:06,087 --> 00:02:10,212
+the surrounding shapes can change how large
+the middle one appears.
+
+32
+00:02:11,265 --> 00:02:13,420
+Let's move the middle circles together.
+
+33
+00:02:13,924 --> 00:02:16,327
+They're the same size in this demonstration.
+
+34
+00:02:16,830 --> 00:02:20,795
+Their rendered diameters match; we'll put a
+ruler across both.
+
+35
+00:02:24,298 --> 00:02:27,520
+Their surroundings may have given you a
+different impression.
+
+36
+00:02:28,023 --> 00:02:31,246
+Researchers have tested how the size and
+arrangement
+
+37
+00:02:31,246 --> 00:02:34,284
+of the surrounding shapes affect that
+impression.
+
+38
+00:02:34,787 --> 00:02:37,811
+The strength of the effect can change with
+the design.
+
+39
+00:02:38,314 --> 00:02:41,708
+Look at the gap between each center circle
+and its neighbors.
+
+40
+00:02:42,211 --> 00:02:45,417
+Now imagine spreading the outer circles
+farther apart.
+
+41
+00:02:45,920 --> 00:02:49,394
+The layout changes even though the middle
+circle stays put.
+
+42
+00:02:49,897 --> 00:02:54,896
+We'll use a ruler to show the actual
+diameter after you've had a moment to look.
+
+43
+00:02:59,349 --> 00:03:02,116
+Which of these two gray squares looks
+lighter to you?
+
+44
+00:03:09,319 --> 00:03:12,052
+A gray patch can look lighter against a dark
+
+45
+00:03:12,052 --> 00:03:14,722
+background and darker against a bright one.
+
+46
+00:03:15,225 --> 00:03:18,088
+Edward Adelson studied how the organization
+
+47
+00:03:18,088 --> 00:03:21,017
+of an image affects judgments of brightness:
+
+48
+00:03:21,017 --> 00:03:23,547
+the same patch can take on a different
+
+49
+00:03:23,547 --> 00:03:26,743
+appearance when the surrounding pattern
+changes.
+
+50
+00:03:27,796 --> 00:03:31,261
+Watch these two squares as we cover the rest
+of the picture.
+
+51
+00:03:31,765 --> 00:03:34,852
+Their pixel values are identical in our
+drawing.
+
+52
+00:03:35,355 --> 00:03:39,614
+Once we remove the backgrounds, you can
+compare the patches directly.
+
+53
+00:03:43,117 --> 00:03:46,398
+With the surroundings visible, they may look
+different again.
+
+54
+00:03:46,901 --> 00:03:51,807
+The visual system uses context when
+interpreting surfaces and lighting.
+
+55
+00:03:52,311 --> 00:03:54,531
+Think of a white page held in the shade.
+
+56
+00:03:55,034 --> 00:03:58,192
+You can usually recognize the paper as white
+even
+
+57
+00:03:58,192 --> 00:04:01,027
+though less light reaches your eyes from it.
+
+58
+00:04:01,530 --> 00:04:06,448
+That everyday ability makes a carefully
+drawn shadow especially interesting.
+
+59
+00:04:10,902 --> 00:04:13,586
+A moving marker passes a point on the
+screen.
+
+60
+00:04:14,089 --> 00:04:16,800
+A flash appears at that point at the same
+instant.
+
+61
+00:04:17,303 --> 00:04:18,771
+Where do the two seem to be?
+
+62
+00:04:24,475 --> 00:04:28,316
+In the flash-lag illusion, observers can see
+a separation
+
+63
+00:04:28,316 --> 00:04:31,686
+even when the flash and moving object are
+aligned.
+
+64
+00:04:32,740 --> 00:04:37,823
+David Eagleman and Terrence Sejnowski tested
+versions of this event in
+
+65
+00:04:37,823 --> 00:04:42,471
+which the moving object continued, stopped
+or changed direction.
+
+66
+00:04:42,974 --> 00:04:47,266
+They found that motion after the flash
+affected the reported alignment.
+
+67
+00:04:47,769 --> 00:04:53,020
+They proposed an explanation involving
+information gathered after the flash.
+
+68
+00:04:53,523 --> 00:04:56,795
+Researchers have debated other explanations,
+too.
+
+69
+00:04:57,298 --> 00:04:59,958
+If the effect is hard to see on your screen,
+
+70
+00:04:59,958 --> 00:05:02,679
+the display timing may be part of the
+reason.
+
+71
+00:05:07,133 --> 00:05:11,800
+Picture a hand resting on a table while your
+own hand is hidden from view.
+
+72
+00:05:12,303 --> 00:05:16,022
+In an experiment by Matthew Botvinick and
+Jonathan Cohen,
+
+73
+00:05:16,022 --> 00:05:20,067
+the visible rubber hand and the hidden real
+hand were brushed.
+
+74
+00:05:20,570 --> 00:05:22,642
+When the strokes were synchronized,
+
+75
+00:05:22,642 --> 00:05:27,378
+some participants reported feeling the touch
+as if it came from the rubber hand.
+
+76
+00:05:28,431 --> 00:05:32,943
+The researchers also tested conditions where
+the strokes didn't line up.
+
+77
+00:05:33,446 --> 00:05:36,037
+Timing mattered to the reported experience.
+
+78
+00:05:36,541 --> 00:05:41,525
+Vision, touch and the sense of where your
+body is can influence one another.
+
+79
+00:05:42,028 --> 00:05:44,826
+People don't all experience the illusion
+equally.
+
+80
+00:05:45,329 --> 00:05:49,577
+Our illustration shows the setup, and you
+don't need to try it yourself.
+
+81
+00:05:50,080 --> 00:05:54,089
+In the diagram, one hand stays out of sight
+behind a screen.
+
+82
+00:05:54,593 --> 00:05:58,534
+The other is an artificial hand that the
+participant can see.
+
+83
+00:05:59,037 --> 00:06:01,973
+We can show the timing with two moving brush
+marks.
+
+84
+00:06:06,427 --> 00:06:09,730
+First listen to the short syllable with the
+picture hidden.
+
+85
+00:06:13,433 --> 00:06:17,635
+Now hear exactly the same audio while
+watching the speaker's mouth.
+
+86
+00:06:21,338 --> 00:06:22,762
+What syllable do you hear?
+
+87
+00:06:27,866 --> 00:06:31,918
+In the McGurk effect, conflicting visual and
+auditory speech
+
+88
+00:06:31,918 --> 00:06:35,699
+cues can change the syllable a listener
+reports hearing.
+
+89
+00:06:36,752 --> 00:06:39,813
+Harry McGurk and John MacDonald described
+this
+
+90
+00:06:39,813 --> 00:06:42,740
+interaction in a study of speech perception.
+
+91
+00:06:43,243 --> 00:06:46,259
+The sound arriving at the ear is only one
+part
+
+92
+00:06:46,259 --> 00:06:50,127
+of the information available when you see
+someone speaking.
+
+93
+00:06:50,631 --> 00:06:54,642
+Our drawn mouth and computer voice are only
+an illustration,
+
+94
+00:06:54,642 --> 00:06:56,715
+not a tested speech experiment.
+
+95
+00:06:57,218 --> 00:07:00,862
+The mouth makes a GA movement while the
+audio says BA.
+
+96
+00:07:01,365 --> 00:07:05,505
+Many listeners may hear something like DA,
+though the effect varies.
+
+97
+00:07:06,009 --> 00:07:08,480
+You may not notice it with our drawing,
+
+98
+00:07:08,480 --> 00:07:13,358
+because it also depends on the speaker, the
+sound and the viewing conditions.
+
+99
+00:07:17,811 --> 00:07:20,550
+First name the ink colors of the neutral
+shapes.
+
+100
+00:07:27,553 --> 00:07:32,462
+Now name the ink colors of the words, even
+when the word says a different color.
+
+101
+00:07:39,465 --> 00:07:42,810
+The word can interfere with the answer
+you're trying to give.
+
+102
+00:07:43,864 --> 00:07:48,566
+John Ridley Stroop compared tasks involving
+color words and ink colors.
+
+103
+00:07:49,069 --> 00:07:52,712
+In his experiments, conflicting words slowed
+color naming.
+
+104
+00:07:53,216 --> 00:07:56,498
+Reading the words showed a different pattern
+of interference.
+
+105
+00:07:57,001 --> 00:07:59,695
+You can try the task with a short row of
+words.
+
+106
+00:08:00,198 --> 00:08:03,702
+Keep the letters clear and take as much time
+as you need.
+
+107
+00:08:04,205 --> 00:08:06,416
+Name the ink colors in both rows.
+
+108
+00:08:06,919 --> 00:08:11,766
+The neutral shapes and conflicting words use
+matched colors, counts and order.
+
+109
+00:08:12,269 --> 00:08:14,480
+We'll give you the same time for each row.
+
+110
+00:08:14,983 --> 00:08:18,006
+That difference helps explain why a familiar
+word can
+
+111
+00:08:18,006 --> 00:08:20,971
+get in the way when you're trying to name
+its color.
+
+112
+00:08:21,475 --> 00:08:24,208
+If color differences are difficult to see,
+
+113
+00:08:24,208 --> 00:08:27,461
+skip the demonstration and follow the
+explanation.
+
+114
+00:08:31,915 --> 00:08:36,490
+After watching a filmed event, you might be
+asked to describe what happened.
+
+115
+00:08:36,993 --> 00:08:38,890
+The wording of the question can matter.
+
+116
+00:08:39,394 --> 00:08:43,395
+Elizabeth Loftus and John Palmer showed
+participants films
+
+117
+00:08:43,395 --> 00:08:47,602
+of traffic collisions and asked questions
+about the vehicles.
+
+118
+00:08:48,655 --> 00:08:52,694
+Different verbs in the questions produced
+different speed estimates.
+
+119
+00:08:53,197 --> 00:08:57,975
+In a later test, wording also affected
+reports about broken glass.
+
+120
+00:08:58,478 --> 00:09:00,847
+There was no broken glass in the film,
+
+121
+00:09:00,847 --> 00:09:03,778
+yet some participants later reported seeing
+it.
+
+122
+00:09:04,281 --> 00:09:08,466
+The researchers were studying particular
+experimental conditions.
+
+123
+00:09:08,970 --> 00:09:12,225
+Their results don't mean every memory is
+unreliable.
+
+124
+00:09:12,728 --> 00:09:16,288
+They do show why it helps to ask neutral
+questions when
+
+125
+00:09:16,288 --> 00:09:19,978
+you want someone to describe an event in
+their own words.
+
+126
+00:09:24,431 --> 00:09:26,071
+Two people speak on a street.
+
+127
+00:09:26,575 --> 00:09:30,804
+A large object passes between them, briefly
+blocking the view.
+
+128
+00:09:31,307 --> 00:09:33,854
+Watch the exchange in our original scene.
+
+129
+00:09:42,357 --> 00:09:43,633
+Did anything change?
+
+130
+00:09:48,536 --> 00:09:51,991
+Daniel Simons and Daniel Levin tested a
+version
+
+131
+00:09:51,991 --> 00:09:54,932
+of that situation in a real interaction.
+
+132
+00:09:55,985 --> 00:10:00,348
+On the replay, one speaker has been replaced
+while the view was blocked.
+
+133
+00:10:00,851 --> 00:10:03,766
+Some pedestrians in the study continued the
+
+134
+00:10:03,766 --> 00:10:06,613
+conversation without reporting the switch.
+
+135
+00:10:07,117 --> 00:10:09,691
+Detection differed with the circumstances.
+
+136
+00:10:10,195 --> 00:10:12,728
+In our scene, watch the exchange once,
+
+137
+00:10:12,728 --> 00:10:15,662
+then compare the two speakers on the replay.
+
+138
+00:10:16,165 --> 00:10:18,582
+Knowing what to look for makes the task
+
+139
+00:10:18,582 --> 00:10:21,370
+different from the one the pedestrians
+faced.
+
+140
+00:10:25,823 --> 00:10:31,219
+For our final example, imagine counting
+passes between players in a busy scene.
+
+141
+00:10:31,722 --> 00:10:34,312
+Count the passes by the designated team.
+
+142
+00:10:34,815 --> 00:10:37,102
+Keep your count until the scene ends.
+
+143
+00:10:56,106 --> 00:10:58,206
+The yellow team made nine passes.
+
+144
+00:10:59,309 --> 00:11:02,581
+Simons and Christopher Chabris studied how
+people
+
+145
+00:11:02,581 --> 00:11:05,852
+noticed unexpected events while following a
+task.
+
+146
+00:11:06,906 --> 00:11:09,782
+Their results showed that noticing depended
+
+147
+00:11:09,782 --> 00:11:12,257
+in part on the difficulty of the task
+
+148
+00:11:12,257 --> 00:11:17,072
+and the similarity of the unexpected object
+to the things being tracked.
+
+149
+00:11:17,575 --> 00:11:21,662
+Now watch our original animation again
+without counting.
+
+150
+00:11:22,166 --> 00:11:24,663
+An unexpected object crosses the scene.
+
+151
+00:11:25,166 --> 00:11:26,653
+The scene hasn't changed.
+
+152
+00:11:28,156 --> 00:11:29,204
+Your goal has.
+
+153
+00:11:37,658 --> 00:11:39,585
+Which example surprised you most?
+
+154
+00:11:40,088 --> 00:11:42,638
+Tell us which one you'd like to try again.
+
+155
+00:11:43,142 --> 00:11:44,949
+Next time you watch a scene,
+
+156
+00:11:44,949 --> 00:11:49,208
+notice the task you set yourself before
+deciding how much you saw.
+
+157
+00:11:49,711 --> 00:11:52,424
+Join us for the next Top10Flipbook
+countdown.

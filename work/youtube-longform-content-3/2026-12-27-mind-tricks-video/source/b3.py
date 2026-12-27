@@ -143,14 +143,19 @@ def count(c,t,T):
     court(c,min(CT-.01,T-N0))
 @shot(N0+CT)
 def howmany(c,t,T):dots(c,'2A3A80','30428C',t);text(c,'?',960,760,560,YE);ask(c,'HOW MANY PASSES?',860,130,T,N0+CT,v(111)-.3,88)
-ANS=v(111)+.4          # the number of passes appears
+ANS=wd(111,'nine')-.1          # the number of passes appears, together with the voice
 @shot(v(111)-.2)
-def chab(c,t,T):
-    dots(c,'F2E2B8','EAD6A2',t);b=wd(111,'studied')
-    [(ex(c,('ch%d'%i,1),t,560+800*i,g=900,s=1.4,f=1-2*i,cols=MEN[(0,1)[i]],hatless=True,pose=P(arm=((40,-20),(1.+i,.4,(76,-90))),bl=(1.2+i,3.4,5.))),label(c,n_,560+800*i,985,t-.3-.3*i,60,bg=YE)) for i,n_ in enumerate(('DANIEL SIMONS','CHRISTOPHER CHABRIS'))];label(c,'YELLOW MADE %d PASSES'%N_PASS,860,130,t-.6,76)
+def nine(c,t,T):
+    dots(c,'2A3A80','30428C',t);k=back((T-ANS)/.4);k<=0 and text(c,'?',960,760,560,YE)
+    if k>0:c.save();c.translate(960,560);c.scale(k,k);text(c,'9',0,190,560,YE);c.restore();[(c.drawCircle(960+430*cos(q),540+330*sin(q),40,pt('FFFFFF')),c.drawCircle(960+430*cos(q),540+330*sin(q),40,ln(CY,8))) for i in range(9) for q in [2*pi*i/9-pi/2] if T-ANS>.12*i]
+    label(c,'YELLOW MADE %d PASSES'%N_PASS,860,110,T-ANS,84,bg=YE)
 @shot(v(112)-.2)
+def chab(c,t,T):
+    dots(c,'F2E2B8','EAD6A2',t);b=wd(112,'studied')
+    [(ex(c,('ch%d'%i,1),t,560+800*i,g=900,s=1.4,f=1-2*i,cols=MEN[(0,1)[i]],hatless=True,pose=P(arm=((40,-20),(1.+i,.4,(76,-90))),bl=(1.2+i,3.4,5.))),label(c,n_,560+800*i,985,t-.3-.3*i,60,bg=YE)) for i,n_ in enumerate(('DANIEL SIMONS','CHRISTOPHER CHABRIS'))];label(c,'NOTICING THE UNEXPECTED',860,130,T-wd(112,'noticed')+.3,76)
+@shot(v(113)-.2)
 def depend(c,t,T):
-    dots(c,'CDE8C2','BFDFB2',t);a=wd(112,'the difficulty');b=wd(112,'the similarity')
+    dots(c,'CDE8C2','BFDFB2',t);a=wd(113,'the difficulty');b=wd(113,'the similarity')
     for i,(s_,q) in enumerate((('HOW HARD THE TASK IS',a),('HOW SIMILAR IT LOOKS',b))):
         k=back((T-q)/.4);x=500+920*i
         if k>0:
@@ -159,10 +164,10 @@ def depend(c,t,T):
             else:[c.drawCircle(-270+135*j,-60+10*sin(t*2+j),42,pt(YE)) for j in range(4)];c.drawCircle(270,-60,42,pt('E9B93A'));[c.drawCircle(-270+135*j,110+10*sin(t*2+j),42,pt(YE)) for j in range(4)];rr(c,228,68,84,84,10,pt('8B45C4'))
             c.restore();label(c,s_,x,890,T-q-.2,60,bg=YE)
     label(c,'WHAT PEOPLE NOTICED DEPENDED ON…',860,130,t-.6,68)
-R1=ve(113)+.2
-@shot(v(113)-.2)
+R1=ve(114)+.2
+@shot(v(114)-.2)
 def again1(c,t,T):
-    q=T-R1;court(c,min(max(0,q),CT-.01),hl=sm((T-v(114)-3.8)/.4) if T<v(115)+4 else 1.);label(c,'THIS TIME, DON’T COUNT',860,130,t-.1 if T<R1+.3 else -1,80,bg=YE);T<R1 and ring(c,960,560,70,(R1-T)/(R1-v(113)+.2));label(c,'SAME SCENE',420,110,T-v(115) if T<v(116)+0 else -1,68);label(c,'NEW GOAL',420,110,T-v(116),72,bg=YE)
+    q=T-R1;court(c,min(max(0,q),CT-.01),hl=sm((T-v(115)-3.8)/.4) if T<v(116)+4 else 1.);label(c,'THIS TIME, DON’T COUNT',860,130,t-.1 if T<R1+.3 else -1,80,bg=YE);T<R1 and ring(c,960,560,70,(R1-T)/(R1-v(114)+.2));label(c,'SAME SCENE',420,110,T-v(116) if T<v(117)+0 else -1,68);label(c,'NEW GOAL',420,110,T-v(117),72,bg=YE)
 # ================================================================ ending
 @shot(R1+CT)
 def most(c,t,T):
@@ -171,13 +176,13 @@ def most(c,t,T):
     for i in range(10):
         n=10-i;x=260+350*(i%5);y=384+424*(i//5);q=back((t-.05*i)/.35)
         if q>0:c.save();c.translate(x,y);c.scale(q,q);rr(c,-150,-190,300,380,30,pt('FFFFFF'));rr(c,-136,-176,272,270,22,pt(HT[i]));c.save();c.clipRect(skia.Rect.MakeXYWH(-136,-176,272,270));icon(c,n,t+i*.3);c.restore();text(c,str(n),0,172,78,NV);c.restore()
-    label(c,'WHICH ONE SURPRISED YOU MOST?',800,96,T-v(117)+.5,64,bg=YE)
-@shot(v(118)-.2)
+    label(c,'WHICH ONE SURPRISED YOU MOST?',800,96,T-v(118)+.5,64,bg=YE)
+@shot(v(119)-.2)
 def tell(c,t,T):
     dots(c,'F7C9B8','F3B9A4',t);ex(c,('te',1),t,430,g=1000,s=1.8,pose=P(arm=((40,-20),(.5,.4,(94,-130))),smile=1.,bl=(1.,)));panel(c,1240,520,900,300,back((t-.3)/.4));t>.6 and text(c,'TRY AGAIN: NO. _',1240,550,76,NV);label(c,'TELL US IN THE COMMENTS',1240,810,t-.6,64,bg=YE)
-@shot(v(119)-.2)
+@shot(v(120)-.2)
 def task(c,t,T):
     street(c,t);z=P(bl=(1.,4.),arm=((40,-20),(2.5,.4,(60,-140))),gaze=((1,0),(3.,.3,(1,-1))));ex(c,('ta',1),t,500,g=960,s=1.5,pose=z);[ex(c,('tb%d'%i,1),t,1100+260*i,g=930,s=1.1,f=(1,-1,1)[i],cols=VIS[i],hatless=True,pose=P(bl=(1.+i,))) for i in range(3)];label(c,'FIRST: WHAT WAS I LOOKING FOR?',860,130,t-.2,76,bg=YE)
 import ending
-@shot(ending.start(wd(120,'Join')))
+@shot(ending.start(wd(121,'Join')))
 def outro(c,t,T):ending.draw(c,t)

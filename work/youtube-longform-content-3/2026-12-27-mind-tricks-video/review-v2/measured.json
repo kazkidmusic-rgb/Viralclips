@@ -1,0 +1,277 @@
+{
+ "circles": [
+  {
+   "moment": "during the question",
+   "left": {
+    "pixels": 26586,
+    "width": 184,
+    "height": 184
+   },
+   "right": {
+    "pixels": 26583,
+    "width": 184,
+    "height": 184
+   }
+  },
+  {
+   "moment": "answer shown",
+   "left": {
+    "pixels": 26391,
+    "width": 184,
+    "height": 178
+   },
+   "right": {
+    "pixels": 26397,
+    "width": 184,
+    "height": 178
+   }
+  },
+  {
+   "moment": "with the ruler",
+   "left": {
+    "pixels": 26582,
+    "width": 184,
+    "height": 184
+   },
+   "right": {
+    "pixels": 9324,
+    "width": 192,
+    "height": 200
+   }
+  }
+ ],
+ "grays": [
+  {
+   "moment": "during the question",
+   "left": {
+    "mean": [
+     139,
+     139,
+     139
+    ],
+    "lo": [
+     139,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   },
+   "right": {
+    "mean": [
+     139,
+     139,
+     139
+    ],
+    "lo": [
+     139,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   }
+  },
+  {
+   "moment": "surroundings covered",
+   "left": {
+    "mean": [
+     139,
+     139,
+     139
+    ],
+    "lo": [
+     139,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   },
+   "right": {
+    "mean": [
+     139,
+     139,
+     139
+    ],
+    "lo": [
+     139,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   }
+  },
+  {
+   "moment": "moved together",
+   "left": {
+    "mean": [
+     139,
+     139,
+     139
+    ],
+    "lo": [
+     139,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   },
+   "right": {
+    "mean": [
+     138.98,
+     139,
+     139
+    ],
+    "lo": [
+     137,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   }
+  },
+  {
+   "moment": "surroundings back",
+   "left": {
+    "mean": [
+     139,
+     139,
+     139
+    ],
+    "lo": [
+     139,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   },
+   "right": {
+    "mean": [
+     139,
+     139,
+     139
+    ],
+    "lo": [
+     139,
+     139,
+     139
+    ],
+    "hi": [
+     139,
+     139,
+     139
+    ]
+   }
+  }
+ ],
+ "rows": {
+  "shapes": [
+   0,
+   2,
+   1,
+   4,
+   3,
+   1,
+   0,
+   3
+  ],
+  "words": [
+   0,
+   2,
+   1,
+   4,
+   3,
+   1,
+   0,
+   3
+  ],
+  "names": [
+   "red",
+   "green",
+   "blue",
+   "orange",
+   "purple"
+  ],
+  "seconds": 6.9
+ },
+ "flash": {
+  "frames": [
+   6113,
+   6200,
+   6266
+  ],
+  "gaps": [
+   87,
+   66
+  ],
+  "R": [
+   {
+    "frame": 6113,
+    "flash": {
+     "pixels": 5189,
+     "width": 40,
+     "height": 130
+    },
+    "left": 0,
+    "right": 0,
+    "markerUnderFlash": 1
+   },
+   {
+    "frame": 6200,
+    "flash": {
+     "pixels": 5190,
+     "width": 40,
+     "height": 130
+    },
+    "left": 0,
+    "right": 0,
+    "markerUnderFlash": 1
+   },
+   {
+    "frame": 6266,
+    "flash": {
+     "pixels": 5190,
+     "width": 40,
+     "height": 130
+    },
+    "left": 0,
+    "right": 0,
+    "markerUnderFlash": 1
+   }
+  ]
+ },
+ "answer seconds": {
+  "circles": 12.04,
+  "grays": 7.21,
+  "flash": 9.58,
+  "syllable": 37.29,
+  "change": 12.33,
+  "passes": 5.17
+ }
+}

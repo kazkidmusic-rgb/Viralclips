@@ -184,7 +184,10 @@ def grays(c,k=0.,texture=0.):
     patch(c,PX[0],560,260);patch(c,PX[1],560,260)
 @shot(v(35)-.2)
 def patches(c,t,T):
-    grays(c);label(c,'LOOKS LIGHTER',PX[0],860,T-wd(35,'look lighter')-.1,66);label(c,'LOOKS DARKER',PX[1],860,T-wd(35,'darker'),66)
+    grays(c);ask(c,'WHICH SQUARE LOOKS LIGHTER?',880,150,T,v(35)+.3,v(36)-.3,78)          # first the question: no word and no label about the answer
+@shot(v(36)-.2)
+def explain8(c,t,T):
+    grays(c);label(c,'MAY LOOK LIGHTER',PX[0],860,T-wd(36,'look lighter')-.1,66);label(c,'MAY LOOK DARKER',PX[1],860,T-wd(36,'darker'),66)
     guide(c,'gr',t,215,s=.95,at=(1.2,))
 def folded(c,x,y,s,t,k=1.):
     c.save();c.translate(x,y);c.scale(s,s);cols=(('F0CF87','C97B5A','F0CF87','C97B5A'),('C97B5A','F0CF87','C97B5A','F0CF87'))
@@ -192,12 +195,12 @@ def folded(c,x,y,s,t,k=1.):
         for i in range(4):
             sk=.35*k*(1 if i%2 else -1);x0,y0=(i-2)*170,(j-2)*150;P_=[(x0,y0+(0 if i%2 else 170*.35*k)),(x0+170,y0+(170*.35*k if i%2 else 0)),(x0+170,y0+150+(170*.35*k if i%2 else 0)),(x0,y0+150+(0 if i%2 else 170*.35*k))];h=cols[j%2][i%4];c.drawPath(poly(P_),pt(dk(h,.34*k) if i%2 else h))
     c.restore()
-@shot(v(36)-.2)
-def adelson(c,t,T):
-    dots(c,'2A3A80','30428C',t);folded(c,1290,520,1.05,t,.5-.5*cos(min(pi,t*.9)));ex(c,('ad',1),t,420,g=1000,s=1.5,pose=P(arm=((40,-60),(1.,.5,(70,-130))),gaze=(1,0),bl=(1.5,4.)));label(c,'EDWARD ADELSON',420,170,t-.4,72,bg=YE);label(c,'FLAT PATTERN OR FOLDED PAPER?',1230,980,T-wd(36,'organization'),64)
 @shot(v(37)-.2)
+def adelson(c,t,T):
+    dots(c,'2A3A80','30428C',t);folded(c,1290,520,1.05,t,.5-.5*cos(min(pi,t*.9)));ex(c,('ad',1),t,420,g=1000,s=1.5,pose=P(arm=((40,-60),(1.,.5,(70,-130))),gaze=(1,0),bl=(1.5,4.)));label(c,'EDWARD ADELSON',420,170,t-.4,72,bg=YE);label(c,'FLAT PATTERN OR FOLDED PAPER?',1230,980,T-wd(37,'organization'),64)
+@shot(wd(37,'the same patch')-.15)
 def context(c,t,T):
-    grays(c);ask(c,'WHICH SQUARE LOOKS LIGHTER?',880,150,T,wd(37,'can take')+.2,ve(37)+4.5,78)
+    k=.5-.5*cos(max(0,t-.8)*1.25);m=lambda a,z:mixc(a,'5F93C4',2*k) if k<.5 else mixc('5F93C4',z,2*k-1);rect(c,0,0,1920,1080,m(DK_,LT_));[rect(c,i*120,0,60,1080,m('34344C','EAE4D2'),.6) for i in range(16)];patch(c,960,560,300);label(c,'SAME PATCH, CHANGING SURROUNDINGS',830,150,t-.4,72,bg=YE)
 CV=(wd(38,'cover')-.1,wd(38,'cover')+1.6)
 @shot(v(38)-.2)
 def cover(c,t,T):
