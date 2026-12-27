@@ -70,15 +70,15 @@ def hat(c,L,K):
 def face(c,L,K,P,hatless=False):
     fill(c,smooth([(-22,-40),(-10,-62),(14,-68),(36,-58),(42,-44),(43,-34),(53,-23),(45,-18),(47,-12),(43,-8),(44,-3),(37,5),(20,10),(2,4),(-8,2),(-20,-12)],110),K['skin'],7,.18,light=L)
     c.drawPath(ell(1,-22,5.5,8),pt(dk(K['skin'],.18)));c.drawPath(ell(2,-22,2.6,4.6),pt(dk(K['skin'],.36)));c.drawCircle(1,-11,2.6,pt('FFD766'))
-    sm_=P.get('smile',.6);fe,jo,sa,cu,re_=(P.get(k,0.) for k in('fear','joy','sad','curious','relief'));sm_=lerp(lerp(lerp(sm_,-2.1,sa),1.9,re_),1.,cu);op=max(fe,jo)
-    ge=max(re_,cu)
+    sm_=P.get('smile',.6);fe,jo,sa,cu,re_,aw,fo=(P.get(k,0.) for k in('fear','joy','sad','curious','relief','awe','focus'));sm_=lerp(lerp(lerp(sm_,-2.1,sa),1.9,re_),-.6,max(cu,fo));cu=max(cu,aw);mo=max(fe,.85*aw);op=max(mo,jo)
+    ge=re_
     if op<.98:c.drawPath(poly(spline([(45,-9-1.*ge),(39.5,lerp(-6+2*sm_,-5.2,ge)),(33.5,-5.2),(27.5,-9.8)] if ge>.5 else [(45,-9),(38,-6+2*sm_),(30,-8-3*sm_)],10),False),ln(dk(K['skin'],.5),2.6))
-    if fe>.05:c.drawPath(smooth([(46,-11),(39,-12.5),(32.5,-9),(33,-3.5),(39,-1.5),(45,-4)],40),pt('4A1A2E',min(1,fe*1.6)));c.drawPath(poly(spline([(44.5,-10.4),(39.5,-11.3),(35,-9.3)],8),False),ln('FFFFFF',1.8,min(1,fe*1.6)))
+    if mo>.05:fe_,fe=fe,mo;c.drawPath(smooth([(46,-11),(39,-12.5),(32.5,-9),(33,-3.5),(39,-1.5),(45,-4)],40),pt('4A1A2E',min(1,fe*1.6)));c.drawPath(poly(spline([(44.5,-10.4),(39.5,-11.3),(35,-9.3)],8),False),ln('FFFFFF',1.8,min(1,fe*1.6)));fe=fe_
     if jo>.05:c.drawPath(smooth([(47,-12),(38,-10.5),(27.5,-13.5),(30,-5.5),(37,-1.5),(44.5,-4.5)],40),pt('4A1A2E',min(1,jo*1.6)));c.drawPath(poly(spline([(46,-10.8),(38,-9.3),(30,-11.3)],8),False),ln('FFFFFF',2.4,min(1,jo*1.6)))
     fill(c,smooth([(35,-55),(26,-73),(0,-80),(-24,-68),(-34,-44),(-30,-22),(-18,-12),(-9,-20),(-6,-34),(4,-41),(16,-50),(28,-52)],90),K['hair'],7,.28,light=L);K.get('short') or fill(c,ell(-28,-46,8,10),K['red'],3,.2,light=L)
     ex,ey=33,-34;eye=smooth([(ex-8,ey+1),(ex-2,ey-7-2.5*max(fe,.7*cu)),(ex+5,ey-6-2.5*max(fe,.7*cu)),(ex+8,ey+1),(ex+3,ey+5+1.5*fe-3*jo),(ex-4,ey+4+1.5*fe-3*jo)],40);gx,gy=P['gaze'];c.save();c.clipPath(eye,skia.ClipOp.kIntersect,True);c.drawPaint(pt('FFFFFF'));c.drawPath(ell(ex+1+gx*3,ey+gy*3,4,5.4),pt('3B7A57'));c.drawPath(ell(ex+1.4+gx*3,ey+gy*3,2.3,3.2),pt('17152E'));c.drawCircle(ex+2.4+gx*3,ey-2+gy*3,1.3,pt('FFFFFF'))
     b=max(P['blink'],.52*sa,re_)
     if b>0:c.drawPath(poly([(ex-14,ey-12),(ex+14,ey-12),(ex+14,ey-8+b*15-5*sa),(ex-14,ey-8+b*15+4*sa)]),pt(dk(K['skin'],.08)))
     c.restore();c.drawPath(poly(spline([(ex-8.5,ey+1+b*2+1.5*sa),(ex-2,ey-7+b*9-.5*sa),(ex+8,ey-4.5+b*7-4*sa)],14),False),ln('2A1840',2.6));c.drawPath(poly([(ex-8.5,ey+1+b*2),(ex-12,ey-2+b*3)],False),ln('2A1840',2))
-    c.drawPath(poly(spline([(ex-10,ey-12+3.5*fe-1.5*jo+7*sa-4.5*cu-1.5*re_),(ex-1,ey-15-2.*jo+1.5*sa-6*cu-2.*re_),(ex+8,ey-11-6*fe-1.5*jo-7.5*sa-3.5*cu-.5*re_)],12),False),ln(K['hair'],3))
+    c.drawPath(poly(spline([(ex-10,ey-12+3.5*fe-1.5*jo+7*sa-4.5*cu-1.5*re_-1.5*fo),(ex-1,ey-15-2.*jo+1.5*sa-6*cu-2.*re_),(ex+8,ey-11-6*fe-1.5*jo-7.5*sa-3.5*cu-.5*re_+2.5*fo)],12),False),ln(K['hair'],3))
     if not hatless and P['hat']<=0:hat(c,L,K)

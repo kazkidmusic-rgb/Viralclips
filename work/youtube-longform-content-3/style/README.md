@@ -77,6 +77,7 @@ Gevraagd door de eigenaar (S-603). Geldt voor elke nieuwe video en voor elke ope
 - **De emotie verandert op het juiste moment**, samen met de stem. Opluchting komt pas als iemand echt veilig is.
 - **Begin rustig als het verhaal rustig begint.** Dan voel je de verandering.
 - **Bij een raadsel of illusie** verklapt een gezicht nooit het antwoord.
+- **Soepele overgang:** gezicht, armen en benen bewegen rustig naar de volgende houding.
 - **Echte mensen met respect:** geen overdreven lijden, geen verzonnen reacties en geen gezicht dat op de echte persoon moet lijken.
 
 | Emotie | Gezicht | Houding | Voorbeeld |
@@ -84,7 +85,9 @@ Gevraagd door de eigenaar (S-603). Geldt voor elke nieuwe video en voor elke ope
 | Angst | grote ogen, wenkbrauwen omhoog, mond open | iets achteruit, handen voor de borst | [bekijk](emotions/fear.jpg) |
 | Verdriet | ogen half dicht, mondhoek omlaag | hoofd en schouders hangen, armen omlaag | [bekijk](emotions/sadness.jpg) |
 | Opluchting | ogen dicht, kleine glimlach | rechtop, hand op de borst | [bekijk](emotions/relief.jpg) |
-| Nieuwsgierigheid | wenkbrauwen hoog, ogen open | naar voren, hand omhoog | [bekijk](emotions/curiosity.jpg) |
-| Blijdschap | open lach | rechtop, armen omhoog | [bekijk](emotions/joy.jpg) |
+| Nieuwsgierigheid | wenkbrauwen hoog, oplettende blik, mond neutraal | naar voren, hoofd schuin, hand bij de kin | [bekijk](emotions/curiosity.jpg) |
+| Blijdschap | open lach | rechtop, één arm omhoog | [bekijk](emotions/joy.jpg) |
+
+Vertelt de bron niet hoe iemand reageerde, dan staat in beeld dat de tekening en de gezichten een verbeelding zijn.
 
 **Lui controleert dit bij de laatste controle van elke video.** Claude levert er voorbeeldbeelden bij van de scènes met een duidelijke emotie.
