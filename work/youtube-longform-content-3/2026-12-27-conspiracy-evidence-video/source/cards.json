@@ -1,0 +1,165 @@
+{
+ "video": "s596",
+ "cards": {
+  "10": {
+   "kind": "REAL PHOTO",
+   "name": "EARTH'S SHAPE",
+   "place": "Earth from the space station",
+   "photo": "card10.jpg",
+   "maker": "NASA",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:ISS075-E-190048_-_View_of_Earth.jpg",
+   "crop": {
+    "cx": 0.8,
+    "cy": 0.6,
+    "z": 1.1,
+    "fit": false
+   },
+   "sha256": "6b78cb0484f5e9dd490f5fc82585b47bd2dfdaba092ccac1236e161d085ca9b9"
+  },
+  "9": {
+   "kind": "OLD PRINT",
+   "name": "GREAT MOON HOAX",
+   "place": "A print of the story, around 1835",
+   "photo": "card9.jpg",
+   "maker": "Thierry Frères",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Great_Moon_Hoax.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.42,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "d361c2adfa2e4007c10cd7818ddb7bd5cdb6840faea105150965a0ee60c5e137"
+  },
+  "8": {
+   "kind": "REAL PHOTO",
+   "name": "LOCH NESS",
+   "place": "The loch in Scotland",
+   "photo": "card8.jpg",
+   "maker": "AyaanAhmed4Real",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Loch_Ness_Lake.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "73906f3ed34e322ee032cd8f557170e29ed206235ce4117f580051c07bdd91c4"
+  },
+  "7": {
+   "kind": "REAL PHOTO",
+   "name": "BERMUDA TRIANGLE",
+   "place": "The coast of Bermuda",
+   "photo": "card7.jpg",
+   "maker": "Tomwsulcer",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bermuda_(UK)_Number_176_rock_in_Atlantic_Ocean.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "49e7f1d4a40ee6020d2e78ca61553e17036ba87ed38158e200263032a88aa541"
+  },
+  "6": {
+   "kind": "REAL PHOTO",
+   "name": "FACE ON MARS",
+   "place": "Viking 1, 25 July 1976",
+   "photo": "card6.jpg",
+   "maker": "NASA / JPL",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Martian_face_viking.jpg",
+   "crop": {
+    "cx": 0.52,
+    "cy": 0.3,
+    "z": 1.5,
+    "fit": false
+   },
+   "sha256": "79ba4e0fcd6fcaabb7cf44c740f4d509882fb99fac80a5e6449b5f0cc69a42c8"
+  },
+  "5": {
+   "kind": "REAL PHOTO",
+   "name": "AREA 51",
+   "place": "Groom Lake from the air",
+   "photo": "card5.jpg",
+   "maker": "Doc Searls",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Groom_Lake_and_Papoose_Lake.jpg",
+   "crop": {
+    "cx": 0.45,
+    "cy": 0.4,
+    "z": 1.3,
+    "fit": false
+   },
+   "sha256": "d24e345515e3638bc73f35810e37cc23caede42482977749d52c248cee6de796"
+  },
+  "4": {
+   "kind": "OLD DRAWING",
+   "name": "PILTDOWN MAN",
+   "place": "A 1922 drawing of the claimed skull",
+   "photo": "card4.jpg",
+   "maker": "J. Arthur Thomson",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Piltdown_man.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": true
+   },
+   "sha256": "ef0ccd361a5933ee2d2516846518ef2b04472c427cef89beb2c032b1a8fbaa20"
+  },
+  "3": {
+   "kind": "REAL PHOTO",
+   "name": "CARDIFF GIANT",
+   "place": "Historical photo, negative c. 1910–15",
+   "photo": "card3.jpg",
+   "maker": "Bain News Service",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cardiff_Giant_LCCN2014693762.jpg",
+   "crop": {
+    "cx": 0.46,
+    "cy": 0.53,
+    "z": 1.28,
+    "fit": false
+   },
+   "sha256": "516d3b2e8e961ecf03417033f8c71e7db19d7c8e8de7f54c2614076d8d2eb173"
+  },
+  "2": {
+   "kind": "FRESCO",
+   "name": "DONATION OF CONSTANTINE",
+   "place": "A 1520s fresco, not the document",
+   "photo": "card2.jpg",
+   "maker": "School of Raphael",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Donationconstantine.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.05,
+    "fit": false
+   },
+   "sha256": "8384559ead5939595d8f5b3a07bfd79e25c517e7a3f9b70aef2a426c7a13520e"
+  },
+  "1": {
+   "kind": "REAL PHOTO",
+   "name": "APOLLO",
+   "place": "Apollo 17 Moon rock in a museum",
+   "photo": "card1.jpg",
+   "maker": "Vysotsky",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Apollo_17_lunar_sample_Leiden_Boerhaave.jpg",
+   "crop": {
+    "cx": 0.3,
+    "cy": 0.4,
+    "z": 1.25,
+    "fit": false
+   },
+   "sha256": "80a8720a7f14f2804e205507313df82757a41bb9e036cf825e916a0d39cdf9d9"
+  }
+ }
+}

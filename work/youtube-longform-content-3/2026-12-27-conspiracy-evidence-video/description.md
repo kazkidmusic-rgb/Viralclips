@@ -35,7 +35,7 @@ PHOTOS (only cropped)
 #6 NASA / JPL, public domain: https://commons.wikimedia.org/wiki/File:Martian_face_viking.jpg
 #5 Doc Searls, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Groom_Lake_and_Papoose_Lake.jpg
 #4 J. Arthur Thomson, public domain: https://commons.wikimedia.org/wiki/File:Piltdown_man.jpg
-#3 C. O. Gott / Bain News Service, public domain: https://commons.wikimedia.org/wiki/File:Cardiff_Giant_LCCN2014693762.jpg
+#3 Bain News Service, public domain: https://commons.wikimedia.org/wiki/File:Cardiff_Giant_LCCN2014693762.jpg and https://www.loc.gov/item/2014693762/
 #2 School of Raphael, public domain: https://commons.wikimedia.org/wiki/File:Donationconstantine.jpg
 #1 Vysotsky, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Apollo_17_lunar_sample_Leiden_Boerhaave.jpg
 #6 also: NASA / JPL / Malin Space Science Systems, Mars Global Surveyor, 8 April 2001, public domain: https://commons.wikimedia.org/wiki/File:Mars_face.png
@@ -60,6 +60,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v1.mp4`
+- Video: `video-v2.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v1.srt`
+- English subtitles: `video-v2.srt`

@@ -1,6 +1,13 @@
-# S-596: 10 Famous Myths, Hoaxes & Conspiracy Theories Explained, version 1
+# S-596: 10 Famous Myths, Hoaxes & Conspiracy Theories Explained, version 2
 
-`video-v1.mp4`: 11:04, 1920x1080, 24 fps. Narration v5, no sentence changed.
+`video-v2.mp4`: 11:04, 1920x1080, 24 fps. Narration v5, no sentence changed.
+
+## Changed in version 2 (Lui's review of version 1)
+
+- **3:51:** the label now says "NO EVIDENCE OF MORE FREQUENT DISAPPEARANCES".
+- **7:10:** the card of the Cardiff Giant now says "Historical photo, negative c. 1910–15", credit Bain News Service.
+- **Credits:** the Library of Congress record is linked, and the color correction of 2017 in the Groom Lake file is named.
+- Narration, sound and all other scenes are the same as in version 1.
 
 ## The pictures
 
@@ -31,7 +38,7 @@ Each picture was opened and checked. The card on screen says what it is: a real 
 
 - **#6, second picture (2001):** the listed file `Cydonia_hres.jpg` is a processed scan of a picture from 1998 according to its own page. The video uses NASA picture PIA03225 of 8 April 2001, with its date.
 - **#5:** the listed photo does not say where it was taken from. It is replaced by a photo of Groom Lake from an aircraft (Doc Searls, CC BY 2.0).
-- **#3:** the listed file is very small. It is replaced by a photo from the Library of Congress that is marked 1869.
+- **#3:** the listed file is very small. It is replaced by a photo from the Library of Congress. The year 1869 is written on it, but the negative dates from about 1910 to 1915.
 
 Both Mars pictures are only cropped. In the video and on the thumbnail they carry their year and source. The model with the moving sun at 5:15 is our own and says "our own model, not Mars".
 

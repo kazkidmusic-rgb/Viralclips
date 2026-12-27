@@ -15,7 +15,7 @@ def noaa(c,t,T):
         panel(c,x,500,480,480,k,'4FA3C7')
         if k>.7:clip_(c,x-230,270,460,460,28,lambda x=x,i=i:([c.drawLine((j*97+t*16)%560+x-280,300+j*42,(j*97+t*16)%560+x-220,300+j*42,ln('8CCBE6',5,.6)) for j in range(11)],[tship(c,x-280+((j*131+t*(42+9*j)+i*60)%560),330+j*84,.9,0) for j in range(5)]));c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x-236,264,472,472),30,30),ln(h,10))
         label(c,s,x,800,u-.2,54,bg=h)
-    label(c,'NO EVIDENCE OF MORE DISAPPEARANCES HERE',800,120,T-wd(42,'no evidence'),62,bg=YE);badge(c,'ev',t-.5);label(c,'NOAA',1560,985,t-.6,52)
+    label(c,'NO EVIDENCE OF MORE FREQUENT DISAPPEARANCES',800,120,T-wd(42,'no evidence'),62,bg=YE);badge(c,'ev',t-.5);label(c,'NOAA',1560,985,t-.6,52)
 @shot(v(43)-.2)
 def traffic(c,t,T):
     b=v(44)-.1;c.drawPaint(pt('3E8FB4'));[c.drawLine((i*211+t*20)%2100-100,(i*83)%1080,(i*211+t*20)%2100,(i*83)%1080,ln('7FC3DE',6,.5)) for i in range(26)];c.drawLine(960,-20,960,1100,ln('FFFFFF',8,.7));n=0
