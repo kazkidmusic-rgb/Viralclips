@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-three-original-video-ideas-wake-test",
+ "key": "35ab4ac374a2f040",
+ "approved": {
+  "key": "35ab4ac374a2f040",
+  "yes": "8124697473",
+  "at": "2026-12-27T16:12:38Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Three original video ideas – automatic wake test**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** S\n\nAs a viewer, I want surprising, factual countdowns so I can discover real phenomena worth understanding.\n\nAcceptance criteria\n1. After formal owner approval, propose three distinct countdown topics.\n2. Give each a one-sentence hook and identify a primary-source starting point.\n3. Keep production and publication outside this task.\n\nT1 · ChatGPT (Work): Research and propose the three ideas after approval. Await owner review before production.\n\nSingle draft for the [original request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8124552149). No production has started.",
+ "parts": {
+  "title": "Three original video ideas – automatic wake test",
+  "story": "",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** S",
+   "As a viewer, I want surprising, factual countdowns so I can discover real phenomena worth understanding.",
+   "Acceptance criteria",
+   "1. After formal owner approval, propose three distinct countdown topics.",
+   "2. Give each a one-sentence hook and identify a primary-source starting point.",
+   "3. Keep production and publication outside this task.",
+   "T1 · ChatGPT (Work): Research and propose the three ideas after approval. Await owner review before production.",
+   "Single draft for the [original request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8124552149). No production has started."
+  ]
+ }
+}
