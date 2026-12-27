@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-strange-patented-inventions",
+ "key": "6948f1a89e7fb0f0",
+ "approved": {
+  "key": "6948f1a89e7fb0f0",
+  "yes": "8125957415",
+  "at": "2026-12-27T17:15:10Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**10 Inventions Too Strange to Believe They Were Patented**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** L\n\nAs a Top10Flipbook viewer, I want to discover surprising patented inventions so I can see what people really proposed and built.\n\nAcceptance criteria\n1. Verify ten distinct inventions against patent records and museum collections. Distinguish patents from commercial manufacture and check for overlap with existing stories.\n2. Provide a claim ledger with primary sources and a compelling, natural English narration of 10–12 minutes.\n3. Supply a storyboard, visual plan, commercially usable images with exact rights and credits or original illustration briefs.\n4. Include a truthful title, mobile thumbnail concept, description and chapter plan.\n5. Use Humanizer/Unslop only for editorial suggestions, preserving facts and contractions. Hand the package to Lui for review and coordinate production needs with Claude.\n\nT1 · ChatGPT (Work): Research and prepare the content package after formal owner approval of this draft.\n\nSingle draft for the [original request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8125504852). Awaiting owner approval. No production or publishing started.",
+ "parts": {
+  "title": "10 Inventions Too Strange to Believe They Were Patented",
+  "story": "",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** L",
+   "As a Top10Flipbook viewer, I want to discover surprising patented inventions so I can see what people really proposed and built.",
+   "Acceptance criteria",
+   "1. Verify ten distinct inventions against patent records and museum collections. Distinguish patents from commercial manufacture and check for overlap with existing stories.",
+   "2. Provide a claim ledger with primary sources and a compelling, natural English narration of 10–12 minutes.",
+   "3. Supply a storyboard, visual plan, commercially usable images with exact rights and credits or original illustration briefs.",
+   "4. Include a truthful title, mobile thumbnail concept, description and chapter plan.",
+   "5. Use Humanizer/Unslop only for editorial suggestions, preserving facts and contractions. Hand the package to Lui for review and coordinate production needs with Claude.",
+   "T1 · ChatGPT (Work): Research and prepare the content package after formal owner approval of this draft.",
+   "Single draft for the [original request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8125504852). Awaiting owner approval. No production or publishing started."
+  ]
+ }
+}
