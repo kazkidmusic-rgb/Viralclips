@@ -60,3 +60,10 @@ Gevraagd door de eigenaar.
 
 - **Playwright, bij elke video:** thumbnail op telefoonformaat, tekst weg van het logo, veilige randen, en bij illusies de echte maten, kleuren en timing. De resultaten gaan naar Lui. Zie [playwright-qa](playwright-qa/README.md). Werkt Playwright een keer niet, dan gebruiken we de bestaande controles en wacht de video niet.
 - **Teksten in drie stappen, vóór de stem wordt opgenomen:** Work gebruikt Westons unslop, Claude laat Humanizer verbeteringen voorstellen, en Lui controleert elke zin die verandert. Humanizer voegt nooit feiten toe. Zie de [eerste voorstellen](humanizer/suggestions-2026-12-27.md).
+- **Uitspraak:** Engelse woorden met twee uitspraken (zoals "lives", "use" en "record") worden nagekeken vóór de stem in de video gaat.
+
+## 7. Vaste onderdelen en losse scènes (vanaf 27 december 2026)
+
+- Het logo-begin, het logo-einde en de nummerkaart zijn vaste onderdelen. Zie [production-kit](production-kit/README.md).
+- Elke scène wordt apart bewaard. Bij een verbetering wordt alleen die scène opnieuw gemaakt.
+- Alle controles blijven gelden voor de hele, samengevoegde video.

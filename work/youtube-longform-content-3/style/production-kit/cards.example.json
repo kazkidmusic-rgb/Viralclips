@@ -1,0 +1,20 @@
+{
+ "video": "new",
+ "cards": {
+  "10": {
+   "name": "ALCATRAZ",
+   "place": "San Francisco Bay, California",
+   "photo": "card10.jpg",
+   "maker": "William Warby",
+   "licence": "CC BY 2.0",
+   "source": "10a",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "f19ad61e90a346844baafeac84fa77f8d584ffbf1171faf82cb55381c01b0c3a"
+  }
+ }
+}
