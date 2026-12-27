@@ -13,3 +13,6 @@ Latest narration: narration-v4.md. Corrected Fisher's search chronology per T3 r
 Latest narration: narration-v5.md. Claims: claims-v5.md. Packaging: description-v5.md. Changes and source checks: qa-corrections-v5.md. Removed the canyon transition, Zion source commentary, Joshua Tree production aside, Rainier predictability line, Sol Duc abstract recap, Mawson meta sentence and Elephant Island lesson. Combined Rainier visibility and phone details. Retained the Sol Duc Saturday fall, Sunday report, Tuesday search and Wednesday evacuation. Added route details and Seven Stream search details from the existing NPS sources to maintain length.
 
 Photo-rights-review-v2.md and thumbnail-brief-v3.md remain the current visual planning documents. Original image inspection, final licensing and recorded timing remain production preflight. Earlier versions remain available. Await owner content review. No production or publication authorization.
+
+## Revision 6
+Latest narration-v6.md and claims-v6.md apply Lui's Rainier phone-call precision correction. See qa-corrections-v6.md. Other content is unchanged. Await owner content review; production preflight remains open.
