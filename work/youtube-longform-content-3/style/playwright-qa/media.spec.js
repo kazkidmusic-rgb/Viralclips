@@ -8,11 +8,14 @@ const find = re => path.join(DIR, fs.readdirSync(DIR).filter(f => re.test(f)).so
 const uri = (f, t) => `data:image/${t};base64,` + fs.readFileSync(f).toString('base64');
 const LOGO = { x: 1652, y: 3, w: 193, h: 150 }, MX = 48, MY = 27;            // margins: 2.5% of the picture
 
+// the real length of the video, so that the mock-up is right
+const dur = () => { const v = find(/^video.*\.mp4$/), s = Math.round(+require('child_process').execFileSync('ffprobe', ['-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', v])); return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; };
+
 test('thumbnail: right size, and a picture at phone size', async ({ page }) => {
   const f = find(/^thumbnail.*\.jpg$/), src = uri(f, 'jpeg'); expect(fs.statSync(f).size).toBeLessThan(2e6);
   await page.setViewportSize({ width: 390, height: 470 });
-  await page.setContent(`<body style="margin:0;font:14px sans-serif;background:#fff"><div style="position:relative"><img id=a src="${src}" width=390 style="display:block"><b style="position:absolute;right:8px;bottom:8px;background:#000c;color:#fff;padding:1px 5px;border-radius:4px;font-size:12px">11:14</b></div>
-    <p style="margin:8px">Home page, full width</p><div style="position:relative;width:168px;margin:8px"><img src="${src}" width=168 style="display:block;border-radius:8px"><b style="position:absolute;right:4px;bottom:4px;background:#000c;color:#fff;padding:1px 4px;border-radius:4px;font-size:11px">11:14</b></div><p style="margin:8px">Suggested video, small</p>`);
+  await page.setContent(`<body style="margin:0;font:14px sans-serif;background:#fff"><div style="position:relative"><img id=a src="${src}" width=390 style="display:block"><b style="position:absolute;right:8px;bottom:8px;background:#000c;color:#fff;padding:1px 5px;border-radius:4px;font-size:12px">${dur()}</b></div>
+    <p style="margin:8px">Home page, full width</p><div style="position:relative;width:168px;margin:8px"><img src="${src}" width=168 style="display:block;border-radius:8px"><b style="position:absolute;right:4px;bottom:4px;background:#000c;color:#fff;padding:1px 4px;border-radius:4px;font-size:11px">${dur()}</b></div><p style="margin:8px">Suggested video, small</p>`);
   const s = await page.evaluate(async () => { await a.decode(); return [a.naturalWidth, a.naturalHeight]; }); expect(s[0]).toBeGreaterThanOrEqual(1280); expect(s[0] / s[1]).toBeCloseTo(16 / 9, 2);
   if (EV) await page.screenshot({ path: path.join(EV, 'thumbnail-phone.png') });
 });
