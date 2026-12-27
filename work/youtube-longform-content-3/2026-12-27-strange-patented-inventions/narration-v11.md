@@ -1,6 +1,6 @@
 # S-600 · Narration v11
 
-## 10 Inventions Too Strange to Believe They Were Patented
+## 10 Real Patents That Sound Completely Made Up
 
 Wording by Claude, on the ten records and the order Work chose in v8. Sentences marked with a letter, like [A], use details read from the scanned patents; the list is at the bottom. Text in square brackets is not spoken.
 
