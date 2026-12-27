@@ -67,3 +67,24 @@ Gevraagd door de eigenaar.
 - Het logo-begin, het logo-einde en de nummerkaart zijn vaste onderdelen. Zie [production-kit](production-kit/README.md).
 - Elke scène wordt apart bewaard. Bij een verbetering wordt alleen die scène opnieuw gemaakt.
 - Alle controles blijven gelden voor de hele, samengevoegde video.
+
+## 8. Emoties die bij het moment passen (vanaf 27 december 2026)
+
+Gevraagd door de eigenaar (S-603). Geldt voor elke nieuwe video en voor elke open video die wordt aangepast.
+
+- **Geen standaardglimlach** bij gevaar, verdriet of spanning.
+- **Gezicht én houding laten hetzelfde zien.** Ook een klein figuurtje zonder gezicht laat het gevoel zien met zijn houding.
+- **De emotie verandert op het juiste moment**, samen met de stem. Opluchting komt pas als iemand echt veilig is.
+- **Begin rustig als het verhaal rustig begint.** Dan voel je de verandering.
+- **Bij een raadsel of illusie** verklapt een gezicht nooit het antwoord.
+- **Echte mensen met respect:** geen overdreven lijden, geen verzonnen reacties en geen gezicht dat op de echte persoon moet lijken.
+
+| Emotie | Gezicht | Houding | Voorbeeld |
+|---|---|---|---|
+| Angst | grote ogen, wenkbrauwen omhoog, mond open | iets achteruit, handen voor de borst | [bekijk](emotions/fear.jpg) |
+| Verdriet | ogen half dicht, mondhoek omlaag | hoofd en schouders hangen, armen omlaag | [bekijk](emotions/sadness.jpg) |
+| Opluchting | ogen dicht, kleine glimlach | rechtop, hand op de borst | [bekijk](emotions/relief.jpg) |
+| Nieuwsgierigheid | wenkbrauwen hoog, ogen open | naar voren, hand omhoog | [bekijk](emotions/curiosity.jpg) |
+| Blijdschap | open lach | rechtop, armen omhoog | [bekijk](emotions/joy.jpg) |
+
+**Lui controleert dit bij de laatste controle van elke video.** Claude levert er voorbeeldbeelden bij van de scènes met een duidelijke emotie.
