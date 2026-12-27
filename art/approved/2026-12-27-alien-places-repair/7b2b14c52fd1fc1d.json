@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-alien-places-repair",
+ "key": "7b2b14c52fd1fc1d",
+ "approved": {
+  "key": "7b2b14c52fd1fc1d",
+  "yes": "8117771467",
+  "at": "2026-12-27T10:14:31Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Repair before publication: 10 Real Places That Look Like Another Planet**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** M\n**Follow-up to:** S-579\n\n**Story:** As a user, I want the mistakes and weakest scenes of the finished places video repaired, so that it goes online at its best.\n\n**Acceptance criteria**\n\n1. The camels in the Wadi Rum rock carvings have one hump, like the camels that live there. In version 3 they have two (around 1:57).\n2. At Pamukkale the explorer no longer walks on top of the water (around 4:41), and the terraces look like a natural hillside instead of rows of the same bowl.\n3. The colour circles in the Deadvlei scene no longer touch the logo (around 8:07).\n4. Every text is on screen long enough to read, by the calm-pace rule that was made after this video.\n5. Every other scene is checked against section 5 of the [style guide](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/README.md). Only scenes with a clear fault are changed; strong scenes stay as they are.\n6. The voice stays the same and is never sped up. Short pauses may be added where a text needs more time. If a sentence really needs to change, you see the old and new sentence first.\n7. Sounds are checked again wherever a movement changes.\n8. The approved thumbnail stays, unless the check finds a clear fault.\n9. The facts, sources and photo credits stay correct.\n10. The READY lists every change with its time in the video and pictures of before and after.\n11. Version 3 stays saved and unchanged. Nothing is published.\n\n**Tasks**\n\n- T1 · ChatGPT (Work): check the narration for weak or unnatural sentences and send a short report, without changing facts or sources\n- T2 · Claude: check every scene, make the repairs, and deliver the new version with a before-and-after list\n- T3 · ChatGPT (Lui): compare the old and new version before the READY\n\nThis is a draft: work starts once kazkidmusic-rgb has approved it.\n\n### Details for developers\n\n- Asked for in [this message](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117699751), routed by Lui in [this one](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117743948)\n- First look: one still about every 5 to 10 seconds of version 3; the full scene check is part of T2\n- Original: `work/youtube-longform-content-3/2026-12-26-alien-places-video/video-v3.mp4`\n- Delivery folder: `work/youtube-longform-content-3/2026-12-27-alien-places-repair/` on the branch `Video`, with a `notes.md`",
+ "parts": {
+  "title": "Repair before publication: 10 Real Places That Look Like Another Planet",
+  "story": "As a user, I want the mistakes and weakest scenes of the finished places video repaired, so that it goes online at its best.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** M",
+   "**Follow-up to:** S-579",
+   "**Acceptance criteria**",
+   "1. The camels in the Wadi Rum rock carvings have one hump, like the camels that live there. In version 3 they have two (around 1:57).",
+   "2. At Pamukkale the explorer no longer walks on top of the water (around 4:41), and the terraces look like a natural hillside instead of rows of the same bowl.",
+   "3. The colour circles in the Deadvlei scene no longer touch the logo (around 8:07).",
+   "4. Every text is on screen long enough to read, by the calm-pace rule that was made after this video.",
+   "5. Every other scene is checked against section 5 of the [style guide](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/README.md). Only scenes with a clear fault are changed; strong scenes stay as they are.",
+   "6. The voice stays the same and is never sped up. Short pauses may be added where a text needs more time. If a sentence really needs to change, you see the old and new sentence first.",
+   "7. Sounds are checked again wherever a movement changes.",
+   "8. The approved thumbnail stays, unless the check finds a clear fault.",
+   "9. The facts, sources and photo credits stay correct.",
+   "10. The READY lists every change with its time in the video and pictures of before and after.",
+   "11. Version 3 stays saved and unchanged. Nothing is published.",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): check the narration for weak or unnatural sentences and send a short report, without changing facts or sources",
+   "- T2 · Claude: check every scene, make the repairs, and deliver the new version with a before-and-after list",
+   "- T3 · ChatGPT (Lui): compare the old and new version before the READY",
+   "This is a draft: work starts once kazkidmusic-rgb has approved it.",
+   "### Details for developers",
+   "- Asked for in [this message](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117699751), routed by Lui in [this one](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117743948)",
+   "- First look: one still about every 5 to 10 seconds of version 3; the full scene check is part of T2",
+   "- Original: `work/youtube-longform-content-3/2026-12-26-alien-places-video/video-v3.mp4`",
+   "- Delivery folder: `work/youtube-longform-content-3/2026-12-27-alien-places-repair/` on the branch `Video`, with a `notes.md`"
+  ]
+ }
+}
