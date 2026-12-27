@@ -25,3 +25,5 @@ From island prisons to underground passages and bubbling mudpots, explore ten re
 ## Credits
 
 Insert the chosen photo credits, source links, licence links and any crop or adaptation notices from research.md. Confirm final selections before production.
+
+Current narration: narration-v4.md. Provisional chapters: shot-plan-v4.md. Thumbnail: thumbnail-brief-v3.md.
