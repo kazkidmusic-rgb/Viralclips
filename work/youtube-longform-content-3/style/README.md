@@ -38,3 +38,18 @@ Gevraagd door de eigenaar op 27 december 2026: niets mag te snel gaan, want dat 
 - `sfx.py`: 53 synthesised effects (no samples, so no licences). `auto()` finds labels, number cards and photos by itself. Per video, write a `cues.py` with the scene-specific moments; `cues.INTRO` is the fixed opening sound.
 - `snd3.py` shows the whole mix. Level: `SFX_DB = -4.5` (an effect of gain 1, peak against the average voice level), everything low-passed at 7 kHz.
 - `label_times.py <first>:<last frame>` lists how long every text is on screen (writes `aud_*.json`); run it from the video's own source folder. `gaps.py` in the source of `2026-12-27-animal-superpowers-video` shows how pauses are added between sentences.
+
+## 5. Checklist uit unslop (voor nieuwe video's)
+
+Gekozen door de eigenaar na de [test](unslop-test/README.md). De stijl van het kanaal blijft; dit is een controlelijst, geen nieuwe stijl.
+
+- **Eén middelpunt per scène.** De rest van het beeld is rustiger.
+- **Een plek die bij het onderwerp past**, geen algemene achtergrond. Het licht wisselt per onderwerp: niet elke scène donker.
+- **Beweging legt iets uit.** Geen lichaamsdelen die zomaar blijven bewegen. Poten, vingers en scharnieren blijven vastzitten.
+- **Weinig tekst in beeld**, kort, met veel contrast en leesbaar op een telefoon.
+- **De echte foto met het nummer** blijft vóór elk onderwerp staan.
+- **Thumbnail:** de ontdekker en het vergrootglas blijven, met één groot onderwerp en een korte, concrete tekst.
+- **Getallen niet groter maken dan ze zijn.** Zeg erbij waar een getal over gaat en of het een schatting is.
+- **Geluid opnieuw controleren** als een beweging verandert.
+
+Gebaseerd op [unslop](https://github.com/heydamir/unslop) van Damir Sokolovsky (@heydamir), CC BY 4.0, aangepast voor tekenfilmvideo's.
