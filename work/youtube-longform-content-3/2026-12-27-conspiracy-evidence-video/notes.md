@@ -1,6 +1,12 @@
-# S-596: 10 Famous Myths, Hoaxes & Conspiracy Theories Explained, version 3 (test version)
+# S-596: 10 Famous Myths, Hoaxes & Conspiracy Theories Explained, version 4 (test version)
 
-`video-v3.mp4`: 11:04, 1920x1080, 24 fps. Narration v5, no sentence changed.
+`video-v4.mp4`: 11:04, 1920x1080, 24 fps. Narration v5, no sentence changed.
+
+## Changed in version 4 (Lui's tips on version 3)
+
+- **2:35:** small label "ILLUSTRATION OF REPORTS" at Loch Ness.
+- **Music:** the opening hit, the rhythm and speed, and the way to the short hush now differ per claim, so they don't get predictable.
+- Nothing else changed. Narration and picture times are the same.
 
 ## Changed in version 3
 
@@ -31,9 +37,9 @@ All scenes are new drawings. Nothing is taken from the Bermuda or flat-earth Sho
 
 ## Checked in the finished MP4
 
-- **Texts (Playwright):** 378 checked, none on the logo or outside the margins.
+- **Texts (Playwright):** 379 checked, none on the logo or outside the margins.
 - **Thumbnail:** 1280 x 720, readable at 168 x 94 pixels.
-- **Sound:** -15.9 LUFS, LRA 2.9, peak -2.6 dBFS. No black gaps.
+- **Sound:** -15.9 LUFS, LRA 2.8, peak -2.6 dBFS. No black gaps.
 - **Still pictures:** no stretch of 2.5 seconds or longer in which nothing moves.
 - **Chapters:** each time was checked with a frame (`review-v1/chapters.jpg`).
 - **Speech recognition:** all 114 sentences followed. The differences are the spelling of names and numbers and a few endings.

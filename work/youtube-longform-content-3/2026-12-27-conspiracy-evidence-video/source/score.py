@@ -20,10 +20,10 @@ def make(R,D,N):
         i=int(t*SR);j=max(0,-i);i=max(0,i)
         if i<N:x=x[j:j+N-i];M[i:i+len(x),0]+=x*g*math.sqrt((1-p)/2)*1.41;M[i:i+len(x),1]+=x*g*math.sqrt((1+p)/2)*1.41
     def drone(a,b,m,g):x=strings(m,b-a,380,1.5,1.2);t=tm(b-a+1.2);n=min(len(x),len(t));put(a,x[:n]+.7*np.sin(2*pi*hz(m-12)*t[:n])*np.minimum(1,t[:n]/1.5)*np.clip((b-a+1.2-t[:n])/1.2,0,1),g)
-    def claim(a,b,k):                     # question: low drone, thin high note, short strings that grow
-        drone(a,b,38+k,.42);put(a+1,strings(74+k,b-a-1.2,3400,1.2,.4,.006),.055,.3);q=30/100;n=int((b-.35-a-.5)/q);P=[50,53,57,53,50,53,58,56]
+    def claim(a,b,k,v=0):                     # question: low drone, thin high note, short strings that grow
+        drone(a,b,38+k,.42);put(a+1,strings(74+k,b-a-1.2,3400,1.2,.4,.006),.055,.3);q=30/(100,92,108)[v%3];n=int((b-.35-a-.5)/q);P=([50,53,57,53,50,53,58,56],[50,57,53,58,50,57,56,53],[50,50,53,50,57,50,56,53],[62,57,53,57,60,57,53,51])[v%4]
         for i in range(n):u=i/max(1,n-1);put(a+.5+i*q,spic(P[i%8]+k,.2+.5*u),(.08+.20*u**1.3)*(1.,.55,.7,.55)[i%4],.35*(-1)**i)
-        put(b-1.6,rise(1.5),.20);arc.extend([(a-.1,.55),(a+.05,.95),(a+(b-a)*.6,.95),(b-.45,1.3),(b-.2,.35),(b,.8),(b+2.5,.62)])
+        v%3!=1 and put(b-1.6,rise(1.5),.20 if v%3==0 else .13);v%3==1 and [put(b-2.2+.55*z,piano(74+k-z),.13,.2) for z in range(4)];arc.extend([(a-.1,.55),(a+.05,.95),(a+(b-a)*.6,.95),(b-.45,1.3),(b-.2,.35),(b,.8),(b+2.5,.62)])
     def proof(a,b,k):                     # answer: open chords and a light walking pulse
         put(a-.05,boom(1.8),.38);t=a;i=0;C=[(38,57,62,66),(43,55,59,62),(35,54,59,62),(45,57,61,64)]
         while t<b-.6:
@@ -35,7 +35,7 @@ def make(R,D,N):
         arc.append((b-.6,.62))
     c10=T['card10'];o=T['original'] if 'original' in T else 15.7;claim(0,o,0);proof(o,T['bins'],0);claim(T['bins'],c10-.1,0)
     for i,c in enumerate(CARDS):
-        a=T[c];b=T[REVEAL[c]];e=T[CARDS[i+1]] if i<9 else T['most'];put(a+.02,boom(),.75);put(a-1.1,rise(1.05),.16);claim(a,b,KEY[i]);proof(b,e,KEY[i])
+        a=T[c];b=T[REVEAL[c]];e=T[CARDS[i+1]] if i<9 else T['most'];put(a+.02,boom((2.6,1.7,3.2)[i%3]),(.75,.45,.6)[i%3]);i%3==0 and put(a-1.1,rise(1.05),.16);i%3==1 and put(a+.05,piano(38+KEY[i],5.),.45);claim(a,b,KEY[i],i);proof(b,e,KEY[i])
     proof(T['most'],D-2.5,0);arc.append((D,.6))
     ir=rng.normal(size=(int(2.2*SR),2))*np.exp(-np.arange(int(2.2*SR))/SR*2.6)[:,None];ir/=np.sqrt((ir**2).sum(0));M=M+.4*np.stack([flt(oaconvolve(M[:,c],ir[:,c])[:N],'hp',140) for c in(0,1)],1)
     arc.sort();M*=np.interp(tt,[p[0] for p in arc],[p[1] for p in arc])[:,None];r=np.sqrt((M**2).mean());return (np.tanh(M/r*.45)/.45).astype(np.float32)

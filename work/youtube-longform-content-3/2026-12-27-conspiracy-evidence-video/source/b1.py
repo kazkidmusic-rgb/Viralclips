@@ -123,7 +123,7 @@ def chain(c,t,T):
 card(ve(29)+.45,8)
 @shot(v(30)-.2)
 def shape(c,t,T):
-    loch(c,t,.35,30*t);humps(c,1130+20*t,815,1.05,t,a=sm((t-.8)/1.2));c.drawPath(poly([(-20,1100),(-20,980),(700,960),(980,1100)]),pt('3E4A3A'));[man_(c,'lw%d'%i,t,260+220*i,1000,1.2,(VIS[1],VIS[2])[i],pose=P(curious=(1.,(2.6+.4*i,.4,0.)),fear=(0.,(2.6+.4*i,.4,.7)),lean=(.12,(2.6+.4*i,.4,-.06)),gaze=(1,-.1),arm=((40,-20),(1.6+.5*i,.4,(96,-90))),bl=(1.,3.4))) for i in(0,1)];label(c,'REPORTS OF A STRANGE CREATURE',800,130,t-.4,70);badge(c,'claim',t-.7,y=1000) if 0 else (c.save(),c.translate(1080,0),badge(c,'claim',t-.7),c.restore())
+    loch(c,t,.35,30*t);humps(c,1130+20*t,815,1.05,t,a=sm((t-.8)/1.2));c.drawPath(poly([(-20,1100),(-20,980),(700,960),(980,1100)]),pt('3E4A3A'));[man_(c,'lw%d'%i,t,260+220*i,1000,1.2,(VIS[1],VIS[2])[i],pose=P(curious=(1.,(2.6+.4*i,.4,0.)),fear=(0.,(2.6+.4*i,.4,.7)),lean=(.12,(2.6+.4*i,.4,-.06)),gaze=(1,-.1),arm=((40,-20),(1.6+.5*i,.4,(96,-90))),bl=(1.,3.4))) for i in(0,1)];label(c,'REPORTS OF A STRANGE CREATURE',800,130,t-.4,70);label(c,'ILLUSTRATION OF REPORTS',1600,905,t-.8,44);badge(c,'claim',t-.7,y=1000) if 0 else (c.save(),c.translate(1080,0),badge(c,'claim',t-.7),c.restore())
 @shot(v(31)-.2)
 def team(c,t,T):
     b=wd(31,'environmental')-.1;loch(c,t,0,200+20*t);rboat(c,lerp(380,980,min(1,t/7)),880,1.25,t);label(c,'2019: UNIVERSITY OF OTAGO',800,130,t-.3 if T<b else -1,72,bg=YE);label(c,'ENVIRONMENTAL DNA IN THE LAKE',800,130,T-b,68);badge(c,'ev',T-b-.3)
