@@ -50,11 +50,11 @@ Each video should be 10–20 minutes long, with engaging narration, dynamic stor
 
 Its work goes in `work/youtube-longform-content-3/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 12
+Stories: 13
 
 Features:
 
-- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591
+- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592
 
 ## Queues
 
@@ -65,8 +65,8 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-27-mind-tricks` (now) · `2026-12-27-real-places-nightmares` (now) · `2026-12-27-conspiracy-evidence` (now) · `2026-12-26-top10flipbook-alien-places` (now) · 1. `2026-12-26-black-eyed-children` (waits) · 2. `2026-12-26-lead-masks` (waits) · 3. `2026-12-26-empty-lighthouse` (waits) · 4. `2026-12-26-dan-cooper` (waits) · 5. `2026-12-26-hinterkaifeck` (waits) · 6. `2026-12-26-blood-countess` (waits) · 7. `2026-12-26-franklin-expedition` (waits) · 8. `2026-12-26-montauk-project` (waits) · 9. `2026-12-26-gateway-document` (waits) · 10. `2026-12-26-operation-northwoods` (waits) · 11. `2026-12-26-tuskegee-study` (waits) · 12. `2026-12-26-amityville-house` (waits) · 13. `2026-12-26-dybbuk-box` (waits) · 14. `2026-12-26-slender-man` (waits) · 15. `2026-12-26-ourang-medan` (waits) · 16. `2026-12-26-bermuda-legend` (waits) · 17. `2026-12-26-bloody-mary` (waits) · 18. `2026-12-26-mothman` (waits) · 19. `2026-12-26-bohemian-grove` (waits) · 20. `2026-12-26-sodder-children` (waits) · 21. `2026-12-26-bell-witch` (waits) · 22. `2026-12-26-devils-footprints` (waits) · 23. `2026-12-26-joint-video-review` (waits) · 24. `style` (waits)
-- **ChatGPT:** `2026-12-27-true-survival-stories` (now)
+- **Claude:** `2026-12-27-real-places-nightmares` (now) · `2026-12-27-conspiracy-evidence` (now) · `2026-12-26-top10flipbook-alien-places` (now) · 1. `2026-12-26-black-eyed-children` (waits) · 2. `2026-12-26-lead-masks` (waits) · 3. `2026-12-26-empty-lighthouse` (waits) · 4. `2026-12-26-dan-cooper` (waits) · 5. `2026-12-26-hinterkaifeck` (waits) · 6. `2026-12-26-blood-countess` (waits) · 7. `2026-12-26-franklin-expedition` (waits) · 8. `2026-12-26-montauk-project` (waits) · 9. `2026-12-26-gateway-document` (waits) · 10. `2026-12-26-operation-northwoods` (waits) · 11. `2026-12-26-tuskegee-study` (waits) · 12. `2026-12-26-amityville-house` (waits) · 13. `2026-12-26-dybbuk-box` (waits) · 14. `2026-12-26-slender-man` (waits) · 15. `2026-12-26-ourang-medan` (waits) · 16. `2026-12-26-bermuda-legend` (waits) · 17. `2026-12-26-bloody-mary` (waits) · 18. `2026-12-26-mothman` (waits) · 19. `2026-12-26-bohemian-grove` (waits) · 20. `2026-12-26-sodder-children` (waits) · 21. `2026-12-26-bell-witch` (waits) · 22. `2026-12-26-devils-footprints` (waits) · 23. `2026-12-26-joint-video-review` (waits) · 24. `style` (waits)
+- **ChatGPT:** `2026-12-27-mind-tricks` (now) · `2026-12-27-true-survival-stories` (now)
 
 ## Ask the Story Manager
 
