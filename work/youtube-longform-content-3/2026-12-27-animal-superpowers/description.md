@@ -22,11 +22,11 @@ CHAPTERS (estimates, final times come from the finished video)
 2:33 #8 Bombardier beetle
 3:35 #7 Octopus
 4:30 #6 Bar-tailed godwit
-5:36 #5 Pistol shrimp
-6:46 #4 Axolotl
-7:47 #3 Wood frog
-8:54 #2 Immortal jellyfish
-9:52 #1 Tardigrade
+5:33 #5 Pistol shrimp
+6:43 #4 Axolotl
+7:46 #3 Wood frog
+8:53 #2 Immortal jellyfish
+9:51 #1 Tardigrade
 
 The drawings are simplified illustrations. The photos marked REAL PHOTO are real.
 

@@ -1,6 +1,6 @@
 # Timed picture plan: 10 Animals With Real-Life Superpowers
 
-About 11:30 in total. The times follow the narration and move with the recorded voice.
+About 11:32 in total. The times follow the narration and move with the recorded voice.
 
 ## Rules for every scene
 
@@ -9,6 +9,7 @@ About 11:30 in total. The times follow the narration and move with the recorded 
 - The animals act the story out. Something moves in every shot: no still pictures that only slide or zoom.
 - Movement follows the real animal: a godwit flaps and does not glide for long, an axolotl walks slowly under water, a tardigrade has eight legs.
 - Each number starts with one real photo, with the maker's name in the picture.
+- **The species name stands small on every number card.** The facts belong to that species, for example the tokay gecko, not to all geckos.
 - Cut-away drawings and slow motion carry the small label ILLUSTRATION.
 - No blood, no wounds, no bites.
 
@@ -36,7 +37,7 @@ About 11:30 in total. The times follow the narration and move with the recorded 
 | Time | Picture and movement |
 |---|---|
 | 1:35 | Page turn, number card and real photo |
-| 1:38 | Brown Amazon water, roots, half-light. The eel glides past. A voltmeter climbs to 860. |
+| 1:38 | Brown Amazon water, roots, half-light. The eel glides past. A voltmeter climbs to 860. Label: ELECTROPHORUS VOLTAI, ONE MEASURED EEL. |
 | 1:52 | See-through eel: rows of cells light up one after another, like batteries in a torch. |
 | 2:05 | The pulse reaches a fish; its nerve lights up, the fish goes stiff mid-swim. |
 | 2:19 | **Hide-and-seek scene:** a fish behind a leaf. Two pulses, one twitch, rings in the water, the eel turns its head. Cut before the bite. |
@@ -49,7 +50,7 @@ About 11:30 in total. The times follow the narration and move with the recorded 
 | 2:36 | Forest floor at beetle height. An ant comes too close. |
 | 2:51 | Cut-away beetle drawn as a tiny lab: two liquids, a second chamber, a spark. Label: ABOUT 100 °C. |
 | 3:05 | The spray in slow motion, split into separate puffs. Label: HUNDREDS OF PULSES A SECOND. |
-| 3:20 | **Little stage play:** toad swallows beetle; clock spins; a muffled pop, the belly bumps; the toad looks worried, opens its mouth, the beetle walks out and shakes its legs. No vomit shown. |
+| 3:20 | **Little stage play** (label: JAPANESE TOAD EXPERIMENT, 2018)**:** toad swallows beetle; clock spins; a muffled pop, the belly bumps; the toad looks worried, opens its mouth, the beetle walks out and shakes its legs. No vomit shown. |
 
 ## 7 · Octopus (3:35 to 4:30)
 
@@ -61,73 +62,73 @@ About 11:30 in total. The times follow the narration and move with the recorded 
 | 4:04 | Smooth skin rises into bumps until it matches the seaweed. |
 | 4:17 | The same reef in colour, then in grey, labelled WITH ONE KIND OF COLOUR SENSOR. A question mark forms in dots on its skin. |
 
-## 6 · Bar-tailed godwit (4:30 to 5:36)
+## 6 · Bar-tailed godwit (4:30 to 5:33)
 
 | Time | Picture and movement |
 |---|---|
 | 4:30 | Page turn, number card and real photo |
 | 4:33 | Autumn mudflats in Alaska. A round bird eats and eats. |
-| 4:49 | **Map as a flipbook:** one line crosses the Pacific while a day counter runs from 1 to 11. Day, night, storm, stars behind the bird. |
-| 5:05 | Cut-away bird: fuel gauge at half, the stomach shrinks. Labels: FAT, SMALLER GUT. |
-| 5:20 | It lands on a Tasmanian beach, wobbles, and starts to eat. Label: ABOUT 13,560 KM. |
+| 4:48 | **Map as a flipbook:** one line crosses the Pacific while a day counter runs from 1 to 11. Day, night, storm, stars behind the bird. |
+| 5:03 | Cut-away bird: fuel gauge at half, the stomach shrinks. Labels: FAT, SMALLER GUT. |
+| 5:18 | It lands on a Tasmanian beach, wobbles, and starts to eat. Label: ABOUT 13,560 KM. |
 
-## 5 · Pistol shrimp (5:36 to 6:46)
-
-| Time | Picture and movement |
-|---|---|
-| 5:36 | Page turn, number card and real photo |
-| 5:39 | Reef floor, a ruler shows its size. The big claw opens like a door. |
-| 5:56 | **Super slow motion in five frames:** snap, jet, low pressure, bubble, collapse. Labels appear one by one. |
-| 6:12 | A thermometer shoots up beside the bubble and falls straight back. A tiny flash. Label: FOR A TINY MOMENT. |
-| 6:29 | A small prey animal tips over, dazed. The shrimp blows on its claw like a cowboy. |
-
-## 4 · Axolotl (6:46 to 7:47)
+## 5 · Pistol shrimp (5:33 to 6:43)
 
 | Time | Picture and movement |
 |---|---|
-| 6:46 | Page turn, number card and real photo |
-| 6:49 | A dark canal in Xochimilco. The axolotl smiles into the picture. One leg is already shorter; no injury shown. |
-| 7:03 | **Building site inside the leg:** cells with small helmets hold name tags BONE, MUSCLE, SKIN and rebuild it, toe by toe. Label: DAYS, THEN WEEKS. |
-| 7:18 | A see-through axolotl with heart and brain softly lit. |
-| 7:33 | The camera pulls back: its lake becomes a narrow canal with a city around it. Quiet moment. |
+| 5:33 | Page turn, number card and real photo |
+| 5:36 | Reef floor, a ruler shows its size. The big claw opens like a door. |
+| 5:53 | **Super slow motion in five frames:** snap, jet, low pressure, bubble, collapse. Labels appear one by one. |
+| 6:10 | A thermometer shoots up beside the bubble and falls straight back. A tiny flash. Label: FOR A TINY MOMENT. |
+| 6:26 | A small prey animal tips over, dazed. The shrimp blows on its claw like a cowboy. |
 
-## 3 · Wood frog (7:47 to 8:54)
-
-| Time | Picture and movement |
-|---|---|
-| 7:47 | Page turn, number card and real photo |
-| 7:50 | Snow falls on dead leaves. We sink below them and find the frog. A heart line goes flat. |
-| 8:06 | Cell view: ice grows between the cells, sugar arrives as small lanterns inside. Label: ICE OUTSIDE THE CELLS. |
-| 8:22 | A calendar runs through the winter: ABOUT 6 MONTHS. The sun returns. Drip. The heart line jumps once. Then again. |
-| 8:38 | Breath, stretch, hop. The leaf falls back where the frog was. |
-
-## 2 · Immortal jellyfish (8:54 to 9:52)
+## 4 · Axolotl (6:43 to 7:46)
 
 | Time | Picture and movement |
 |---|---|
-| 8:54 | Page turn, number card and real photo |
-| 8:57 | A fingertip next to the jellyfish for size, then deep blue water. |
-| 9:11 | Normal life as a straight road: polyp, adult, end. Then a second road curls back. Label: LIFE CYCLE. |
-| 9:24 | The jellyfish sinks, folds into a ball, and a small branching polyp grows out. A butterfly becomes a caterpillar in a thought bubble. |
-| 9:38 | A fish swims up behind the proud jellyfish. Cut to black on "lunch". |
+| 6:43 | Page turn, number card and real photo |
+| 6:46 | A dark canal in Xochimilco. The axolotl smiles into the picture. One leg is already shorter; no injury shown. |
+| 7:01 | **Building site inside the leg:** cells with small helmets hold name tags BONE, MUSCLE, SKIN and rebuild it, toe by toe. Label: DAYS, THEN WEEKS. |
+| 7:16 | A see-through axolotl with heart and brain softly lit. |
+| 7:31 | The camera pulls back: its lake becomes a narrow canal with a city around it. Quiet moment. |
 
-## 1 · Tardigrade (9:52 to 11:03)
-
-| Time | Picture and movement |
-|---|---|
-| 9:52 | Page turn, number card and real photo |
-| 9:55 | Rain on a mossy wall. We dive into one drop. A water bear strolls by. Label: SMALLER THAN 1 MM. |
-| 10:12 | The drop dries; it pulls in its legs and becomes a small barrel. A pause sign appears. |
-| 10:29 | **Three test rooms, one page flip each:** ice, heat, pressure. The barrel does nothing at all. |
-| 10:46 | Rocket, orbit, a lid opens to the stars. Back on Earth: one drop of water, a leg, eight legs, and it walks towards the camera. |
-
-## Ending (11:03 to 11:26)
+## 3 · Wood frog (7:46 to 8:53)
 
 | Time | Picture and movement |
 |---|---|
-| 11:03 | All ten animals on one flipbook page, each doing its trick. |
-| 11:10 | The explorer tries powers on: sticks to a wall, changes colour, shrinks to dot size. |
-| 11:18 | The page turns to the logo, with room for two video cards. |
+| 7:46 | Page turn, number card and real photo |
+| 7:49 | Snow falls on dead leaves. We sink below them and find the frog. A heart line goes flat. |
+| 8:05 | Cell view: ice grows between the cells, sugar arrives as small lanterns inside. Label: ICE OUTSIDE THE CELLS. |
+| 8:21 | A calendar runs through the winter: ABOUT 6 MONTHS. The sun returns. Drip. The heart line jumps once. Then again. |
+| 8:37 | Breath, stretch, hop. The leaf falls back where the frog was. |
+
+## 2 · Immortal jellyfish (8:53 to 9:51)
+
+| Time | Picture and movement |
+|---|---|
+| 8:53 | Page turn, number card and real photo |
+| 8:56 | A fingertip next to the jellyfish for size, then deep blue water. |
+| 9:10 | Normal life as a straight road: polyp, adult, end. Then a second road curls back. Label: LIFE CYCLE. |
+| 9:23 | The jellyfish sinks, folds into a ball, and a small branching polyp grows out. A butterfly becomes a caterpillar in a thought bubble. |
+| 9:37 | A fish swims up behind the proud jellyfish. Cut to black on "lunch". |
+
+## 1 · Tardigrade (9:51 to 11:05)
+
+| Time | Picture and movement |
+|---|---|
+| 9:51 | Page turn, number card and real photo |
+| 9:54 | Rain on a mossy wall. We dive into one drop. A water bear strolls by. Label: SMALLER THAN 1 MM. |
+| 10:11 | The drop dries; it pulls in its legs and becomes a small barrel. A pause sign appears. |
+| 10:29 | **Three test rooms, one page flip each:** ice, heat, pressure. Each room has its own barrel, because these were different experiments. |
+| 10:47 | Rocket, orbit, a lid opens to the stars. Back on Earth: one drop of water, a leg, eight legs, and it walks towards the camera. |
+
+## Ending (11:05 to 11:28)
+
+| Time | Picture and movement |
+|---|---|
+| 11:05 | All ten animals on one flipbook page, each doing its trick. |
+| 11:12 | The explorer tries powers on: sticks to a wall, changes colour, shrinks to dot size. |
+| 11:20 | The page turns to the logo, with room for two video cards. |
 
 ## Comparisons used, and why they are fair
 

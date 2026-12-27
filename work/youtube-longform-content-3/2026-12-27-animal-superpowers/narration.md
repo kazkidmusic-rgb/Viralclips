@@ -1,6 +1,6 @@
 # Narration: 10 Animals With Real-Life Superpowers
 
-**1469 words, about 11:30 at 135 words per minute**, with the 3-second logo opening, a short number card before each animal and 4 seconds at the end. The times are estimates until the voice is recorded.
+**1474 words, about 11:32 at 135 words per minute**, with the 3-second logo opening, a short number card before each animal and 4 seconds at the end. The times are estimates until the voice is recorded.
 
 Voice: the channel's calm, curious male voice. Bracketed headings are not spoken. Every claim is explained in [research.md](research.md).
 
@@ -50,15 +50,15 @@ Then it changes its shape too. Other muscles push up bumps, so smooth skin sudde
 
 Now for the mystery. As far as we know, most octopuses are colour blind. So how can an animal match colours it may not even see? Scientists have ideas, but nobody has the full answer yet.
 
-## 6 · Bar-tailed godwit (4:30 to 5:36)
+## 6 · Bar-tailed godwit (4:30 to 5:33)
 
 Number six. The bar-tailed godwit. It doesn't look like a record breaker. But in October 2022, a young bird with a tiny tracker left Alaska, and flew out over the Pacific Ocean.
 
-One day passed. Then three. Then seven. It didn't stop to eat. It didn't stop to drink. It can't rest on the water like a duck. Eleven days later, it landed in Tasmania, Australia. It had travelled about thirteen thousand, five hundred and sixty kilometres, without a single stop.
+One day passed. Then three. Then seven. The tracker showed no stop to eat, and no stop to rest. Eleven days later, it landed in Tasmania, Australia. It had travelled about thirteen thousand, five hundred and sixty kilometres, without a single recorded stop.
 
 How? Before the trip, a godwit eats until about half of its body is fat. That's the fuel. And its digestive organs shrink, because you don't need a big stomach if you're not going to eat. It basically rebuilds itself into a long-distance aircraft. How it sleeps on the way, or if it sleeps at all, is still a mystery.
 
-## 5 · Pistol shrimp (5:36 to 6:46)
+## 5 · Pistol shrimp (5:33 to 6:43)
 
 Number five. The pistol shrimp. It's only a few centimetres long, and one claw is much too big. That claw is its weapon. But it never has to touch its target.
 
@@ -66,17 +66,17 @@ Let's slow it down. The claw snaps shut. A small plunger pushes water out in a v
 
 For a tiny moment, it even makes a flash of light. From that flash, scientists worked out that the inside of the bubble reaches at least four thousand, seven hundred degrees Celsius. That's getting close to the surface of the Sun. It's far too small and too short to heat the water around it. But it's real, and it was made by a shrimp.
 
-## 4 · Axolotl (6:46 to 7:47)
+## 4 · Axolotl (6:43 to 7:46)
 
 Number four. The axolotl, a salamander from Mexico with a face that always seems to smile.
 
 If you lose a leg, your body closes the wound and leaves a scar. An axolotl does something else. Skin quickly covers the wound, and under it, a small bump of cells begins to grow. Those cells keep a kind of memory of the tissue they came from. Step by step, they build bone, muscle, skin, and finally, toes. A new leg, in the right place, with the right shape.
 
-It can also repair parts of its heart, and even parts of its brain. That's why laboratories all over the world study it.
+Depending on the injury, it can also repair parts of its heart, and even parts of its brain. That's why laboratories all over the world study it.
 
 But there's a sad twist. In the wild, the axolotl is critically endangered. The animal that can rebuild itself can't rebuild its home.
 
-## 3 · Wood frog (7:47 to 8:54)
+## 3 · Wood frog (7:46 to 8:53)
 
 Number three. The wood frog. It's winter in Alaska. Under the leaves lies a frog as hard as a stone. It isn't breathing. Its heart isn't beating. Around two thirds of the water in its body has turned to ice.
 
@@ -84,7 +84,7 @@ For almost any animal, that would be the end. Ice cuts and crushes living cells.
 
 And then, spring. The ice melts. For a while, nothing happens. Then, one heartbeat. Then another. The frog takes a breath, stretches its legs, and hops off to find a partner, as if nothing happened.
 
-## 2 · Immortal jellyfish (8:54 to 9:52)
+## 2 · Immortal jellyfish (8:53 to 9:51)
 
 Number two. A jellyfish smaller than your fingernail, called Turritopsis dohrnii. Most people know it as the immortal jellyfish.
 
@@ -92,14 +92,14 @@ A normal jellyfish starts as a small polyp, a bit like a tiny plant on the sea f
 
 In the laboratory, scientists saw no clear limit to how often it can do this. But immortal doesn't mean invincible. Plenty of sea animals can still eat it. It can escape old age. It can't escape lunch.
 
-## 1 · Tardigrade (9:52 to 11:03)
+## 1 · Tardigrade (9:51 to 11:05)
 
 And number one. You may have walked past it today. It lives in wet moss, it has eight chubby legs, and it's usually smaller than one millimetre. Meet the tardigrade, also called the water bear.
 
-When its world dries out, it pulls in its legs, loses almost all its water, and curls up into a tiny barrel. Its life switches to pause. In that state, tardigrades have survived cold close to absolute zero, heat of almost one hundred degrees, and crushing pressure. Two of them were frozen for thirty years, and woke up.
+When its world dries out, it pulls in its legs, loses almost all its water, and curls up into a tiny barrel. Its life switches to pause. In that state, in different experiments, tardigrades have survived cold close to absolute zero, heat of almost one hundred degrees, and crushing pressure. And in another study, two of them woke up after thirty years in a freezer.
 
 So in 2007, scientists sent dried tardigrades into orbit, and opened the box. No air. No pressure. Just space. Back on Earth, they added water. And the tardigrades began to walk. Only a few survived the full, unfiltered sunlight as well. So no, they aren't indestructible. But no other animal on our list has faced so much, and come back.
 
-## Ending (11:03 to 11:26)
+## Ending (11:05 to 11:28)
 
 Ten animals, and not one of them needed a cape. Just millions of years of evolution. So, if you could have one of these powers, which would you choose? Tell us in the comments. And if you like real things that sound impossible, subscribe, and turn the page with us next time.
