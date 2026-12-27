@@ -7,3 +7,9 @@ Latest narration: narration-v3.md. qa-corrections-v3.md records source and credi
 
 ## Revision 4
 Latest narration: narration-v4.md. Corrected Fisher's search chronology per T3 review. claims-v4.md and photo-rights-review-v2.md align with countdown order. description.md references the 138 DAYS thumbnail brief. Original images, final license choices and recorded timing remain unverified. Await owner content review.
+
+## Revision 5 — Humanizer
+
+Latest narration: narration-v5.md. Claims: claims-v5.md. Packaging: description-v5.md. Changes and source checks: qa-corrections-v5.md. Removed the canyon transition, Zion source commentary, Joshua Tree production aside, Rainier predictability line, Sol Duc abstract recap, Mawson meta sentence and Elephant Island lesson. Combined Rainier visibility and phone details. Retained the Sol Duc Saturday fall, Sunday report, Tuesday search and Wednesday evacuation. Added route details and Seven Stream search details from the existing NPS sources to maintain length.
+
+Photo-rights-review-v2.md and thumbnail-brief-v3.md remain the current visual planning documents. Original image inspection, final licensing and recorded timing remain production preflight. Earlier versions remain available. Await owner content review. No production or publication authorization.
