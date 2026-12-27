@@ -29,7 +29,8 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 
 ### 9. Electric eel
 - **Established:** one *E. voltai* was measured at 860 volts, the strongest known living source of electricity. [de Santana et al., 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6736962/) (full text). It is one measured animal, so the script says "one eel".
-- **Established:** the shock activates the nerves that control the prey's muscles, so the whole body tightens. Pairs of quick pulses make hidden prey twitch, and the eel feels the movement in the water. Eels also leap from the water against a threat. [Catania, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6646469/) (full text).
+- **Established:** the shock activates the nerves that control the prey's muscles, so the whole body tightens. Two or three quick pulses make hidden prey twitch, and the eel feels the movement in the water. Eels also leap from the water against a threat. [Catania, 2019](https://pmc.ncbi.nlm.nih.gov/articles/PMC6646469/) (full text).
+- **Two or three pulses:** [Catania, 2014](https://pubmed.ncbi.nlm.nih.gov/25477462/) (abstract, found by Work).
 - **Established:** the eel also uses the strong pulses to track moving prey. [Catania, 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4667699/) (full text).
 - **Careful:** high voltage alone does not tell you how dangerous a shock is. No claim about killing people or horses.
 
@@ -43,12 +44,14 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 - **Established:** the colour comes from elastic bags of pigment, controlled by muscles and nerves. Most octopuses, squid and cuttlefish are colour blind, with one visual pigment. [How et al., 2017](https://pmc.ncbi.nlm.nih.gov/articles/PMC5474490/) (full text).
 - **Established:** muscles push up bumps in the skin. [Allen et al., 2014](https://sites.pitt.edu/~velankar/www/papers/JMorphAllen2014.pdf) (summary).
 - **Reported by a leading researcher:** a change can take as little as a fifth of a second. [Hanlon, Science Friday](https://www.sciencefriday.com/articles/secrets-of-cephalopod-camouflage/) (summary). The script says "in less than a second".
+- **An idea, not proof:** [Stubbs and Stubbs](https://pubmed.ncbi.nlm.nih.gov/27382180/) explain with a model how the eye might still tell colours apart (abstract, found by Work).
 - **Not solved:** how a colour-blind animal matches colours so well.
 
 ### 6. Bar-tailed godwit
 - **Established:** nine tracked birds flew non-stop over the Pacific, up to 11,680 km in up to 9.4 days. The paper names sleep and dehydration as open puzzles. [Gill et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2664343/) (full text).
 - **Record:** a young bird, tag 234684, flew about 13,560 km from Alaska to Tasmania in 11 days in October 2022. [Guinness World Records](https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird) (summary).
-- **Established:** about 55% of the body can be fat at departure. [Piersma and Gill, 1998](https://sora.unm.edu/sites/default/files/journals/auk/v115n01/p0196-p0203.pdf) (abstract). Digestive organs are smaller in departing birds. [Piersma, Gill and Ruthrauff, 2021](https://www.usgs.gov/publications/physiomorphic-transformation-extreme-endurance-migrants-revisiting-case-bar-tailed) (summary).
+- **The same flight, reported by the tracking team:** [USGS](https://www.usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record) gives 8,425 miles, about 13,560 km, in 11 days (summary, found by Work).
+- **Established:** about 55% of the body was fat in birds measured at departure. [Piersma and Gill, 1998](https://sora.unm.edu/sites/default/files/journals/auk/v115n01/p0196-p0203.pdf) (abstract). Digestive organs are smaller in departing birds. [Piersma, Gill and Ruthrauff, 2021](https://www.usgs.gov/publications/physiomorphic-transformation-extreme-endurance-migrants-revisiting-case-bar-tailed) (summary).
 - **Not solved:** whether and how they sleep on the way.
 
 ### 5. Pistol shrimp
@@ -60,12 +63,13 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 
 ### 4. Axolotl
 - **Established:** salamanders can regrow full limbs and parts of the brain and heart. A pool of cells called a blastema rebuilds the limb, and healing without a scar is needed for it. [2021 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC8186737/) (full text).
+- **Heart and brain:** [Cano-Martínez et al.](https://pubmed.ncbi.nlm.nih.gov/21147570/) and [Amamoto et al.](https://pubmed.ncbi.nlm.nih.gov/27156560/) (abstracts, found by Work). Parts, not full repair of every function.
 - **Established:** the cells remember which tissue they came from. [Kragl et al., 2009](https://doi.org/10.1038/nature08152) (abstract).
 - **Established:** wild axolotls are critically endangered. [2022 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC9536427/) (full text).
 - **Careful:** no population number, because surveys used different methods. Do not say "any organ" or "endlessly".
 
 ### 3. Wood frog
-- **Established:** the frog survives with about 65 to 70% of its body water as ice, outside the cells. (Summary of several papers.) The script says "around two thirds".
+- **Established:** the frog survives with about 65 to 70% of its body water as ice, outside the cells. [A study with heat measurements](https://doi.org/10.1016/0306-4565(92)90064-M) found 65.4% at −2.5 °C (abstract, found by Work). The script says "around two thirds".
 - **Established:** Alaskan frogs survived freezing at −16 °C in the laboratory. Urea builds up before winter, and the liver releases glucose when freezing starts. Organs lose up to two thirds of their water. [Costanzo et al., 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4331536/) (full text).
 - **Established:** wild frogs in Alaska stayed frozen for 193 days on average (plus or minus 11), and all survived. [Larson et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24737762/) (abstract). The script says "about six months".
 - **Established:** the heart keeps beating for hours while the frog freezes, then stops completely and breathing stops. [Costanzo, NOVA](https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/) and [US National Park Service](https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm) (summary).
@@ -82,6 +86,7 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 - **Established:** dried tardigrades survived the vacuum of space on the FOTON-M3 flight in 2007. Only a few also survived the full solar radiation. [Jönsson et al., 2008](https://elib.dlr.de/55523/) (abstract).
 - **Established:** a protein called Dsup reduced X-ray damage to DNA in human cells by about 40%. [Hashimoto et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5034306/) (full text).
 - **Established:** two animals woke up after 30.5 years at −20 °C. [Tsujimoto et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26724522/) (abstract).
+- **Differs per species:** [heat experiment](https://pubmed.ncbi.nlm.nih.gov/19732016/) (abstract, found by Work). The script says "some species" and "in different experiments".
 - **Careful:** they are not indestructible. Not every species can do this, and it works mainly when they are dry. Other dried animals share part of this power.
 
 ## Animals left out
