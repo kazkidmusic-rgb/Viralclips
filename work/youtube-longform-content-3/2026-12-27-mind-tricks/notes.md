@@ -6,3 +6,6 @@ Use original diagrams and newly created demonstrations. Do not reproduce protect
 
 ## Revision 3
 Latest narration-v3.md, claims-v3.md, interaction-plan-v3.md, qa-corrections-v3.md and photo-rights-review-v2.md incorporate Lui's T3 and Humanizer feedback. Unrelated portrait excluded. Demonstrations, original recordings, image rights/crops and actual runtime remain production preflight. Request one content recheck.
+
+## Content recheck complete
+Lui passed narration v3. description.md now says ten effects and several interactive demonstrations. No narration changes. Original demonstrations, rights/crops, encoded pixel equality and recorded timing remain production preflight. SAME SIZE? is a thumbnail concept only.
