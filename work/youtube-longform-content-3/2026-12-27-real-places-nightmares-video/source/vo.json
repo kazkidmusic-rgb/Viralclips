@@ -1,0 +1,828 @@
+[
+{
+"sec": "Opening",
+"par": 0,
+"text": "Imagine waking up in a town where the houses still stand, but almost nobody lives there.",
+"start": 0.625,
+"end": 6.755
+},
+{
+"sec": "Opening",
+"par": 0,
+"text": "Now picture a cave entrance opening beneath a forest, or a lake bed crossed by tracks with a rock at the end of each one.",
+"start": 7.258,
+"end": 15.022
+},
+{
+"sec": "Opening",
+"par": 0,
+"text": "All ten stops are in the United States.",
+"start": 15.525,
+"end": 17.977
+},
+{
+"sec": "Opening",
+"par": 0,
+"text": "Their stories are stranger when you know what actually happened.",
+"start": 18.481,
+"end": 22.125
+},
+{
+"sec": "Opening",
+"par": 0,
+"text": "We're counting down ten unsettling places, from an island prison to a mountainside where the ground itself seems to breathe.",
+"start": 23.028,
+"end": 31.685
+},
+{
+"sec": "Opening",
+"par": 0,
+"text": "Our ranking is about atmosphere.",
+"start": 32.188,
+"end": 34.076
+},
+{
+"sec": "Opening",
+"par": 0,
+"text": "We'll keep the evidence separate from the stories people tell.",
+"start": 34.579,
+"end": 37.813
+},
+{
+"sec": "10 Alcatraz",
+"par": 0,
+"text": "Look across San Francisco Bay and you'll see an island with a prison standing above the water.",
+"start": 42.766,
+"end": 48.807
+},
+{
+"sec": "10 Alcatraz",
+"par": 0,
+"text": "From the city, it can look close enough to reach.",
+"start": 49.31,
+"end": 51.956
+},
+{
+"sec": "10 Alcatraz",
+"par": 0,
+"text": "Inside the cell blocks, the view changes.",
+"start": 52.459,
+"end": 54.867
+},
+{
+"sec": "10 Alcatraz",
+"par": 0,
+"text": "Narrow spaces repeat down the corridor, and the walls turn an ordinary footstep into an echo.",
+"start": 55.37,
+"end": 61.664
+},
+{
+"sec": "10 Alcatraz",
+"par": 1,
+"text": "Alcatraz served as a military prison before becoming a federal penitentiary.",
+"start": 62.717,
+"end": 68.039
+},
+{
+"sec": "10 Alcatraz",
+"par": 1,
+"text": "The federal prison closed in nineteen sixty-three.",
+"start": 68.542,
+"end": 71.542
+},
+{
+"sec": "10 Alcatraz",
+"par": 1,
+"text": "Its history didn't end there, and the island is now a place where visitors can learn about incarceration.",
+"start": 72.045,
+"end": 78.889
+},
+{
+"sec": "10 Alcatraz",
+"par": 1,
+"text": "Stand in the corridor and look along the rows of doors.",
+"start": 79.392,
+"end": 82.991
+},
+{
+"sec": "10 Alcatraz",
+"par": 1,
+"text": "Then imagine what it would mean to have someone else decide when yours could open.",
+"start": 83.494,
+"end": 88.535
+},
+{
+"sec": "9 Kennecott",
+"par": 0,
+"text": "In Alaska, the buildings at Kennecott rise against a mountain landscape.",
+"start": 92.988,
+"end": 97.77
+},
+{
+"sec": "9 Kennecott",
+"par": 0,
+"text": "The old copper mining complex was developed in the early twentieth century.",
+"start": 98.274,
+"end": 103.039
+},
+{
+"sec": "9 Kennecott",
+"par": 0,
+"text": "Some buildings have stood abandoned for decades, leaving a record of the work that once filled this place.",
+"start": 103.543,
+"end": 109.843
+},
+{
+"sec": "9 Kennecott",
+"par": 1,
+"text": "The mill rises fourteen stories.",
+"start": 110.896,
+"end": 113.079
+},
+{
+"sec": "9 Kennecott",
+"par": 1,
+"text": "The mine shut down in nineteen thirty-eight, leaving that enormous industrial structure behind.",
+"start": 113.582,
+"end": 119.893
+},
+{
+"sec": "9 Kennecott",
+"par": 1,
+"text": "The buildings belonged to an industrial system that moved and processed ore.",
+"start": 120.396,
+"end": 125.089
+},
+{
+"sec": "9 Kennecott",
+"par": 1,
+"text": "Their scale makes more sense once you think about the material that passed through them.",
+"start": 125.593,
+"end": 130.433
+},
+{
+"sec": "9 Kennecott",
+"par": 2,
+"text": "The National Park Service works to preserve the historic site.",
+"start": 131.486,
+"end": 135.292
+},
+{
+"sec": "9 Kennecott",
+"par": 2,
+"text": "Old mining areas can contain unstable ground, so don't treat a photograph as an invitation to wander into closed structures.",
+"start": 135.795,
+"end": 144.534
+},
+{
+"sec": "9 Kennecott",
+"par": 2,
+"text": "The view from a safe position tells the story well enough.",
+"start": 145.038,
+"end": 148.64
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 0,
+"text": "A dark opening in the ground can make the landscape feel suddenly much deeper.",
+"start": 153.094,
+"end": 157.996
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 0,
+"text": "At Carlsbad Cavern in New Mexico, the Natural Entrance trail descends around seven hundred and fifty feet.",
+"start": 158.499,
+"end": 165.806
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 0,
+"text": "Beyond the steep entrance lies the enormous Big Room.",
+"start": 167.01,
+"end": 170.474
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 0,
+"text": "The Big Room is the largest single cave chamber by volume in North America, according to the National Park Service.",
+"start": 170.977,
+"end": 178.676
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 1,
+"text": "The names of some formations sound like things from a nightmare.",
+"start": 179.73,
+"end": 183.381
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 1,
+"text": "There's Devil's Spring and the Whale's Mouth.",
+"start": 183.884,
+"end": 186.177
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 1,
+"text": "The names describe shapes people see in the stone.",
+"start": 187.881,
+"end": 190.585
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 2,
+"text": "Try imagining the room without a light.",
+"start": 191.638,
+"end": 193.933
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 2,
+"text": "The ceiling doesn't disappear, but your ability to judge its distance does.",
+"start": 194.436,
+"end": 199.206
+},
+{
+"sec": "8 Carlsbad Cavern",
+"par": 2,
+"text": "That gap between the rock around you and what you can see is what makes this stop so unsettling.",
+"start": 199.709,
+"end": 205.533
+},
+{
+"sec": "7 Nāhuku",
+"par": 0,
+"text": "At number seven, we step from Hawaiian rainforest into a passage made by lava.",
+"start": 209.987,
+"end": 215.303
+},
+{
+"sec": "7 Nāhuku",
+"par": 0,
+"text": "Nāhuku, also called Thurston Lava Tube, is a hollow route through cooled volcanic rock.",
+"start": 215.806,
+"end": 222.05
+},
+{
+"sec": "7 Nāhuku",
+"par": 0,
+"text": "Molten lava once flowed here.",
+"start": 222.554,
+"end": 224.497
+},
+{
+"sec": "7 Nāhuku",
+"par": 0,
+"text": "When the flow stopped and the rock cooled, it left an empty tube behind.",
+"start": 225.0,
+"end": 229.434
+},
+{
+"sec": "7 Nāhuku",
+"par": 1,
+"text": "Picture the flow moving through a channel.",
+"start": 230.487,
+"end": 232.723
+},
+{
+"sec": "7 Nāhuku",
+"par": 1,
+"text": "The outside cools while hot material continues moving inside.",
+"start": 233.226,
+"end": 237.71
+},
+{
+"sec": "7 Nāhuku",
+"par": 1,
+"text": "When the supply ends, lava can drain away and leave a passage you can walk through today.",
+"start": 238.214,
+"end": 243.741
+},
+{
+"sec": "7 Nāhuku",
+"par": 2,
+"text": "The entrance makes the change feel especially sudden.",
+"start": 244.794,
+"end": 247.804
+},
+{
+"sec": "7 Nāhuku",
+"par": 2,
+"text": "Behind you are plants and daylight.",
+"start": 248.307,
+"end": 250.136
+},
+{
+"sec": "7 Nāhuku",
+"par": 2,
+"text": "Ahead is a low, dark ceiling.",
+"start": 250.639,
+"end": 252.358
+},
+{
+"sec": "7 Nāhuku",
+"par": 2,
+"text": "This is a delicate environment, so visitors should avoid touching its walls and hanging roots.",
+"start": 253.261,
+"end": 259.279
+},
+{
+"sec": "6 Bodie",
+"par": 0,
+"text": "Bodie sits in California's Sierra Nevada.",
+"start": 263.733,
+"end": 266.441
+},
+{
+"sec": "6 Bodie",
+"par": 0,
+"text": "At its peak, the gold mining town was home to nearly ten thousand people.",
+"start": 266.945,
+"end": 271.626
+},
+{
+"sec": "6 Bodie",
+"par": 0,
+"text": "Only a fraction of its buildings remain.",
+"start": 273.03,
+"end": 275.174
+},
+{
+"sec": "6 Bodie",
+"par": 0,
+"text": "The surviving town is now a state historic park.",
+"start": 275.978,
+"end": 279.335
+},
+{
+"sec": "6 Bodie",
+"par": 0,
+"text": "The state describes its preservation approach as arrested decay.",
+"start": 279.838,
+"end": 283.906
+},
+{
+"sec": "6 Bodie",
+"par": 1,
+"text": "That means the town's appearance tells a story about time.",
+"start": 285.259,
+"end": 288.521
+},
+{
+"sec": "6 Bodie",
+"par": 1,
+"text": "A street can retain the outline of a community long after the bustle that gave it life has gone.",
+"start": 289.025,
+"end": 295.241
+},
+{
+"sec": "6 Bodie",
+"par": 1,
+"text": "Buildings stand where people once lived and worked.",
+"start": 295.744,
+"end": 298.441
+},
+{
+"sec": "6 Bodie",
+"par": 1,
+"text": "The empty spaces between them invite you to imagine the sounds that are missing.",
+"start": 298.944,
+"end": 304.217
+},
+{
+"sec": "6 Bodie",
+"par": 2,
+"text": "People sometimes call places like this ghost towns.",
+"start": 305.67,
+"end": 308.967
+},
+{
+"sec": "6 Bodie",
+"par": 2,
+"text": "The word describes the town's decline.",
+"start": 309.47,
+"end": 311.663
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 0,
+"text": "At Death Valley's Racetrack Playa, rocks sit at the ends of long trails.",
+"start": 316.117,
+"end": 320.776
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 0,
+"text": "For years, researchers wondered exactly how they moved.",
+"start": 321.28,
+"end": 324.838
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 0,
+"text": "The answer they observed involved an unusual combination of shallow water, thin floating ice and light wind.",
+"start": 325.341,
+"end": 333.061
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 1,
+"text": "In December twenty thirteen, researchers observed more than sixty rocks moving in one event.",
+"start": 334.514,
+"end": 340.533
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 1,
+"text": "Floating ice just three to six millimeters thick broke into panels that pushed rocks across wet mud.",
+"start": 341.036,
+"end": 347.484
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 1,
+"text": "This explains the events they observed, and may help explain other tracks.",
+"start": 347.987,
+"end": 352.778
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 1,
+"text": "The rocks left tracks behind them.",
+"start": 353.281,
+"end": 355.18
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 1,
+"text": "The movement could be slow enough to miss unless you watched against a fixed point.",
+"start": 355.683,
+"end": 360.266
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 2,
+"text": "The surface is fragile.",
+"start": 361.32,
+"end": 362.816
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 2,
+"text": "Don't move the rocks or drive on the playa.",
+"start": 363.719,
+"end": 366.364
+},
+{
+"sec": "5 Racetrack Playa",
+"par": 2,
+"text": "The next visitor should be able to see the traces of a rare natural event without finding a track made by a vehicle.",
+"start": 367.468,
+"end": 374.897
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 0,
+"text": "Far from the mainland, a huge brick fort sits on Garden Key in the Dry Tortugas.",
+"start": 379.351,
+"end": 385.039
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 0,
+"text": "Construction began in eighteen forty-six.",
+"start": 386.142,
+"end": 388.764
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 0,
+"text": "The fort was never completed, and during the Civil War it served as a military prison.",
+"start": 389.667,
+"end": 395.206
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 1,
+"text": "From above, the structure looks like a geometric shape dropped into the sea.",
+"start": 396.26,
+"end": 401.198
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 1,
+"text": "From inside, the brick walls frame a much smaller piece of sky.",
+"start": 401.701,
+"end": 405.556
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 1,
+"text": "The National Park Service describes the fort's position beside an important shipping route.",
+"start": 406.959,
+"end": 412.716
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 1,
+"text": "Its isolation made sense to the people planning the fort, even as it made the construction project difficult.",
+"start": 413.22,
+"end": 419.79
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 2,
+"text": "There's a particular unease in a place built to hold people so far from shore.",
+"start": 420.843,
+"end": 426.0
+},
+{
+"sec": "4 Fort Jefferson",
+"par": 2,
+"text": "Remember that this was a working site with real people and difficult histories.",
+"start": 426.504,
+"end": 431.477
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 0,
+"text": "Under the ridges of Kentucky lies the world's longest known cave system.",
+"start": 435.93,
+"end": 440.822
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 0,
+"text": "Its passages occupy five levels, with the lowest active river level more than three hundred feet below the surface.",
+"start": 441.326,
+"end": 449.174
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 0,
+"text": "At Mammoth Cave, groundwater slowly dissolved limestone.",
+"start": 449.777,
+"end": 453.75
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 0,
+"text": "Water still moves through parts of the system, continuing the work that formed the cave.",
+"start": 454.653,
+"end": 459.976
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 1,
+"text": "Imagine a passage disappearing beyond the reach of your light.",
+"start": 461.029,
+"end": 464.851
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 1,
+"text": "A turn in the rock hides the next chamber, and the sound of water may travel farther than you expect.",
+"start": 465.354,
+"end": 471.812
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 1,
+"text": "The modern tour routes let visitors see a small part of a much larger underground system.",
+"start": 472.315,
+"end": 478.082
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 2,
+"text": "Water found the same cracks over a very long time.",
+"start": 479.436,
+"end": 482.555
+},
+{
+"sec": "3 Mammoth Cave",
+"par": 2,
+"text": "The result is a landscape beneath the landscape, with routes that don't follow the roads above.",
+"start": 483.058,
+"end": 489.124
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 0,
+"text": "At Yellowstone, a patch of ground can sound like something is stirring underneath it.",
+"start": 493.577,
+"end": 498.568
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 0,
+"text": "In the thermal basins, heated water and steam move through cracks in the rock.",
+"start": 499.072,
+"end": 503.905
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 0,
+"text": "Some acidic fluids help break the rock down into the material that makes a mudpot.",
+"start": 504.408,
+"end": 509.483
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 1,
+"text": "Norris is home to Steamboat Geyser, whose major eruptions are notoriously unpredictable.",
+"start": 510.537,
+"end": 516.885
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 1,
+"text": "A visitor can wait without knowing when the next one will come.",
+"start": 518.288,
+"end": 521.847
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 1,
+"text": "Watch the difference between a mudpot and a geyser.",
+"start": 522.35,
+"end": 525.252
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 1,
+"text": "A geyser can send water and steam into the air when conditions in its underground plumbing allow it.",
+"start": 525.755,
+"end": 532.111
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 1,
+"text": "Some erupt at fairly regular intervals.",
+"start": 532.614,
+"end": 535.224
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 1,
+"text": "Others are much less predictable.",
+"start": 535.728,
+"end": 537.628
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 2,
+"text": "The ground here is part of an active system.",
+"start": 538.681,
+"end": 541.476
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 2,
+"text": "That's why the safest view is from a designated path.",
+"start": 541.98,
+"end": 545.403
+},
+{
+"sec": "2 Yellowstone's Norris Geyser Basin",
+"par": 2,
+"text": "The most unsettling thing about the bubbling surface is how much of the process stays out of sight.",
+"start": 545.907,
+"end": 551.927
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 0,
+"text": "Our final stop is a hydrothermal area in California's Lassen Volcanic National Park.",
+"start": 556.68,
+"end": 563.502
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 0,
+"text": "The name is Bumpass Hell, and the landscape has steam vents, boiling pools and mudpots.",
+"start": 564.006,
+"end": 569.891
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 0,
+"text": "Rain and snow feed water into the system below the surface.",
+"start": 571.594,
+"end": 575.522
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 0,
+"text": "Hot rock heats it underground.",
+"start": 576.026,
+"end": 578.087
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 1,
+"text": "Some of that steam rises through fractures in the ground.",
+"start": 579.141,
+"end": 582.514
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 1,
+"text": "A vent can make a roaring sound, even when the visible opening looks small.",
+"start": 583.018,
+"end": 587.813
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 1,
+"text": "At Big Boiler, steam has been measured as high as one hundred and sixty-one degrees Celsius.",
+"start": 588.317,
+"end": 594.657
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 1,
+"text": "That's a recorded steam temperature, not the temperature of every pool.",
+"start": 595.161,
+"end": 599.584
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 2,
+"text": "The park warns that the ground around these features can be unstable and that acidic water and gases can be harmful.",
+"start": 600.637,
+"end": 608.064
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 2,
+"text": "Stay on marked trails.",
+"start": 608.567,
+"end": 610.027
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 2,
+"text": "The hidden danger earns the top spot.",
+"start": 610.53,
+"end": 612.906
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 2,
+"text": "Ground that looks solid can conceal boiling acidic water or mud beneath it.",
+"start": 613.409,
+"end": 618.349
+},
+{
+"sec": "1 Bumpass Hell",
+"par": 2,
+"text": "You can understand the geology and still feel uneasy looking at it.",
+"start": 618.852,
+"end": 623.275
+},
+{
+"sec": "Ending",
+"par": 0,
+"text": "Ten places, ten different reasons to stop and look twice.",
+"start": 627.729,
+"end": 631.428
+},
+{
+"sec": "Ending",
+"par": 0,
+"text": "Some hold the traces of people who once lived or worked there.",
+"start": 631.931,
+"end": 635.601
+},
+{
+"sec": "Ending",
+"par": 0,
+"text": "Others show water, heat and rock doing their slow work.",
+"start": 636.104,
+"end": 639.562
+},
+{
+"sec": "Ending",
+"par": 0,
+"text": "Which one would you least like to visit alone?",
+"start": 640.066,
+"end": 642.326
+},
+{
+"sec": "Ending",
+"par": 0,
+"text": "Tell us in the comments.",
+"start": 642.83,
+"end": 644.087
+},
+{
+"sec": "Ending",
+"par": 0,
+"text": "For more real places with extraordinary stories, join the next Top10Flipbook countdown.",
+"start": 644.59,
+"end": 650.565
+}
+]
