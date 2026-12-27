@@ -1,6 +1,6 @@
 # Narration: 10 Animals With Real-Life Superpowers
 
-**1512 words, about 11:49 at 135 words per minute**, with the 3-second logo opening, a short number card before each animal and 4 seconds at the end. The times are estimates until the voice is recorded.
+**1503 words, about 11:45 at 135 words per minute**, with the 3-second logo opening, a short number card before each animal and 4 seconds at the end. The times are estimates until the voice is recorded.
 
 Voice: the channel's calm, curious male voice. Bracketed headings are not spoken. Every claim is explained in [research.md](research.md).
 
@@ -38,9 +38,9 @@ Number eight. The bombardier beetle. It's small, it looks harmless, and it carri
 
 Two chemicals wait in a storage chamber. When the beetle is attacked, it squeezes them into a second chamber. There, they meet enzymes that set off a violent reaction. Out comes a burning spray of about one hundred degrees Celsius. That's as hot as boiling water. And it isn't one long jet. It's hundreds of tiny pulses every second.
 
-In one laboratory test, with a species from Japan, toads swallowed these beetles whole. That should be the end of the story. But inside the toads, the beetles fired. And up to one hour and forty-seven minutes later, almost half of the toads opened their mouths, and the beetles came back out. Every one of those beetles was still alive.
+In one laboratory test in Japan, toads swallowed beetles of one species whole. That should be the end of the story. But inside the toads, the beetles fired. And up to one hour and forty-seven minutes later, almost half of the toads opened their mouths, and the beetles came back out. Every one of those beetles was still alive.
 
-## 7 · Octopus (3:44 to 4:40)
+## 7 · Octopus (3:44 to 4:39)
 
 Number seven. The octopus. Look at this rock. Now look again.
 
@@ -50,15 +50,15 @@ Then it changes its shape too. Other muscles push up bumps, so smooth skin sudde
 
 Now for the mystery. As far as we know, most octopuses are colour blind. So how can an animal match colours it may not even see? Scientists have ideas, but nobody has the full answer yet.
 
-## 6 · Bar-tailed godwit (4:40 to 5:46)
+## 6 · Bar-tailed godwit (4:39 to 5:44)
 
-Number six. The bar-tailed godwit. It doesn't look like a record breaker. But in October 2022, a young bird with a tiny tracker left Alaska, and flew out over the Pacific Ocean.
+Number six. The bar-tailed godwit. It doesn't look like a record breaker. But in October 2022, a young bird known as B6 left Alaska with a tiny tracker, and flew out over the Pacific Ocean.
 
-One day passed. Then three. Then seven. The tracker showed no stop to eat, and no stop to rest. Eleven days later, it landed in Tasmania, Australia. It had travelled about thirteen thousand, five hundred and sixty kilometres, without a single recorded stop.
+One day passed. Then three. Then seven. The tracker didn't record a single landing. Eleven days later, it landed in Tasmania, Australia. It had travelled about thirteen thousand, five hundred and sixty kilometres, in one flight.
 
-How? Before the trip, a godwit eats and eats. Some have been measured with about half of their body weight in fat. That's the fuel. And its digestive organs shrink, because you don't need a big stomach if you're not going to eat. It basically rebuilds itself into a long-distance aircraft. How it sleeps on the way, or if it sleeps at all, is still a mystery.
+How? Before the trip, a godwit eats and eats. Some departing godwits were measured with about half of their body weight in fat. That's the fuel. And its digestive organs shrink, because you don't need a big stomach if you're not going to eat. It basically rebuilds itself into a long-distance aircraft. How it sleeps on the way, or if it sleeps at all, is still a mystery.
 
-## 5 · Pistol shrimp (5:46 to 6:55)
+## 5 · Pistol shrimp (5:44 to 6:53)
 
 Number five. The pistol shrimp. It's only a few centimetres long, and one claw is much too big. That claw is its weapon. But it never has to touch its target.
 
@@ -66,7 +66,7 @@ Let's slow it down. The claw snaps shut. A small plunger pushes water out in a v
 
 For a tiny moment, it even makes a flash of light. From that flash, scientists estimated that the inside of the bubble reaches at least four thousand, seven hundred degrees Celsius. That's getting close to the surface of the Sun. It's far too small and too short to heat the water around it. But it's real, and it was made by a shrimp.
 
-## 4 · Axolotl (6:55 to 7:58)
+## 4 · Axolotl (6:53 to 7:57)
 
 Number four. The axolotl, a salamander from Mexico with a face that always seems to smile.
 
@@ -76,7 +76,7 @@ Depending on the injury, it can also repair parts of its heart, and even parts o
 
 But there's a sad twist. In the wild, the axolotl is critically endangered. The animal that can rebuild itself can't rebuild its home.
 
-## 3 · Wood frog (7:58 to 9:05)
+## 3 · Wood frog (7:57 to 9:03)
 
 Number three. The wood frog. It's winter in Alaska. Under the leaves lies a frog as hard as a stone. It isn't breathing. Its heart isn't beating. Around two thirds of the water in its body has turned to ice.
 
@@ -84,7 +84,7 @@ For almost any animal, that would be the end. Ice cuts and crushes living cells.
 
 And then, spring. The ice melts. For a while, nothing happens. Then, one heartbeat. Then another. The frog takes a breath, stretches its legs, and hops off to find a partner, as if nothing happened.
 
-## 2 · Immortal jellyfish (9:05 to 10:04)
+## 2 · Immortal jellyfish (9:03 to 10:02)
 
 Number two. A jellyfish smaller than your fingernail, called Turritopsis dohrnii. Most people know it as the immortal jellyfish.
 
@@ -92,14 +92,14 @@ A normal jellyfish starts as a small polyp, a bit like a tiny plant on the sea f
 
 In the laboratory, no limit has been seen so far to how often it can do this. But immortal doesn't mean invincible. Plenty of sea animals can still eat it. It can escape old age. It can't escape lunch.
 
-## 1 · Tardigrade (10:04 to 11:22)
+## 1 · Tardigrade (10:02 to 11:18)
 
 And number one. You may have walked past it today. It lives in wet moss, it has eight chubby legs, and it's usually smaller than one millimetre. Meet the tardigrade, also called the water bear.
 
-When its world dries out, it pulls in its legs, loses almost all its water, and curls up into a tiny barrel. Its life switches to pause. In that state, in different experiments, some species have survived cold close to absolute zero, heat of almost one hundred degrees, and crushing pressure. And in another study, scientists revived two of them from moss that had been frozen for thirty years.
+When its world dries out, it pulls in its legs, loses almost all its water, and curls up into a tiny barrel. Its life switches to pause. And that pause can last. Scientists once took a piece of moss that had been stored frozen for thirty and a half years. They thawed it, added water, and two tardigrades woke up.
 
-So in 2007, scientists sent dried tardigrades into orbit, and opened the box. No air. No pressure. Just space. Back on Earth, they added water. And the tardigrades began to walk. Only a few survived the full, unfiltered sunlight as well. So no, they aren't indestructible. But of all the animals on our list, this is the one we'd pick for a trip into space.
+But the wildest test was in 2007. Scientists sent dried tardigrades into orbit, and opened the box. No air. No pressure. Just space. Back on Earth, they added water. And the tardigrades began to walk. Only a few survived the full, unfiltered sunlight as well. So no, they aren't indestructible. But of all the animals on our list, this is the one we'd pick for a trip into space.
 
-## Ending (11:22 to 11:45)
+## Ending (11:18 to 11:41)
 
 Ten animals, and not one of them needed a cape. Just millions of years of evolution. So, if you could have one of these powers, which would you choose? Tell us in the comments. And if you like real things that sound impossible, subscribe, and turn the page with us next time.

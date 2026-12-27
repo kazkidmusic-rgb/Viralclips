@@ -17,7 +17,7 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 | 4 | Axolotl (*Ambystoma mexicanum*) | Rebuilds lost body parts | A power people truly wish for |
 | 3 | Wood frog (*Rana sylvatica*) | Freezes and wakes up | It looks dead, and it is not |
 | 2 | Immortal jellyfish (*Turritopsis dohrnii*) | Turns its life around | Escapes old age, in the laboratory |
-| 1 | Tardigrades | Survive open space | The widest range of extremes in the list |
+| 1 | Tardigrades | Survive open space | Our own choice for the top spot: the smallest animal with the biggest journey |
 
 ## Claims and evidence
 
@@ -50,7 +50,7 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 ### 6. Bar-tailed godwit
 - **Established:** nine tracked birds flew non-stop over the Pacific, up to 11,680 km in up to 9.4 days. The paper names sleep and dehydration as open puzzles. [Gill et al., 2009](https://pmc.ncbi.nlm.nih.gov/articles/PMC2664343/) (full text).
 - **Record:** a young bird, tag 234684, flew about 13,560 km from Alaska to Tasmania in 11 days in October 2022. [Guinness World Records](https://www.guinnessworldrecords.com/world-records/86385-longest-non-stop-migration-by-a-bird) (summary).
-- **The same flight, reported by the tracking team:** [USGS](https://www.usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record) gives 8,425 miles, about 13,560 km, in 11 days (summary, found by Work).
+- **The same flight, reported by the tracking team (the bird is B6):** [USGS](https://www.usgs.gov/centers/alaska-science-center/news/juvenile-bar-tailed-godwit-b6-sets-world-record) gives 8,425 miles, about 13,560 km, in 11 days (found by Work, page checked by Lui).
 - **Established:** about 55% of the body was fat in birds measured at departure. [Piersma and Gill, 1998](https://sora.unm.edu/sites/default/files/journals/auk/v115n01/p0196-p0203.pdf) (abstract). Digestive organs are smaller in departing birds. [Piersma, Gill and Ruthrauff, 2021](https://www.usgs.gov/publications/physiomorphic-transformation-extreme-endurance-migrants-revisiting-case-bar-tailed) (summary).
 - **Not solved:** whether and how they sleep on the way.
 
@@ -85,8 +85,8 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 - **Established:** most are 0.1 to 1.2 mm long. Dried out, they shut down their metabolism. In that state they have survived from −273 °C to almost 100 °C and extreme pressure. [2017 review](https://pmc.ncbi.nlm.nih.gov/articles/PMC5492148/) and [Hashimoto et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5034306/) (full text).
 - **Established:** dried tardigrades survived the vacuum of space on the FOTON-M3 flight in 2007. Only a few also survived the full solar radiation. [Jönsson et al., 2008](https://elib.dlr.de/55523/) (abstract).
 - **Established:** a protein called Dsup reduced X-ray damage to DNA in human cells by about 40%. [Hashimoto et al., 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC5034306/) (full text).
-- **Established:** two animals woke up after 30.5 years at −20 °C. [Tsujimoto et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26724522/) (abstract).
-- **Differs per species:** [heat experiment](https://pubmed.ncbi.nlm.nih.gov/19732016/) (abstract, found by Work). The script says "some species" and "in different experiments".
+- **Established:** two animals were revived from a moss sample kept at −20 °C for 30.5 years. [Tsujimoto et al., 2016](https://pubmed.ncbi.nlm.nih.gov/26724522/) (abstract).
+- **Differs per species:** [heat experiment](https://pubmed.ncbi.nlm.nih.gov/19732016/) (abstract, found by Work). The script therefore no longer lists cold, heat and pressure.
 - **Careful:** they are not indestructible. Not every species can do this, and it works mainly when they are dry. Other dried animals share part of this power.
 
 ## Animals left out

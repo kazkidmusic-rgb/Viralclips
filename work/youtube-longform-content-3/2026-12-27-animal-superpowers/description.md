@@ -11,7 +11,7 @@
 
 ## Description
 
-One animal turns most of its body water to ice, and later hops away. One can start its life again. And one came back alive from open space. We count down ten animals with powers that sound impossible, and explain how each one really works.
+One animal freezes much of its body water and thaws back to life. One can start its life again. And one came back alive from open space. We count down ten animals with powers that sound impossible, and explain how each one really works.
 
 Which power would you choose? Tell us in the comments.
 
@@ -21,17 +21,36 @@ CHAPTERS (estimates, final times come from the finished video)
 1:39 #9 Electric eel
 2:40 #8 Bombardier beetle
 3:44 #7 Octopus
-4:40 #6 Bar-tailed godwit
-5:46 #5 Pistol shrimp
-6:55 #4 Axolotl
-7:58 #3 Wood frog
-9:05 #2 Immortal jellyfish
-10:04 #1 Tardigrade
+4:39 #6 Bar-tailed godwit
+5:44 #5 Pistol shrimp
+6:53 #4 Axolotl
+7:57 #3 Wood frog
+9:03 #2 Immortal jellyfish
+10:02 #1 Tardigrade
 
 The drawings are simplified illustrations. The photos marked REAL PHOTO are real.
 
-PHOTOS
-(To be added when the photos are chosen, see credits.md)
+PHOTOS (planned; each one is checked again before the video is made. Crops are mentioned here, and cropped BY-SA photos are shared under the same licence.)
+#10 Tokay gecko: Mark O'Shea (top), Hinrich Kaiser (bottom), CC BY 3.0 (https://creativecommons.org/licenses/by/3.0/)
+https://commons.wikimedia.org/wiki/File:Tokay_gecko_%28Gekko_gecko%29_adult_male_and_juvenile.jpg
+#9 Electric eel: C. David de Santana et al., 2019 (full list on the file page), CC BY 4.0 (https://creativecommons.org/licenses/by/4.0/)
+https://commons.wikimedia.org/wiki/File:Lateral_view_of_Electrophorus_voltai.png
+#8 Bombardier beetle: Afsarnayakkan, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+https://commons.wikimedia.org/wiki/File:Pheropsophus_jessoensis.jpg
+#7 Octopus: AgainErick, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+https://commons.wikimedia.org/wiki/File:Octopus_vulgaris_-_Gewone_octopus_-_Oceanium_-_Diergaarde_Blijdorp_-_Rotterdam_-_hiding_between_the_rocks.jpg
+#6 Bar-tailed godwit: Dan Ruthrauff, USGS, Public domain
+https://www.usgs.gov/media/images/juvenile-bar-tailed-godwit-b6-after-capture
+#5 Pistol shrimp: Robert Aguilar, Smithsonian Environmental Research Center, CC BY 2.0 (https://creativecommons.org/licenses/by/2.0/)
+https://commons.wikimedia.org/wiki/File:Alpheus_heterochaelis_%28I0651%29_%2813048410675%29.jpg
+#4 Axolotl: Nasreddine Nas'h, CC BY-SA 4.0 (https://creativecommons.org/licenses/by-sa/4.0/)
+https://commons.wikimedia.org/wiki/File:Ambystoma_mexicanum_photo.jpg
+#3 Wood frog: Ontley, CC BY-SA 3.0 (https://creativecommons.org/licenses/by-sa/3.0/)
+https://commons.wikimedia.org/wiki/File:Wood_frog.JPG
+#2 Immortal jellyfish: Dr. Karen J. Osborn, Smithsonian, CC0 1.0 (https://creativecommons.org/publicdomain/zero/1.0/)
+https://commons.wikimedia.org/wiki/File:Turritopsisdohrnii.jpeg
+#1 Tardigrade: Schokraie et al., 2012, PLoS ONE, CC BY (https://creativecommons.org/licenses/by/4.0/)
+https://pmc.ncbi.nlm.nih.gov/articles/PMC3459984/
 
 SOURCES
 https://pmc.ncbi.nlm.nih.gov/articles/PMC8074656/
