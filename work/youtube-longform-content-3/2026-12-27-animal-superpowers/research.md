@@ -67,7 +67,7 @@ The ranking is an editorial choice, not a scientific one. It rises from abilitie
 ### 3. Wood frog
 - **Established:** the frog survives with about 65 to 70% of its body water as ice, outside the cells. (Summary of several papers.) The script says "around two thirds".
 - **Established:** Alaskan frogs survived freezing at −16 °C in the laboratory. Urea builds up before winter, and the liver releases glucose when freezing starts. Organs lose up to two thirds of their water. [Costanzo et al., 2015](https://pmc.ncbi.nlm.nih.gov/articles/PMC4331536/) (full text).
-- **Established:** wild frogs in Alaska stayed frozen for 193 days on average (plus or minus 11), and all survived. [Larson et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24737762/) (abstract). The script says "more than six months".
+- **Established:** wild frogs in Alaska stayed frozen for 193 days on average (plus or minus 11), and all survived. [Larson et al., 2014](https://pubmed.ncbi.nlm.nih.gov/24737762/) (abstract). The script says "about six months".
 - **Established:** the heart keeps beating for hours while the frog freezes, then stops completely and breathing stops. [Costanzo, NOVA](https://www.pbs.org/wgbh/nova/article/costanzo-cryobiology/) and [US National Park Service](https://www.nps.gov/gaar/learn/nature/wood-frog-page-2.htm) (summary).
 
 ### 2. Immortal jellyfish

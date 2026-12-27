@@ -98,7 +98,7 @@ About 11:30 in total. The times follow the narration and move with the recorded 
 | 7:47 | Page turn, number card and real photo |
 | 7:50 | Snow falls on dead leaves. We sink below them and find the frog. A heart line goes flat. |
 | 8:06 | Cell view: ice grows between the cells, sugar arrives as small lanterns inside. Label: ICE OUTSIDE THE CELLS. |
-| 8:22 | A calendar runs through the winter: MORE THAN 6 MONTHS. The sun returns. Drip. The heart line jumps once. Then again. |
+| 8:22 | A calendar runs through the winter: ABOUT 6 MONTHS. The sun returns. Drip. The heart line jumps once. Then again. |
 | 8:38 | Breath, stretch, hop. The leaf falls back where the frog was. |
 
 ## 2 · Immortal jellyfish (8:54 to 9:52)
@@ -108,7 +108,7 @@ About 11:30 in total. The times follow the narration and move with the recorded 
 | 8:54 | Page turn, number card and real photo |
 | 8:57 | A fingertip next to the jellyfish for size, then deep blue water. |
 | 9:11 | Normal life as a straight road: polyp, adult, end. Then a second road curls back. Label: LIFE CYCLE. |
-| 9:25 | The jellyfish sinks, folds into a ball, and a small branching polyp grows out. A butterfly becomes a caterpillar in a thought bubble. |
+| 9:24 | The jellyfish sinks, folds into a ball, and a small branching polyp grows out. A butterfly becomes a caterpillar in a thought bubble. |
 | 9:38 | A fish swims up behind the proud jellyfish. Cut to black on "lunch". |
 
 ## 1 · Tardigrade (9:52 to 11:03)
@@ -126,7 +126,7 @@ About 11:30 in total. The times follow the narration and move with the recorded 
 | Time | Picture and movement |
 |---|---|
 | 11:03 | All ten animals on one flipbook page, each doing its trick. |
-| 11:11 | The explorer tries powers on: sticks to a wall, changes colour, shrinks to dot size. |
+| 11:10 | The explorer tries powers on: sticks to a wall, changes colour, shrinks to dot size. |
 | 11:18 | The page turns to the logo, with room for two video cards. |
 
 ## Comparisons used, and why they are fair

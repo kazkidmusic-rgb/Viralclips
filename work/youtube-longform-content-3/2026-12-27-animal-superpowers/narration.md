@@ -1,6 +1,6 @@
 # Narration: 10 Animals With Real-Life Superpowers
 
-**1470 words, about 11:30 at 135 words per minute**, with the 3-second logo opening, a short number card before each animal and 4 seconds at the end. The times are estimates until the voice is recorded.
+**1469 words, about 11:30 at 135 words per minute**, with the 3-second logo opening, a short number card before each animal and 4 seconds at the end. The times are estimates until the voice is recorded.
 
 Voice: the channel's calm, curious male voice. Bracketed headings are not spoken. Every claim is explained in [research.md](research.md).
 
@@ -80,7 +80,7 @@ But there's a sad twist. In the wild, the axolotl is critically endangered. The 
 
 Number three. The wood frog. It's winter in Alaska. Under the leaves lies a frog as hard as a stone. It isn't breathing. Its heart isn't beating. Around two thirds of the water in its body has turned to ice.
 
-For almost any animal, that would be the end. Ice cuts and crushes living cells. But this frog has a plan. When it starts to freeze, its liver pumps out huge amounts of sugar. The sugar protects the cells, and the ice forms in the spaces around them, not inside. In one study in Alaska, wild frogs stayed frozen for more than six months. Every one of them survived.
+For almost any animal, that would be the end. Ice cuts and crushes living cells. But this frog has a plan. When it starts to freeze, its liver pumps out huge amounts of sugar. The sugar protects the cells, and the ice forms in the spaces around them, not inside. In one study in Alaska, wild frogs stayed frozen for about six months. Every one of them survived.
 
 And then, spring. The ice melts. For a while, nothing happens. Then, one heartbeat. Then another. The frog takes a breath, stretches its legs, and hops off to find a partner, as if nothing happened.
 
