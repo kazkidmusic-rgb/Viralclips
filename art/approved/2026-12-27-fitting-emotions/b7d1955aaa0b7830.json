@@ -1,0 +1,51 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-fitting-emotions",
+ "key": "b7d1955aaa0b7830",
+ "approved": {
+  "key": "b7d1955aaa0b7830",
+  "yes": "8128966104",
+  "at": "2026-12-27T19:47:53Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Characters show the right emotion in every open video**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** M\n\n**Story:** As a user, I want the characters' faces and body language to fit what is happening, so that I feel the danger, the sadness and the relief of each story.\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8128247594)\n\n**How it would go**\n\n1. I make one set of five emotions for our cartoon characters and add the rule to the style guide.\n2. I use it in the open videos while they are being revised anyway, so no video is made twice.\n3. Lui checks the emotions in the final review of each video.\n4. You see examples first, and you judge each finished video yourself.\n\n**Acceptance criteria**\n\n1. No character has a standard smile during danger, sadness or tension.\n2. Fear, sadness, relief, curiosity and joy can each be recognised in the face and in the posture.\n3. An emotion changes at the right moment and fits the voice and the situation. Relief comes only once someone is safe.\n4. All open and declined videos are checked: the survival video (S-595), Mind Tricks (S-593) and the myths video (S-596). The post office and patents videos follow the rule once they are made. Finished stories stay closed.\n5. The rule is in the existing style guide, with one example picture for each emotion, and is part of Lui's final check.\n6. The revised videos come with example pictures of the changed scenes, and you judge the final version of each video.\n7. Real people stay respectfully drawn: no exaggerated suffering, no invented reactions and no faces that pretend to be a real likeness.\n8. Nothing is put online, and no paid services are used.\n\n**Tasks**\n\n- T1 · Claude: draw the five emotions, add the rule to the style guide and list which scenes in the open videos need a change\n- T2 · ChatGPT (Lui): review the examples and the list\n- T3 · Claude: use the emotions in the revisions of S-595, S-593 and S-596, and deliver example pictures\n\nThis is a draft: I start once it has your approval. Each video keeps its own story and its own approval.\n\n### Details for developers\n\n- Route: [Lui's assignment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8128327445).\n- Style guide: [style/README.md](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/README.md). The rule is added there as a new section; the existing sections stay.\n- The chat that builds the three videos does this work, so nobody else edits the same scenes. S-595 already has a first example in its test: [Lui's remarks on the faces](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8128318176).\n- Delivery folder: `work/youtube-longform-content-3/2026-12-27-fitting-emotions/` on the branch `Video`, with a `notes.md`. The changed scenes stay in each video's own folder.",
+ "parts": {
+  "title": "Characters show the right emotion in every open video",
+  "story": "As a user, I want the characters' faces and body language to fit what is happening, so that I feel the danger, the sadness and the relief of each story.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** M",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8128247594)",
+   "**How it would go**",
+   "1. I make one set of five emotions for our cartoon characters and add the rule to the style guide.",
+   "2. I use it in the open videos while they are being revised anyway, so no video is made twice.",
+   "3. Lui checks the emotions in the final review of each video.",
+   "4. You see examples first, and you judge each finished video yourself.",
+   "**Acceptance criteria**",
+   "1. No character has a standard smile during danger, sadness or tension.",
+   "2. Fear, sadness, relief, curiosity and joy can each be recognised in the face and in the posture.",
+   "3. An emotion changes at the right moment and fits the voice and the situation. Relief comes only once someone is safe.",
+   "4. All open and declined videos are checked: the survival video (S-595), Mind Tricks (S-593) and the myths video (S-596). The post office and patents videos follow the rule once they are made. Finished stories stay closed.",
+   "5. The rule is in the existing style guide, with one example picture for each emotion, and is part of Lui's final check.",
+   "6. The revised videos come with example pictures of the changed scenes, and you judge the final version of each video.",
+   "7. Real people stay respectfully drawn: no exaggerated suffering, no invented reactions and no faces that pretend to be a real likeness.",
+   "8. Nothing is put online, and no paid services are used.",
+   "**Tasks**",
+   "- T1 · Claude: draw the five emotions, add the rule to the style guide and list which scenes in the open videos need a change",
+   "- T2 · ChatGPT (Lui): review the examples and the list",
+   "- T3 · Claude: use the emotions in the revisions of S-595, S-593 and S-596, and deliver example pictures",
+   "This is a draft: I start once it has your approval. Each video keeps its own story and its own approval.",
+   "### Details for developers",
+   "- Route: [Lui's assignment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8128327445).",
+   "- Style guide: [style/README.md](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/README.md). The rule is added there as a new section; the existing sections stay.",
+   "- The chat that builds the three videos does this work, so nobody else edits the same scenes. S-595 already has a first example in its test: [Lui's remarks on the faces](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8128318176).",
+   "- Delivery folder: `work/youtube-longform-content-3/2026-12-27-fitting-emotions/` on the branch `Video`, with a `notes.md`. The changed scenes stay in each video's own folder."
+  ]
+ }
+}
