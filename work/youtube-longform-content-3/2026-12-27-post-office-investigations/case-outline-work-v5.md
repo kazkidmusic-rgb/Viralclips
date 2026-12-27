@@ -71,7 +71,7 @@ This replaces the mail-journey draft and the repetitive v4 financial-fraud slate
 - Question · What made the account or object surprising?
 - Documented account · DOJ reports two mail-fraud guilty pleas and a 70-month sentence. The case page records the 2020 indictment and 2025 return after apprehension in Italy.
 - Agency · USPIS Philadelphia Division with IRS-CI and HSI
-- Source · [DOJ sentencing release and case page; underlying judgment not retrieved](https://www.justice.gov/usao-nj/pr/long-time-fugitive-sentenced-70-months-incarceration-multimillion-dollar-mail-fraud)
+- Source · [2020 federal indictment](https://www.justice.gov/usao-nj/press-release/file/1297301/dl?inline=) (allegations only), [DOJ sentencing release](https://www.justice.gov/usao-nj/pr/long-time-fugitive-sentenced-70-months-incarceration-multimillion-dollar-mail-fraud) and [case page](https://www.justice.gov/usao-nj/ingenbleek); judgment not retrieved
 - Original visual · A simple timeline from indictment to return and sentence.
 
 ## 9 · Zerion Franklin · Treasury checks
