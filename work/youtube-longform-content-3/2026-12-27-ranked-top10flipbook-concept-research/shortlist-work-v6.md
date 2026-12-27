@@ -77,13 +77,13 @@ D/C/V/R. 3 / 3 / 5 / 4
 
 1. **Mount St Helens ash photographs**. Distinguish exposure and actual ashfall. [Catalog query · record pending](https://www.si.edu/search?edan_q=Mount%20St%20Helens%20ash%20photographs)
 2. **1935 Dust Bowl daylight photographs**. Verify location, date and dust conditions. [Catalog query · record pending](https://www.si.edu/search?edan_q=1935%20Dust%20Bowl%20daylight%20photographs)
-3. **1906 San Francisco fire panoramas**. Identify smoke and photographic viewpoint. [Catalog query · record pending](https://www.si.edu/search?edan_q=1906%20San%20Francisco%20fire%20panoramas)
+3. **1906 San Francisco fire panoramas**. Identify smoke and photographic viewpoint. [Institutional lead · verify caption or claim](https://www.loc.gov/static/collections/panoramic-photographs/articles-and-essays/selected-panoramic-photographs/cyclones-and-earthquakes.html)
 4. **1910 Paris flood street photographs**. Explain the flooded street from the original caption. [Catalog query · record pending](https://www.si.edu/search?edan_q=1910%20Paris%20flood%20street%20photographs)
-5. **1888 blizzard street photographs**. Check snow depth against archival captions. [Catalog query · record pending](https://www.si.edu/search?edan_q=1888%20blizzard%20street%20photographs)
+5. **1888 blizzard street photographs**. Check snow depth against archival captions. [Institutional lead · verify caption or claim](https://www.loc.gov/pictures/resource/cph.3a43911/)
 6. **1900 Galveston storm aftermath**. Use non-graphic architecture and verified captions. [Catalog query · record pending](https://www.si.edu/search?edan_q=1900%20Galveston%20storm%20aftermath)
-7. **1908 Messina earthquake photographs**. Check photographer and date; avoid victims. [Catalog query · record pending](https://www.si.edu/search?edan_q=1908%20Messina%20earthquake%20photographs)
+7. **1908 Messina earthquake photographs**. Check photographer and date; avoid victims. [Institutional lead · verify caption or claim](https://www.loc.gov/pictures/item/2003670983/)
 8. **1908 eclipse photographs**. Verify exposure and astronomical context. [Catalog query · record pending](https://www.si.edu/search?edan_q=1908%20eclipse%20photographs)
-9. **1940 Tacoma Narrows film stills**. Identify frames from the recorded bridge motion. [Catalog query · record pending](https://www.si.edu/search?edan_q=1940%20Tacoma%20Narrows%20film%20stills)
+9. **1940 Tacoma Narrows film stills**. Identify frames from the recorded bridge motion. [Institutional lead · verify caption or claim](https://www.loc.gov/resource/cph.3a46846/)
 10. **1963 Mount Agung ash photographs**. Check plume identification and original captions. [Catalog query · record pending](https://www.si.edu/search?edan_q=1963%20Mount%20Agung%20ash%20photographs)
 
 ## 5. 10 Ancient Objects That Still Raise Questions
@@ -94,16 +94,16 @@ Thumbnail. An original line drawing of a dodecahedron with a scale marker.
 
 D/C/V/R. 3 / 3 / 5 / 4
 
-1. **Roman dodecahedron**. Compare find context and competing function proposals. [Catalog query · record pending](https://www.si.edu/search?edan_q=Roman%20dodecahedron)
+1. **Roman dodecahedron**. Compare find context and competing function proposals. [Institutional lead · verify caption or claim](https://americanhistory.si.edu/collections/object/nmah_1213862)
 2. **Phaistos disc**. Separate visible signs from unproven readings. [Catalog query · record pending](https://www.si.edu/search?edan_q=Phaistos%20disc)
 3. **Nebra sky disc**. Separate the object and later modifications. [Catalog query · record pending](https://www.si.edu/search?edan_q=Nebra%20sky%20disc)
 4. **Antikythera mechanism**. Show the gears and distinguish reconstruction from surviving parts. [Catalog query · record pending](https://www.si.edu/search?edan_q=Antikythera%20mechanism)
-5. **Costa Rican stone spheres**. Compare archaeological contexts and later movement. [Catalog query · record pending](https://www.si.edu/search?edan_q=Costa%20Rican%20stone%20spheres)
+5. **Costa Rican stone spheres**. Compare archaeological contexts and later movement. [Institutional lead · verify caption or claim](https://www.si.edu/es/object/stone-spheres-costa-rica%3Ayt_eBkFaH9DdyM)
 6. **Sutton Hoo whetstone**. Distinguish proposed symbolic functions. [Catalog query · record pending](https://www.si.edu/search?edan_q=Sutton%20Hoo%20whetstone)
 7. **Trundholm sun chariot**. Show surviving parts and restoration. [Catalog query · record pending](https://www.si.edu/search?edan_q=Trundholm%20sun%20chariot)
-8. **Ain Ghazal statues**. Explain the plaster construction and buried context. [Catalog query · record pending](https://www.si.edu/search?edan_q=Ain%20Ghazal%20statues)
+8. **Ain Ghazal statues**. Explain the plaster construction and buried context. [Institutional lead · verify caption or claim](https://mci.si.edu/ain-ghazal-statues)
 9. **Jomon dogu figures**. Compare types and uncertain functions. [Catalog query · record pending](https://www.si.edu/search?edan_q=Jomon%20dogu%20figures)
-10. **Löwenmensch figurine**. Explain the assembled fragments and reconstruction history. [Catalog query · record pending](https://www.si.edu/search?edan_q=L%C3%B6wenmensch%20figurine)
+10. **Löwenmensch figurine**. Explain the assembled fragments and reconstruction history. [Institutional lead · verify caption or claim](https://humanorigins.si.edu/evidence/behavior/art-music/figurines/lion-man-figurine)
 
 ## 6. 10 Strange Things the Sky Does
 
@@ -113,16 +113,16 @@ Thumbnail. A central Sun and two labeled sundogs, drawn without unsafe viewing a
 
 D/C/V/R. 3 / 3 / 5 / 4
 
-1. **Sundogs**. Ice crystals refract sunlight. [Catalog query · record pending](https://www.si.edu/search?edan_q=Sundogs)
+1. **Sundogs**. Ice crystals refract sunlight. [Institutional lead · verify caption or claim](https://www.weather.gov/arx/why_halos_sundogs_pillars?os=vbf)
 2. **Light pillars**. Reflective ice crystals create vertical-looking columns. [Catalog query · record pending](https://www.si.edu/search?edan_q=Light%20pillars)
 3. **Green flash**. Refraction can separate colors near the horizon. [Catalog query · record pending](https://www.si.edu/search?edan_q=Green%20flash)
 4. **Moonbow**. Moonlight forms a rainbow under suitable conditions. [Catalog query · record pending](https://www.si.edu/search?edan_q=Moonbow)
-5. **Sprites**. Brief electrical discharges above thunderstorms. [Catalog query · record pending](https://www.si.edu/search?edan_q=Sprites)
+5. **Sprites**. Brief electrical discharges above thunderstorms. [Institutional lead · verify caption or claim](https://www.weather.gov/media/ohx/PDF/Weather101Lightning.pdf#page=23)
 6. **Elves**. A rapidly expanding upper-atmosphere emission. [Catalog query · record pending](https://www.si.edu/search?edan_q=Elves)
-7. **Blue jets**. Upward discharges from storms. [Catalog query · record pending](https://www.si.edu/search?edan_q=Blue%20jets)
+7. **Blue jets**. Upward discharges from storms. [Institutional lead · verify caption or claim](https://www.weather.gov/media/ohx/PDF/Weather101Lightning.pdf#page=24)
 8. **Fata morgana**. Temperature layers distort distant views. [Catalog query · record pending](https://www.si.edu/search?edan_q=Fata%20morgana)
 9. **Glory**. Backscattered light forms rings around an observer's shadow. [Catalog query · record pending](https://www.si.edu/search?edan_q=Glory)
-10. **Circumhorizontal arc**. Ice-crystal refraction creates a colored arc. [Catalog query · record pending](https://www.si.edu/search?edan_q=Circumhorizontal%20arc)
+10. **Circumhorizontal arc**. Ice-crystal refraction creates a colored arc. [Institutional lead · verify caption or claim](https://www.weather.gov/otx/Strange_Rainbow_Over_the_Spokane_Post_Falls_Area-June32006)
 
 ## 7. 10 Strange Landscapes That Move Without Walking
 
@@ -132,16 +132,16 @@ Thumbnail. A stone and its track viewed from above.
 
 D/C/V/R. 3 / 3 / 5 / 3
 
-1. **Racetrack stones**. Thin ice and wind can move rocks. [Catalog query · record pending](https://www.si.edu/search?edan_q=Racetrack%20stones)
-2. **Singing dunes**. Moving sand can produce low tones. [Catalog query · record pending](https://www.si.edu/search?edan_q=Singing%20dunes)
+1. **Racetrack stones**. Thin ice and wind can move rocks. [Institutional lead · verify caption or claim](https://www.usgs.gov/media/images/racetrack-playa-11)
+2. **Singing dunes**. Moving sand can produce low tones. [Institutional lead · verify caption or claim](https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-great-sand-dunes-national-park)
 3. **Basalt columns**. Cooling contraction creates cracks. [Catalog query · record pending](https://www.si.edu/search?edan_q=Basalt%20columns)
 4. **Ice circles in rivers**. Rotating ice develops under particular currents. [Catalog query · record pending](https://www.si.edu/search?edan_q=Ice%20circles%20in%20rivers)
 5. **Palsa mounds**. Frozen peat forms and changes over time. [Catalog query · record pending](https://www.si.edu/search?edan_q=Palsa%20mounds)
-6. **Mud volcanoes**. Gas and fluids move mud to the surface. [Catalog query · record pending](https://www.si.edu/search?edan_q=Mud%20volcanoes)
-7. **Salt polygons**. Evaporation and surface processes create patterned crust. [Catalog query · record pending](https://www.si.edu/search?edan_q=Salt%20polygons)
+6. **Mud volcanoes**. Gas and fluids move mud to the surface. [Institutional lead · verify caption or claim](https://www.usgs.gov/observatories/calvo/news/mud-pot-mud-seep-or-mud-volcano)
+7. **Salt polygons**. Evaporation and surface processes create patterned crust. [Institutional lead · verify caption or claim](https://www.usgs.gov/media/images/salt-polygons)
 8. **Penitentes**. Sun and sublimation shape snow structures. [Catalog query · record pending](https://www.si.edu/search?edan_q=Penitentes)
 9. **Stone stripes**. Freeze–thaw processes sort surface material. [Catalog query · record pending](https://www.si.edu/search?edan_q=Stone%20stripes)
-10. **Migrating barchan dunes**. Wind transports sand across a crescent-shaped dune. [Catalog query · record pending](https://www.si.edu/search?edan_q=Migrating%20barchan%20dunes)
+10. **Migrating barchan dunes**. Wind transports sand across a crescent-shaped dune. [Institutional lead · verify caption or claim](https://www.usgs.gov/geology-and-ecology-of-national-parks/geology-great-sand-dunes-national-park)
 
 ## 8. 10 Structures That Moved in Unexpected Ways
 
@@ -153,7 +153,7 @@ D/C/V/R. 2 / 3 / 5 / 4
 
 1. **Tacoma Narrows, 1940**. Distinguish aeroelastic flutter from simple resonance. [Catalog query · record pending](https://www.si.edu/search?edan_q=Tacoma%20Narrows%2C%201940)
 2. **Tay Bridge, 1879**. Use inquiry findings about wind and structural design. [Catalog query · record pending](https://www.si.edu/search?edan_q=Tay%20Bridge%2C%201879)
-3. **Hyatt walkway, 1981**. Explain load paths without depicting victims. [Catalog query · record pending](https://www.si.edu/search?edan_q=Hyatt%20walkway%2C%201981)
+3. **Hyatt walkway, 1981**. Explain load paths without depicting victims. [Institutional lead · verify caption or claim](https://www.nist.gov/el/walkway-collapse-kansas-city-missouri-1981)
 4. **Millennium Bridge, London, 2000**. Describe pedestrian-induced lateral motion. [Catalog query · record pending](https://www.si.edu/search?edan_q=Millennium%20Bridge%2C%20London%2C%202000)
 5. **Citicorp Center, 1978**. Check engineering records on wind loading and repairs. [Catalog query · record pending](https://www.si.edu/search?edan_q=Citicorp%20Center%2C%201978)
 6. **John Hancock Tower, Boston**. Distinguish window failure from structural movement. [Catalog query · record pending](https://www.si.edu/search?edan_q=John%20Hancock%20Tower%2C%20Boston)
@@ -172,10 +172,10 @@ D/C/V/R. 2 / 4 / 3 / 3
 
 1. **Gregorian reform, 1582**. Some jurisdictions skipped dates; adoption varied. [Catalog query · record pending](https://www.si.edu/search?edan_q=Gregorian%20reform%2C%201582)
 2. **Britain, 1752**. September dates were skipped in the British reform. [Catalog query · record pending](https://www.si.edu/search?edan_q=Britain%2C%201752)
-3. **Sweden, 1712**. An extra February day corrected the Swedish calendar. [Catalog query · record pending](https://www.si.edu/search?edan_q=Sweden%2C%201712)
+3. **Sweden, 1712**. An extra February day corrected the Swedish calendar. [Institutional lead · verify caption or claim](https://www.timeanddate.com/date/february-30.html)
 4. **Russia, 1918**. Civil dates changed during Gregorian adoption. [Catalog query · record pending](https://www.si.edu/search?edan_q=Russia%2C%201918)
 5. **Japan, 1873**. A calendar reform changed the civil system. [Catalog query · record pending](https://www.si.edu/search?edan_q=Japan%2C%201873)
-6. **Samoa, 2011**. The date line change skipped a local day. [Catalog query · record pending](https://www.si.edu/search?edan_q=Samoa%2C%202011)
+6. **Samoa, 2011**. The date line change skipped a local day. [Institutional lead · verify caption or claim](https://www.timeanddate.com/news/time/samoa-dateline.html)
 7. **Kiribati, 1994–95**. Time-zone changes aligned the country's dates. [Catalog query · record pending](https://www.si.edu/search?edan_q=Kiribati%2C%201994%E2%80%9395)
 8. **International date line**. A route can cross a calendar boundary. [Catalog query · record pending](https://www.si.edu/search?edan_q=International%20date%20line)
 9. **Leap seconds**. An extra second can be inserted into UTC. [Catalog query · record pending](https://www.si.edu/search?edan_q=Leap%20seconds)
@@ -189,16 +189,16 @@ Thumbnail. A pendulum and a marked floor viewed from above.
 
 D/C/V/R. 3 / 3 / 4 / 4
 
-1. **Foucault pendulum**. The swing plane shifts relative to Earth. [Catalog query · record pending](https://www.si.edu/search?edan_q=Foucault%20pendulum)
-2. **Cavendish experiment**. A torsion balance measures attraction between masses. [Catalog query · record pending](https://www.si.edu/search?edan_q=Cavendish%20experiment)
+1. **Foucault pendulum**. The swing plane shifts relative to Earth. [Institutional lead · verify caption or claim](https://www.aps.org/apsnews/2007/02/foucault-earth-rotates)
+2. **Cavendish experiment**. A torsion balance measures attraction between masses. [Institutional lead · verify caption or claim](https://physics.aps.org/articles/v19/64)
 3. **Michelson–Morley**. The expected ether-drift signal was absent. [Catalog query · record pending](https://www.si.edu/search?edan_q=Michelson%E2%80%93Morley)
-4. **Rutherford gold foil**. A small fraction of particles scattered sharply. [Catalog query · record pending](https://www.si.edu/search?edan_q=Rutherford%20gold%20foil)
+4. **Rutherford gold foil**. A small fraction of particles scattered sharply. [Institutional lead · verify caption or claim](https://www.aps.org/apsnews/2006/05/rutherford-discovery-atomic-nucleus)
 5. **Newton prism**. White light separates into colors. [Catalog query · record pending](https://www.si.edu/search?edan_q=Newton%20prism)
 6. **Eddington eclipse, 1919**. Check measurement uncertainties and later replications. [Catalog query · record pending](https://www.si.edu/search?edan_q=Eddington%20eclipse%2C%201919)
 7. **Davisson–Germer**. Electron diffraction showed wave behavior. [Catalog query · record pending](https://www.si.edu/search?edan_q=Davisson%E2%80%93Germer)
 8. **Hertz radio experiments**. Electromagnetic waves could be detected across a room. [Catalog query · record pending](https://www.si.edu/search?edan_q=Hertz%20radio%20experiments)
 9. **Pasteur swan-neck flasks**. Separate contamination from spontaneous generation. [Catalog query · record pending](https://www.si.edu/search?edan_q=Pasteur%20swan-neck%20flasks)
-10. **Millikan oil drop**. A measured charge occurs in discrete multiples. [Catalog query · record pending](https://www.si.edu/search?edan_q=Millikan%20oil%20drop)
+10. **Millikan oil drop**. A measured charge occurs in discrete multiples. [Institutional lead · verify caption or claim](https://physics.aps.org/articles/v5/9)
 
 ## Verification gates
 
