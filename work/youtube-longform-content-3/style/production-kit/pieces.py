@@ -5,6 +5,7 @@ A piece belongs to: the scene's own code, the shared code, fonts, its time and l
 the scene before it (page turns show its last picture), the skia version and the encoder settings. Change one of these and it is made again."""
 import ast,sys,os,json,hashlib,subprocess,time,shutil
 from multiprocessing import Pool
+VERSION=2          # raise this when the way pieces are made or kept changes; the program itself also counts (see code())
 FPS=24;OFF=78;NI=96;PARTS=os.environ.get('PARTS','../parts');P='pieces';CRF=os.environ.get('CRF','21')
 ENC=f'-c:v libx264 -preset slow -tune animation -crf {CRF} -maxrate 6M -bufsize 12M -g 240 -pix_fmt yuv420p -threads 1 -x264-params stitchable=1:open-gop=0 -video_track_timescale 24000'.split()
 FF=subprocess.run(['ffmpeg','-version'],capture_output=True,text=True).stdout.split('\n')[0]
@@ -23,7 +24,7 @@ def code():
             if sc or cd:S.append((n.name if sc else 'card'+str(n.value.args[1].value),ast.dump(n) if sc else 'card'))
             else:rest.append(ast.dump(n))
     d=dict(S);assert len(d)==len(S) and set(d)==set(run.NAME),'scene names must be unique, one scene per @shot'
-    return [d[n] for n in run.NAME],H(rest,FF,rd('../fnt/bcs.ttf') if os.path.exists('../fnt/bcs.ttf') else '',[ (f,H(rd('../fnt/'+f))) for f in sorted(os.listdir('../fnt')) if f.lower().endswith(('.ttf','.otf'))])
+    return [d[n] for n in run.NAME],H(VERSION,ast.dump(ast.parse(rd('pieces.py'))),rest,FF,rd('../fnt/bcs.ttf') if os.path.exists('../fnt/bcs.ttf') else '',[ (f,H(rd('../fnt/'+f))) for f in sorted(os.listdir('../fnt')) if f.lower().endswith(('.ttf','.otf'))])
 def first(k):
     import run,math;return max(0,math.ceil((run.T0[k]-1e-6)*FPS))
 def last(k):
@@ -37,11 +38,17 @@ def static():
     return K
 def said(i):
     import run;return [list.__getitem__(run.J,q) for q in i]
+def content(K,M):
+    """full key per scene: its own things, the sentences it uses, and for a page turn also the full key of the scene before it. None = not known yet"""
+    import run;C=[]
+    for k,s in enumerate(K):
+        i=M.get(s);p=C[k-1] if k in run.TURN else '';C.append(None if i is None or p is None else H(s,said(i),p))
+    return C
 def plan():
     import run;K=static();M=json.load(open(P+'/map.json')) if os.path.exists(P+'/map.json') else {};F=[]
-    for k,s in enumerate(K):
+    for k,c in enumerate(content(K,M)):
         if run.NAME[k]=='outro':F.append(PARTS+'/logo-ending.mp4');continue
-        i=M.get(s);f=f'{P}/{H(s,said(i))}.mp4' if i is not None else None;F.append(f if f and os.path.exists(f) else None)
+        f=f'{P}/{c}.mp4';F.append(f if c and os.path.exists(f) else None)
     return K,F
 def write(path,frames):
     t=path[:-4]+f'.{os.getpid()}.tmp.mp4';q=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1920x1080','-r',str(FPS),'-i','-','-vf','scale=out_color_matrix=bt709:out_range=tv','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-color_range','tv',*ENC,t],stdin=subprocess.PIPE);n=0
@@ -61,7 +68,7 @@ def one(k):
     else:
         def fr():
             for n in range(first(k),last(k)):run.frame(n,sf.getCanvas());yield pix(sf)
-    tmp=f'{P}/new{k}.mp4';n=write(tmp,fr());i=sorted(run.J.used);os.replace(tmp,f'{P}/{H(S,said(i))}.mp4');return k,S,i,n,time.time()-t0
+    tmp=f'{P}/new{k}.mp4';n=write(tmp,fr());i=sorted(run.J.used);return k,S,i,n,time.time()-t0
 def join(F,wav,out,n):
     N=['../'*0+PARTS+'/logo-intro.mp4']+F
     X={subprocess.run(['ffprobe','-v','error','-show_entries','stream=codec_name,width,height,pix_fmt,r_frame_rate,time_base,color_space,color_range,extradata_hash','-show_data_hash','md5','-of','csv',f],capture_output=True,text=True).stdout for f in N}
@@ -73,7 +80,9 @@ def make(wav,out):
     if todo:
         M=json.load(open(P+'/map.json')) if os.path.exists(P+'/map.json') else {}
         with Pool(min(4,len(todo))) as p:
-            for k,s,i,n,d in p.imap_unordered(one,todo,1):M[s]=i;json.dump(M,open(P+'/map.json','w'))
+            for k,s,i,n,d in p.imap_unordered(one,todo,1):M[s]=i
+        json.dump(M,open(P+'/map.json','w'));C=content(K,M)
+        for k in todo:os.replace(f'{P}/new{k}.mp4',f'{P}/{C[k]}.mp4')          # a piece only gets its final name when every scene it leans on is known
     t1=time.time();K,F=plan();assert None not in F;n=OFF+last(len(F)-1);join(F,wav,out,n)
     g=int(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',out],capture_output=True,text=True).stdout);mb=os.path.getsize(out)/1e6
     assert g==n,(g,n);print(f'{g} frames, {mb:.1f} MB; pieces {t1-t0:.0f} s, join {time.time()-t1:.1f} s')

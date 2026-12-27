@@ -30,9 +30,13 @@ Everything is in [`style/production-kit`](../style/production-kit/README.md). Te
 - **Colours:** both files show the drawn colours. The new one also carries the standard HD colour label (bt709); the old one had an older label. A player that ignores labels can show a very small difference.
 - **Ending:** starts exactly on a frame, less than one frame away from the old one.
 
-## Mistakes that have to be stopped
+## After Lui's review (8123372709)
 
-8 of 8 planted mistakes in `cards.json` were caught (missing card, maker, licence or photo file, changed photo, same photo twice, cards of another video, incomplete crop). A piece with a different size was refused too.
+- **Page turns:** the key of a page-turn scene now names the full key of the scene before it, sentences included. The first version turned out to handle this already, because drawing the old picture also registers its sentences; it passed the same test. Now it no longer depends on that side effect.
+- **Program version:** `pieces.py` itself is now part of every key. The first version missed this (its only failure in the test).
+- **`test_pieces.py`, 9 of 9:** a changed sentence at the same time makes that scene and the page turn after it again and leaves the others alone; the page turn really shows the new sentence.
+- **`test_errors.py`, 11 of 11,** and it now stops with an error when a mistake is not caught. New: a photo outside the folder, an impossible crop value, a card number that does not belong.
+- The full comparison above was made with the first version. The drawing and joining code did not change after it.
 
 ## Look
 

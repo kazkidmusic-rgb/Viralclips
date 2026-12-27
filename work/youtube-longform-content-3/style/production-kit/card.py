@@ -9,11 +9,14 @@ sha=lambda p:hashlib.sha256(open(p,'rb').read()).hexdigest()
 def check(video,path='photos/cards.json',n=10):
     d=json.load(open(path));C=d.get('cards',{});e=[]
     if d.get('video')!=video:e.append(f"cards.json belongs to {d.get('video')!r}, not to {video!r}")
-    e+=[f'card {i} is missing' for i in range(1,n+1) if str(i) not in C];seen={}
+    e+=[f'card {i} is missing' for i in range(1,n+1) if str(i) not in C]+[f'card {k} does not belong in this countdown' for k in C if k not in map(str,range(1,n+1))];seen={}
     for k,q in C.items():
         m=[x for x in NEED if x not in q or q[x] in ('',None)];e+=[f'card {k}: {x} is missing' for x in m]
         if 'crop' in q and set(CROP)-set(q['crop']):e.append(f'card {k}: crop needs cx, cy, z and fit')
         if 'photo' in m or 'sha256' in m:continue
+        if os.path.basename(q['photo'])!=q['photo'] or os.path.islink('photos/'+q['photo']):e.append(f'card {k}: the photo has to be in the photos folder of this video');continue
+        g={**CROP,**q['crop']}
+        if not(0<=g['cx']<=1 and 0<=g['cy']<=1 and 1<=g['z']<=4 and isinstance(g['fit'],bool)):e.append(f'card {k}: crop values are not possible')
         p='photos/'+q['photo']
         if not os.path.exists(p):e.append(f'card {k}: {p} does not exist');continue
         if sha(p)!=q['sha256']:e.append(f'card {k}: {p} is not the photo that was checked')

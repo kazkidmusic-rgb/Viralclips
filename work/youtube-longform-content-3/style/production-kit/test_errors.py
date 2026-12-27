@@ -14,4 +14,7 @@ t('photo changed after checking',lambda d:d['cards']['5'].update(sha256='0'*64))
 t('same photo twice',lambda d:d['cards']['5'].update({k:d['cards']['6'][k] for k in('photo','sha256')}))
 t('cards of another video',lambda d:d.update(video='other-video'))
 t('crop not complete',lambda d:d['cards']['2'].update(crop={'cx':.5}))
-print(ok,'of 8')
+t('photo outside the folder',lambda d:d['cards']['2'].update(photo='../other/card2.jpg'))
+t('crop value not possible',lambda d:d['cards']['2']['crop'].update(cx=1.4))
+t('card number 11',lambda d:d['cards'].update({'11':d['cards']['2']}))
+print(ok,'of 11');assert ok==11,'a planted mistake was not caught'
