@@ -1,0 +1,3 @@
+# S-588 v3 corrections
+
+Applied Lui's T3 review and Humanizer cuts: matched ink naming for Stroop; audio-only then audiovisual McGurk with consent; no broken glass in the memory film; concealed change and unexpected-event reveals; equal dimensions and pixels; safe flash-lag schematic; mono fallback. Retain the actual pause plan in interaction-plan-v3.md. Source links in claims-v3.md and research.md. Original demos and recorded timing remain untested.
