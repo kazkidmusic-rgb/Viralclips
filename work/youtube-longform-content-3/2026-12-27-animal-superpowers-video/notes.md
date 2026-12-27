@@ -1,0 +1,20 @@
+# S-584 `2026-12-27-animal-superpowers-video`: 10 Animals With Real-Life Superpowers
+
+- `video-v1.mp4`: 10:34, 1920 × 1080, 24 fps. `video-v1.srt`: English subtitles (timing inside a sentence is estimated).
+- `thumbnail-v1.jpg`: the approved thumbnail. `description.md`: title, description, chapters, photo credits, sources. `credits.md`: every photo with maker and licence.
+- `preview-v1.webp` (whole video, no sound), `still-v1.jpg`, `review-v1/` (overview pictures every 4 s, small video, sound file, spoken text with times). Code in `source/`, photos in `photos/`.
+
+**How it was made**
+- 102 scenes, all newly drawn and animated for this video: 11 number cards (number 1 has a teaser card and a real one), the opening, the ending and 6 to 10 scenes per animal. No scenes from video 1.
+- Script and voice text are the approved ones. Voice at natural pace, 10:28. Logo opening and soft sounds follow `../style/`.
+- Frozen frogs and dried tardigrades lie still until they recover. The leg scene (6:20) and the toads (3:12) show no blood.
+
+**Changed after the approved plan**
+- The planned beetle photo was the wrong species: its markings do not match the researcher's own photos of *Pheropsophus jessoensis*, and it was taken in India. Replaced by Shinji Sugiura's photo (PeerJ 2023, CC BY 4.0).
+- The gecko card uses only the lower photo of the pair, by Hinrich Kaiser.
+
+**Checks**
+- Speech recognition over the whole voice: only names and homophones differ from the script.
+- The background is about 17 dB below the voice while it speaks. Loudness -16.0 LUFS, peak -1.7 dBFS.
+- Every frame compared with the next one: nothing stands completely still for longer than about a second.
+- All scenes viewed in stills. **Not done:** nobody has listened to the sound yet.
