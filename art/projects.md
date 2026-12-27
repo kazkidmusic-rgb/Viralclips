@@ -50,11 +50,11 @@ Each video should be 10–20 minutes long, with engaging narration, dynamic stor
 
 Its work goes in `work/youtube-longform-content-3/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 5
+Stories: 6
 
 Features:
 
-- **Youtube** · S-577, S-578, S-579, S-581, S-582
+- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584
 
 ## Queues
 
