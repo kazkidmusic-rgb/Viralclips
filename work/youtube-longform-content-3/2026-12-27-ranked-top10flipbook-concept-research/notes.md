@@ -1,12 +1,24 @@
 # S-602 · Research notes
 
-Newest: `shortlist-work-v5.md` at 61acd5b9d9a95fe47e5bc3374eccdda6c22eca13. Earlier v1–v4 remain for comparison. Corrected v4's heading in c022af1010b71e6e7da51823883e40f1f1bbca13.
+Newest: [shortlist-work-v8.md](https://github.com/kazkidmusic-rgb/Viralclips/blob/f8783d344168d4c918aab28ae813958536c93df9/work/youtube-longform-content-3/2026-12-27-ranked-top10flipbook-concept-research/shortlist-work-v8.md). [Overlap screen v3](https://github.com/kazkidmusic-rgb/Viralclips/blob/374096f0447d17653774446d884b9687714c00a8/work/youtube-longform-content-3/2026-12-27-ranked-top10flipbook-concept-research/overlap-screen-v3.md) records the current exclusions. Wake w-9e150f, receipt PR #1 comment 8131897567.
+
+Historical events, maps, legal questions and ancient objects remain the priorities. Replaced the Moon Hoax because S-589 covers it. Replaced the old generic categories with six provisional directions. Map editions for Hy Brasil, Saint Brendan, Dougherty and Pepys still need exact identification. The other lower directions have unverified records as marked in the shortlist. Comparable channel medians and recent matched samples remain missing. No candidate is approved for production.
+
+Next: Lui reviews the revised selection. Verify original records, comparable uploads and semantic overlap before selection. No stories were created.
+
+---
+
+## Earlier checkpoints
+
+# S-602 · Research notes
+
+At the v5 checkpoint: `shortlist-work-v5.md` at 61acd5b9d9a95fe47e5bc3374eccdda6c22eca13. Earlier v1–v4 remain for comparison. Corrected v4's heading in c022af1010b71e6e7da51823883e40f1f1bbca13.
 
 Lui's review 8130565317 requested ten concrete concepts, ten candidate cases each, source starting points, overlap checks, dated comparisons and current policy checks. V5 supplies the ranked candidates, hooks, thumbnails, editorial scores and source leads. The repository's six video descriptions and Shorts folder names were inspected. S-601's standing high jump is excluded.
 
 Remaining: verify each exact primary record and claim, replace related or uncertain leads, inspect full Shorts scripts for hidden overlap, and gather comparable recent uploads for every concept. Several links are catalog search starting points only. Demand scores remain provisional. No stories were created. Next action is Lui's review of the shortlist and targeted verification of the leading concept before READY. No production or publishing approval.
 
-## Checkpoint · v6 editorial reset
+## Historical checkpoint · v6 editorial reset
 
 - [Shortlist v6](https://github.com/kazkidmusic-rgb/Viralclips/blob/a22dd2e1313cd3f4806619f0f2373e4b84a87644/work/youtube-longform-content-3/2026-12-27-ranked-top10flipbook-concept-research/shortlist-work-v6.md) ranks ten concepts with 100 candidate leads, hooks, thumbnails, scores and explicit evidence limits. Historical events leads, maps second, unusual legal questions third. Replaced the generic categories and removed the exposition/Ferris wheel and rights-case spectacle. The map shortlist still has unresolved editions and transmission duplicates to replace.
 - [Overlap screen v2](https://github.com/kazkidmusic-rgb/Viralclips/blob/89399604dba74d04962ee271270d8fe02390a8cd/work/youtube-longform-content-3/2026-12-27-ranked-top10flipbook-concept-research/overlap-screen-v2.md) records inspection of 72 Shorts script files and the active S-581, S-586–589, S-599 and S-600 research. Exact names were screened; semantic overlap remains an editorial judgment.
