@@ -6,3 +6,6 @@ Awaiting Lui's factual, rights and pacing QA. Photo binary downloads and visual 
 
 ## Revision 3
 Latest narration: narration-v3.md. qa-corrections-v3.md records Lui's requested changes and source amendments. thumbnail-brief-v3.md provides a concrete layout. Recorded timing, original image inspection and final rights clearance remain pending. Content recheck requested from Lui.
+
+## Revision 4
+Latest narration-v4.md includes the seven approved humanizer edits. claims-v4.md and shot-plan-v4.md reflect the current text. description.md points to v4. The shot timings are provisional. Original image inspection, final rights and crops, thumbnail asset and recorded timing remain production preflight. Content approval requested separately.
