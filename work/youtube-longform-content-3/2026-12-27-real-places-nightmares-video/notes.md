@@ -1,5 +1,15 @@
 # S-592 `2026-12-27-real-places-nightmares-video`: 10 Real Places in America That Feel Like a Nightmare
 
+## Version 3 (answers the owner's decline 8122908499)
+
+`video-v3.mp4`, `video-v3.srt`, `preview-v3.webp`.
+
+- **0:03 to 0:10:** the first sentence was recorded again. "nobody lives there" now has the verb (short i, phonemes `lˈɪvz`) instead of the plural of "life". The new recording is 0.07 s shorter and sits in the same slot, so nothing after it moves.
+- **Pictures:** not encoded again. The video stream is byte for byte the same as in version 2 (same MD5), so all picture checks of version 2 still hold.
+- **Other words with two pronunciations** (separate, close, closed, record, recorded, does, wind, project, houses) were checked in the phonemes the voice was made from: all right. `source/pronunciation_check.py` does this and is now part of the check for every next video.
+- **Measured:** the vowel in "lives" went from a first formant of about 690 Hz (as in "life") to about 380 Hz (as in "give"). 659.25 s, 15,822 frames, -15.8 LUFS, peak -2.2 dBFS; no other sentence was recorded again.
+- **Not done:** nobody has listened to it yet.
+
 ## Version 2 (answers Lui's review 8121559401)
 
 `video-v2.mp4`, `video-v2.srt`, `preview-v2.webp`, `review-v2/`. Voice, script, length (10:59) and thumbnail are the same as in version 1.

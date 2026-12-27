@@ -59,6 +59,6 @@ https://www.nps.gov/lavo/planyourvisit/exploring-the-hydrothermal-areas.htm
 
 ## Files
 
-- Video: `video-v2.mp4`
+- Video: `video-v3.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v2.srt`
+- English subtitles: `video-v3.srt`
