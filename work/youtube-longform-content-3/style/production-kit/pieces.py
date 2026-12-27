@@ -80,9 +80,11 @@ def make(wav,out):
     if todo:
         M=json.load(open(P+'/map.json')) if os.path.exists(P+'/map.json') else {}
         with Pool(min(4,len(todo))) as p:
-            for k,s,i,n,d in p.imap_unordered(one,todo,1):M[s]=i
-        json.dump(M,open(P+'/map.json','w'));C=content(K,M)
-        for k in todo:os.replace(f'{P}/new{k}.mp4',f'{P}/{C[k]}.mp4')          # a piece only gets its final name when every scene it leans on is known
+            wait=set()
+            for k,s,i,n,d in p.imap_unordered(one,todo,1):
+                M[s]=i;wait.add(k);json.dump(M,open(P+'/map.json','w'));C=content(K,M)
+                for q in [q for q in wait if C[q]]:os.replace(f'{P}/new{q}.mp4',f'{P}/{C[q]}.mp4');wait.discard(q)          # a piece gets its final name as soon as every scene it leans on is known
+        assert not wait,wait
     t1=time.time();K,F=plan();assert None not in F;n=OFF+last(len(F)-1);join(F,wav,out,n)
     g=int(subprocess.run(['ffprobe','-v','error','-select_streams','v','-show_entries','stream=nb_frames','-of','csv=p=0',out],capture_output=True,text=True).stdout);mb=os.path.getsize(out)/1e6
     assert g==n,(g,n);print(f'{g} frames, {mb:.1f} MB; pieces {t1-t0:.0f} s, join {time.time()-t1:.1f} s')

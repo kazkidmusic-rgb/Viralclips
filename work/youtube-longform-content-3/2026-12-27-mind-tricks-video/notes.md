@@ -14,14 +14,14 @@
 | 2 street, 1 passes | Replay and first watch are the same scene (compared picture by picture; in the street the first 3.2 s, before the marks appear) |
 | 10 two voices | Left and right are separate; mono is explained in picture and voice |
 
-**Time to answer before anything is given away:** circles 12.0 s, grays 7.1 s, flash 9.5 s, change 12.3 s, passes 4.3 s. Trick 5 names the effect 3.9 s after the last syllable; the explanation of GA and BA follows after 34 s.
+**Time to answer before anything is given away:** circles 12.0 s, grays 7.1 s, flash 9.5 s, change 12.3 s, passes 4.3 s. Trick 5: 7.6 s between the last syllable and the name of the effect (5.1 s after the question); what the mouth and the sound really were comes 34 s after the last syllable.
 
 ## Other checks
 
 - Texts: 257 checked, none on the logo or outside the margins. Every text at least 1.7 s, nearly all 2 s or more; number cards 3.8 s, photo 3.5 s.
 - Thumbnail: both centre circles 132 x 132 pixels; readable at phone size.
 - Sound: -16.1 LUFS, LRA 8.1 (larger because of the listening tests), peak -1.9 dBFS. No black gaps.
-- Speech recognition heard all sentences right except some names (Sejnowski, Chabris). Words with two pronunciations checked; "separate" and "use" were wrong and were recorded again.
+- Speech recognition heard the sentences right, except some names (Sejnowski, Chabris) and a few small word endings (produced/produce, continued/continue), which are right in the script and the phonemes. Words with two pronunciations checked; "separate" and "use" were wrong and were recorded again.
 - During the tests the picture stands still on purpose. In the explanations the explorer points things out.
 - Photos: ten, all free, every one opened and marked as an example on screen. The chessboard photo from the script stage was too small and was replaced. See `credits.md`.
 
