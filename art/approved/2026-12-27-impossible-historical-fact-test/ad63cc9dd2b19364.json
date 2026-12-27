@@ -1,0 +1,33 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-impossible-historical-fact-test",
+ "key": "ad63cc9dd2b19364",
+ "approved": {
+  "key": "ad63cc9dd2b19364",
+  "yes": "8126258398",
+  "at": "2026-12-27T17:30:14Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**One Impossible-Sounding Historical Fact — Research Test**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** S\n\nAs a viewer, I want one surprising historical claim checked against a primary source so I can distinguish documented history from embellishment.\n\nAcceptance criteria\n1. Select one striking, documented historical fact absent from existing videos.\n2. Link one reliable primary source and briefly explain exactly what it proves.\n3. Make and publish no video.\n\nT1 · ChatGPT (Work): After formal owner approval, check the existing slate, verify the fact and source, and deliver the short research finding.\n\n[Original request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8126183906). Awaiting formal approval; research has not started.",
+ "parts": {
+  "title": "One Impossible-Sounding Historical Fact — Research Test",
+  "story": "",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** S",
+   "As a viewer, I want one surprising historical claim checked against a primary source so I can distinguish documented history from embellishment.",
+   "Acceptance criteria",
+   "1. Select one striking, documented historical fact absent from existing videos.",
+   "2. Link one reliable primary source and briefly explain exactly what it proves.",
+   "3. Make and publish no video.",
+   "T1 · ChatGPT (Work): After formal owner approval, check the existing slate, verify the fact and source, and deliver the short research finding.",
+   "[Original request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8126183906). Awaiting formal approval; research has not started."
+  ]
+ }
+}
