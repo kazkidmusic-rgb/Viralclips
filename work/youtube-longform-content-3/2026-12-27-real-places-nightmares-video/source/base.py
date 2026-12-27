@@ -52,9 +52,9 @@ class Card2(s1.Card):
     def draw(s,c,t,i):
         n,name,place,cr=s.a;c.drawPaint(pt(YE))
         for j in range(-3,16):c.drawPath(poly([(j*190+t*26,-20),(j*190+80+t*26,-20),(j*190-420+t*26,1100),(j*190-500+t*26,1100)]),pt('F9BE28'))
-        k=back((t-.35)/.4)
+        k=back((t-.15)/.35)
         if k>0:c.save();c.translate(410,470);c.scale(k,k);c.rotate(-4);text(c,n,20,300,860 if n!='10' else 800,dk(YE,.5),.45);text(c,n,0,280,860 if n!='10' else 800,NV);c.restore()
-        e=sm((t-.55)/.4)
+        e=sm((t-.2)/.4)
         if e>0:
             c.save();c.translate(1330,452+(1-e)*900);c.rotate(3.2+(1-e)*14+.4*sin(t*1.2));w,h=960,620;c.drawRect(skia.Rect.MakeXYWH(-w/2+14,-h/2+18,w,h+60),pt(NV,.25));c.drawRect(skia.Rect.MakeXYWH(-w/2,-h/2,w,h+60),pt('FFFFFF'));aw,ah=w-48,h-40;box=skia.Rect.MakeXYWH(-aw/2,-h/2+24,aw,ah)
             if not s.photo or s.im is None:c.drawRect(box,pt(NV));question(c,0,-h/2+24+ah/2,430,(t-1.0)/.4)
@@ -65,7 +65,7 @@ class Card2(s1.Card):
                 c.restore();text(c,'REAL PHOTO',-aw/2,h/2+38,36,NV,al='l')
                 f=skia.Font(skia.Typeface.MakeFromFile('../fnt/bcs.ttf'),25);wd_=f.measureText(cr);c.drawString(cr,aw/2-wd_,h/2+37,f,pt('46507A'))
             c.restore()
-        e=sm((t-.9)/.35)
+        e=sm((t-.35)/.35)
         if e>0:
             x=-1500*(1-e);w=max(font(104).measureText(name),font(46,600).measureText(place))+190;c.save();c.translate(x,0);c.drawPath(poly([(0,862),(w+50,862),(w,1034),(0,1034)]),pt(NV));text(c,name,90,946,104,'FFFFFF',al='l');text(c,place,92,1008,46,CY,al='l',w=600);c.restore()
 CARDS=[];CI=[]

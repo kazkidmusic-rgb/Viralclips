@@ -13,17 +13,17 @@ Which one would you least like to visit alone? Tell us in the comments.
 
 CHAPTERS
 0:00 Ten unsettling places
-0:42 #10 Alcatraz, California
+0:41 #10 Alcatraz, California
 1:32 #9 Kennecott, Alaska
 2:32 #8 Carlsbad Cavern, New Mexico
 3:29 #7 Nāhuku, Hawaiʻi
-4:23 #6 Bodie, California
+4:22 #6 Bodie, California
 5:15 #5 Racetrack Playa, California
-6:19 #4 Fort Jefferson, Florida
+6:18 #4 Fort Jefferson, Florida
 7:15 #3 Mammoth Cave, Kentucky
-8:13 #2 Norris Geyser Basin, Yellowstone
-9:16 #1 Bumpass Hell, Lassen Volcanic
-10:27 Which one would you not visit alone?
+8:12 #2 Norris Geyser Basin, Yellowstone
+9:15 #1 Bumpass Hell, Lassen Volcanic
+10:26 Which one would you not visit alone?
 
 The ranking is about atmosphere, not a measurement. The drawings are simplified illustrations. The photos marked REAL PHOTO are real. If you visit, stay on the marked trails and leave everything as you found it.
 
@@ -39,6 +39,7 @@ PHOTOS (cropped to fit)
 #2 NPS / Jim Peaco, public domain: https://commons.wikimedia.org/wiki/File:Blue_Mud_Steam_Vent_(ae174167-421e-44b2-944c-4bc3e893a94b).jpg
 #1 Don Graham (inkknife_2000), CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Lassen_Volcanic_National_Park,_Bumpass_Hell,_CA_9-2006_(6881082880).jpg
 Licences: https://creativecommons.org/licenses/by/2.0/, https://creativecommons.org/licenses/by/4.0/, https://creativecommons.org/publicdomain/zero/1.0/, https://creativecommons.org/licenses/by-sa/2.0/
+The cropped version of photo #1 is shared under CC BY-SA 2.0 as well.
 
 SOURCES
 https://www.nps.gov/goga/thebiglockup.htm
@@ -58,6 +59,6 @@ https://www.nps.gov/lavo/planyourvisit/exploring-the-hydrothermal-areas.htm
 
 ## Files
 
-- Video: `video-v1.mp4`
+- Video: `video-v2.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v1.srt`
+- English subtitles: `video-v2.srt`

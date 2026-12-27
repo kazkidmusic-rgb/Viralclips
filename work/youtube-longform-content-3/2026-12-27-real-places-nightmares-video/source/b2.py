@@ -1,6 +1,6 @@
 from w import *
 # ================================================================ 8 Carlsbad
-card(ve(25)+1.,num=8,name='CARLSBAD CAVERN',sp='New Mexico',credit='NPS / Anthony Mazzucco · public domain')
+card(ve(25)+.45,num=8,name='CARLSBAD CAVERN',sp='New Mexico',credit='NPS / Anthony Mazzucco · public domain')
 def desert(c,cam,t,y=700,S=None,h='D9B27C'):
     sky(c,S or [(0,'F09A62'),(170,'F7B482'),(330,'FBCFA0'),(480,'FDE6C4')]);band_hill(c,(cam,0),.08,600,'C98A78',40,2.,.0016);band_hill(c,(cam,0),.18,680,'D29C72',50,.4,.002);rect(c,-900,y,3800,1200,h)
     for i in range(12):
@@ -17,12 +17,12 @@ def stal(c,x,y,l,w,h,up=False,sd=1):
     d=-1 if up else 1;fill(c,poly(np.concatenate([spline([(x-w,y),(x-w*.55,y+d*l*.35),(x-w*.2,y+d*l*.75),(x,y+d*l)],14),spline([(x,y+d*l),(x+w*.25,y+d*l*.7),(x+w*.6,y+d*l*.3),(x+w,y)],14)])),h,w*.4,.25)
 @shot(v(27)-.2)
 def trail(c,t,T):
-    a=v(27)+.9;k=sm((T-a)/4.6);tag(c,'ILLUSTRATION');q=700*k;c.save();c.translate(0,-q*.62);c.drawPaint(pt('F9D7A8'));rect(c,-20,240,W+40,1900,'A87C62');[rect(c,-20,240+i*170,W+40,40,'B98A6E' if i%2 else '966B56') for i in range(11)]
+    a=v(27)+.9;DN=min(4.6,v(28)-.2-2.9-a);k=sm((T-a)/DN);tag(c,'ILLUSTRATION');q=700*k;c.save();c.translate(0,-q*.62);c.drawPaint(pt('F9D7A8'));rect(c,-20,240,W+40,1900,'A87C62');[rect(c,-20,240+i*170,W+40,40,'B98A6E' if i%2 else '966B56') for i in range(11)]
     c.drawPath(smooth([(560,230),(900,232),(1010,420),(1330,560),(1420,820),(1300,1010),(1500,1200),(1440,1490),(1000,1560),(560,1480),(640,1260),(480,1030),(620,800),(480,560)],130),pt('2B2140'));P_=np.array([(700,250),(1040,480),(620,650),(1240,820),(640,1000),(1290,1190),(760,1330),(1010,1440)],float);c.drawPath(poly(P_,False),ln('E8C99A',20));c.drawPath(poly(P_,False),ln('B98A66',6))
     [stal(c,x,y,l,w,'6E5A78') for x,y,l,w in((540,900,120,26),(1330,900,120,30),(1180,560,90,24))];[stal(c,x,1500,l,w,'6E5A78',True) for x,l,w in((640,150,40),(1330,190,46))]
     ln_=np.r_[0,np.cumsum(np.linalg.norm(np.diff(P_,axis=0),axis=1))];d=ln_[-1]*k;x=np.interp(d,ln_,P_[:,0]);y=np.interp(d,ln_,P_[:,1]);c.drawCircle(x,y-26,44,pt('FFF1B8',.25));c.drawCircle(x,y-26,26,pt('FFF1B8',.45));c.drawPath(tube([(x,y-6),(x,y-34)],[7,9]),pt('FFC93B'));c.drawCircle(x,y-46,9,pt('E9A57C'));c.drawPath(ell(x,y-53,15,5),pt('F7B733'));c.restore();tag(c,'ILLUSTRATION')
     if T>a-.4:
-        rr(c,1500,300,330,250,26,pt(NV));text(c,f'{int(round(750*k/10)*10)}',1665,430,140,YE);text(c,'FEET DOWN',1665,510,64,'FFFFFF');text(c,'about 230 m',250,985,60,'FFFFFF',sm((T-a-1.2)/.3))
+        rr(c,1500,300,330,250,26,pt(NV));text(c,f'{int(round(750*k/10)*10)}',1665,430,140,YE);text(c,'FEET DOWN',1665,510,64,'FFFFFF');label(c,'750 FEET = ABOUT 230 METERS',900,130,T-a-DN-.1,70,bg=YE)
 def bigroom(c,t,cam=0.,glow=1.,h0='3A2C52'):
     c.drawPaint(pt(mixc('0B0A1E',h0,glow)));q=lambda h:mixc('0B0A1E',h,glow);g=np.random.default_rng(5)
     c.drawPath(ell(960,620,900,430),pt(q('6A4E6E')));c.drawPath(ell(960,690,620,280),pt(q('8E6A74')));c.drawPath(ell(960,740,360,160),pt(q('B98A7C')))
@@ -34,18 +34,28 @@ def room(c,t,T):
     z=1.35-.35*sm(t/4.);c.save();cam_(c,z,960,700,960,640);bigroom(c,t,60*t);ex(c,('ro',1),t,860,g=905,s=.22,w=(0,500,-.5,9.),D=13,shade=False);c.drawCircle(930+5.5*t*2.2,850,60,pt('FFF1B8',.18));c.restore()
     label(c,'THE BIG ROOM',960,180,T-wd(28,'Big Room')+.2 if T<wd(29,'largest')-.2 else -1,100,bg=YE);u=T-wd(29,'largest')
     if u>0:label(c,'LARGEST SINGLE CAVE CHAMBER',900,170,u,76,bg=YE);label(c,'BY VOLUME IN NORTH AMERICA',900,290,u-1.,64);label(c,'Source: National Park Service',900,985,T-wd(29,'according'),50)
+def drape(c):
+    """a natural rock ledge with stone curtains of very different widths and lengths, above flowstone"""
+    g=np.random.default_rng(11);c.drawPath(smooth([(330,470),(560,380),(900,400),(1240,360),(1600,470),(1660,640),(1500,820),(1120,870),(700,850),(400,790),(290,640)],100),pt('2B1F3C'))
+    X=290
+    while X<1640:
+        w=g.uniform(60,230);l=g.uniform(50,330)*(1 if g.random()>.25 else .4);u=np.linspace(0,1,24);y0=430+30*np.sin(X*.006);h=mixc('B98A7C','DDB6A2',g.uniform(0,1));edge=y0+l*(.55+.45*np.sin(pi*u)**.7)*(1+.16*np.sin(u*9+X))
+        fill(c,poly(np.concatenate([np.stack([X+w*u,np.full(24,y0-70)],1),np.stack([X+w*(.08+.84*u),edge],1)[::-1]])),h,6,.16)
+        for i in range(1,int(w/38)):q=X+w*i/int(w/38);c.drawPath(poly(spline([(q,y0-50),(q+8,y0+l*.25),(q-5,y0+l*.6)],10),False),ln(dk(h,.16),5))
+        X+=w*g.uniform(.7,1.05)
+    fill(c,smooth([(-120,230),(200,265),(470,205),(760,250),(1080,195),(1400,262),(1700,215),(2040,250),(2040,640),(1830,560),(1680,470),(1420,425),(1180,455),(930,410),(690,460),(430,430),(250,520),(90,690),(-120,740)],160),'A97D74',24,.22)
+    for x,y,w,q in((470,900,230,70),(820,935,300,55),(1210,905,260,95),(1540,930,220,60),(80,960,330,150),(1870,960,300,170)):fill(c,smooth([(x-w,y+70),(x-w*.6,y-q*.3),(x-w*.1,y-q),(x+w*.45,y-q*.45),(x+w,y+70)],50),'9A7070',16,.2)
 @shot(v(30)-.2)
 def names(c,t,T):
     a=wd(31,'Devil')-.35;b=wd(31,'Whale')-.35;d=v(32)-.1;k=sm((T-b)/.6);bigroom(c,t,500,.75)
     if T<b+.7:
-        c.save();c.translate(-W*k,0);x=960;fill(c,ell(x,930,430,86),'3E8FA8',12,.2);[c.drawPath(ell(x,930,120+90*((t*.4+j/3)%1)*3,(120+90*((t*.4+j/3)%1)*3)*.2),ln('BFF3FF',5,.5*(1-((t*.4+j/3)%1)))) for j in range(3)];fill(c,smooth([(x-330,930),(x-250,800),(x-210,650),(x-150,520),(x-130,380),(x-190,240),(x-260,90),(x-300,-40),(x+300,-40),(x+250,90),(x+170,240),(x+120,380),(x+150,520),(x+220,660),(x+260,800),(x+340,930),(x,968)],110),'C9A08E',30,.24);[c.drawPath(poly(spline([(x-230+i*92,900),(x-150+i*60,660),(x-90+i*36,430),(x-130+i*54,220),(x-210+i*84,0)],20),False),ln('A87F78',9)) for i in range(6)];u=(t*.9)%1;drop(c,x+10,40+230*u*u,11);c.restore();label(c,"DEVIL'S SPRING",400,180,T-a+.5 if k<.2 else -1,92)
+        c.save();c.translate(-W*k,0);x=960;fill(c,ell(x,930,430,86),'3E8FA8',12,.2);[c.drawPath(ell(x,930,120+90*((t*.4+j/3)%1)*3,(120+90*((t*.4+j/3)%1)*3)*.2),ln('BFF3FF',5,.5*(1-((t*.4+j/3)%1)))) for j in range(3)];fill(c,smooth([(x-330,930),(x-250,800),(x-210,650),(x-150,520),(x-130,380),(x-190,240),(x-260,90),(x-300,-40),(x+300,-40),(x+250,90),(x+170,240),(x+120,380),(x+150,520),(x+220,660),(x+260,800),(x+340,930),(x,968)],110),'C9A08E',30,.24);[c.drawPath(poly(spline([(x-230+i*92,900),(x-150+i*60,660),(x-90+i*36,430),(x-130+i*54,220),(x-210+i*84,0)],20),False),ln('A87F78',9)) for i in range(6)];u=(t*.9)%1;drop(c,x+10,40+230*u*u,11);c.restore();label(c,"DEVIL'S SPRING",400,180,T-a+.85 if k<.2 else -1,92)
     if k>0:
-        c.save();c.translate(W*(1-k),0);x=960;fill(c,smooth([(300,260),(620,170),(1100,160),(1560,250),(1640,420),(1560,520),(960,440),(380,540),(270,420)],110),'C9A08E',26,.22);c.drawPath(smooth([(400,500),(960,410),(1540,490),(1480,760),(960,860),(440,760)],100),pt('2B1F3C'))
-        xx=np.linspace(402,1538,120);y0=470-60*np.sin(pi*(xx-400)/1140);l=60+70*np.sin(pi*(xx-400)/1140)+22*np.abs(np.sin((xx-400)*.0165));fill(c,poly(np.concatenate([np.stack([xx,y0-10],1),np.stack([xx,y0+l],1)[::-1]])),'DDB6A2',6,.12);[c.drawPath(poly(spline([(q,470-60*sin(pi*(q-400)/1140)),(q+4,500+40*sin(pi*(q-400)/1140)),(q-2,520+60*sin(pi*(q-400)/1140))],12),False),ln('C2968A',5)) for q in range(496,1500,95)]
-        fill(c,smooth([(420,760),(960,850),(1500,760),(1600,900),(960,1010),(330,900)],90),'B98A7C',22,.2);c.restore();label(c,"WHALE'S MOUTH",860,100,T-b-.4 if T<d else -1,92)
+        c.save();c.translate(W*(1-k),0);drape(c);c.restore();label(c,"WHALE'S MOUTH",860,100,T-b-.4 if T<d else -1,92)
         [drop(c,x_,540+250*((t*.6+i*.37)%1)**1.6,9) for i,x_ in enumerate((610,900,1180,1390))]
         e=pv(T,d+.2,1.)
-        if e>0:neon(c,poly(spline([(300,470),(420,220),(960,130),(1500,220),(1620,470)],50)[:max(2,int(50*e))],False),CY,1,.9);e>.6 and neon(c,ell(520,330,34),CY,1,.8);label(c,'JUST SHAPES IN THE STONE',960,985,T-d-.6,74,bg=YE)
+        if e>0:P_=np.array(spline([(215,650),(300,420),(620,330),(980,300),(1360,335),(1640,430),(1740,640)],24));[c.drawPath(poly(P_[q:q+6],False),ln('BFF3FF',7,.8)) for q in range(0,int(len(P_)*e)-5,9)]
+        label(c,'JUST SHAPES IN THE STONE',960,985,T-d-.6,74,bg=YE)
     t<2.4 and label(c,'ILLUSTRATION',250,985,t,46)
 @shot(v(33)-.2)
 def dark(c,t,T):
@@ -55,7 +65,7 @@ def dark(c,t,T):
     if T>a:
         k=sm((T-a-.3)/1.6);y=lerp(660,60+22*sin(t*1.4),k);[c.drawPath(tube([(X+70,660-i*46),(X+70,660-i*46-24)],5),pt('FFFFFF',.8*(1-i/16))) for i in range(int((660-y)/46))];question(c,X+230,300,230,(T-wd(34,'judge'))/.35);label(c,'HOW HIGH IS IT?',1360,560,T-wd(34,'judge')-.2,88)
 # ================================================================ 7 Nahuku
-card(ve(35)+1.,num=7,name='NĀHUKU',sp='Hawaiʻi',credit='Michael Szoenyi · public domain')
+card(ve(35)+.45,num=7,name='NĀHUKU',sp='Hawaiʻi',credit='Michael Szoenyi · public domain')
 FG=('2F7A4E','3E9458','57AD62','247050')
 def fern(c,x,y,s,t,a0=-pi/2,n=7,h='3E9458'):
     for i in range(n):
@@ -117,7 +127,7 @@ def roots(c,t,T):
     for i in range(34):x=30+i*57;l=g.uniform(150,470);y=290;c.drawPath(tube(spline([(x,y),(x+g.uniform(-14,14),y+l*.5),(x+10*sin(t*1.1+i)+g.uniform(-20,20),y+l)],16),np.linspace(6,1.5,16)),pt(('E2C9A8','C9A98A','D8B898')[i%3]))
     ex(c,('rt',1),t,760,g=985,s=1.35,pose=P(arm=((30,-40),(.6,.7,(88,-150)),(b,.5,(24,-30))),arm2=(None,(b,.1,(10,-30)),(b+.1,.4,(16,-34))),head=(-.05,(.6,.6,-.2)),gaze=(1,-.6),bl=(1.9,4.))) ;b+(v(46)-.2)<T and crossed(c,1090,560,90,T-wd(46,'touching')-.1);label(c,'LOOK, DON’T TOUCH',1390,880,T-wd(46,'touching')-.3,84,bg=YE)
 # ================================================================ 6 Bodie
-card(ve(46)+1.,num=6,name='BODIE',sp='California',credit='Jon Sullivan, PDPhoto.org · public domain')
+card(ve(46)+.45,num=6,name='BODIE',sp='California',credit='Jon Sullivan, PDPhoto.org · public domain')
 @shot(v(47)-.2)
 def bod1(c,t,T):town(c,60*t,t);ridge_=0;ex(c,('bo',1),t,250,g=955,s=1.,w=(0,420,-.8,3.4));drift(c,t,'E9D3A4',18,160,800,1040,a=.5);label(c,'SIERRA NEVADA, CALIFORNIA',760,130,t-.5,72)
 @shot(v(48)-.2)

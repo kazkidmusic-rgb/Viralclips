@@ -53,7 +53,7 @@ def sorting(c,t,T):
         u=(T-b-.5-.42*i)/.6
         if 0<u<1:e=i%2;x=lerp(960,(560,1360)[e],sm(u));y=lerp(-60,690,u*u)-150*sin(pi*u);c.save();c.translate(x,y);c.rotate((-1,1)[e]*40*u);c.clipRect(skia.Rect.MakeLTRB(-300,-300,300,max(1,690-y)) if u>.9 else skia.Rect.MakeLTRB(-300,-300,300,300));rr(c,-70,-92,140,184,10,pt('FFFFFF'));[rect(c,-50,-62+30*j,(100,80,96,60)[j],10,'A9B2D0') for j in range(4)];c.restore()
 # ================================================================ 10 Alcatraz
-card(ve(6)+1.,num=10,name='ALCATRAZ',sp='San Francisco Bay, California',credit='William Warby · CC BY 2.0')
+card(ve(6)+.45,num=10,name='ALCATRAZ',sp='San Francisco Bay, California',credit='William Warby · CC BY 2.0')
 @shot(v(7)-.2)
 def view(c,t,T):
     a=v(8)-.2;z=1+.75*sm((T-a)/2.);c.save();cam_(c,z,lerp(960,1180,z-1),lerp(540,600,min(1,(z-1)*1.3)));bay(c,t,(1230,655,.62));
@@ -96,9 +96,9 @@ def inside(c,t,T):
     k=sm((T-v(15)-.3)/1.4);o=-1290*(1-k)
     c.save();c.clipRect(skia.Rect.MakeLTRB(330,120,1590,1000));[(c.drawPath(tube([[380+j*145+o,110],[380+j*145+o,1010]],23),pt('56626E')),c.drawPath(tube([[373+j*145+o,110],[373+j*145+o,1010]],8),pt('A9BAC2'))) for j in range(9)];[rect(c,330+o,y,1290,42,'64727C') for y in(330,690)];c.restore()
     for q in([(0,0),(330,120),(330,1000),(0,1080)],[(1920,0),(1590,120),(1590,1000),(1920,1080)]):c.drawPath(poly(q),pt('7A7460'))
-    c.drawPath(poly([(0,0),(1920,0),(1590,120),(330,120)]),pt('5F5A4B'));c.drawPath(poly([(0,1080),(1920,1080),(1590,1000),(330,1000)]),pt('6B6553'));label(c,'WHO DECIDES?',960,220,T-b+.1,96,bg=YE)
+    c.drawPath(poly([(0,0),(1920,0),(1590,120),(330,120)]),pt('5F5A4B'));c.drawPath(poly([(0,1080),(1920,1080),(1590,1000),(330,1000)]),pt('6B6553'));label(c,'WHO DECIDES?',960,220,T-b+.55,96,bg=YE)
 # ================================================================ 9 Kennecott
-card(ve(15)+1.,num=9,name='KENNECOTT',sp='Alaska',credit='Sueswim03 · public domain',cy=.42)
+card(ve(15)+.45,num=9,name='KENNECOTT',sp='Alaska',credit='Sueswim03 · public domain',cy=.42)
 @shot(v(16)-.2)
 def ken1(c,t,T):cam_(c,1.18-.12*sm(t/5),1000,560,960,560);alaska(c,60*t,t);mill(c,1080-40*t,850,.86,t);ground(c,(90*t,0),lambda x:850+14*sin(x*.003),'8FA878');[pine(c,(i*260-t*140)%2300-160,960+20*(i%3),1.7+.3*(i%2),mixc('3C6450','2F5242',(i%3)/2),t) for i in range(9)]
 @shot(v(17)-.2)

@@ -1,6 +1,6 @@
 from w import *
 # ================================================================ 5 Racetrack Playa
-card(ve(57)+1.,num=5,name='RACETRACK PLAYA',sp='Death Valley, California',credit='Norris et al. · PLOS ONE · CC BY 4.0')
+card(ve(57)+.45,num=5,name='RACETRACK PLAYA',sp='Death Valley, California',credit='Norris et al. · PLOS ONE · CC BY 4.0')
 from b1 import rocks_
 @shot(v(58)-.2)
 def play1(c,t,T):
@@ -77,7 +77,7 @@ def sunrise(c,t,T):
     k=sm(t/6);playa(c,t,S=land.lerpsky([(0,'5E6FA6'),(150,'8E8FBC'),(290,'D9A9A8'),(400,'F7CFA0')],[(0,'7FB0DE'),(150,'A9CDE6'),(290,'F3DDC0'),(400,'FFE9B0')],k));c.drawCircle(1380,lerp(330,215,k),66,pt('FFF1C4'));rocks_(c);ex(c,('su',1),t,150,g=990,s=1.05,w=(0,260,-.5,3.),pose=P(head=(-.03,(4.,.8,.08)),bl=(1.5,3.9,6.4)))
     label(c,'LEAVE NO TRACKS',960,150,T-wd(68,'without'),96,bg=YE)
 # ================================================================ 4 Fort Jefferson
-card(ve(68)+1.,num=4,name='FORT JEFFERSON',sp='Dry Tortugas, Florida',credit='TheOmnibus · CC0')
+card(ve(68)+.45,num=4,name='FORT JEFFERSON',sp='Dry Tortugas, Florida',credit='TheOmnibus · CC0')
 BR='B5654A'
 def hexa(cx,cy,R,sq=.62,rot_=.26,z=0):a=rot_+np.arange(6)*pi/3;return np.stack([cx+np.cos(a)*R*np.array([1,1,.94,1,1,.94]),cy+np.sin(a)*R*sq-z],1)
 def fortsea(c,cx,cy,s,t,k=1.,built=1.):
@@ -160,7 +160,7 @@ def respect(c,t,T):
     c.save();c.translate(1120,786);c.drawPath(poly([(-70,0),(50,0),(60,-22),(-20,-26)]),pt('9AA3B8'));c.drawPath(tube([(56,-14),(120,-20)],10),pt('8A5A3A'));c.restore();[rr(c,1270+i*4,762-i*26,74,25,3,pt('C97A5A')) for i in range(3)];c.save();c.translate(1440,790);fill(c,smooth([(-44,0),(-40,-60),(40,-60),(44,0)],30),'8FA0A8',7,.2);c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(-40,-100,40,-20),180,180),ln('5A607C',6));c.restore()
     ex(c,('rs',1),t,560,g=985,s=1.4,pose=P(head=(0.,(.8,1.,.20)),gaze=(1,.7),smile=0.,bl=(1.4,3.6)));label(c,'REAL PEOPLE, REAL HISTORY',960,170,T-wd(77,'real people'),84)
 # ================================================================ 3 Mammoth Cave
-card(ve(77)+1.,num=3,name='MAMMOTH CAVE',sp='Kentucky',credit='NPS Photo · public domain')
+card(ve(77)+.45,num=3,name='MAMMOTH CAVE',sp='Kentucky',credit='NPS Photo · public domain')
 LV=[(560,4),(650,3),(740,4),(830,3),(935,5)]
 def karst(c,t,cam=0.,lv=0.,riv=0.,gl=1.,sun=1.):
     """ridge with forest above, limestone with five levels of passages below"""

@@ -16,3 +16,4 @@ Every photo was opened and checked for the right place, the maker and the licenc
 | 1 | Bumpass Hell | Don Graham (inkknife_2000) | [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/) | [page](https://commons.wikimedia.org/wiki/File:Lassen_Volcanic_National_Park,_Bumpass_Hell,_CA_9-2006_(6881082880).jpg) | Cropped. The cropped photo is shared under the same licence |
 
 **Font:** Barlow Condensed (SIL Open Font License). Drawings, music and sound effects were made for this video.
+- **Photo #1:** the cropped version used in the video is shared under CC BY-SA 2.0, the same licence as the original.

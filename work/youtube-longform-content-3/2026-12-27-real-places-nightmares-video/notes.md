@@ -1,5 +1,23 @@
 # S-592 `2026-12-27-real-places-nightmares-video`: 10 Real Places in America That Feel Like a Nightmare
 
+## Version 2 (answers Lui's review 8121559401)
+
+`video-v2.mp4`, `video-v2.srt`, `preview-v2.webp`, `review-v2/`. Voice, script, length (10:59) and thumbnail are the same as in version 1.
+
+| Change | Where |
+|---|---|
+| Number cards: photo in place 0.6 s and title 0.7 s after the card starts, and each card starts 0.55 s earlier. Photo at least 3.2 s, full title at least 3.1 s | all ten cards, first 0:42, last 9:16 |
+| The depth counter finishes first. Only then "750 FEET = ABOUT 230 METERS" appears | 2:44 to 2:50 |
+| Whale's Mouth redrawn as rock: irregular stone curtains, no lips or row of teeth, a thin broken outline | 3:08 to 3:15 |
+| "? °C" at both pools instead of 161 °C at one | 9:58 to 10:03 |
+| "WHO DECIDES?" and "DEVIL'S SPRING" start earlier, so both stay 2 s or longer | see `source/` |
+| Phone picture shows the real video length (10:59) | `review-v2/playwright/thumbnail-phone.png` |
+| Photo #1: the cropped version is shared under CC BY-SA 2.0 | `credits.md`, `description.md` |
+
+**Checked in the final file:** 659.25 s, 15,822 frames, 99.0 MB, -15.8 LUFS, range 3.2 LU, peak -2.1 dBFS, no black gaps. Every 12th picture was compared byte for byte with what the code draws, because a first encode still held the old depth scene; that encode was thrown away. `review-v2/cards-first-and-last.jpg` shows every card settled and just before it leaves; `review-v2/before-after.jpg` has version 1 left and version 2 right in each pair. Playwright: 281 texts, none on the logo; the eight margin reports are the same background signs as before.
+
+**Not done:** nobody has listened to the sound yet.
+
 ## Version 1
 
 - `video-v1.mp4`: 1920 × 1080, 24 fps, 10:59. `video-v1.srt`: English subtitles (timing inside a sentence is estimated).

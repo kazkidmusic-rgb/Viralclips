@@ -2,7 +2,7 @@ from w import *
 from b2 import stal
 from b3 import fortsea
 # ================================================================ 2 Norris
-card(ve(86)+1.,num=2,name='NORRIS GEYSER BASIN',sp='Yellowstone, Wyoming',credit='NPS / Jim Peaco · public domain')
+card(ve(86)+.45,num=2,name='NORRIS GEYSER BASIN',sp='Yellowstone, Wyoming',credit='NPS / Jim Peaco · public domain')
 NS=[(0,'8FBFE0'),(170,'AFD2E6'),(330,'D0E3E2'),(480,'EDEBD6')]
 def basin(c,t,cam=0.,y=640,S=None):
     sky(c,S or NS);clouds(c,t,cam=cam,n=4,y0=60);band_hill(c,(cam,0),.1,540,'8FA89A',44,1.,.0018);[pine(c,(i*83-cam*.2)%2100-90,y+8+8*sin(i*1.7),.8+.25*(i%3),('4A7358','3C6450','557F62')[i%3],t) for i in range(26)];rect(c,-900,y,3800,1300,'E9E1CF')
@@ -77,7 +77,7 @@ def hidden(c,t,T):
     for q in N_:Q_=spline(q,50);c.drawPath(tube(Q_,21),pt('5E4A48'));c.drawPath(tube(Q_,14),pt('5FB6D6'));[c.drawCircle(*map(float,Q_[int(((t*.2+i/8)%1)*49)]),6,pt('F2FBFF',.9)) for i in range(8)]
     [c.drawPath(ell(x,y,a_,a_*.5),pt('5E4A48')) or c.drawPath(ell(x,y,a_-9,a_*.5-9),pt('5FB6D6')) for x,y,a_ in((640,820,110),(1290,740,90),(260,1100,120),(1700,960,110))];mud(c,960,585,260,t);c.restore();label(c,'WHAT YOU SEE',420,250,t-.7 if k<.1 else -1,84);label(c,'WHAT YOU DON’T SEE',960,170,T-wd(98,'how much')-1.,92,bg=YE);k>.3 and tag(c,'ILLUSTRATION',y=1010)
 # ================================================================ 1 Bumpass Hell
-card(ve(98)+1.,num=1,name='BUMPASS HELL',sp='Lassen Volcanic National Park, California',credit='Don Graham · CC BY-SA 2.0')
+card(ve(98)+.45,num=1,name='BUMPASS HELL',sp='Lassen Volcanic National Park, California',credit='Don Graham · CC BY-SA 2.0')
 LS=[(0,'6FA2CE'),(170,'94BEDC'),(330,'BED9E2'),(480,'EADFC4')]
 def bump(c,t,cam=0.,y=660,S=None,st=True):
     sky(c,S or LS);clouds(c,t,cam=cam,n=3,y0=40);ridge(c,cam,.06,620,420,5,'8E93AA','F6FAFF');x=np.arange(-40,1961,24.);q=x+cam*.25;Y=y-120-60*np.sin(q*.0031)-22*np.sin(q*.009);c.drawPath(poly(np.concatenate([np.stack([x,Y],1),[[1960,1400],[-40,1400]]])),pt('D9BE92'));Y=y-34-44*np.sin(q*.004+2)-14*np.sin(q*.011);P_=poly(np.concatenate([np.stack([x,Y],1),[[1960,1400],[-40,1400]]]));fill(c,P_,'E9D9B8',0,0,extra=lambda c:[c.drawPath(ell((i*340-cam*.4)%2400-200,y+30+(i%3)*30,150,30),pt(('E2A56A','F2E9D6','D98F5E')[i%3],.8)) for i in range(8)]);[pine(c,(i*150-cam*.25)%2300-160,y-126-60*sin(((i*150-cam*.25)%2300-160+cam*.25)*.0031),.8,'4A7358',t) for i in range(8)]
@@ -117,7 +117,7 @@ def boiler(c,t,T):
     if q>0:e=back(q/.35);c.save();c.translate(760,240);c.scale(e,e);rr(c,-330,-125,660,250,36,pt(NV));text(c,f'{int(round(T_))}°C',0,26,170,YE);text(c,'STEAM, HIGHEST MEASURED' if T_>160 else '',0,92,50,'FFFFFF');c.restore()
 @shot(v(106)-.2)
 def notall(c,t,T):
-    bump(c,t,1500,st=False);pool(c,470,850,240,t,'9CC9C6','C9B79A');pool(c,1330,880,280,t,'8FBFD0','D6A878');steam(c,470,820,t,5,120,200,.25,.7,5);steam(c,1330,850,t,5,140,220,.25,.8,6);[(label(c,'161°C',x,560,T-q,100),c.drawPath(tube([(x-150,560),(x-150+300*sm((T-q-.5)/.35),560)],7),pt('FF4B3E')) if T>q+.5 else 0) for x,q in((470,wd(106,'not the')-.1),(1330,wd(106,'not the')+.4))];label(c,'THAT WAS THE STEAM, NOT EVERY POOL',800,150,t-.5,66,bg=YE)
+    bump(c,t,1500,st=False);pool(c,470,850,240,t,'9CC9C6','C9B79A');pool(c,1330,880,280,t,'8FBFD0','D6A878');steam(c,470,820,t,5,120,200,.25,.7,5);steam(c,1330,850,t,5,140,220,.25,.8,6);[label(c,'? °C',x,560,t-.6-.3*i,100) for i,x in enumerate((470,1330))];label(c,'THAT WAS THE STEAM, NOT EVERY POOL',800,150,t-.5,66,bg=YE)
 @shot(v(107)-.2)
 def warn(c,t,T):
     a=wd(107,'and that')-.1;bump(c,t,1900);pool(c,1500,900,220,t,'B9C98A','C9B79A');steam(c,1500,870,t,9,150,420,.45,1.,7,40,'E9EFC0');X=(560,1090)
