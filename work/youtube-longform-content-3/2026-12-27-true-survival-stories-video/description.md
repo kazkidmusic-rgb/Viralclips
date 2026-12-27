@@ -13,17 +13,17 @@ Which account surprised you most? Tell us in the comments.
 
 CHAPTERS
 0:00 Ten real accounts
-0:32 #10 Tenaya Canyon
-1:28 #9 Lower Echo Canyon, Zion
-2:07 #8 Big Bend
-3:01 #7 Joshua Tree
-3:49 #6 Mount Rainier
-4:46 #5 Sol Duc, Olympic
-5:42 #4 Seven Stream, Olympic
-6:55 #3 Denali
-7:57 #2 Douglas Mawson, Antarctica
-8:48 #1 Elephant Island
-9:50 Which one surprised you?
+0:33 #10 Tenaya Canyon
+1:29 #9 Lower Echo Canyon, Zion
+2:08 #8 Big Bend
+3:02 #7 Joshua Tree
+3:51 #6 Mount Rainier
+4:47 #5 Sol Duc, Olympic
+5:43 #4 Seven Stream, Olympic
+6:57 #3 Denali
+7:59 #2 Douglas Mawson, Antarctica
+8:50 #1 Elephant Island
+9:56 Which one surprised you?
 
 The people in this video are drawings, not portraits. Maps are sketches, not to scale. This is not safety advice: ask the park before you go. The voice is computer-made.
 
@@ -57,6 +57,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v1.mp4`
+- Video: `video-v2.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v1.srt`
+- English subtitles: `video-v2.srt`

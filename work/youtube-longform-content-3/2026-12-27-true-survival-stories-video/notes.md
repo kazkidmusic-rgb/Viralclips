@@ -1,10 +1,20 @@
-# S-595: 10 True Survival Stories That Sound Impossible, version 1
+# S-595: 10 True Survival Stories That Sound Impossible, version 2
 
-`video-v1.mp4`: 10:13, 1920x1080, 24 fps, 87 MB. Narration v6, no sentence changed. All scenes are new drawings; every story has its own landscape, weather and light.
+`video-v2.mp4`: 10:14, 1920x1080, 24 fps, 87 MB. Narration v6 with one sentence changed.
+
+## Changed after the review of version 1
+
+- **9:09, the sentence about 138 days.** Old: "With overturned boats for shelter, the twenty-two men waited one hundred and thirty-eight days before rescue." New: "The twenty-two men survived one hundred and thirty-eight days on Elephant Island, using overturned boats for shelter." On screen it now also says "On the island: 15 April - 30 August 1916".
+- **Chapters** now start when the number is on screen (see `review-v2/chapters.jpg`).
+- Everything else is the same.
+
+## The pictures
+
+ All scenes are new drawings; every story has its own landscape, weather and light.
 
 ## Checked in the finished MP4
 
-- **Texts (Playwright):** 259 checked, none on the logo or outside the margins.
+- **Texts (Playwright):** 260 checked, none on the logo or outside the margins.
 - **Thumbnail:** 1280 x 720, readable at 168 x 94 pixels.
 - **Sound:** -15.7 LUFS, LRA 3.1, peak -2.4 dBFS. No black gaps.
 - **Still pictures:** one stretch in which almost nothing moves, 3.1 seconds at 1:58 (looking down into the drop; only small stones fall).
@@ -31,7 +41,7 @@ See `credits.md`.
 
 ## Good to know
 
-- **138 days:** this is the number in the approved script and on the Australian Antarctic Program's page about Frank Wild. Counted from 15 April to 30 August 1916 it is 137 days, or 138 with both days included. That page could not be opened from here, only its search text.
+- **138 days:** this is the number in the approved script and on the Australian Antarctic Program's page about Frank Wild. The reviewer opened that page and confirmed the number. It counts from 15 April to 30 August 1916 with both days included. Another page of the Antarctic Program gives a shorter time for living under the boats, so the video does not say that the boats sheltered them the whole time.
 - The public domain status of the old photos can differ per country.
 
 ## Not checked

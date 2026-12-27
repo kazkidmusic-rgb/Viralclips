@@ -125,7 +125,7 @@ def etwo(c,t,T):
     label(c,'FRANK WILD IS IN CHARGE',700,130,t-.3 if T<wd(98,'twenty')-.1 else -1,72);label(c,'22 PEOPLE STAY BEHIND',700,130,T-wd(98,'twenty'),80,bg=YE)
 @shot(v(99)-.2)
 def e138(c,t,T):
-    a=wd(99,'the twenty')-.1;b=wd(99,'one hundred')-.1;u=(T-a)/max(.1,b-a);n=.5-.5*cos(max(0,t-1.4)*2.2);n=n if T<b+.4 else n*max(0,1-(T-b-.4));ele(c,t,night=n);upboat(c,560,1000,1.05);upboat(c,1220,1010,1.05,'D9CDBB');steam(c,900,900,t,5,8,220,.4,.7);[dot_man(c,x,1040,1.6,h,t) for x,h in((900,'8A6F52'),(980,'6E7A6A'),(1660,'7A5C5A'))];snowfall(c,t,40,a=.7);label(c,'BOATS TURNED INTO SHELTERS',700,130,t-.3 if T<a else -1,70)
+    a=v(99)+.5;b=wd(99,'days')-.1;u=(T-a)/max(.1,b-a);n=.5-.5*cos(max(0,t-1.4)*2.2);n=n if T<b+.4 else n*max(0,1-(T-b-.4));ele(c,t,night=n);upboat(c,560,1000,1.05);upboat(c,1220,1010,1.05,'D9CDBB');steam(c,900,900,t,5,8,220,.4,.7);[dot_man(c,x,1040,1.6,h,t) for x,h in((900,'8A6F52'),(980,'6E7A6A'),(1660,'7A5C5A'))];snowfall(c,t,40,a=.7);label(c,'BOATS TURNED INTO SHELTERS',700,130,T-wd(99,'using'),70);label(c,'ON THE ISLAND: 15 APRIL – 30 AUGUST 1916',760,590,T-a-1.,58)
     if T>a:q=int(round(138*sm((T-a-.2)/max(.1,b-a+.5))));k=back((T-a)/.35);c.save();c.translate(760,360);c.scale(k,k);rr(c,-360,-150,720,290,40,pt(NV,.88));text(c,str(q),-20,86,250,YE,al='r');text(c,'DAYS',20,86,150,'FFFFFF',al='l',w=600);c.restore()
 def seaside(c,t):
     sky(c,[(0,'7E98AE'),(260,'A5B8C2'),(520,'CBD6D6')]);rect(c,-20,620,1960,500,'44707E')

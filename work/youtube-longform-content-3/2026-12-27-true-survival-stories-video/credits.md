@@ -15,4 +15,4 @@ Every photo was opened and checked for the maker and the licence before it went 
 | 2 | J. Thompson | public domain | [page](https://commons.wikimedia.org/wiki/File:Douglas_Mawson_1914_1.jpeg) | Portrait of Douglas Mawson, 1914 (State Library of South Australia) |
 | 1 | Frank Hurley | public domain | [page](https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg) | The real group waves goodbye to the James Caird, 24 April 1916 (State Library of New South Wales) |
 
-**Font:** Barlow Condensed (SIL Open Font License). Drawings, music, sound effects were made for this video.
+**Font:** Barlow Condensed (SIL Open Font License). Drawings, music and sound effects were made for this video.
