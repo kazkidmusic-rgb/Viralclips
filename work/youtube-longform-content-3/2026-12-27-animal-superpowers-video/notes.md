@@ -1,8 +1,20 @@
 # S-584 `2026-12-27-animal-superpowers-video`: 10 Animals With Real-Life Superpowers
 
-- `video-v1.mp4`: 10:34, 1920 × 1080, 24 fps. `video-v1.srt`: English subtitles (timing inside a sentence is estimated).
+## Version 2 (after Lui's review)
+
+`video-v2.mp4` with `video-v2.srt` (same text and times), `preview-v2.webp`. Stills of the changes: `review-v2/changes.jpg`.
+
+- **0:59–1:09:** the word GLASS stays in one place while the picture zooms in.
+- **9:06–9:09:** "8 LEGS" stands still for more than two seconds instead of counting up.
+- **9:31–9:37:** the freezer test names its own species, *Acutuncus antarcticus*.
+- **9:54–10:01:** the sunlight result is now in a laboratory, labelled "AFTER REHYDRATION ON EARTH". The dried animals in space are shown in a picture on the wall and stay still.
+- Voice, sound and everything else are unchanged.
+
+## Version 1
+
+- `video-v1.mp4` and `video-v2.mp4`: 10:34, 1920 × 1080, 24 fps. `video-v1.srt` and `video-v2.srt`: English subtitles (timing inside a sentence is estimated).
 - `thumbnail-v1.jpg`: the approved thumbnail. `description.md`: title, description, chapters, photo credits, sources. `credits.md`: every photo with maker and licence.
-- `preview-v1.webp` (whole video, no sound), `still-v1.jpg`, `review-v1/` (overview pictures every 4 s, small video, sound file, spoken text with times). Code in `source/`, photos in `photos/`.
+- `preview-v2.webp` (whole video, no sound), `still-v1.jpg`, `review-v1/` (overview pictures every 4 s, small video, sound file, spoken text with times). Code in `source/`, photos in `photos/`.
 
 **How it was made**
 - 102 scenes, all newly drawn and animated for this video: 11 number cards (number 1 has a teaser card and a real one), the opening, the ending and 6 to 10 scenes per animal. No scenes from video 1.

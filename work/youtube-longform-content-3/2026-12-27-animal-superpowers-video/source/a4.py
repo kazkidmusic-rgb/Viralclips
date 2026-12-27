@@ -97,7 +97,7 @@ def mossw(c,t,wet=1.,cam=0.):
 @shot(v(151)-.2)
 def stroll(c,t,T):
     cam=60*t;mossw(c,t,1,cam);x=lerp(420,1010,sm(t/5.5));c.drawPath(tube(spline([(-60,930),(700,900),(1300,935),(2000,890)],30),[56]*30),pt('4C9358'));c.drawPath(tube(spline([(-60,915),(700,885),(1300,920),(2000,875)],30),[26]*30),pt('6CB673'));tardi(c,x,884,2.15,t,w=(x-420+cam)/480);a=wd(151,'eight')
-    n=int(min(8,max(0,(T-a+.1)/.13)));n and T<wd(151,'and it')+.2 and label(c,f'{n} LEGS',380,250,T-a+.1,96,bg=YE);label(c,'SMALLER THAN 1 MM',470,250,T-wd(151,'smaller')+.2,84)
+    T<wd(151,'smaller')-.25 and label(c,'8 LEGS',400,250,T-a+.15,110,bg=YE);label(c,'SMALLER THAN 1 MM',470,250,T-wd(151,'smaller')+.2,84)
 card(v(152)-.2,num=1,name='TARDIGRADE',sp='Milnesium tardigradum',credit='Schokraie et al. 2012 · CC BY',cy=.5)
 @shot(v(153)-.2)
 def dryup(c,t,T):
@@ -118,7 +118,7 @@ def freezer(c,t,T):
     c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x-430,y-450,860,1000),40,40),pt('E9F1F8'));c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x-370,y-390,740,800),26,26),pt('9DBBDD'));[rect(c,x-370,yy,740,16,'DCE9F5') for yy in(y+30,y-190)];mosspiece(c,x,y-40+0,1.0,1,t);g=np.random.default_rng(4);[ice6s(c,g.uniform(x-350,x+350),g.uniform(y-370,y+390),g.uniform(12,28),i) for i in range(18)];snowm(c,x,y,t)
     text(c,'−20 °C',x,y+290,120,'FFFFFF')
     if T>wd(156,'had been')-.3:c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(1270,330,470,420),30,30),pt(NV));text(c,f'{n:.1f}' if T>wd(156,'thirty')+1.2 or n>=30.4 else f'{int(n)}',1505,590,240,YE);text(c,'YEARS',1505,700,90,'FFFFFF');
-    label(c,'A PIECE OF MOSS',720,930+80,T-wd(156,'piece'),64)
+    label(c,'A PIECE OF MOSS',720,930+80,T-wd(156,'piece'),64);label(c,'ANTARCTIC SPECIES',1505,850,T-wd(156,'piece')-.5,54);label(c,'Acutuncus antarcticus',1505,935,T-wd(156,'piece')-.6,48)
 def ice6s(c,x,y,r,i):[c.drawPath(tube([[x-cos(q)*r,y-sin(q)*r],[x+cos(q)*r,y+sin(q)*r]],2.6),pt('FFFFFF',.8)) for q in(i,i+pi/3,i+2*pi/3)]
 def snowm(c,x,y,t):
     g=np.random.default_rng(6)
@@ -131,7 +131,7 @@ def thaw(c,t,T):
         u=(T-a+.45-.16*i)/.45
         if 0<u<1:drop(c,(690,1250,960)[i],-60+720*u*u,30)
         spark(c,(690,1250,960)[i],660,T-a-.0-.16*i,'9FDCFF',R=170,seed=i)
-    label(c,'THAWED',400,210,T-v(157)-.1 if T<a-.05 else -1,84);label(c,'+ WATER',400,210,T-a if T<b else -1,84,bg=CY);label(c,'TWO WOKE UP',960,210,T-wd(157,'woke')+.1,96,bg=YE)
+    label(c,'THAWED',400,210,T-v(157)-.1 if T<a-.05 else -1,84);label(c,'+ WATER',400,210,T-a if T<b else -1,84,bg=CY);label(c,'Acutuncus antarcticus',1560,1000,t,48);label(c,'TWO WOKE UP',960,210,T-wd(157,'woke')+.1,96,bg=YE)
 @shot(v(158)-.2)
 def rocket(c,t,T):
     k=sm((t-1.)/4.6)**1.2;h=k*2600;S=lambda a,b:mixc(a,b,min(1,k*1.5));grad(c,S('6FB4E6','0B1236'),S('E6F2F6','243274'));k>.4 and stars(c,t);clouds(c,t,14,200+h*.35,a=1-min(1,k*1.2)) if h*.35<900 else None
@@ -158,11 +158,14 @@ def walkback(c,t,T):
     c.resetMatrix();label(c,'BACK ON EARTH',430,190,T-v(163)-.1 if T<v(164)-.1 else -1,84);label(c,'ALIVE!',430,190,T-wd(164,'walk')+.1,120,bg=YE)
 @shot(v(165)-.2)
 def sunburn(c,t,T):
-    a=wd(165,'full');r=T>v(166)-.2;grad(c,'0B1236','2A2E6E');stars(c,t,70);R=300+14*sin(t*3);[c.drawCircle(1500,150,R*q,pt('FFC93B',al)) for q,al in((1.8,.10),(1.4,.2),(1.,1.))]
-    for i in range(9):x=1360-i*165+20*sin(t*2+i);c.drawPath(poly([(1500-60+i*8,300),(1500+20+i*4,320),(x+40,1200),(x-110,1200)]),pt('FFE58A',.10+.04*sin(t*4+i)))
-    c.drawPath(ell(900,870,860,150),pt('8A93AD'));c.drawPath(ell(900,855,860,150),pt('C6CDDD'))
-    for i in range(12):x=260+(i%6)*250+(110 if i//6 else 0);y=835+(i//6)*95;w=i in(4,7);k=1-sm((T-wd(165,'survived')+.2-.2*(i==7))/1.2) if w else 1;tardi(c,x,y,.52,t if w and k<1 else 0,curl=k,h='E9B872' if w else 'A89A86',w=0)
-    label(c,'ONLY A FEW SURVIVED',650,170,T-wd(165,'survived')+.1 if not r else -1,80);label(c,'FULL SUNLIGHT',650,300,T-a if not r else -1,72,bg=YE);label(c,'NOT INDESTRUCTIBLE',650,200,T-wd(166,"aren't"),88)
+    """what was left after full sunlight, counted back on Earth: a picture of the test in space on the wall, the dish on the table"""
+    r=T>v(166)-.2;labroom(c,t,'E3EBF5');b=skia.Rect.MakeXYWH(110,175,640,420);c.drawRect(b.makeOutset(16,16),pt(NV));c.save();c.clipRect(b);c.translate(110,175);c.scale(1/3,.389);grad(c,'0B1236','2A2E6E');stars(c,t,60);R=300+14*sin(t*3);[c.drawCircle(1450,230,R*q,pt('FFC93B',al)) for q,al in((1.8,.10),(1.4,.2),(1.,1.))]
+    for i in range(7):x=1200-i*175+20*sin(t*2+i);c.drawPath(poly([(1390+i*8,400),(1470+i*4,420),(x+60,1200),(x-110,1200)]),pt('FFE58A',.12+.05*sin(t*4+i)))
+    c.drawPath(ell(900,860,840,150),pt('C6CDDD'));[tardi(c,250+(i%5)*300+(130 if i//5 else 0),845+(i//5)*95,.8,0,curl=1,h='A89A86') for i in range(9)];c.restore()
+    label(c,'IN SPACE: FULL SUNLIGHT',430,650,t-.1,50,bg=YE)
+    fill(c,ell(960,890,860,150),'BFD6E4',16,.12);c.drawPath(ell(960,868,840,132),pt('EAF5FB'));c.drawPath(ell(960,874,740,104),pt('8FD8F2',.75))
+    for i in range(12):x=360+(i%6)*220+(90 if i//6 else 0);y=858+(i//6)*88;w=i in(4,7);k=1-sm((T-wd(165,'survived')+.2-.2*(i==7))/1.2) if w else 1;tardi(c,x,y,.50,t if w and k<1 else 0,curl=k,h='E9B872' if w else 'A89A86',w=0)
+    label(c,'AFTER REHYDRATION ON EARTH',1235,300,t-.25,62);label(c,'ONLY A FEW SURVIVED',1235,440,T-wd(165,'survived')+.1 if not r else -1,80,bg=YE);label(c,'NOT INDESTRUCTIBLE',1235,440,T-wd(166,"aren't"),84,bg=YE)
 @shot(v(167)-.2)
 def astro(c,t,T):
     k=sm((T-wd(167,'trip'))/1.2);grad(c,'141B4D','3A4A92');stars(c,t);c.drawCircle(330,250,110,pt('F2EBD8'));[c.drawCircle(x,y,r,pt('D8CFB8')) for x,y,r in((300,220,24),(370,280,18),(340,310,12))];rect(c,-20,890,W+40,300,'C9CCDA');rect(c,-20,890,W+40,16,'E6E8F0');[c.drawPath(ell(x,960+20*(i%2),90,16),pt('AEB2C6')) for i,x in enumerate((240,700,1250,1700))]

@@ -31,7 +31,7 @@ pm=[re.search(r'PMC\d+',s)[0] for s in src if 'pmc.ncbi' in s];pu=[re.search(r'\
 d+='\n'.join('https://pmc.ncbi.nlm.nih.gov/articles/'+x for x in pm)+'\n'+'\n'.join('https://pubmed.ncbi.nlm.nih.gov/'+x for x in pu)+'\n'+'\n'.join(s.rstrip('/') for s in src if 'ncbi' not in s)+'\n\n#Top10 #Animals #Science'
 open('desc.txt','w').write(d);assert len(d)<5000,len(d)
 res=lambda s:s
-open('description.md','w').write('# YouTube: ready to copy\n\n## Title\n\n10 Animals With Real-Life Superpowers\n\n## Description\n\n```text\n'+d+'\n```\n\n## Files\n\n- Video: `video-v1.mp4`\n- Thumbnail: `thumbnail-v1.jpg` (the approved one)\n- English subtitles: `video-v1.srt`\n')
+open('description.md','w').write('# YouTube: ready to copy\n\n## Title\n\n10 Animals With Real-Life Superpowers\n\n## Description\n\n```text\n'+d+'\n```\n\n## Files\n\n- Video: `video-v2.mp4`\n- Thumbnail: `thumbnail-v1.jpg` (the approved one)\n- English subtitles: `video-v2.srt`\n')
 open('credits.md','w').write('# Photo credits\n\nEvery photo was opened and checked for species, maker and licence before it went into the video. All of them may be used for free, also on a channel with ads. The maker and licence are on screen and in the YouTube description.\n\n| Nr | Animal | Maker | Licence | Source | Note |\n|---|---|---|---|---|---|\n'+''.join(f'| {n} | {a} | {m} | [{l}]({u}) | [page]({p}) | {x} |\n' for n,a,m,l,u,p,x in P)+'''
 **Changed since the approved plan**
 
@@ -48,4 +48,4 @@ o=[];n=0;ts=lambda t:'%02d:%02d:%02d,%03d'%(t//3600,t//60%60,t%60,round(t%1*1000
 for q in J:
     L=cut(q['text']);tot=sum(map(len,L));t=q['start']+OFF
     for s in L:e=t+(q['end']-q['start'])*len(s)/tot;n+=1;o.append(f'{n}\n{ts(t)} --> {ts(e)}\n'+'\n'.join(textwrap.wrap(s,44))+'\n');t=e
-open('video-v1.srt','w').write('\n'.join(o));print(len(d),n,max(len(x.split('\n'))-3 for x in o))
+open('video-v2.srt','w').write('\n'.join(o));print(len(d),n,max(len(x.split('\n'))-3 for x in o))

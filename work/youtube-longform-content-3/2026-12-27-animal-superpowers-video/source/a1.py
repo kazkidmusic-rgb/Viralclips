@@ -151,7 +151,7 @@ def spat(c,x,y,s,h='FFF3DA'):
 @shot(v(16)-.2)
 def touch(c,t,T):
     z=sm((T-v(17)+.3)/2.2);grad(c,'2E3B78','5566A8');gap=lerp(250,16,sm((T-v(16)-.5)/3.4));cam_(c,lerp(.82,1.5,z),lerp(960,960,z),lerp(560,690,z))
-    rect(c,-900,760,3800,900,'9FD9EE',.92);rect(c,-900,760,3800,16,'E8FAFF');text(c,'GLASS',240,960,120,'5FA9C8')
+    rect(c,-900,760,3800,900,'9FD9EE',.92);rect(c,-900,760,3800,16,'E8FAFF');
     for i in range(-1,6):spat(c,190+i*330,760-gap*(1+.12*sin(i*2.)*(1-z)),1.05+.05*(i%2))
     f=pv(T,wd(16,'very weak'),.6)
     if f>0:
@@ -161,7 +161,7 @@ def touch(c,t,T):
         for i in range(-1,6):
             for j in(-1,1):x=190+i*330+j*66;arrow(c,(x,830+10*sin(t*4+i)),(x,776+10*sin(t*4+i)),'FF6A5E',f,9)
     c.restore() if False else None
-    c.resetMatrix();label(c,'VAN DER WAALS FORCE',960,190,T-wd(17,'van der'),86);tag(c,'ILLUSTRATION')
+    c.resetMatrix();text(c,'GLASS',250,985,110,'4F9CBD');label(c,'VAN DER WAALS FORCE',960,190,T-wd(17,'van der'),86);tag(c,'ILLUSTRATION')
 @shot(v(18)-.2)
 def millions(c,t,T):
     a=v(19)-.1;grad(c,'F6E3B8','FFF4D8');rect(c,-20,-20,W+40,190,'8FC6DE');rect(c,-20,160,W+40,16,'5FA9C8')

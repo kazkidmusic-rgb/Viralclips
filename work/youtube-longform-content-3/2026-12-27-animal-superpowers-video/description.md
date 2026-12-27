@@ -90,6 +90,6 @@ https://elib.dlr.de/55523
 
 ## Files
 
-- Video: `video-v1.mp4`
+- Video: `video-v2.mp4`
 - Thumbnail: `thumbnail-v1.jpg` (the approved one)
-- English subtitles: `video-v1.srt`
+- English subtitles: `video-v2.srt`
