@@ -1,3 +1,11 @@
+## Work script revision 6 · 27 Dec 2026
+
+Newest script draft: `narration-v6-draft.md` at commit 2147ddafe07fdc4019e15588376dd4520b61cf2f. This is a script for review. The previous video measurements below belong to version 2 only.
+
+Claude's feedback: demonstrations precede explanations, with the first task starting immediately. Flash lag uses a normal-speed pointer and a brief reference; change blindness specifies short neutral gaps. The blind-spot instructions use landscape orientation and give a physical spacing example. Primary research and demonstration references are recorded per trick in the script.
+
+The script has approximately 1,031 spoken words and 175 seconds of indicated viewing holds. At 117–124 words per minute plus those holds, the estimated duration is 11:14–11:44, if the speech rate excludes those holds. Check the actual voice and edit to avoid double-counting pauses. Flash thresholds, real phone geometry, effect strength and pass count require checks on the final render. No render was made here. Owner approval is still required before drawing.
+
 # S-593: 10 Mind Tricks Your Brain Plays on You, version 2
 
 `video-v2.mp4`: 11:58, 1920x1080, 24 fps, 77 MB. Version 1 stays in this folder for comparison. The thumbnail is unchanged (`thumbnail-v1.jpg`).
