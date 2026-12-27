@@ -2,7 +2,7 @@
 Narration draft | S-586 | Top10Flipbook
 
 ## Opening
-Imagine waking up in a town where the houses still stand, but almost nobody lives there. Now picture a cave entrance opening beneath a forest, or a lake bed crossed by tracks with a rock at the end of each one. These ten places are all in the United States. Their stories are stranger when you know what actually happened. We're counting down ten unsettling places, from an island prison to a mountainside where the ground itself seems to breathe. Our ranking is about atmosphere. We'll keep the evidence separate from the stories people tell.
+Imagine waking up in a town where the houses still stand, but almost nobody lives there. Now picture a cave entrance opening beneath a forest, or a lake bed crossed by tracks with a rock at the end of each one. All ten stops are in the United States. Their stories are stranger when you know what actually happened. We're counting down ten unsettling places, from an island prison to a mountainside where the ground itself seems to breathe. Our ranking is about atmosphere. We'll keep the evidence separate from the stories people tell.
 
 ## 10 — Alcatraz
 Look across San Francisco Bay and you'll see an island with a prison standing above the water. From the city, it can look close enough to reach. Inside the cell blocks, the view changes. Narrow spaces repeat down the corridor, and the walls turn an ordinary footstep into an echo.
@@ -31,7 +31,7 @@ Picture the flow moving through a channel. The outside cools while hot material 
 The entrance makes the change feel especially sudden. Behind you are plants and daylight. Ahead is a low, dark ceiling. This is a delicate environment, so visitors should avoid touching its walls and hanging roots. The unsettling part is how ordinary the transition looks from outside.
 
 ## 6 — Bodie
-Bodie sits in California's Sierra Nevada. At its peak, the gold mining town was home to nearly ten thousand people. Only a fraction of its buildings remain, and the site and the buildings and objects left behind now form part of a state historic park. The state describes its preservation approach as arrested decay.
+Bodie sits in California's Sierra Nevada. At its peak, the gold mining town was home to nearly ten thousand people. Only a fraction of its buildings remain. The surviving town is now a state historic park. The state describes its preservation approach as arrested decay.
 
 That means the town's appearance tells a story about time. A street can retain the outline of a community long after the bustle that gave it life has gone. Buildings stand where people once lived and worked. The empty spaces between them invite you to imagine the sounds that are missing.
 
