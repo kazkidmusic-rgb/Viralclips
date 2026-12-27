@@ -1,5 +1,14 @@
 # S-584 `2026-12-27-animal-superpowers-video`: 10 Animals With Real-Life Superpowers
 
+## Version 3 (after the owner's feedback: the ending went too fast)
+
+`video-v3.mp4` with `video-v3.srt`, 11:14, `preview-v3.webp`. Overview: `review-v3/` (`ending.jpg` shows the ending every half second).
+
+- **Ending, 10:49–11:02:** a six-second thinking pause after the question. Stick to walls 3.2 s, change colour 3.1 s, shrink to a dot 3.9 s (was about 1.2 s). A magnifying glass shows the tiny person waving. The person now walks and moves; before, they stood still.
+- **Whole video:** every text was timed. After 38 other sentences a pause of 0.2 to 1.7 seconds was added where a text or picture disappeared too soon, for example THE WEAPON, A BUBBLE, HARD AS A STONE, TWO WOKE UP and ALIVE!. Three texts also stay longer: SHOCK WAVE, THAWED and + WATER.
+- The voice recordings are the same and were not sped up or slowed down. Music and sounds were mixed again for the new length. Chapters and subtitles have the new times.
+- Measured: -16.0 LUFS, range 3.7 LU, peak -1.4 dBFS.
+
 ## Version 2 (after Lui's review)
 
 `video-v2.mp4` with `video-v2.srt` (same text and times), `preview-v2.webp`. Stills of the changes: `review-v2/changes.jpg`.

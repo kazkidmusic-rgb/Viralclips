@@ -15,15 +15,15 @@ CHAPTERS
 0:00 Impossible, but real
 0:33 #10 Tokay gecko
 1:28 #9 Electric eel
-2:23 #8 Bombardier beetle
-3:20 #7 Octopus
-4:10 #6 Bar-tailed godwit
-5:13 #5 Pistol shrimp
-6:10 #4 Axolotl
-7:05 #3 Wood frog
-8:06 #2 Immortal jellyfish
-8:58 #1 Can you guess it?
-10:07 Which power would you choose?
+2:24 #8 Bombardier beetle
+3:22 #7 Octopus
+4:15 #6 Bar-tailed godwit
+5:20 #5 Pistol shrimp
+6:25 #4 Axolotl
+7:24 #3 Wood frog
+8:30 #2 Immortal jellyfish
+9:28 #1 Can you guess it?
+10:40 Which power would you choose?
 
 The drawings are simplified illustrations. The photos marked REAL PHOTO are real.
 
@@ -90,6 +90,6 @@ https://elib.dlr.de/55523
 
 ## Files
 
-- Video: `video-v2.mp4`
+- Video: `video-v3.mp4`
 - Thumbnail: `thumbnail-v1.jpg` (the approved one)
-- English subtitles: `video-v2.srt`
+- English subtitles: `video-v3.srt`

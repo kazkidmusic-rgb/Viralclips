@@ -55,7 +55,7 @@ def cater(c,t,T):
     L=lerp(.25,1,k);Q=[(x-240*L+80*L*i,y+70-(44*k*max(0,sin(t*4-i*.9)))-(1-k)*(i*22-50)) for i in range(7)]
     for i,q in enumerate(Q):
         rr=lerp(20,46,k);k>.3 and [c.drawPath(tube([(q[0]+d,q[1]+rr*.7),(q[0]+d,q[1]+rr*1.3)],[7,5]),pt('3A2A3E')) for d in(-13,13)];fill(c,ell(q[0],q[1],rr),mixc('3A2A3E','9BCB4E' if i%2 else '86B93E',k),rr*.16,.2)
-    q=Q[-1];eye(c,q[0]+16,q[1]-10,12);[c.drawPath(tube(spline([(q[0]+6,q[1]-34),(q[0]+14+18*d,q[1]-84),(q[0]+30+30*d,q[1]-100)],8),[4]*8),pt('3A2A3E')) for d in(0,1)];label(c,'BUTTERFLY',430,230,T-wd(143,'butterfly') if k<.15 else -1,84);label(c,'CATERPILLAR',430,230,T-wd(143,'back into')-.3,84,bg=YE)
+    q=Q[-1];eye(c,q[0]+16,q[1]-10,12);[c.drawPath(tube(spline([(q[0]+6,q[1]-34),(q[0]+14+18*d,q[1]-84),(q[0]+30+30*d,q[1]-100)],8),[4]*8),pt('3A2A3E')) for d in(0,1)];label(c,'BUTTERFLY',430,230,t-.15 if k<.3 else -1,84);label(c,'CATERPILLAR',430,230,T-wd(143,'back into')-.3,84,bg=YE)
 @shot(v(144)-.2)
 def loop(c,t,T):
     labroom(c,t);c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(420,240,1080,610),26,26),pt('BFE9F5'));c.save();c.clipRect(skia.Rect.MakeXYWH(420,300,1080,550));sheets(c,(0,0),t,'5FB4DC','2A6FA8');c.restore();u=t*.42;cx,cy=960,590
@@ -131,7 +131,7 @@ def thaw(c,t,T):
         u=(T-a+.45-.16*i)/.45
         if 0<u<1:drop(c,(690,1250,960)[i],-60+720*u*u,30)
         spark(c,(690,1250,960)[i],660,T-a-.0-.16*i,'9FDCFF',R=170,seed=i)
-    label(c,'THAWED',400,210,T-v(157)-.1 if T<a-.05 else -1,84);label(c,'+ WATER',400,210,T-a if T<b else -1,84,bg=CY);label(c,'Acutuncus antarcticus',1560,1000,t,48);label(c,'TWO WOKE UP',960,210,T-wd(157,'woke')+.1,96,bg=YE)
+    label(c,'THAWED',400,210,T-v(157)-.1,84);label(c,'+ WATER',400,340,T-a,84,bg=CY);label(c,'Acutuncus antarcticus',1560,1000,t,48);label(c,'TWO WOKE UP',960,210,T-wd(157,'woke')+.1,96,bg=YE)
 @shot(v(158)-.2)
 def rocket(c,t,T):
     k=sm((t-1.)/4.6)**1.2;h=k*2600;S=lambda a,b:mixc(a,b,min(1,k*1.5));grad(c,S('6FB4E6','0B1236'),S('E6F2F6','243274'));k>.4 and stars(c,t);clouds(c,t,14,200+h*.35,a=1-min(1,k*1.2)) if h*.35<900 else None
@@ -181,20 +181,33 @@ def allten(c,t,T):
         if k>0:c.save();c.translate(x,y);c.scale(k,k);c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-160,-205,320,430),30,30),pt('FFFFFF'));c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-148,-193,296,330),24,24),pt(H10[i]));c.save();c.clipRect(skia.Rect.MakeXYWH(-148,-193,296,330));mini(c,n,0,-30,t+i*.4,.92);c.restore();text(c,str(n),0,206,66,NV);c.restore()
     w=T-wd(168,'cape')+.2
     if w>0:label(c,'NO CAPES NEEDED',960,555,w,66,bg=YE)
+def tinypose(t):
+    """looks at their hands while shrinking, then waves and hops inside the magnifying glass"""
+    a=sm((t-.25)/.35)*(1-sm((t-1.7)/.3));w=sm((t-2.1)/.35);h=max(0,sin((t-2.3)*6.5))*(t>2.3)
+    return dict(arm=(lerp(lerp(14,62,a),82+22*sin(t*9),w),lerp(lerp(10,-62,a),-158,w)),arm2=(lerp(20,70,a),lerp(12,-52,a)),head=.22*a-.10*w,gaze=(1,.7*a),crouch=.10*a+.10*w*(h<=0),jump=16*h*w,blink=bl(t,1.2,2.9,4.3),lean=.03)
+def tinylens(c,u,m,n):
+    """a magnifying glass comes in and shows that the dot is still the same person"""
+    if u>1.8:c.drawCircle(1150,955,46+6*sin(u*6),ln('FF5B4D',7))
+    k=back((u-2.)/.45)
+    if k<=0:return
+    c.drawPath(poly([(1185,925),(1345,700),(1400,745)]),pt('FFFFFF',.45*min(1,k)))
+    c.save();c.translate(1520,540);c.scale(k,k);p=skia.Paint(AntiAlias=True,Color=skia.ColorSetARGB(255,122,78,48),Style=skia.Paint.kStroke_Style,StrokeWidth=44,StrokeCap=skia.Paint.kRound_Cap);c.drawLine(178,178,330,330,p)
+    c.save();q=skia.Path();q.addCircle(0,0,245);c.clipPath(q,True);c.drawPaint(pt('D8F0F7'));rect(c,-300,170,600,200,'86BC5C');[c.drawPath(poly([(x-16,190),(x+10*sin(u*2+x),40+(x*37%70)),(x+16,190)]),pt('6FA84A')) for x in(-215,-165,165,215)]
+    c.translate(0,175);c.scale(.47,.47);c.translate(-1150,-980);man.draw(c,m.F[n],m);c.restore();c.drawCircle(0,0,245,ln('2A2350',26));c.drawArc(skia.Rect.MakeXYWH(-205,-205,410,410),200,50,False,ln('FFFFFF',14,.8));c.restore()
 @shot(v(170)-.2)
 def powers(c,t,T):
     S=powers.__dict__
     if 'a' not in S:
-        S['a']=person(1190,{},2.0,D=7,g=lambda x:980.);S['b']=[person(960,q,2.0,D=7,g=lambda x:980.) for q in({},dict(jac='4C9A66',jac2='3F8456',tro='3F8456',hat='5FB56A',pack='4C9A66',hair='2F6B45',skin='86BC7A',boot='3F6B34',band='2F6B45',red='5FB56A'),dict(jac='E77C8A',jac2='D9583E',tro='8E6BD0',hat='F06AA0',pack='FFB84D',hair='4FA58C',skin='F2A7C0',boot='8E6BD0',band='D9583E',red='FFCD40'))]
-    a=[v(170)-.2,v(170)+1.35,v(170)+2.9,v(171)-.1];i=sum(T>=q for q in a[1:]);u=T-a[i];n=min(int(u*24),120)
+        S['a']=person(1080,{},2.0,D=5,w=(0,330,-.8,3.6),g=lambda x:980.);S['b']=[person(720,q,2.0,D=5,w=(0,330,-.8,3.6),g=lambda x:980.) for q in({},dict(jac='4C9A66',jac2='3F8456',tro='3F8456',hat='5FB56A',pack='4C9A66',hair='2F6B45',skin='86BC7A',boot='3F6B34',band='2F6B45',red='5FB56A'),dict(jac='E77C8A',jac2='D9583E',tro='8E6BD0',hat='F06AA0',pack='FFB84D',hair='4FA58C',skin='F2A7C0',boot='8E6BD0',band='D9583E',red='FFCD40'))];S['c']=Man(1150,lambda t:snap(90)*0,lambda x:980.,2.0,pose=tinypose,cols=dict(nopack=1),wind=(-25,80),seed=3,hatless=True).run(6)
+    a=[v(170)-.2,v(170)+3.0,v(170)+6.1,v(171)-.1];i=sum(T>=q for q in a[1:]);u=T-a[i];n=min(int(u*24),120)
     if i==0:
-        grad(c,'F9D9A8','FFF0D2');rect(c,1200,-20,800,1200,'8FC6DE');rect(c,1200,-20,16,1200,'DDF4FB');m=S['a'];c.save();c.translate(1190,980);y=-330*sm(u/1.);c.translate(8,y);c.rotate(-90);c.translate(-1190,-980);man.draw(c,m.F[n],m);c.restore();label(c,'STICK TO WALLS',560,170,u-.1,84,bg=YE)
+        grad(c,'F9D9A8','FFF0D2');rect(c,1200,-20,800,1200,'8FC6DE');rect(c,1200,-20,16,1200,'DDF4FB');m=S['a'];c.save();c.translate(1190,980);c.translate(8,0);c.rotate(-90);c.translate(-1190,-980);man.draw(c,m.F[n],m);c.restore();label(c,'STICK TO WALLS',560,170,u-.1,84,bg=YE)
     elif i==1:
-        import a2;a2.reef(c,t,(300,0)) if False else forest(c,t,1);j=int(u/.5)%3;m=S['b'][(1,2,0)[j]];man.draw(c,m.F[n],m);label(c,'CHANGE COLOUR',470,300,u-.1,84,bg=YE)
+        import a2;a2.reef(c,t,(300,0)) if False else forest(c,t,1);j=int(u/.78)%3;m=S['b'][(1,2,0)[j]];man.draw(c,m.F[n],m);label(c,'CHANGE COLOUR',470,300,u-.1,84,bg=YE)
     elif i==2:
-        grad(c,'BFE6F2','E9F5DA');rect(c,-20,975,W+40,200,'86BC5C');k=lerp(1,.05,sm((u-.3)/.7));m=S['b'][0];c.save();c.translate(960,980);c.scale(k,k);c.translate(-960,-980);man.draw(c,m.F[n],m);c.restore();u>.9 and c.drawCircle(960,962,46+8*sin(t*6),ln('FF5B4D',7));label(c,'SHRINK TO A DOT',470,300,u-.1,84,bg=YE)
+        grad(c,'BFE6F2','E9F5DA');rect(c,-20,975,W+40,200,'86BC5C');k=lerp(1,.05,sm((u-.6)/1.3));m=S['c'];c.save();c.translate(1150,980);c.scale(k,k);c.translate(-1150,-980);man.draw(c,m.F[n],m);c.restore();tinylens(c,u,m,n);label(c,'SHRINK TO A DOT',470,300,u-.1,84,bg=YE)
     else:
-        c.drawPaint(pt('1E9E8C'));[c.drawPath(poly([(j*190+t*30,-20),(j*190+80+t*30,-20),(j*190-420+t*30,1100),(j*190-500+t*30,1100)]),pt('2BB09D')) for j in range(-3,16)];k=back(u/.35);c.save();c.translate(960,500);c.scale(k,k);fill(c,skia.Path().addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-520,-190,1040,330),90,90)) if False else smooth([(-520,-20),(-440,-190),(0,-215),(440,-190),(520,-20),(440,140),(-150,160),(-300,270),(-290,160),(-440,140)],120),'FFFFFF',10,.1);text(c,'WHICH POWER?',0,30,170,NV);c.restore();label(c,'TELL US IN THE COMMENTS',960,900,u-.2,72,bg=YE)
+        c.drawPaint(pt('1E9E8C'));[c.drawPath(poly([(j*190+t*30,-20),(j*190+80+t*30,-20),(j*190-420+t*30,1100),(j*190-500+t*30,1100)]),pt('2BB09D')) for j in range(-3,16)];k=back(u/.35)*(1+.018*sin(u*4.2));c.save();c.translate(960,500+12*sin(u*2.6));c.rotate(1.1*sin(u*2.1));c.scale(k,k);fill(c,skia.Path().addRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-520,-190,1040,330),90,90)) if False else smooth([(-520,-20),(-440,-190),(0,-215),(440,-190),(520,-20),(440,140),(-150,160),(-300,270),(-290,160),(-440,140)],120),'FFFFFF',10,.1);text(c,'WHICH POWER?',0,30,170,NV);c.restore();label(c,'TELL US IN THE COMMENTS',960,900,u-.2,72,bg=YE)
 @shot(v(172)-.2)
 def outro(c,t,T):
     c.drawPaint(pt(NV));[c.drawPath(ell(960,540,w*(1+.02*sin(t*2)),w*.62),pt('22306E',a)) for w,a in((1250,.35),(950,.4),(650,.45))]

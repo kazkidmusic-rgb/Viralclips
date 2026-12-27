@@ -3,7 +3,7 @@ from base import *
 import a1
 for m in ('a2','a3','a4'):
     if os.path.exists(m+'.py'):__import__(m)
-SHOTS=[(a,b) for a,b,n in SH];NAME=[n for *_,n in SH];END=float(os.environ.get('END',631.2)) if os.path.exists('a4.py') else SH[-1][0]+4;T0=[a for a,_ in SHOTS]+[END]
+SHOTS=[(a,b) for a,b,n in SH];NAME=[n for *_,n in SH];END=float(os.environ.get('END',J[-1]['end']+5.474)) if os.path.exists('a4.py') else SH[-1][0]+4;T0=[a for a,_ in SHOTS]+[END]
 CARDS=[i for i,a in enumerate(T0[:-1]) if NAME[i].startswith('card')];TURN={}
 for i in CARDS:TURN[i]=.62;TURN[i+1]=.55
 _c={};_im={}

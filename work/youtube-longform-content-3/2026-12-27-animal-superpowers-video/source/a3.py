@@ -51,7 +51,7 @@ def crush(c,t,T):
         if 0<u<1:c.drawCircle(x,y,1300*u,ln(CY,22*(1-u)+2,.8*(1-u)))
 @shot(wd(95,'that can stun'))
 def stun(c,t,T):
-    sand5(c,(900,0),t);shrimp(c,330,930,1.2,t,op=0);u=t/.55;[c.drawCircle(820,800,900*(u-.15*i),ln('FFFFFF',20*(1-min(1,u*.5)),max(0,.9-.5*u))) for i in range(3) if 0<u-.15*i<1.7];ko=back((t-.42)/.45);goby(c,1420+60*sm((t-.4)/.4),820,3.,t,ko=max(0,min(1.05,ko)));label(c,'STUNNED',1430,470,t-.8,96,bg=YE)
+    sand5(c,(900,0),t);shrimp(c,330,930,1.2,t,op=0);u=t/.55;[c.drawCircle(820,800,900*(u-.15*i),ln('FFFFFF',20*(1-min(1,u*.5)),max(0,.9-.5*u))) for i in range(3) if 0<u-.15*i<1.7];ko=back((t-.42)/.45);goby(c,1420+60*sm((t-.4)/.4),820,3.,t,ko=max(0,min(1.05,ko)));label(c,'SHOCK WAVE',760,170,t+1,104);label(c,'STUNNED',1430,470,t-.8,96,bg=YE)
 def thermo(c,x,y,h,k,txt,col_='FF4B3E'):therm(c,x,y,h,k,col_);txt and text(c,txt,x,y+130,70,'FFFFFF')
 @shot(v(96)-.2)
 def flash(c,t,T):
@@ -105,7 +105,7 @@ def scar(c,t,T):
     label(c,'WOUND CLOSES',1390,480,T-wd(103,'closes'),76,tail=(-420,220));label(c,'SCAR',1390,700,T-wd(103,'leaves')-.1,84,tail=(-450,24));text(c,'HUMAN',1390,250,120,dk('D99A6C',.5));tag(c,'ILLUSTRATION')
 @shot(v(104)-.2)
 def bump4(c,t,T):
-    z=sm((T-v(105)+.2)/1.);cam_(c,1+.8*z,lerp(960,1020,z),lerp(560,800,z),960,560);labw(c,t);k=sm((T-wd(105,'a small bump')+.2)/2.2);axo(c,960,970,2.1,t,grow=.0 if k<=0 else .05+.33*k,glow=.6*(T>v(105))*(.6+.4*sin(t*4)),op=1-bl(t,1.4,4.6),**PK);c.resetMatrix();label(c,'SKIN COVERS IT',470,300,T-wd(105,'covers')+.1 if T<wd(105,'and under') else -1,76);label(c,'A BUMP OF CELLS',470,300,T-wd(105,'a small bump'),76,bg=YE,tail=(560,420))
+    z=sm((T-v(105)+.2)/1.);cam_(c,1+.8*z,lerp(960,1020,z),lerp(560,800,z),960,560);labw(c,t);k=sm((T-wd(105,'a small bump')+.2)/2.2);axo(c,960,970,2.1,t,grow=.0 if k<=0 else .05+.33*k,glow=.6*(T>v(105))*(.6+.4*sin(t*4)),op=1-bl(t,1.4,4.6),**PK);c.resetMatrix();label(c,'SKIN COVERS IT',470,300,T-v(105)-.1 if T<wd(105,'and under') else -1,76);label(c,'A BUMP OF CELLS',470,300,T-wd(105,'a small bump'),76,bg=YE,tail=(560,420))
 def labw(c,t):
     grad(c,'8FD3E0','4FA3BE');rays(c,t,400,.14);rect(c,-20,960,W+40,300,'E9DDC0');rect(c,-20,960,W+40,12,'FFF6E0');g=np.random.default_rng(4);[c.drawPath(ell(g.uniform(0,W),g.uniform(985,1080),g.uniform(12,30),g.uniform(7,14)),pt(('D2C09A','BFD0D0','F7EFD9')[_%3])) for _ in range(46)];[weed(c,x,985,'5FB56A',l,t,x,18) for x,l in((130,420),(210,300),(1720,460),(1810,330))];specks(c,(0,0),t,40);[bubble(c,300+14*sin(t*2+i),900-((t*130+i*160)%900),8+i%4*3) for i in range(6)]
 def worker(c,x,y,s,t,h,n,ph,carry=None):

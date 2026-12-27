@@ -88,7 +88,8 @@ q(v(158)+.5,'rumble',1.);q(v(158)+1.2,'whoosh_long',.9);q(v(158)+2.2,'rumble',.7
 q(v(165)+.1,'swell',.5);q(w(166,"aren't"),'nope',.5);q(w(167,'this is')+.1,'plop',.7);q(w(167,'space'),'chime',.6)
 # ending
 for i in range(10):q(ve(167)+1.05+.12*i,'mar',.4,-.7+.35*(i%5),(0,2,4,7,9,12,14,16,19,21)[i]-5)
-for i in range(3):q(v(170)+.0+1.55*i,'plop',.6,0,i*3)
+for i in range(3):q(v(170)+(0,3.0,6.1)[i],'plop',.6,0,i*3)
+q(v(170)+6.7,'swell',.35);q(v(170)+8.15,'pop',.5,.4,4)
 q(w(170,'which'),'shimmer',.4);q(v(171),'up',.6);q(v(172)-.1,'swell',.6);q(w(172,'subscribe'),'bell',.6);q(w(172,'and turn'),'pop',.6,-.4);q(w(172,'and turn')+.2,'pop',.6,.4,4)
 def cues(T0):return sorted(L)
 INTRO=runpy.run_path('../f5/cues.py')['INTRO']
