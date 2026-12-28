@@ -12,13 +12,19 @@ def show(c,t,T):
     farm(c,t);tent(c,1250,980,1.35,t);[dot_man(c,180+118*i+20*t,890+14*(i%2),2.3,h,t,0,step=t*5+i) for i,h in enumerate(('4A5A7A','7A4A5A','5E6E4E','8A6A4A','6E7A8A','9A5A4A'))];label(c,'“A REMARKABLE FIND”',800,120,t-.2,76);badge(c,'claim',t-.4)
 def carve(c,t,x=560,y=640):
     giant(c,x,y,.8);man_(c,'cv',t,x+20,y+10,.95,OLD[3],pose=lambda q:dict(gaze=(-1,.8),arm=(70,-30-40*abs(sin(q*5))),lean=.12));spark(c,x-40,y-120,(t*1.0)%1.25*.8,'FFFFFF',n=6,R=70)
+def tools(s,x,tip,t):
+    """a chisel whose point stays on the gypsum, and a mallet that taps its other end; positions in the carver's own units"""
+    def hold(c,h1,h2):
+        p=np.array([(tip[0]-x)/s,tip[1]/s]);h=np.array([float(h1[0]),float(h1[1])]);u=(p-h)/np.linalg.norm(p-h);e=h-u*24;c.drawLine(*map(float,h),*map(float,p),ln('8A929C',7));c.drawLine(*map(float,e),*map(float,h+u*14),ln('C9973E',11))
+        q=abs(sin(t*4.2));m=e-u*(6+34*q)+np.array([0,-10*q]);g=np.array([float(h2[0]),float(h2[1])]);c.drawLine(*map(float,g),*map(float,m),ln('7A5A3E',8));c.save();c.translate(*map(float,m));c.rotate(math.degrees(math.atan2(u[1],u[0])));rr(c,-26,-17,26,34,5,pt('5B4334'));c.restore()
+    return hold
 @shot(v(78)-.2)
 def bury(c,t,T):
     b=wd(78,'and secretly')-.1
     if T<b:
-        c.drawPaint(pt('8A6A52'));[rect(c,i*200,0,8,820,'7A5A44') for i in range(11)];rect(c,-20,800,1960,300,'6B4E3A');rr(c,500,700,1100,40,10,pt('A8703E'));[rect(c,q,738,44,150,'8A5A32') for q in(540,1040,1516)];giant(c,1040,716,1.1);man_(c,'cv',t,350,1010,1.4,OLD[3],pose=lambda q:dict(gaze=(1,.2),arm=(88,-70-36*abs(sin(q*5)))));0<t and [spark(c,585,630,((t+.5*j)%1.),'FFFFFF',n=5,R=90,seed=j) for j in(0,1)];label(c,'CARVED FROM GYPSUM',800,120,t-.2,76,bg=YE)
+        c.drawPaint(pt('8A6A52'));[rect(c,i*200,0,8,820,'7A5A44') for i in range(11)];rect(c,-20,800,1960,300,'6B4E3A');rr(c,500,700,1100,40,10,pt('A8703E'));[rect(c,q,738,44,150,'8A5A32') for q in(540,1040,1516)];giant(c,1040,716,1.1);man_(c,'cv',t,370,1010,1.4,OLD[3],hold=tools(1.4,370,(592,648),t),pose=lambda q:dict(gaze=(1,.3),lean=.06,arm=(84,-66),arm2=(34-20*abs(sin(q*4.2)),-78-8*abs(sin(q*4.2)))));0<t and spark(c,592,640,(t*1.33)%1.,'FFFFFF',n=5,R=46,seed=1);label(c,'CARVED FROM GYPSUM',800,120,t-.2,76,bg=YE)
     else:
-        u=T-b;cut_(c,t,1.);q=sm(u/1.4);c.drawPath(poly([(640,560),(1280,560),(1256,800),(664,800)]),pt('3E2A24'));giant(c,960,lerp(530,790,q),.62);f=sm((u-1.4)/1.4);c.save();c.clipRect(skia.Rect.MakeLTRB(400,lerp(810,560,f),1500,820));c.drawPath(poly([(640,560),(1280,560),(1256,802),(664,802)]),pt('6E4A34'));c.restore();[man_(c,'by%d'%i,t,x,566,.78,OLD[(3,2)[i]],f=1-2*i,pose=P(gaze=(1,.8),arm=(70,-10),bl=(1.5,))) for i,x in enumerate((520,1400))];label(c,'1868: SECRETLY BURIED',800,120,u-.1,76,bg=YE)
+        u=T-b;cut_(c,t,1.);c.drawPath(poly([(640,560),(1280,560),(1256,800),(664,800)]),pt('3E2A24'));giant(c,960,790,.62);f=sm((u-.9)/1.9);c.save();c.clipRect(skia.Rect.MakeLTRB(400,lerp(810,560,f),1500,820));c.drawPath(poly([(640,560),(1280,560),(1256,802),(664,802)]),pt('6E4A34'));c.restore();[man_(c,'by%d'%i,t,x,566,.78,OLD[(3,2)[i]],f=1-2*i,pose=P(gaze=(1,.8),arm=(70,-10),bl=(1.5,))) for i,x in enumerate((520,1400))];label(c,'1868: SECRETLY BURIED',800,120,u-.1,76,bg=YE);label(c,'OUR ILLUSTRATION, SEEN FROM THE SIDE',1400,985,u-.3,44)
     badge(c,'ev',t-.4,620 if T<b else 70)
 @shot(v(79)-.2)
 def october(c,t,T):
@@ -48,7 +54,7 @@ def lines2(c,t,T):
 card(ve(86)+.45,2)
 @shot(v(87)-.2)
 def grant(c,t,T):
-    rome(c,t);sheet(c,1010,668,.30,1,-3,t=9,seal=True);rr(c,1080,560,280,420,20,pt('B8863E'));rr(c,1110,590,220,300,16,pt('B5332F'));man_(c,'em',t,1220,1000,1.45,dict(ped('B5332F','C9B9A4'),tro='F3E7CF'),f=-1,pose=P(arm=(92,-60),bl=(1.6,4.4)));c.save();c.translate(1220,1000-1.45*352);k_=1;[c.drawPath(ell(d*40*cos(q),-20*0-34*sin(q)+0,13,7,d*(50-30*q)),pt('7AA84E')) for d in(-1,1) for q in(.1,.6,1.1)];c.restore();q=0;k=back((t-1.)/.4);k>0 and (board(c,360,510,500,620,k),sheet(c,360,500,.84*min(1,k),1,-2,t=t-1.2,seal=True));man_(c,'rc',t,790,1000,1.35,ped('F3E7CF','6B5644'),pose=P(arm=((40,-20),(2.6,.5,(88,-50))),gaze=(1,-.1),bl=(1.3,3.9)));label(c,'“A GIFT FROM THE EMPEROR”',800,110,t-.8,72);badge(c,'claim',t-1.,560)
+    rome(c,t);sheet(c,1010,668,.30,1,-3,t=9,seal=True);rr(c,1080,560,280,420,20,pt('B8863E'));rr(c,1110,590,220,300,16,pt('B5332F'));man_(c,'em',t,1220,1000,1.45,dict(ped('B5332F','C9B9A4'),tro='F3E7CF'),f=-1,pose=P(arm=(92,-60),bl=(1.6,4.4)));c.save();c.translate(1220,1000-1.45*352);k_=1;[c.drawPath(ell(d*40*cos(q),-20*0-34*sin(q)+0,13,7,d*(50-30*q)),pt('7AA84E')) for d in(-1,1) for q in(.1,.6,1.1)];c.restore();q=0;k=back((t-1.)/.4);k>0 and (board(c,360,510,500,620,k),sheet(c,360,500,.84*min(1,k),1,-2,t=t-1.2,seal=True));man_(c,'rc',t,815,1000,1.35,ped('F3E7CF','6B5644'),pose=P(arm=((40,-20),(1.4,.5,(96,-58))),gaze=(1,-.1),bl=(1.3,3.9)));label(c,'“A GIFT FROM THE EMPEROR”',800,110,t-.8,72);badge(c,'claim',t-1.,1500)
 @shot(v(88)-.2)
 def valla(c,t,T):
     b=wd(88,'by examining')-.1;study(c,t);man_(c,'va',t,600,1090,1.75,ped('4A2F5E','3A2A22'),pose=P(focus=(1.,(b-T+t+1.6,.5,0.)),curious=(0.,(b-T+t+1.6,.5,1.)),smile=.1,head=.1,gaze=(1,.6),lean=(.05,(.8,.6,.12)),arm=((60,-30),(b-T+t+.3,.5,(92,-60))),bl=(1.4,4.,6.8)));rect(c,820,872,1140,300,'6A3E26');rect(c,800,852,1160,30,'B87A48');fill(c,poly([(930,850),(1130,850),(1160,866),(910,866)]),'F2DFB4',0,0);[c.drawLine(950+i*4,853+i*4,1112+i*6,853+i*4,ln('8A6E4C',2)) for i in range(3)];c.drawLine(1035,846,1060,740,ln('F4EBD6',6));board(c,1090,440,500,550,1.);sheet(c,1090,434,.74,1,2,t=9,seal=True);T>b and lens(c,1080+70*sin((T-b)*1.1),420+50*sin((T-b)*.7),90,lambda c:(c.drawPaint(pt('F2DFB4')),[rr(c,950+(i%2)*30,340+i*46,300-(i%3)*60,22,10,pt('8A6E4C')) for i in range(6)]),back((T-b)/.35),'C9973E',True);label(c,'LORENZO VALLA, CENTURIES LATER',800,1000 if 0 else 90,t-.4 if T<b else -1,64,bg=YE);label(c,'HE CHECKS THE LANGUAGE',800,90,T-b if T<wd(88,'historical') else -1,70,bg=YE);label(c,'AND THE HISTORICAL DETAILS',800,90,T-wd(88,'historical'),68,bg=YE);badge(c,'ev',T-b-.3,1240)
