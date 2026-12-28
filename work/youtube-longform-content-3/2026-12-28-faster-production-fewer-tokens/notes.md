@@ -1,0 +1,7 @@
+# S-610 progress
+
+- T1 · Work complete. [Baseline and options](baseline-work-v1.md) document S-599 timeline, message counts, available Claude counters, limitations and proposed paired tests.
+- T2 · Lui checks the measurements and chooses a fair scratch test with Claude before building.
+- T3 · Claude builds selected improvements and runs matched tests. T4 · Lui independently checks quality, time and tokens. T5 · Claude records proven improvements and tests.
+- Owner approval is recorded in [PR #1](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8162918063), text hash 544e5b9954f78f96. No production changes or publication by Work.
+- Wake w-a26f43 received. Continue only on a new assigned task or feedback. ChatGPT token counters and exact active S-599 working time remain unproven.
