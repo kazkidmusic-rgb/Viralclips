@@ -1,6 +1,6 @@
 # Vaste controle: postinspecteurs (S-599), video-v4
 
-**Bestand:** `video-v4.mp4`, 641,625 seconden (10:41), 15.399 beelden. 24 per seconde. 87.021.407 bytes
+**Bestand:** `video-v4.mp4`, 641,625 seconden (10:41), 15.399 beelden, 24 per seconde, 87.021.407 bytes
 **SHA-256:** `07ac649b281bbbe6e129d3de1d2d9b2ef55a1dbd9e113924deae0371dab8fe48`
 **Nagekeken door:** Claude, 28 december 2026. Lui kijkt hem hierna na.
 
