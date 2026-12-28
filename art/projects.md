@@ -50,11 +50,11 @@ Each video should be 10–20 minutes long, with engaging narration, dynamic stor
 
 Its work goes in `work/youtube-longform-content-3/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 27
+Stories: 28
 
 Features:
 
-- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592, S-593, S-594, S-595, S-596, S-598, S-599, S-600, S-601, S-602, S-603, S-604, S-605, S-606, S-607
+- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592, S-593, S-594, S-595, S-596, S-598, S-599, S-600, S-601, S-602, S-603, S-604, S-605, S-606, S-607, S-608
 
 ## Queues
 
@@ -65,8 +65,8 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-27-true-survival-stories-video` (now) · `2026-12-28-historical-events-that-sound-made-up` (now) · `2026-12-27-post-office-investigations` (now) · `2026-12-27-conspiracy-evidence` (now) · `2026-12-27-impossible-historical-fact-test` (now) · `2026-12-27-open-work-coordination` (now) · `2026-12-27-true-survival-stories` (now) · `2026-12-28-final-quality-check` (now) · `2026-12-27-ranked-top10flipbook-concept-research` (now) · `2026-12-27-fitting-emotions` (now) · `style` (now) · `2026-12-27-mind-tricks` (now) · `2026-12-26-top10flipbook-alien-places` (now) · 1. `2026-12-27-strange-patented-inventions` (waits) · 2. `2026-12-27-conspiracy-evidence-video` (waits) · 3. `2026-12-27-three-original-video-ideas-wake-test`
-- **ChatGPT:** nothing
+- **Claude:** `2026-12-28-historical-events-that-sound-made-up` (now) · `2026-12-27-true-survival-stories-video` (now) · `2026-12-27-conspiracy-evidence` (now) · `2026-12-27-impossible-historical-fact-test` (now) · `2026-12-27-open-work-coordination` (now) · `2026-12-27-true-survival-stories` (now) · `2026-12-28-final-quality-check` (now) · `2026-12-27-ranked-top10flipbook-concept-research` (now) · `2026-12-27-fitting-emotions` (now) · `style` (now) · `2026-12-27-mind-tricks` (now) · `2026-12-26-top10flipbook-alien-places` (now) · 1. `2026-12-27-strange-patented-inventions` (waits) · 2. `2026-12-27-conspiracy-evidence-video` (waits) · 3. `2026-12-27-three-original-video-ideas-wake-test`
+- **ChatGPT:** 1. `2026-12-27-post-office-investigations`
 
 ## Ask the Story Manager
 
