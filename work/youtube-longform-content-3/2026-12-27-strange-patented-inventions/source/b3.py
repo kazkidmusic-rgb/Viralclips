@@ -34,7 +34,7 @@ def jungle(c,t,dim_=0.):
     dim_>0 and c.drawPaint(pt('14204A',.35))
 @shot(v(111)-.2)
 def license_(c,t,T):
-    b=wd(111,'you can')-.1;dots(c,'E0703A','E77C48',t);c.save();z=1+.05*sm(t/5.);c.translate(800,700);c.scale(z,z);c.translate(-800,-700);rect(c,320,-100,1000,1000,NV,.2);rect(c,300,-120,1000,1000,'FFFDF4');[scrib(c,370,60+64*i,(860,800,860,700)[i%4],9,i+3,'6A7090',.8,6) for i in range(9)];e=sm((T-b)/.6);rect(c,350,664,900*e,130,'FFE27A');T>b and (text(c,'“Licenses are available from',800,718,56,NV,sm((T-b)/.3)),text(c,'the inventor upon request.”',800,778,56,NV,sm((T-b-.4)/.3)));c.restore();label(c,'THE LAST LINE',1590,480,t-.3,60)
+    b=wd(111,'you can')-.1;dots(c,'E0703A','E77C48',t);c.save();z=1+.05*sm(t/5.);c.translate(800,700);c.scale(z,z);c.translate(-800,-700);rect(c,320,-100,1000,1000,NV,.2);rect(c,300,-120,1000,1000,'FFFDF4');[text(c,q,370,100+61*i,min(48,48*860/font(48).measureText(q)),'46507A',1.,'l') for i,q in enumerate(('…pulling alternately on one chain and then the','other resembles in some measure the movements','one would use to swing from vines in a dense','jungle forest, the swinging method of the present','invention may be referred to by the present','inventor and his sister as “Tarzan” swinging.','…','Actual jungle forestry is not required.'))];e=sm((T-b)/.6);rect(c,350,664,900*e,130,'FFE27A');T>b and (text(c,'“Licenses are available from',800,718,56,NV,sm((T-b)/.3)),text(c,'the inventor upon request.”',800,778,56,NV,sm((T-b-.4)/.3)));c.restore();label(c,'THE LAST LINE',1590,480,t-.3,60)
 @shot(v(112)-.2)
 def playground(c,t,T):
     b=v(113)-.1;tr=wd(112,'in trouble')-.1;park(c,t);k=sm((T-tr)/.5)*(1-sm((T-b-.2)/.5));[rect(c,150+q,250,24,650,'5A6478') for q in(0,1580)];rr(c,130,236,1660,30,14,pt('E0453A'))
@@ -42,7 +42,7 @@ def playground(c,t,T):
     label(c,'IN TROUBLE?',800,120,T-tr if T<b else -1,84,bg=YE);label(c,'NOT FOR LONG',800,120,T-b,84,bg=YE)
 @shot(v(114)-.2)
 def second(c,t,T):
-    b=v(115)-.1;d=wd(115,'it cancelled')-.1;c.drawPaint(pt('C9D6E8'));[rect(c,i*160,-10,80,1100,'D2DEEE') for i in range(13)];rect(c,-20,900,1960,200,'7A6A8A');panel(c,1200,580,860,760,back(t/.35));G(c,1200,560,1.2);[(text(c,'CLAIM %d'%(i+1),-300,-190+128*i,70,NV,al='l'),scrib(c,-20,-212+128*i,300,9,i+3,'6A7090',.8)) for i in range(4)];c.restore()
+    b=v(115)-.1;d=wd(115,'it cancelled')-.1;c.drawPaint(pt('C9D6E8'));[rect(c,i*160,-10,80,1100,'D2DEEE') for i in range(13)];rect(c,-20,900,1960,200,'7A6A8A');panel(c,1200,580,860,760,back(t/.35));G(c,1200,560,1.2);[(text(c,'CLAIM %d'%(i+1),-300,-190+128*i,70,NV,al='l'),[text(c,q,-60,-222+128*i+36*j,31,'46507A',1.,'l') for j,q in enumerate((('“A method of swinging','on a swing…”'),('“…practiced independently','by the user…”'),('“…a component of forward','and back motion…”'),('“…less than the component','of side-to-side motion.”'))[i])]) for i in range(4)];c.restore()
     if T<b:u=T-v(114);x=lerp(1500,980,.5+.5*sin(u*1.6));halo(c,1200,307+154*min(3,int(max(0,t-.5)/.62)),400,58,t-.4,YE)
     reads(c,'se',t,420,1130,1.95,cl('5A6A8A','33384A','7A4A32','E9B592',gl=1),curious=(0.,(.3,.4,1.)),focus=(0.,(b-T+t,.4,1.)),arm=((74,-70),),gaze=(1,.35),lean=(.05,(.4,.5,.10)))
     if T>d:[c.drawPath(tube([(830,313+154*i),(830+740*sm((T-d-.22*i)/.2),303+154*i)],7),pt(RD)) for i in range(4) if T>d+.22*i];stamp(c,'CANCELLED',1200,640,T-d-1.1,130)
@@ -52,7 +52,7 @@ def second(c,t,T):
 def nothing(c,t,T):
     b=wd(116,'and there')-.1;park(c,t);bigtree(c,t=t);swing(c,BX+20,BY,470,.34*sin(t*2.3),1.2,SP[0],t,cos(t*2.3));u=T-b;panel(c,1560,560,480,640,back(t/.35),'FFFDF4');text(c,'PATENT',1560,330,70,NV,sm(t/.4))
     for i in range(7):
-        f=max(0,u-.12*i);y=420+60*i+520*f*f;y<1150 and scrib(c,1370+30*f,y,(370,330,370,300)[i%4],9,i+3,'6A7090',.8)
+        f=max(0,u-.12*i);y=420+60*i+520*f*f;y<1150 and text(c,('1. A method of swinging on a','swing, the method comprising','the steps of: a) suspending a','seat for supporting a user','between only two chains that','are hung from a tree branch;','b) positioning a user…')[i],1354+30*f,y,33,'46507A',1.,'l')
     label(c,'NOTHING LEFT OF IT',760,960,u-.4,80,bg=YE)
 # ================================================================ 1 the thing with four legs
 card(ve(116)+.95,1)
@@ -137,7 +137,7 @@ def closing(c,t,T):
     if T<b:
         for i in range(10):x=230+365*(i%5);y=440+370*(i//5);k=back((t-.1-.07*i)/.3);k>0 and tile(c,i,x,y,k);T>wd(139,'every one') and (c.save(),c.translate(x+100,y+100),check_ok(c,T-wd(139,'every one')-.07*i,36),c.restore())
         label(c,'EVERY ONE IS REAL',800,110,T-wd(139,'and every'),76,bg=YE)
-    elif T<d:paperp(c,520,600,1.2,9.,back((T-b)/.35),-2,fn=lambda c:gearq(c,t));no(c,'EVER SOLD?',1240,430,T-wd(140,'it was ever'),76) if 0 else None;label(c,'A PATENT DOESN’T MEAN…',1240,330,T-b-.2,64);label(c,'…IT WAS SOLD',1240,500,T-wd(140,'it was ever'),76,bg=YE);label(c,'…IT WORKED WELL',1240,650,T-w,76,bg=YE)
+    elif T<d:__import__('readable').paperp(c,520,600,1.2,9.,back((T-b)/.35),-2,fn=lambda c:gearq(c,t),R=('This paper protects an idea.','It is no proof of sales','and no quality test.'));no(c,'EVER SOLD?',1240,430,T-wd(140,'it was ever'),76) if 0 else None;label(c,'A PATENT DOESN’T MEAN…',1240,330,T-b-.2,64);label(c,'…IT WAS SOLD',1240,500,T-wd(140,'it was ever'),76,bg=YE);label(c,'…IT WORKED WELL',1240,650,T-w,76,bg=YE)
     else:
         label(c,'IT MEANS SOMEBODY…',760,130,T-d-.05,76,bg=YE)
         for i in range(4):k=back((T-d-.05-.07*i)/.35);k>0 and (c.save(),c.translate(290+450*i,560),c.scale(k,k),rr(c,-195,-215,390,430,30,pt('FFFFFF',.14)),c.restore())
@@ -159,4 +159,5 @@ def which(c,t,T):
     label(c,'WHICH ONE FOOLED YOU?',940,120,t-.1 if T<b else -1,76,bg=YE);label(c,'TELL ME YOUR WORST GUESS',900,120,T-b if 1 else -1,72,bg=YE);T>b+.4 and (rr(c,900,930,740,100,50,pt('FFFFFF')),text(c,'Comments: I thought it was a…',1270,992,46,'46507A'))
 import ending
 @shot(ending.start(ve(143)+.9+.2+ending.JOIN))
-def outro(c,t,T):ending.draw(c,t)
+def outro(c,t,T):
+    _=8;ending.draw(c,t)

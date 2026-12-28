@@ -63,7 +63,7 @@ def manger(c,t,T):
 @shot(v(75)-.2)
 def atlantic(c,t,T):
     b=v(76)-.1;d=wd(76,"the patent doesn't")-.1
-    if T<b:dots(c,'2F7F8A','388A95',t);paperp(c,960,600,1.15,t,back(t/.35),-2,fn=lambda c:(tread(c,0,60,.36,9,t*90,t,lambda c:horse(c,-10,0,.8,t*110,t)),));T>wd(75,'granted') and stamp(c,'GRANTED 1903',960,820,T-wd(75,'granted'),110,GR)
+    if T<b:dots(c,'2F7F8A','388A95',t);__import__('readable').paperp(c,960,600,1.15,t,back(t/.35),-2,fn=lambda c:(tread(c,0,60,.36,9,t*90,t,lambda c:horse(c,-10,0,.8,t*110,t)),),R=('No. 736,360','Apparatus for exercising horses','or other animals on shipboard'));T>wd(75,'granted') and stamp(c,'GRANTED 1903',960,820,T-wd(75,'granted'),110,GR)
     else:
         u=T-b;sky(c,[(0,'F2B98A'),(260,'F7CFA0'),(520,'FBE6C4')]);c.drawCircle(1500,560,120,pt('FFF3C8'));waves(c,t,700,'3E7A9A',18,1);x=lerp(420,1250,sm(u/6.5));tread(c,x,790+10*sin(t*1.6),.95,7,u*330,t,lambda c:horse(c,-10,0,.8,u*410,t,joy=1.),crank=0.);waves(c,t,800,'35708E',22,2);waves(c,t+2,930,'2C5F7C',24,3);label(c,'ACROSS THE ATLANTIC?',800,120,T-wd(76,'jogged') if T<d else -1,72);label(c,'THE PATENT DOESN’T SAY',800,120,T-d,76,bg=YE);label(c,'JUST OUR IMAGINATION',1560,1000,u-.5,38,CR,bg=NV)
 # ================================================================ 4 the long shoes
@@ -127,7 +127,7 @@ def thought(c,t,T):
 @shot(v(94)-.2)
 def mann(c,t,T):
     a=wd(94,'using')-.1;b=v(95)-.1;d=v(96)-.1;dots(c,'23356E','2C4080',t)
-    paperp(c,960,540,1.05,t,back(t/.35)*(1-sm((T-a+.4)/.3)),-2,fn=lambda c:__import__('b3').IC[7](c))
+    __import__('readable').paperp(c,960,540,1.05,t,back(t/.35)*(1-sm((T-a+.4)/.3)),-2,fn=lambda c:__import__('b3').IC[7](c),R=('US 10,582,875 B2','Brainwave actuated apparatus','Inventor: Steve Mann','March 10, 2020'))
     if T<b:
         for i,(x,s,w) in enumerate(((400,'BRAIN WAVES',a),(960,'COMPUTER',a+.7),(1520,'SOMETHING MOVES',wd(94,'to make')))):
             u=T-w;k=back(u/.35);k>0 and (c.drawCircle(x+8,582,190*k,pt(NV,.3)),c.drawCircle(x,570,190*k,pt('FFFFFF')));label(c,s,x,850,u-.2,52,bg=YE)
@@ -152,5 +152,5 @@ def long_(c,t,T):
     for i in range(n):k=sm((t-.05*i)/.4);k>0 and (rect(c,430+i*16+8,330-i*9+40*(1-k)+8,470,620,NV,.10*k),rect(c,430+i*16,330-i*9+40*(1-k),470,620,'FFFDF4' if i%2 else 'EFE9DA',k))
     x0=430+13*16;y0=330-13*9
     if t>.7:
-        [scrib(c,x0+40,y0+70+46*j,(390,360,390,300)[j%4],t-.7-.05*j,j+2,'6A7090',.8) for j in range(11)];e=sm((t-1.4)/.4);rect(c,x0+30,y0+70+46*5-22,410*e,44,'FFD23E',.7);arrow(c,(1330,y0+300),(1130,y0+300),YE,sm((t-1.7)/.3),16)
+        e=sm((t-1.4)/.4);rect(c,x0+24,y0+232,422*e,156,'FFD23E',.8);[text(c,q,x0+36,y0+(62,106,150,194,274,322,370,450,496)[j],min(36,36*398/max(1,font(36).measureText(q))),NV if j in(4,5,6) else '46507A',sm((t-.7-.06*j)/.3),'l') for j,q in enumerate(('This invention can also take','the form of various robotic','apparatus that is either worn','or handheld…','Consider, for example, a','Halloween costume that has','a robotic tail…','A person can then wag his or','her own tail by thoughts alone.'))];arrow(c,(1330,y0+300),(1130,y0+300),YE,sm((t-1.7)/.3),16)
     label(c,'ONE EXAMPLE',1500,y0+300,t-1.7,60,bg=YE);T>b and question(c,1420,760,230,(T-b-.3)/.4);label(c,'WORN TO A PARTY?',1420,900,T-b if T<d else -1,64);label(c,'IT DOESN’T SAY',1420,900,T-d,68,bg=YE)

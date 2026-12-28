@@ -11,7 +11,7 @@ def walks(c,t,T):
 def isnt(c,t,T):
     a=v(3)-.1;b=v(4)-.1;g=wd(4,"what's inside")-.1;plain(c);cam_(c,lerp(1.,1.1,sm(t/7.)),960,640,960,620);dino(c,640,985,1.2,t,199.5,sil=NV,wag=.7);c.resetMatrix()
     if T<b:no(c,'NOT ALIVE',700,140,t-.1,76);no(c,'NOT A ROBOT',1240,140,T-a,76)
-    else:paperp(c,lerp(1640,1560,sm((T-b)/.5)),640,.74,T-b,back((T-b)/.4),4,fn=lambda c:text(c,'?',0,62,210,OG));label(c,'THE PATENT IS FOR WHAT’S INSIDE',780,120,T-g,64,bg=YE);question(c,620,690,230,(T-g-.3)/.4)
+    else:__import__('readable').paperp(c,lerp(1640,1560,sm((T-b)/.5)),640,.74,T-b,back((T-b)/.4),4,fn=lambda c:text(c,'?',0,62,210,OG),R=('A real patent.','What is it for?','See number one.'));label(c,'THE PATENT IS FOR WHAT’S INSIDE',780,120,T-g,64,bg=YE);question(c,620,690,230,(T-g-.3)/.4)
 @shot(v(5)-.2)
 def rules(c,t,T):
     a=wd(5,'because')-.1;b=v(6)-.1;d=v(7)-.1;e=wd(7,'and you get')-.1;dots(c,'23356E','2C4080',t)
@@ -168,7 +168,7 @@ def earsm(c,t,T):
     party(c,t);fo=sm((t-.9)/.35)*(1-sm((t-2.3)/.35))+0.;EAp(c,'em',t,900,1180,2.3,fo,curious=(0.,(.9,.3,1.),(2.6,.4,0.)),smile=1.,joy=(0.,(2.4,.4,.8)),gaze=(1,-.6),arm=((70,-80),));label(c,'YOUR BUNNY EARS MOVE',410,330,t-.2,66,bg=YE)
 @shot(v(47)-.2)
 def secret(c,t,T):
-    b=wd(47,'you can work')-.1;dots(c,'23356E','2C4080',t);paperp(c,1240,520,.95,t,back(t/.35)*(1-sm((T-b+.45)/.3)),2,fn=lambda c:__import__('b3').IC[3](c));EAp(c,'sc',t,560,1130,2.05,wave(T-b,1.8,1.) if T>b else 0.,cable=(T-b)/1.2,smile=.9,gaze=(1,.1),arm=((72,-70),));label(c,'WORKED IN SECRET',1240,520,T-b,80,bg=YE);label(c,'ONE FINGER → ONE CABLE → ONE EAR',1240,650,T-b-.9,50) if 0 else label(c,'FINGER, CABLE, EAR',1240,650,T-b-.9,60);rec(c,'US PATENT 8,758,074 · DILWORTH, BOGUE · 2014',t-.4,x=1240)
+    b=wd(47,'you can work')-.1;dots(c,'23356E','2C4080',t);__import__('readable').paperp(c,1240,520,.95,t,back(t/.35)*(1-sm((T-b+.45)/.3)),2,fn=lambda c:__import__('b3').IC[3](c),R=('US 8,758,074 B2','June 24, 2014','Inventors: Peter Dilworth,','Max Bogue'));EAp(c,'sc',t,560,1130,2.05,wave(T-b,1.8,1.) if T>b else 0.,cable=(T-b)/1.2,smile=.9,gaze=(1,.1),arm=((72,-70),));label(c,'WORKED IN SECRET',1240,520,T-b,80,bg=YE);label(c,'ONE FINGER → ONE CABLE → ONE EAR',1240,650,T-b-.9,50) if 0 else label(c,'FINGER, CABLE, EAR',1240,650,T-b-.9,60);rec(c,'US PATENT 8,758,074 · DILWORTH, BOGUE · 2014',t-.4,x=1240)
 @shot(v(48)-.2)
 def string(c,t,T):
     b=wd(48,'and everybody')-.1;party(c,t,'6A4A5E');u=wave(t,1.7,.8);x=700;H=cl('5E7A6A','3A4460','7A4A32','E9B592');e=EAp(c,'st',t,x,1060,1.75,u,cols=H,sad=(0.,(b-T+t+.4,.4,.8)),smile=.5,arm=((78,-112),(.8,.35,(70,-66)),(1.7,.4,(78,-112)),(2.5,.35,(70,-66)),(3.4,.4,(78,-112))),gaze=(1,-.2));hx,hy=e[2]+6,e[3];c.drawPath(poly([(e[0]+60,e[1]-30),(hx,hy)],False),ln('F4F6F8',8));c.drawCircle(hx,hy,12,pt('E0453A'))
@@ -195,7 +195,6 @@ def slip(c,x,y,s,t=0.,h='F4F6F8'):
 def rabbit(c,t,T):
     a=wd(51,'in an official')-.1;b=wd(51,"you'll find")-.1;d=wd(51,'the Monty')-.1;c.drawPaint(pt('6E4630'));[rect(c,-20,i*150,1960,6,'5E3A28') for i in range(8)];z=sm((T-b)/1.);cam_(c,lerp(1.+.012*min(t,5),1.25,z)+.006*max(0,min(5,T-b)),lerp(960,760,z),lerp(540,592,z));paperp(c,760,600,1.5,9.,1.,0,'UNITED STATES PATENT',fn=None) if 0 else None
     rect(c,330,-60,880,1300,'FFFDF4');text(c,'UNITED STATES PATENT',770,120,64,NV);rect(c,380,150,780,6,NV);text(c,'OTHER PUBLICATIONS',770,240,46,'46507A')
-    for i in range(9):
-        if i!=5:scrib(c,410,310+72*i,(700,640,720,600,690,0,660,710,580)[i],9,i+2,'6A7090',.8)
+    for i,q in enumerate(('Act One Costume novelty hats web page,','www.actonecostumes.net,','2 pages, Dec. 7, 2010.','Rees, Herbert, Mold Engineering','Second Edition, pp. 135-136, 2002.','','BunnySlippers.com webpage, 1 page, Dec. 15, 2010.','Tom Worsnopp, Hand Masters Reference Page,','8 pages, Dec. 20, 2010.')):text(c,q,410,326+72*i,min(42,42*720/max(1,font(42).measureText(q))),'46507A',1.,'l')
     T<d and rect(c,390,246+72*min(4.,max(0,t-.6)*1.1),760,62,'9FD8EE',.45*sm((t-.5)/.3));k=sm((T-d)/.5);k>0 and rect(c,390,626,760*k,84,'FFE27A');text(c,'Monty Python Killer Rabbit Slippers',770,684,47,NV);c.resetMatrix();label(c,'THE LIST OF EARLIER WORK',1530,520,t-.3 if T<b else -1,54)
     if T>d+.9:[slip(c,1636+136*j,850-26*abs(sin(t*4+j)),.88*back((T-d-.9)/.4),t) for j in(0,1)]
