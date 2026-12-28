@@ -29,8 +29,8 @@ People and scenes are our own drawings of what the sources describe. The stories
 
 PHOTOS (only cropped and resized)
 #10 Martin Vorel, public domain: https://commons.wikimedia.org/wiki/File:Stack_of_Envelopes_by_Martin_Vorel.jpeg
-#9 R. A. Nonenmacher (scan), public domain: https://commons.wikimedia.org/wiki/File:US_stamp_1894_2c_Washington.jpg
-#8 William Henry Jackson, public domain: https://commons.wikimedia.org/wiki/File:Denver_Colorado_1898_LOC_09570u.jpg
+#9 our own drawing
+#8 W. H. Jackson, Detroit Publishing Co., Library of Congress, public domain: https://commons.wikimedia.org/wiki/File:Denver_Colorado_1898_LOC_09570u.jpg
 #7 Nyttend, public domain: https://commons.wikimedia.org/wiki/File:Snow_Hill_post_office_21863.jpg
 #6 Nyttend, public domain: https://commons.wikimedia.org/wiki/File:Echols_Farmhouse_from_the_road.jpg
 #5 w_lemay, CC BY-SA 2.0: https://commons.wikimedia.org/wiki/File:Grand_Hall,_St._Louis_Union_Station,_Market_Street,_St._Louis,_MO.jpg
@@ -60,6 +60,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v2.mp4`
+- Video: `video-v3.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v2.srt`
+- English subtitles: `video-v3.srt`
