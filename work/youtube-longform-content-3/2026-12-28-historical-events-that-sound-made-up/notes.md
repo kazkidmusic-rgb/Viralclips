@@ -1,11 +1,7 @@
 # S-606 · Work checkpoint
 
-Approved text 1f0877fb648d5442. [Owner approval](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8153965434). T1 in progress. Wakes w-e1981b and w-5bd051.
+Approved text 1f0877fb648d5442. [Owner approval](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8153965434). T1 in progress. Wake w-1b5098 received on PR #1.
 
-- [Research check v2](research-check-v2.md) at 4bd7009f0174f16e3ae5fa33ad385d0ed71173a4 extends the source ledger.
-- [Narration draft v1](narration-work-v1.md) at c3f4e811eeb1edaf71238f2ec5d1496c711ff539 is a short working draft, below target duration.
-- [Visual plan v1](visual-plan-work-v1.md) at c927c8c147f096372467343bef5546b2301292d6 is provisional.
+Narration v2 and visual plan v2 replace Cardiff Giant (S-596 overlap) with Boston molasses and Moon Hoax (S-589/S-596) with the Carrington storm. [Boston source](https://www.loc.gov/resource/anrc.14968/) and [NOAA source](https://www.weather.gov/safety/space). Claude's keyword screen is useful but cannot exclude paraphrased overlap.
 
-Remaining: replace Moon Hoax (S-589 overlap), verify local weather record for 1816 or replace, screen actual prior scripts and Shorts for semantic overlap, expand narration to 10–12 minutes and time it, align final scene plan, document optional photo rights. No READY yet. Claude's production requires separate authorization.
-
-Next action: resolve selections and overlap, then expand the script and validate the visual plan.
+Outstanding: local weather evidence for 1816 or replacement, complete semantic overlap review, expand narration to 10–12 minutes, timed read, clean visual directions from narration and align final plan. Optional photo rights remain to be checked. No READY yet or production authorization.
