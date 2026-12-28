@@ -50,7 +50,7 @@ def press(c,t,T):
     label(c,'PAPERS FROM THAT TIME',800,110,t-.4 if T<b else -1,70);label(c,'DECEMBER 1869',800,110,T-b if T<d else -1,76,bg=YE);label(c,'THEY RECORD THE CONTROVERSY',800,110,T-d,68,bg=YE);label(c,'DRAWN EXAMPLES',1690,1010,t-.6,40)
 @shot(v(82)-.2)
 def saying(c,t,T):
-    b=v(83)-.1;dots(c,'F2D9A8','EACF9A',t);k=back(t/.35);__import__('readable').news(c,480,560+6*sin(t*1.5),.86,'THE NEWS','1869',(('A GIANT',84),('IS DUG UP',84),None,('Farm in Cardiff,',56),('New York',56)),t,k,-3+1.8*sin(t*1.2));label(c,'WHAT PEOPLE SAID',480,960,t-.5,60);label(c,'DRAWN EXAMPLE',1690,1010,t-.6,40);q=back((T-b)/.35);panel(c,1360,560,780,440,q);q>.8 and (giant(c,1350,650,.78),lens(c,1090+520*(.5+.5*sin((T-b)*.9-1.4)),590,88,lambda c:(c.drawPaint(pt('FFFFFF')),c.save(),c.translate(1090+520*(.5+.5*sin((T-b)*.9-1.4)),590),c.scale(1.7,1.7),c.translate(-(1090+520*(.5+.5*sin((T-b)*.9-1.4))),-590),giant(c,1350,650,.78),c.restore()),1,NV,True));label(c,'WHAT THE OBJECT SHOWS',1360,960,T-b-.3,60,bg=EVD);label(c,'CHECK ONE AGAINST THE OTHER',800,120,T-b-.5,70,bg=YE)
+    b=v(83)-.1;dots(c,'F2D9A8','EACF9A',t);k=back(t/.35);__import__('readable').news(c,480,542+4*sin(t*1.5),.86,'THE NEWS','1869',(('A GIANT',84),('IS DUG UP',84),None,('Farm in Cardiff,',56),('New York',56)),t,k,-3+1.8*sin(t*1.2));label(c,'WHAT PEOPLE SAID',480,945,t-.5,60);label(c,'DRAWN EXAMPLE',480,1018,9,40);q=back((T-b)/.35);panel(c,1360,560,780,440,q);q>.8 and (giant(c,1350,650,.78),lens(c,1090+520*(.5+.5*sin((T-b)*.9-1.4)),590,88,lambda c:(c.drawPaint(pt('FFFFFF')),c.save(),c.translate(1090+520*(.5+.5*sin((T-b)*.9-1.4)),590),c.scale(1.7,1.7),c.translate(-(1090+520*(.5+.5*sin((T-b)*.9-1.4))),-590),giant(c,1350,650,.78),c.restore()),1,NV,True));label(c,'WHAT THE OBJECT SHOWS',1360,960,T-b-.3,60,bg=EVD);label(c,'CHECK ONE AGAINST THE OTHER',800,120,T-b-.5,70,bg=YE)
 @shot(v(84)-.2)
 def lines2(c,t,T):
     b=v(85)-.1;d=v(86)-.1;dots(c,'2E4A66','365474',t);X=lambda m:260+m*62           # months since January 1868
@@ -88,14 +88,14 @@ def twoq(c,t,T):
             if i==0:__import__('readable').parch(c,x-60,530,.62,1,-4,__import__('readable').LET,bg='FFFDF6');clock(c,x+190,640,80,3+t*.8)
             else:c.drawPath(poly([(x-180,700),(x+150,330),(x+200,376),(x-120,720)]),pt('FFFFFF'));c.drawPath(smooth([(x-150,690),(x+40,400),(x+190,300),(x+210,360),(x+110,520),(x-110,700)],60),pt('8CB4E0'));c.drawLine(x-190,730,x+180,320,ln('5E7FA8',9));c.drawPath(poly(spline([(x-190,730),(x-60+20*sin(t*3),742),(x+80,730),(x+200,738)],14),False),ln(NV,8))
         label(c,s,x,850,u-.2,52,bg=YE)
-    label(c,'TWO SEPARATE QUESTIONS',800,120,T-b-.9,74);label(c,'MADE-UP EXAMPLE',1640,1010,t-.5,40)
+    label(c,'TWO SEPARATE QUESTIONS',800,120,T-b-.9,74);label(c,'MADE-UP EXAMPLE',1640,1010,9,40)
 @shot(v(94)-.2)
 def letter(c,t,T):
     a=v(95)-.1;b=v(96)-.1;d=v(97)-.1;dots(c,'E9B7A0','E0AA92',t)
     if T<d:
-        __import__('readable').parch(c,440,560,.88,back(t/.35),-3+2*sin(t*1.2),__import__('readable').LET);arrow(c,(690,560),(860,560),NV,sm((t-.7)/.5));__import__('readable').parch(c,1130,560,.88,back((t-1.1)/.35),2+2*sin(t*1.2+1),__import__('readable').LET,bg='FFFFFF');label(c,'OLD LETTER',440,900,t-.3,56);label(c,'MODERN COPY',1130,900,t-1.2,56);label(c,'MADE-UP EXAMPLE',1640,1010,t-.5,40);label(c,'NEW PAPER, OLD WORDS',800,120,T-a if T<b else -1,76,bg=YE);T>b and (stamp(c,'FALSE NAME',532,696,T-b-1.2,50),arrow(c,(690,690),(860,690),'E0453A',sm((T-b-2.)/.5)));label(c,'OR THE OLD TEXT WAS ALREADY FALSE',800,120,T-b,66,bg=YE)
+        __import__('readable').parch(c,440,560,.88,back(t/.35),-3+2*sin(t*1.2),__import__('readable').LET);arrow(c,(690,560),(860,560),NV,sm((t-.7)/.5));__import__('readable').parch(c,1130,560,.88,back((t-1.1)/.35),2+2*sin(t*1.2+1),__import__('readable').LET,bg='FFFFFF');label(c,'OLD LETTER',440,900,t-.3,56);label(c,'MODERN COPY',1130,900,t-1.2,56);label(c,'MADE-UP EXAMPLE',1640,1010,9,40);label(c,'NEW PAPER, OLD WORDS',800,120,T-a if T<b else -1,76,bg=YE);T>b and (stamp(c,'FALSE NAME',532,696,T-b-1.2,50),arrow(c,(690,690),(860,690),'E0453A',sm((T-b-2.)/.5)));label(c,'OR THE OLD TEXT WAS ALREADY FALSE',800,120,T-b,66,bg=YE)
     else:
-        u=T-d;sheet(c,500,540,.8,back(u/.35),-3,t=9,lines=0);k=back((u-.5)/.35);k>0 and (c.save(),c.translate(1300,540),c.scale(k,k),__import__('readable').rows_(c,__import__('readable').LET,-230,-260,460,9.),c.restore());label(c,'THE OBJECT',500,900,u-.2,60);label(c,'THE CONTENTS',1300,900,u-.7,60);c.drawLine(900,300,900,800,ln(NV,8));label(c,'EXAMINE BOTH',800,120,u-.3,78,bg=YE);label(c,'MADE-UP EXAMPLE',1640,1010,T-d-.3,40)
+        u=T-d;sheet(c,500,540,.8,back(u/.35),-3,t=9,lines=0);k=back((u-.5)/.35);k>0 and (c.save(),c.translate(1300,540),c.scale(k,k),__import__('readable').rows_(c,__import__('readable').LET,-230,-260,460,9.),c.restore());label(c,'THE OBJECT',500,900,u-.2,60);label(c,'THE CONTENTS',1300,900,u-.7,60);c.drawLine(900,300,900,800,ln(NV,8));label(c,'EXAMINE BOTH',800,120,u-.3,78,bg=YE);label(c,'MADE-UP EXAMPLE',1640,1010,9,40)
 # ================================================================ 1 Apollo
 card(ve(97)+.45,1)
 @shot(v(98)-.2)

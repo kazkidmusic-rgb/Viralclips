@@ -1,0 +1,739 @@
+1
+00:00:03,875 --> 00:00:05,149
+A face on Mars.
+
+2
+00:00:05,653 --> 00:00:08,153
+A legend of a monster in a Scottish lake.
+
+3
+00:00:08,656 --> 00:00:11,296
+A newspaper that reported life on the Moon.
+
+4
+00:00:11,799 --> 00:00:14,551
+The stories sound like clues in a mystery,
+
+5
+00:00:14,551 --> 00:00:18,614
+and some really do begin with an intriguing
+piece of evidence.
+
+6
+00:00:19,117 --> 00:00:22,189
+But what happens when we look at the
+original records?
+
+7
+00:00:22,692 --> 00:00:25,891
+We're checking ten claims against what
+researchers
+
+8
+00:00:25,891 --> 00:00:28,387
+and historical collections can tell us.
+
+9
+00:00:28,891 --> 00:00:30,536
+Some were deliberate hoaxes.
+
+10
+00:00:31,039 --> 00:00:33,500
+Others grew around real observations.
+
+11
+00:00:34,003 --> 00:00:37,552
+The difference matters, and our final
+example shows why.
+
+12
+00:00:42,005 --> 00:00:45,080
+A distant horizon can look flat from where
+you stand.
+
+13
+00:00:45,584 --> 00:00:48,223
+That ordinary observation has been used
+
+14
+00:00:48,223 --> 00:00:51,200
+to argue that the whole planet must be flat.
+
+15
+00:00:51,704 --> 00:00:54,533
+The problem is the scale of the observation.
+
+16
+00:00:55,037 --> 00:00:59,012
+A small part of a large curved surface can
+look almost level.
+
+17
+00:01:00,065 --> 00:01:05,122
+NASA describes Earth as slightly wider at
+the equator than from pole to pole.
+
+18
+00:01:05,626 --> 00:01:10,801
+Its shape is close to a sphere, with a small
+bulge associated with rotation.
+
+19
+00:01:11,305 --> 00:01:13,610
+To test a claim about the whole planet,
+
+20
+00:01:13,610 --> 00:01:16,565
+compare measurements made across the whole
+planet.
+
+21
+00:01:17,068 --> 00:01:19,881
+One view from the ground can't settle that
+question.
+
+22
+00:01:20,384 --> 00:01:22,849
+In our illustration, the small patch
+
+23
+00:01:22,849 --> 00:01:26,205
+of ground occupies only a tiny part of the
+globe.
+
+24
+00:01:26,708 --> 00:01:29,916
+Zooming out changes how much of the curve
+you can see.
+
+25
+00:01:30,419 --> 00:01:32,428
+The illustration is a scale model,
+
+26
+00:01:32,428 --> 00:01:35,382
+and the measurements are what establish the
+shape.
+
+27
+00:01:39,835 --> 00:01:44,245
+In eighteen thirty-five, readers of the New
+York Sun encountered
+
+28
+00:01:44,245 --> 00:01:47,897
+a series describing supposed discoveries on
+the Moon.
+
+29
+00:01:48,401 --> 00:01:51,232
+The stories attributed extraordinary lunar
+
+30
+00:01:51,232 --> 00:01:54,265
+observations to the astronomer John
+Herschel.
+
+31
+00:01:54,769 --> 00:01:56,473
+The reports were fabricated.
+
+32
+00:01:57,526 --> 00:02:02,410
+The Library of Congress traces the series as
+a famous newspaper hoax.
+
+33
+00:02:02,913 --> 00:02:04,785
+It appeared in installments,
+
+34
+00:02:04,785 --> 00:02:08,530
+giving readers new details to discuss over
+several days.
+
+35
+00:02:09,033 --> 00:02:11,790
+A newspaper describing a discovery doesn't
+
+36
+00:02:11,790 --> 00:02:14,285
+establish that the discovery happened.
+
+37
+00:02:14,788 --> 00:02:16,476
+Look at how the claim travels.
+
+38
+00:02:16,980 --> 00:02:19,000
+First there is a supposed observer.
+
+39
+00:02:19,503 --> 00:02:22,563
+Then there is a writer describing the
+observation.
+
+40
+00:02:23,066 --> 00:02:27,649
+Each extra step gives us another place to
+ask for a record we can check.
+
+41
+00:02:32,102 --> 00:02:37,346
+Reports of an unusual creature in Loch Ness
+have circulated for years.
+
+42
+00:02:37,850 --> 00:02:41,516
+In twenty nineteen, a University of Otago
+team
+
+43
+00:02:41,516 --> 00:02:45,422
+described an environmental DNA study of the
+lake.
+
+44
+00:02:45,925 --> 00:02:48,567
+The researchers collected water samples
+
+45
+00:02:48,567 --> 00:02:52,293
+and compared genetic material with reference
+databases.
+
+46
+00:02:53,346 --> 00:02:57,879
+They reported abundant eel DNA and no
+evidence in their data
+
+47
+00:02:57,879 --> 00:03:01,506
+for a creature resembling the legendary
+monster.
+
+48
+00:03:02,009 --> 00:03:05,684
+The study couldn't determine the size of
+individual eels.
+
+49
+00:03:06,187 --> 00:03:09,419
+That result doesn't identify what every
+witness saw.
+
+50
+00:03:09,922 --> 00:03:13,730
+It also can't prove that every possible
+animal was sampled.
+
+51
+00:03:14,233 --> 00:03:19,568
+It does give us a way to ask what living
+organisms left detectable traces.
+
+52
+00:03:20,071 --> 00:03:24,357
+Imagine collecting water from several places
+in a large lake.
+
+53
+00:03:24,860 --> 00:03:28,516
+Each sample tells you something about that
+location and time.
+
+54
+00:03:29,020 --> 00:03:33,510
+The limits of the method matter when you
+decide what the result can rule out.
+
+55
+00:03:37,963 --> 00:03:42,390
+The Bermuda Triangle is often described as a
+region where ships
+
+56
+00:03:42,390 --> 00:03:46,184
+and aircraft disappear under mysterious
+circumstances.
+
+57
+00:03:46,688 --> 00:03:51,358
+NOAA says there is no evidence that
+mysterious disappearances occur
+
+58
+00:03:51,358 --> 00:03:56,168
+there more frequently than in other large,
+well-traveled ocean areas.
+
+59
+00:03:57,221 --> 00:04:00,078
+A fair comparison has to count the traffic
+too.
+
+60
+00:04:00,581 --> 00:04:04,374
+How much traffic passed through each area,
+and over what period?
+
+61
+00:04:04,877 --> 00:04:09,580
+Storms and navigation hazards can matter to
+an individual incident.
+
+62
+00:04:10,083 --> 00:04:15,075
+A collection of dramatic stories alone can't
+establish an unusual rate.
+
+63
+00:04:15,578 --> 00:04:19,165
+A busy stretch of ocean will produce more
+stories than
+
+64
+00:04:19,165 --> 00:04:22,685
+an empty one even if the risk per journey is
+similar.
+
+65
+00:04:23,189 --> 00:04:26,535
+That's why a count and a rate answer
+different questions.
+
+66
+00:04:30,988 --> 00:04:34,790
+A Viking image from nineteen seventy-six
+showed a landform
+
+67
+00:04:34,790 --> 00:04:37,674
+that looked like a face under that lighting.
+
+68
+00:04:38,177 --> 00:04:41,945
+Some people suggested it might be an
+artificial structure.
+
+69
+00:04:42,448 --> 00:04:47,055
+NASA later targeted the area with the Mars
+Global Surveyor camera.
+
+70
+00:04:47,558 --> 00:04:52,576
+The two views we're comparing date to
+nineteen seventy-six and two thousand one.
+
+71
+00:04:53,630 --> 00:04:58,850
+The higher-resolution view showed a natural-
+looking hill with ridges and slopes.
+
+72
+00:04:59,354 --> 00:05:03,753
+Compare the images as observations made
+under different conditions.
+
+73
+00:05:04,256 --> 00:05:07,588
+The useful question is what a proposed
+explanation
+
+74
+00:05:07,588 --> 00:05:10,653
+predicts when a better view becomes
+available.
+
+75
+00:05:11,156 --> 00:05:15,025
+The new image didn't reveal the structure
+the claim required.
+
+76
+00:05:15,528 --> 00:05:19,672
+A shadow can suggest a familiar feature when
+the image is small.
+
+77
+00:05:20,175 --> 00:05:22,959
+A different viewing angle can change that
+impression.
+
+78
+00:05:23,462 --> 00:05:26,973
+Put the two observations side by side and
+look at the
+
+79
+00:05:26,973 --> 00:05:30,285
+surrounding landscape as well as the famous
+shape.
+
+80
+00:05:34,738 --> 00:05:39,928
+Area 51 became a focus for stories about
+visitors from other worlds.
+
+81
+00:05:40,431 --> 00:05:44,004
+The CIA's published history describes a site
+used
+
+82
+00:05:44,004 --> 00:05:47,432
+for testing classified reconnaissance
+aircraft.
+
+83
+00:05:47,936 --> 00:05:53,311
+That is a documented reason for unusual
+activity and secrecy in the area.
+
+84
+00:05:54,364 --> 00:05:57,108
+The record doesn't establish that every
+reported
+
+85
+00:05:57,108 --> 00:05:59,337
+sighting came from a particular flight.
+
+86
+00:05:59,840 --> 00:06:03,924
+It does show why a secret project could
+generate speculation.
+
+87
+00:06:04,428 --> 00:06:05,844
+The site really was secret.
+
+88
+00:06:06,348 --> 00:06:09,962
+That alone doesn't tell us whether every
+story about it was true.
+
+89
+00:06:14,415 --> 00:06:17,424
+A set of remains found in England was once
+
+90
+00:06:17,424 --> 00:06:20,934
+presented as evidence of an early human
+ancestor.
+
+91
+00:06:21,438 --> 00:06:26,805
+Later tests by researchers including Kenneth
+Oakley challenged the proposed age.
+
+92
+00:06:27,308 --> 00:06:31,398
+The Natural History Museum describes a human
+skull paired
+
+93
+00:06:31,398 --> 00:06:36,134
+with an orangutan jaw, with altered teeth
+and artificial staining.
+
+94
+00:06:36,637 --> 00:06:42,081
+Tests in nineteen forty-nine and nineteen
+fifty-three helped expose the fraud.
+
+95
+00:06:43,135 --> 00:06:46,617
+Researchers compared physical and chemical
+evidence
+
+96
+00:06:46,617 --> 00:06:48,870
+with the original interpretation.
+
+97
+00:06:49,373 --> 00:06:53,431
+When the evidence stopped fitting, the
+interpretation had to change.
+
+98
+00:06:53,934 --> 00:06:55,751
+The order of the checks matters here.
+
+99
+00:06:56,254 --> 00:07:01,141
+An early interpretation can influence what
+people expect to find next.
+
+100
+00:07:01,644 --> 00:07:05,225
+A later test gives investigators a chance to
+compare
+
+101
+00:07:05,225 --> 00:07:08,738
+that expectation with a different kind of
+evidence.
+
+102
+00:07:13,192 --> 00:07:17,010
+In eighteen sixty-nine, a large human-shaped
+object
+
+103
+00:07:17,010 --> 00:07:20,378
+was uncovered on a farm in Cardiff, New
+York.
+
+104
+00:07:20,882 --> 00:07:23,585
+It was presented as a remarkable find.
+
+105
+00:07:24,088 --> 00:07:28,986
+The gypsum figure had been carved and
+secretly buried in eighteen sixty-eight.
+
+106
+00:07:29,489 --> 00:07:32,500
+It was uncovered in October eighteen sixty-
+nine.
+
+107
+00:07:33,003 --> 00:07:36,100
+The American Antiquarian Society's
+collection
+
+108
+00:07:36,100 --> 00:07:38,646
+guide describes the staged discovery.
+
+109
+00:07:39,699 --> 00:07:45,240
+Contemporary newspaper reports, including
+December 1869 coverage
+
+110
+00:07:45,240 --> 00:07:50,608
+identified by the Library of Congress,
+record the controversy.
+
+111
+00:07:51,111 --> 00:07:54,670
+An old newspaper can show what people were
+saying at the time.
+
+112
+00:07:55,173 --> 00:07:58,727
+It still needs to be checked against the
+history of the object.
+
+113
+00:07:59,230 --> 00:08:03,421
+We can place the date of the reported
+discovery on a timeline.
+
+114
+00:08:03,925 --> 00:08:07,180
+Then we can put the earlier carving and
+burial beside it.
+
+115
+00:08:07,683 --> 00:08:10,416
+The two timelines tell very different
+stories
+
+116
+00:08:10,416 --> 00:08:12,846
+about how the figure reached the ground.
+
+117
+00:08:17,299 --> 00:08:21,025
+A document known as the Donation of
+Constantine claimed
+
+118
+00:08:21,025 --> 00:08:23,802
+to record a grant from the Roman emperor.
+
+119
+00:08:24,306 --> 00:08:28,490
+Centuries later, the scholar Lorenzo Valla
+challenged its
+
+120
+00:08:28,490 --> 00:08:33,042
+authenticity by examining its language and
+historical details.
+
+121
+00:08:34,095 --> 00:08:37,308
+The Library of Congress describes
+anachronisms
+
+122
+00:08:37,308 --> 00:08:39,963
+that made the claimed date impossible.
+
+123
+00:08:40,467 --> 00:08:43,452
+The document was an eighth-century forgery,
+
+124
+00:08:43,452 --> 00:08:48,034
+and Valla identified language inconsistent
+with the emperor's era.
+
+125
+00:08:48,538 --> 00:08:50,724
+Here the clue was in the text itself.
+
+126
+00:08:51,227 --> 00:08:54,116
+A document can look old and important while
+
+127
+00:08:54,116 --> 00:08:57,676
+containing words or institutions from a
+later period.
+
+128
+00:08:58,180 --> 00:09:00,993
+Dating the surviving copy and dating the
+
+129
+00:09:00,993 --> 00:09:04,088
+original composition are separate questions.
+
+130
+00:09:04,591 --> 00:09:06,951
+Think of a modern copy of an old letter.
+
+131
+00:09:07,454 --> 00:09:10,312
+The paper might be new while the words are
+old.
+
+132
+00:09:10,816 --> 00:09:14,998
+Or the copy might preserve a text that was
+already falsely attributed.
+
+133
+00:09:15,501 --> 00:09:19,615
+The physical object and its contents need
+separate examination.
+
+134
+00:09:24,069 --> 00:09:27,324
+Some people claim the Apollo Moon landings
+were staged.
+
+135
+00:09:27,828 --> 00:09:29,507
+The Apollo landings happened.
+
+136
+00:09:30,011 --> 00:09:35,124
+NASA records six crewed landings and the
+return of two thousand one hundred
+
+137
+00:09:35,124 --> 00:09:40,442
+and ninety-six samples, weighing about three
+hundred and eighty-two kilograms.
+
+138
+00:09:40,945 --> 00:09:45,788
+Jodrell Bank in Britain independently
+tracked Apollo Eleven's descent
+
+139
+00:09:45,788 --> 00:09:49,297
+and listened as the astronauts walked on the
+Moon.
+
+140
+00:09:49,800 --> 00:09:52,784
+Researchers continue to study those samples
+
+141
+00:09:52,784 --> 00:09:56,114
+using methods developed long after the
+missions.
+
+142
+00:09:57,168 --> 00:10:00,395
+A useful check looks beyond a single
+photograph.
+
+143
+00:10:00,898 --> 00:10:05,727
+The missions left several kinds of evidence,
+including samples and instruments.
+
+144
+00:10:06,231 --> 00:10:09,968
+Different evidence can be compared across
+records and research.
+
+145
+00:10:10,471 --> 00:10:14,262
+A confusing detail in an image deserves an
+explanation,
+
+146
+00:10:14,262 --> 00:10:16,951
+but it doesn't erase the larger record.
+
+147
+00:10:17,454 --> 00:10:20,413
+For example, researchers can return to a
+sample
+
+148
+00:10:20,413 --> 00:10:24,254
+with a technique that wasn't available when
+it was collected.
+
+149
+00:10:24,758 --> 00:10:28,783
+The later analysis can answer new questions
+about the material.
+
+150
+00:10:29,836 --> 00:10:33,161
+The strongest conclusion comes from the
+evidence
+
+151
+00:10:33,161 --> 00:10:35,586
+that survives repeated examination.
+
+152
+00:10:36,090 --> 00:10:38,992
+When a claim changes to avoid every new
+test,
+
+153
+00:10:38,992 --> 00:10:41,829
+ask what result would ever count against it.
+
+154
+00:10:46,282 --> 00:10:49,955
+Which claim surprised you most when you saw
+the record behind it?
+
+155
+00:10:50,459 --> 00:10:51,716
+Tell us in the comments.
+
+156
+00:10:52,219 --> 00:10:55,970
+For more stories about how evidence changes
+the picture,
+
+157
+00:10:55,970 --> 00:10:58,516
+join the next Top10Flipbook countdown.
