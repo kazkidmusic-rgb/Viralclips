@@ -26,6 +26,7 @@ def beamq(c,t,T):
 card(ve(5)+.8,10)
 YA=dict(HK);YB=dict(jac='4C9A66',jac2='38784E',tro='3A3458',hair='2B1D2E',skin='B87A52')
 RK='CFCBC2'
+wz=lambda K,**z:dict(K,wear=z)
 def wall(c,t,n=0.,cam=0.,top=620,x0=560,x1=1560):
     """the steep granite face; one narrow ledge at y = top; the valley lies far below on the left"""
     N=lambda h,q=.75:mixc(h,'141B4A',q*n);sky(c,[(0,N('7EC3EA',.95)),(300,N('A7D8F0',.9)),(620,N('D3ECF2',.8))]);n>.4 and stars(c,t,70);peak(c,60,900,900,420,N('B9BECB'),.0,5,.9);rect(c,-60,880,900,400,N('86A86B'));[fir(c,-40+44*i,930+30*(i%3),.2,N('4B7A54'),t) for i in range(11)];c.drawPath(poly(spline([(-60,1010),(160,990),(300,1020),(460,1000)],16),False),ln(N('6FC0CF'),16))
@@ -40,12 +41,12 @@ def y_night(c,t,T):
     n=sm((t+.2)/1.6);c.save();cam_(c,1.08+.03*t,1050,600);wall(c,t,n,30,760,480,1560);pers(c,'ya1',t,900,762,1.05,YA,crouch=.92,gaze=(1,.4),head=.12,smile=-.8,fear=.4,bl=(1.,2.3));pers(c,'yb1',t,1220,762,1.05,YB,f=-1,crouch=.92,gaze=(1,.2),smile=-.8,fear=.3,bl=(.7,1.8));c.restore();vign(c,.4+.4*n);label(c,'A NIGHT ON THE ROCK',780,130,t-.4,76,bg=YE)
 @shot(v(10)-.2)
 def y_try(c,t,T):
-    c.save();cam_(c,1.12+.03*t,960,620);wall(c,t,.55*(1-sm(t/3)),30,760,480,1560);pers(c,'ya2',t,1020,762,1.05,YA,f=-1,w=(0,-330,.3,4.6) if 0 else None,lean=(0.,(.5,.6,.22)),arm=((40,-20),(.6,.5,(96,-30)),(1.6,.5,(70,-50)),(2.3,.5,(98,-24))),gaze=((1,.2),(.5,.3,(1,.9))),crouch=(.0,(.6,.6,.3)),smile=-.7,fear=.45,bl=(1.4,2.9));pers(c,'yb2',t,1370,762,1.05,YB,f=-1,gaze=(1,.1),arm=((40,-20),(1.4,.5,(76,-60))),smile=-.6,fear=.5,bl=(1.,2.6));[c.drawCircle(560-60*q-20*i,770+520*q*q+14*i,7+2*i,pt('B5B1AA')) for i in range(5) for q in [t-1.7-.12*i] if 0<q<1.2];c.restore();vign(c,.55);label(c,'LOOKING FOR A WAY OUT',780,130,t-.4,74)
+    c.save();cam_(c,1.12+.03*t,960,620);wall(c,t,.55*(1-sm(t/3)),30,760,480,1560);pers(c,'ya2',t,1020,762,1.05,wz(YA,dirt=.45),f=-1,w=(0,-330,.3,4.6) if 0 else None,lean=(0.,(.5,.6,.22)),arm=((40,-20),(.6,.5,(96,-30)),(1.6,.5,(70,-50)),(2.3,.5,(98,-24))),gaze=((1,.2),(.5,.3,(1,.9))),crouch=(.0,(.6,.6,.3)),smile=-.7,fear=.45,bl=(1.4,2.9));pers(c,'yb2',t,1370,762,1.05,wz(YB,dirt=.45),f=-1,gaze=(1,.1),arm=((40,-20),(1.4,.5,(76,-60))),smile=-.6,fear=.5,bl=(1.,2.6));[c.drawCircle(560-60*q-20*i,770+520*q*q+14*i,7+2*i,pt('B5B1AA')) for i in range(5) for q in [t-1.7-.12*i] if 0<q<1.2];c.restore();vign(c,.55);label(c,'LOOKING FOR A WAY OUT',780,130,t-.4,74)
 @shot(v(11)-.2)
 def y_apart(c,t,T):
     b=wd(11,'about')-.1;yos(c,t,0,False);c.drawPath(poly([(-20,1200),(-20,240),(240,170),(700,130),(1200,150),(1660,210),(1940,280),(1940,1200)]),pt(RK));[c.drawPath(poly(spline([(150+i*210,230+30*(i%3)),(180+i*210,520),(140+i*210,860)],16),False),ln('B5B1AA',9)) for i in range(9)];[c.drawPath(poly(spline([(x,y),(x+110,y-12),(x+260,y+6)],8),False),ln('A5A19C',9)) for x,y in((300,760),(1290,540),(720,420))]
     p,q=(430,752),(1450,534);dot_man(c,*p,.24,YA['jac'],t);dot_man(c,*q,.24,YB['jac'],t);k=sm((T-b)/.9);pulse(c,p[0],p[1]-12,40,40,t-.4,w=7);pulse(c,q[0],q[1]-12,40,40,t-.7,w=7);k>0 and (arrow(c,(940,632),(500,724),'E0453A',k),arrow(c,(960,628),(1390,540),'E0453A',k))
-    for i,(x,y,kk,co,f) in enumerate(((430,430,(t-.7)/.4,YA,1),(1450,870,(t-1.)/.4,YB,-1))):lens(c,x,y,150,lambda c,x=x,y=y,co=co,f=f,i=i:(rect(c,x-170,y-170,340,340,'B9D9EA'),pers(c,'yp%d'%i,t,x,y+400,1.15,co,f=f,smile=-.8,fear=.4,gaze=(1,.3),bl=(1.+i,3.))),back(kk))
+    for i,(x,y,kk,co,f) in enumerate(((430,430,(t-.7)/.4,YA,1),(1450,870,(t-1.)/.4,YB,-1))):lens(c,x,y,150,lambda c,x=x,y=y,co=co,f=f,i=i:(rect(c,x-170,y-170,340,340,'B9D9EA'),pers(c,'yp%d'%i,t,x,y+400,1.15,wz(co,dirt=.6),f=f,smile=-.8,fear=.4,gaze=(1,.3),bl=(1.+i,3.))),back(kk))
     vign(c,.35);label(c,'ABOUT 500 FEET APART',940,740 if 0 else 130,T-b,78,bg=YE)
 @shot(v(12)-.2)
 def y_msg(c,t,T):
@@ -70,7 +71,7 @@ def y_fly(c,t,T):
     c.save();x=lerp(-300,1080,sm(t/3.6));cam_(c,1.+.02*t,960,560);wall(c,t,.12,20*t,900,900,1650);c.drawPaint(pt('F2A65E',.18));from harness import lifted,close;lifted(c,x,400+12*sin(t),1.,t,280,2,tilt=7*(1-sm((t-2.2)/1.)));dot_man(c,1430,898,1.1,YA['jac'],t,1.);c.restore();close(c,1560,480,185,t,back((t-1.6)/.4),2);vign(c,.35);label(c,'TWO RANGERS ON A LONG ROPE',760,130,t-.4,68,bg=YE)
 @shot(v(18)-.2)
 def y_down(c,t,T):
-    b=v(19)-.1;o=b-T+t;yos(c,t,90);c.drawPaint(pt('4A3A7A',.36));pers(c,'yd1',t,560,1010,1.35,YA,f=1,joy=(.2,(.5,.4,.8),(o+2.,.6,.3)),lean=(0.,(o+.6,.6,.12)),arm=((40,-20),(o+.2,.4,(76,-140)),(o+1.9,.5,(50,-30))),gaze=(1,.1),bl=(1.6,3.8,5.8));pers(c,'yd2',t,840,1010,1.35,YB,f=-1,joy=(.2,(.7,.4,.8)),arm=((40,-20),(1.,.4,(84,-60)),(2.3,.4,(40,-20))),bl=(1.1,4.2));pers(c,'yd3',t,1180,1010,1.4,SR_[1],f=-1,smile=.8,arm=((40,-20),(o+.1,.4,(84,-60))),bl=(2.,5.));pers(c,'yd4',t,1450,1010,1.4,SR_[0],f=-1,smile=.6,bl=(1.4,4.6))
+    b=v(19)-.1;o=b-T+t;yos(c,t,90);c.drawPaint(pt('4A3A7A',.36));pers(c,'yd1',t,560,1010,1.35,wz(YA,dirt=.8,tear=.7),f=1,joy=(.2,(.5,.4,.8),(o+2.,.6,.3)),lean=(0.,(o+.6,.6,.12)),arm=((40,-20),(o+.2,.4,(76,-140)),(o+1.9,.5,(50,-30))),gaze=(1,.1),bl=(1.6,3.8,5.8));pers(c,'yd2',t,840,1010,1.35,wz(YB,dirt=.8),f=-1,joy=(.2,(.7,.4,.8)),arm=((40,-20),(1.,.4,(84,-60)),(2.3,.4,(40,-20))),bl=(1.1,4.2));pers(c,'yd3',t,1180,1010,1.4,SR_[1],f=-1,smile=.8,arm=((40,-20),(o+.1,.4,(84,-60))),bl=(2.,5.));pers(c,'yd4',t,1450,1010,1.4,SR_[0],f=-1,smile=.6,bl=(1.4,4.6))
     vign(c,.35);lab(c,[(v(18),'8:20 P.M., BACK ON THE GROUND',68),(b,'EXHAUSTED, AND SAFE',80,GR)],T,760)
 # ================================================================ 9 Zion
 card(ve(19)+.6,9)
@@ -97,16 +98,20 @@ def z_call(c,t,T):
     b=v(28)-.1;d=wd(28,'and the rangers')-.1;o=b-T+t;n=sm((T-b)/2.6);c.save();cam_(c,1.26+.015*t,800,450);ledge2(c,t,n);pers(c,'zc1',t,700,702,1.05,ZA,hat=True,gaze=((1,0),(o+.5,.3,(1,-1))),smile=(-.1,(o+.5,.4,-.8)),fear=(.3,(o+.6,.4,.5)),arm=((40,-20),(.2,.4,(74,-140)),(o+.6,.5,(40,-20))),bl=(1.5,3.4,5.2));pers(c,'zc2',t,430,702,1.1,ZB,hat=True,gaze=(1,.1),fear=.3,smile=-.4,bl=(1.,3.));c.restore();T<b+.6 and [echo(c,1200,260,((t+.55*j)%1.7)/1.4,420,n=2,a0=-70,a1=20) for j in(0,1)];vign(c,.45+.4*n);lab(c,[(v(27),'A CALL FOR HELP',76,YE),(b,'THE LIGHT IS FADING',74),(d,'RESCUE HAS TO WAIT UNTIL MORNING',62)],T,740)
 @shot(v(29)-.2)
 def z_night(c,t,T):
-    c.save();cam_(c,1.3+.03*t,760,520);ledge2(c,t,1.);[pers(c,'zn%d'%i,t,(700,450)[i],702,1.05,(ZA,ZB)[i],hat=True,f=(1,-1)[i] if 0 else 1,crouch=.94,head=.22,gaze=(1,.8),smile=-.7,arm=(34,-50),bl=(.8+i*.4,1.9,3.)) for i in(0,1)];c.restore();vign(c,.85);label(c,'ALL NIGHT ON THE EDGE',740,130,t-.3,76)
+    c.save();cam_(c,1.3+.03*t,760,520);ledge2(c,t,1.);[pers(c,'zn%d'%i,t,(700,450)[i],702,1.05,wz((ZA,ZB)[i],dirt=.4),hat=True,f=(1,-1)[i] if 0 else 1,crouch=.94,head=.22,gaze=(1,.8),smile=-.7,arm=(34,-50),bl=(.8+i*.4,1.9,3.)) for i in(0,1)];c.restore();vign(c,.85);label(c,'ALL NIGHT ON THE EDGE',740,130,t-.3,76)
 def _hang(c,t):
     for i in range(4):y=lerp(-160-130*i,(702,702,560,520)[i],sm((t-.25*i)/2.6));x=(790,120,680,215)[i];c.drawLine(x,-200,x,y-200,ln('FFE08A',7));c.drawLine(x,y-200,x,y-120,ln('FFE08A',7));dot_man(c,x,y,3.4,OR,t,0,h='FFE08A',sh=y>701)
 @shot(v(30)-.2)
 def z_ropes(c,t,T):
     c.save();cam_(c,1.02+.02*t,960,560);ledge2(c,t,0.)
     for i in (3,2,1,0):
-        td=.25*i+2.5;ed=(700,700,520,470)[i];y=lerp(-160-130*i,ed,sm((t-.25*i)/2.6));x=(800,165,1010,700)[i];q=sm((t-td)/.5) if i<2 else 0.;s=(.95,.95,.8,.8)[i];S_=dict(SR_[i%3],nopack=1)
-        c.drawLine(x+20*s,-200,x+20*s,y-120*s,ln('FFE08A',5));c.save();c.translate(0,y-702);pers(c,'zd%d'%i,t,x,702,s,S_,hat=True,f=1,crouch=(.62,(td,.5,0.)) if i<2 else .62,head=.1,gaze=(-1,.4),smile=.4,arm=(46,-120),arm2=(40,-86),bl=(1.2+.3*i,3.));q<1 and c.drawLine(x+20*s,-120*s+702,x+20*s,702-(150-46*(1-q))*s,ln('FFE08A',5));c.restore()
-    [pers(c,'zr%d'%i,t,(330,560)[i],702,.95,(ZB,ZA)[i],hat=True,gaze=(1,-1),head=-.16,joy=(0.,(.9,.4,.8)),arm=((40,-20),(1.+.2*i,.4,(56,-160))),bl=(1.6,3.2)) for i in(0,1)]
+        td=.25*i+2.5;ed=(700,700,520,470)[i];y=lerp(-160-130*i,ed,sm((t-.25*i)/2.6));x=(810,215,1010,700)[i];q=sm((t-td)/.5) if i<2 else 0.;s=(.95,.95,.8,.8)[i];S_=dict(SR_[i%3],nopack=1)
+        
+        def grip(c,h1,h2,q=q):
+            if q<1:
+                a,b=(h1,h2) if h1[1]<h2[1] else (h2,h1);c.drawPath(poly([(a[0],a[1]-1400),tuple(a),tuple(b),(b[0]-14,b[1]+60)],False),ln('FFE08A',5));[c.drawPath(ell(float(z[0]),float(z[1]),9.5,8.5),pt(S_['skin'])) for z in(a,b)]
+        c.save();c.translate(0,y-702);man_(c,'zd%d'%i,t,x,702,s,S_,hatless=False,f=1,wind=(-10,60),D=16,hold=grip,pose=P(crouch=(.62,(td,.5,0.)) if i<2 else .62,head=.1,gaze=(-1,.4),smile=.4,arm=(58,-104),arm2=(50,-62),bl=(1.2+.3*i,3.)));c.restore()
+    [pers(c,'zr%d'%i,t,(410,590)[i],702,.95,wz((ZB,ZA)[i],dirt=.6),hat=True,gaze=(1,-1),head=-.16,joy=(0.,(.9,.4,.8)),arm=((40,-20),(1.+.2*i,.4,(56,-160))),bl=(1.6,3.2)) for i in(0,1)]
     c.restore();vign(c,.35);label(c,'FOUR RESCUERS',1600,470,t-.4,70,bg=YE);label(c,'COME DOWN',1600,580,t-.6,70,bg=YE)
 @shot(v(31)-.2)
 def z_over(c,t,T):
@@ -126,19 +131,19 @@ def bolt(c,t,x=1300):
     if f<.2:c.drawPaint(pt('DDE6FF',.5*(1-f/.2)));c.drawPath(poly([(x,120),(x-60,290),(x,290),(x-80,520)],False),ln('FFF6C8',13))
 @shot(v(36)-.2)
 def b_storm(c,t,T):
-    sx,sy=shake(t,2.);c.save();c.translate(sx,sy);cam_(c,1.05+.04*t,900,640);bend(c,t,1.,200,.8);stormc(c,t,1.,90,'2E3654');bolt(c,t);pers(c,'bs',t,700,1030,1.5,LO,lean=.2,head=.2,crouch=(.1,(1.2,.5,.4)),arm=((60,-150),(1.4,.4,(86,-120))),fear=.9,smile=-1.,gaze=(1,-.4),bl=(1.,2.),wind=(-420,30));c.restore();rainf(c,t,210,.55,'BFD2F0',-70);vign(c,.75);label(c,'THUNDERSTORM',740,130,t-.4,88,bg=YE)
+    sx,sy=shake(t,2.);c.save();c.translate(sx,sy);cam_(c,1.05+.04*t,900,640);bend(c,t,1.,200,.8);stormc(c,t,1.,90,'2E3654');bolt(c,t);pers(c,'bs',t,700,1030,1.5,wz(LO,wet=lambda q:sm(q/1.5)),lean=.2,head=.2,crouch=(.1,(1.2,.5,.4)),arm=((60,-150),(1.4,.4,(86,-120))),fear=.9,smile=-1.,gaze=(1,-.4),bl=(1.,2.),wind=(-420,30));c.restore();rainf(c,t,210,.55,'BFD2F0',-70);vign(c,.75);label(c,'THUNDERSTORM',740,130,t-.4,88,bg=YE)
 @shot(v(37)-.2)
 def b_shelter(c,t,T):
-    b=wd(37,'and by')-.1;o=b-T+t;q=sm((T-b)/1.);n=1-q;c.save();cam_(c,1.12+.02*t,900,680);bend(c,t,1-.8*q,300,.85*n);boulder(c,470,1010,760,430,mixc('C98E68','3A3458',n*.6),44);c.drawPath(ell(660,1016,250,26),pt(NV,.22));pers(c,'bx',t,800,1012,1.25,LO,crouch=(.92,(o+.3,.6,0.)),gaze=((1,.6),(o+.9,.2,(1,0)),(o+1.7,.2,(-1,0))),head=(.2,(o+.3,.5,0.)),fear=(.7,(o+.9,.4,.45)),smile=-.8,arm=((34,-40),(o+1.,.4,(74,-116))),bl=(1.,2.3,4.));[ocot(c,q_,1000,.8,t,mixc('6E8A5A','2E3A54',n*.7)) for q_ in(1240,1560)];q>.6 and question(c,1390,520,250,(T-b-1.2)/.4);c.restore();n>.05 and rainf(c,t,int(190*n),.5,'BFD2F0',-70);vign(c,.3+.45*n);lab(c,[(v(37),'SHELTER, OFF THE TRAIL',74),(b,'WHERE IS THE TRAIL?',80,YE)],T,740)
+    b=wd(37,'and by')-.1;o=b-T+t;q=sm((T-b)/1.);n=1-q;c.save();cam_(c,1.12+.02*t,900,680);bend(c,t,1-.8*q,420,.85*n);boulder(c,470,1010,760,430,mixc('C98E68','3A3458',n*.6),44);c.drawPath(ell(660,1016,250,26),pt(NV,.22));pers(c,'bx',t,800,1012,1.25,wz(LO,wet=1.,dirt=.35),crouch=(.92,(o+.3,.6,0.)),gaze=((1,.6),(o+.9,.2,(1,0)),(o+1.7,.2,(-1,0))),head=(.2,(o+.3,.5,0.)),fear=(.7,(o+.9,.4,.45)),smile=-.8,arm=((34,-40),(o+1.,.4,(74,-116))),bl=(1.,2.3,4.));[ocot(c,q_,1000,.8,t,mixc('6E8A5A','2E3A54',n*.7)) for q_ in(1400,1680)];q>.6 and question(c,1390,520,250,(T-b-1.2)/.4);c.restore();n>.05 and rainf(c,t,int(190*n),.5,'BFD2F0',-70);vign(c,.3+.45*n);lab(c,[(v(37),'SHELTER, OFF THE TRAIL',74),(b,'WHERE IS THE TRAIL?',80,YE)],T,740)
 @shot(v(38)-.2)
 def b_search(c,t,T):
     b=v(39)-.1;d=v(40)-.1;e=wd(40,'but a')-.1;n=sm((T-e)/1.);bend(c,t,.25,30*t,.85*n);post(c,380,985,('TRAIL-','HEAD'),1.);T>b-.2 and T<e+.6 and walkers(c,[(560+110*i+60*max(0,T-b),1000-10*(i%2)) for i in range(5)],t,2.1);T<b+.2 and [dot_man(c,640+110*i,1000,2.1,k_,t) for i,k_ in enumerate(('4C9A66','8B5FC4','E8A23E'))]
     T>d and T<e+.6 and hel(c,lerp(-300,2300,(T-d)/(e+.5-d)),360,.7,t)
-    if T>e:o=e-T+t;c.save();c.saveLayerAlpha(None,int(255*sm((T-e)/.6)));cam_(c,1.12,900,680);bend(c,t,.2,300,.85);boulder(c,470,1010,760,430,'5A4A5C',44);c.drawPath(ell(660,1016,250,26),pt(NV,.22));pers(c,'bn',t,800,1012,1.25,LO,crouch=.92,head=.22,gaze=(1,.6),smile=-.9,fear=.3,arm=(34,-40),bl=(o+.8,));c.restore();c.restore()
+    if T>e:o=e-T+t;c.save();c.saveLayerAlpha(None,int(255*sm((T-e)/.6)));cam_(c,1.12,900,680);bend(c,t,.2,420,.85);boulder(c,470,1010,760,430,'5A4A5C',44);c.drawPath(ell(660,1016,250,26),pt(NV,.22));pers(c,'bn',t,800,1012,1.25,wz(LO,wet=.3,dirt=.6),crouch=.92,head=.22,gaze=(1,.6),smile=-.9,fear=.3,arm=(34,-40),bl=(o+.8,));c.restore();c.restore()
     vign(c,.25+.5*n);lab(c,[(v(38),'REPORTED MISSING',78),(b,'THE SEARCH BEGINS',78,YE),(d,'AND FROM THE AIR',76),(e,'A SECOND NIGHT',80)],T,740)
 @shot(v(41)-.2)
 def b_empty(c,t,T):
-    b=v(42)-.1;o=b-T+t;q=sm((T-b)/.5);c.save();cam_(c,1.+.02*t,960,620);bend(c,t,.05,520);c.drawPaint(pt('FFE7B0',.18));boulder(c,350,1020,560,300,'C98E68',45);man_k=pers(c,'be',t,640,1016,1.45,LO,crouch=.9,gaze=((1,.6),(o+.4,.3,(1,.2))),head=(.2,(o+.4,.4,.04)),smile=(-1.,(o+.8,.4,-.1)),fear=.2,arm=((54,-50),(o+.3,.4,(74,-60))),bl=(1.,2.4,4.3,5.6));c.restore()
+    b=v(42)-.1;o=b-T+t;q=sm((T-b)/.5);c.save();cam_(c,1.+.02*t,960,620);bend(c,t,.05,520);c.drawPaint(pt('FFE7B0',.18));boulder(c,350,1020,560,300,'C98E68',45);man_k=pers(c,'be',t,640,1016,1.45,wz(LO,dirt=.7),crouch=.9,gaze=((1,.6),(o+.4,.3,(1,.2))),head=(.2,(o+.4,.4,.04)),smile=(-1.,(o+.8,.4,-.1)),fear=.2,arm=((54,-50),(o+.3,.4,(74,-60))),bl=(1.,2.4,4.3,5.6));c.restore()
     if q<1:
         for i,(x,s_) in enumerate(((1200,'NO FOOD'),(1580,'NO WATER'))):
             k=back((T-wd(41,('no food','no water')[i])+.15)/.35)*(1-q)
@@ -157,7 +162,7 @@ def b_empty(c,t,T):
     vign(c,.35)
 @shot(v(43)-.2)
 def b_climb(c,t,T):
-    c.save();cam_(c,1.04+.03*t,960,560);bend(c,t,0.,640);g=lambda x:1010-.34*(x-200)+12*sin(x*.013);c.drawPath(poly([(-60,1300)]+[(x,g(x)) for x in range(-60,2020,40)]+[(2020,1300)]),pt('D9A878'));c.drawPath(poly([(x,g(x)) for x in range(-60,2020,40)],False),ln('F3D7A8',14));[agave(c,x,g(x)+6,.6) for x in(260,1180,1700)];x0=420;pers(c,'bc',t,x0,lambda x:g(x)+6,1.05,LO,w=(0,520,0,7.),lean=.24,head=.02,smile=-.2,gaze=(1,-.5),arm=None,bl=(1.6,3.3,5.)) if 0 else pers(c,'bc',t,x0,lambda x:g(x)+6,1.05,LO,w=(0,560,0,8.),lean=.24,smile=-.2,gaze=(1,-.5),bl=(1.6,3.3,5.));c.restore();vign(c,.35);lab(c,[(v(43),'HE DECIDES TO CLIMB',78,YE),(wd(43,'back up'),'BACK TOWARD THE TRAIL',74)],T,740)
+    c.save();cam_(c,1.04+.03*t,960,560);bend(c,t,0.,640);g=lambda x:1010-.34*(x-200)+12*sin(x*.013);c.drawPath(poly([(-60,1300)]+[(x,g(x)) for x in range(-60,2020,40)]+[(2020,1300)]),pt('D9A878'));c.drawPath(poly([(x,g(x)) for x in range(-60,2020,40)],False),ln('F3D7A8',14));[agave(c,x,g(x)+6,.6) for x in(260,1180,1700)];x0=420;pers(c,'bc',t,x0,lambda x:g(x)+6,1.05,LO,w=(0,520,0,7.),lean=.24,head=.02,smile=-.2,gaze=(1,-.5),arm=None,bl=(1.6,3.3,5.)) if 0 else pers(c,'bc',t,x0,lambda x:g(x)+6,1.05,wz(LO,dirt=.85,tear=.5),w=(0,560,0,8.),lean=.24,smile=-.2,gaze=(1,-.5),bl=(1.6,3.3,5.));c.restore();vign(c,.35);lab(c,[(v(43),'HE DECIDES TO CLIMB',78,YE),(wd(43,'back up'),'BACK TOWARD THE TRAIL',74)],T,740)
 @shot(v(44)-.2)
 def b_found(c,t,T):
-    b=v(45)-.1;o=b-T+t;c.save();cam_(c,1.18-.02*t,960,640);bend(c,t,0.,760);trail(c,'F3D7A8');pers(c,'bf',t,820,1014,1.3,LO,fear=(.5,(.5,.4,0.)),joy=(0.,(.6,.4,1.)),arm=((40,-20),(.7,.4,(60,-160)),(2.6,.5,(40,-20))),gaze=(1,0),bl=(1.3,3.6));[pers(c,'bt%d'%i,t,1500+250*i,1014,1.35,SR_[i],f=-1,w=(0,-300,0,2.6),joy=(0.,(1.,.4,.9)),bl=(1.6+i,4.)) for i in(0,1)];c.restore();vign(c,.2);lab(c,[(v(44),'FOUND BY A TEAM ON FOOT',72),(b,'IN GOOD CONDITION',84,GR)],T,740)
+    b=v(45)-.1;o=b-T+t;c.save();cam_(c,1.18-.02*t,960,640);bend(c,t,0.,760);trail(c,'F3D7A8');pers(c,'bf',t,820,1014,1.3,wz(LO,dirt=1.,tear=.6,scratch=.8),fear=(.5,(.5,.4,0.)),joy=(0.,(.6,.4,1.)),arm=((40,-20),(.7,.4,(60,-160)),(2.6,.5,(40,-20))),gaze=(1,0),bl=(1.3,3.6));[pers(c,'bt%d'%i,t,1500+250*i,1014,1.35,SR_[i],f=-1,w=(0,-300,0,2.6),joy=(0.,(1.,.4,.9)),bl=(1.6+i,4.)) for i in(0,1)];c.restore();vign(c,.2);lab(c,[(v(44),'FOUND BY A TEAM ON FOOT',72),(b,'IN GOOD CONDITION',84,GR)],T,740)

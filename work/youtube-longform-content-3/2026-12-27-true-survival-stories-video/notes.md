@@ -1,6 +1,6 @@
 # S-595: 10 True Survival Stories That Sound Impossible
 
-**Latest file:** `video-v5.mp4`, 10:03, 1920x1080, 24 fps, with the approved text of `narration-v9.md`. Older versions stay in this folder for comparison.
+**Latest file:** `video-v6.mp4`, 10:03, 1920x1080, 24 fps, with the approved text of `narration-v9.md`. Older versions stay in this folder for comparison.
 
 ## Changed since version 2
 
@@ -8,7 +8,9 @@
 - **Version 4:** rescuers and Mawson hang from the body, boats float, a hand writes on the hat, papers have readable text, new end screen (S-608).
 - **Version 5:** the title at 1:46 is clear of the rescuers, a clear cut at 7:46, a calmer zoom at 3:26 and a calmer change to the end screen.
 
-The voice, music and subtitles have not changed since version 3.
+- **Version 6:** the owner's five points: hand in front of the hat, saw in the hand, roof attached to the hut, clothes that tear and get dirty after a fall, and music without sudden level changes. Every other scene was checked for the same kind of fault; the list is in `final-check-v6.md`.
+
+The voice and subtitles have not changed since version 3. The music is the same piece with a more even mix since version 6.
 
 ## Pictures
 
@@ -25,5 +27,10 @@ The voice, music and subtitles have not changed since version 3.
 
 ## Not checked
 
-- Nobody has listened to it. `final-check-v5.md` lists the words that speech recognition heard differently.
+- Nobody has listened to it. `final-check-v6.md` lists the words that speech recognition heard differently.
 - The fit of the end screen with real videos in the owner's YouTube Studio.
+
+## Production log
+
+- Version 6: work started 21:10 UTC, full render 22:15 to 22:38 UTC (23 minutes), encode 5 minutes. Sixth version of this video.
+- Found before the full render, on stills: about 20 faults. Found after it: none.

@@ -20,7 +20,7 @@ def flakes(c,t,n=90,v=900,a=.9,y1=1080,seed=8):
 def cave(c,t,lit=.25,storm=1.,open_=0.):
     """cut through the snow: storm above, a small hole below; lit = light inside; open_ = 0..1 hole opened from above"""
     c.drawPaint(pt('18224C'));stars=0;blow(c,t,int(110*storm),'A9BBE6',.8,1800,-20,330);c.drawPath(poly([(-20,1200),(-20,330)]+[(x,330+14*sin(x*.006+1)) for x in range(0,1960,50)]+[(1960,1200)]),pt('41538A'));[c.drawPath(poly(spline([(-20,440+i*120),(700,424+i*120),(1300,452+i*120),(1960,436+i*120)],24),False),ln('4C5F98',9)) for i in range(6)]
-    c.drawPath(poly([(1230,520),(1420,310),(1590,310),(1440,620)]),pt('27336A'));H_=[(470,960),(440,700),(600,520),(930,460),(1270,500),(1440,690),(1420,950),(960,1010)];c.drawPath(smooth(H_,90),pt('27336A'));c.drawPath(smooth([(x*.95+48,y*.95+40) for x,y in H_],90),pt(mixc('33427C','8E9FD6',lit)));glow(c,930,800,520,'FFD98A',.5*lit)
+    H_=[(470,960),(440,700),(600,520),(930,460),(1270,500),(1440,690),(1420,950),(960,1010)];c.drawPath(smooth(H_,90),pt('27336A'));c.drawPath(poly([(1215,560),(1400,322),(1590,322),(1450,700),(1330,640)]),pt('27336A'));c.drawPath(smooth([(x*.95+48,y*.95+40) for x,y in H_],90),pt(mixc('33427C','8E9FD6',lit)));c.drawPath(poly([(1180,610),(1428,314),(1562,314),(1392,740)]),pt(mixc('33427C','8E9FD6',lit)));glow(c,930,800,520,'FFD98A',.5*lit)
 def team(c,t,x0,y0,s,n=4,dx=170,sp=5,day=0,turn=0.):
     for i in range(n):
         x=x0+dx*i;y=y0-22*(i%2);a=5+15*sin(t*1.1+i*1.7)-150*turn

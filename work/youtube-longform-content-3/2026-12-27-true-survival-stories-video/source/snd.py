@@ -60,7 +60,7 @@ for k,(m,bpm,t1,t2,qu,see,safe,snd) in enumerate(ST):
                 elif w=='pluck':[put(mus,u+.18*z,pluck(n+(0,4,7)[z] if j%4==0 else n+(0,5,12)[z]),.15*lift,(-.4,0,.4)[z]) for z in range(3)]
                 else:put(mus,u,(bell(n+12) if w=='bell' else piano(n)),(.10 if w=='bell' else .2)*lift,(-.3,.3,0)[i%3])
         t+=4.4;j+=1
-    P+=[(a+.05,.7),(t1,.85),(t2-.05,1.15),(t2+.1,1.),(qu-.05,1.45),(qu+.5,.5),(see-.05,.55),(see+.6,.85),(max(safe,see+.7),1.),(b-.8,.85)]
+    P+=[(a+.05,.7),(t1,.85),(t2-.05,1.15),(t2+.1,1.05),(qu-.05,1.25),(qu+1.4,.8),(see-.05,.75),(see+2.2,.9),(max(safe,see+2.3),1.),(b-.8,.85)]
 z=V(171)-.3;t=z;j=0
 while t<D-1:
     for i,q in enumerate(((50,57,62,66),(55,59,62,67),(57,61,64,69),(47,54,59,62))[j%4]):put(mus,t,pad(q,5.),.32,.4*(i%3-1));put(mus,t,strings(q,4.2,1400,.8,1.),.12,.3*(1-i%3));put(mus,t+.55*i,piano(q+12),.18,(-.3,.3,0)[i%3]);put(mus,t+2.2+.55*i,piano(q+12+(0,0,5,0)[i]),.13,(.3,-.3,0)[i%3])
@@ -70,9 +70,12 @@ HELS=[(V(17)-.2,V(18)-.3),(V(57)+2.6,V(58)-.3),(V(40)+.2,V(40)+3.4),(V(95),V(97)
 STEPS=[(.6,2.2,.08),(V(22),V(22)+4,.09),(V(50),V(51),.1),(V(79),V(80)-.2,.11),(V(83),V(83)+2.6,.09),(V(99),V(99)+2.4,.08),(V(101),V(102)+2,.1),(V(113),V(113)+3.4,.09),(V(116),V(117)-.4,.1),(V(129),V(130)-.2,.09),(V(133)+1.6,V(134)+.5,.1),(V(140),V(140)+3.,.09)]
 ir=rng.normal(size=(int(2.2*SR),2))*np.exp(-np.arange(int(2.2*SR))/SR*2.6)[:,None];ir/=np.sqrt((ir**2).sum(0));hall=np.stack([flt(oaconvolve(mus[:,c],ir[:,c])[:N],'hp',140) for c in(0,1)],1);cut_=np.ones(N)
 for a,b in QU:
-    if b-a>.8:cut_=np.minimum(cut_,np.where((tt>a+.3)&(tt<b),np.maximum(.3,np.exp(-(tt-a-.3)*1.2)),1.))
+    if b-a>.8:cut_=np.minimum(cut_,1-.35*np.clip((tt-a-.3)/1.6,0,1)*np.clip((b+1.8-tt)/2.,0,1))
 cut_=cut_[:,None];mus=(mus+.42*hall)*cut_
 arc=env(sorted(P));mus=mus/np.sqrt((mus**2).mean())*arc[:,None]
+# no jumps: the slow level of the music may still rise and fall, but only a third as much, and never at once
+from scipy.ndimage import gaussian_filter1d as gf
+h_=480;q_=(mus**2).mean(1)[:N//h_*h_].reshape(-1,h_).mean(1);L_=10*np.log10(gf(q_,34)+1e-7);md=np.median(L_);G_=gf(np.clip((md-L_)*.8,-8,16),28);mus*=10**(np.interp(np.arange(N),(np.arange(len(G_))+.5)*h_,G_)/20)[:,None]
 # ---------------- places
 T1={n:(R.T0[i+1] if i+1<len(R.T0) else D) for i,n in enumerate(R.NAME)}
 def span(L,g,f=.35):

@@ -10,6 +10,10 @@ def hang(c,t,k=RES,pull=0.,kick=0.,climb=0.):
     for q,(x,h_) in enumerate(((0,dk(k['tro'],.22)),(5,k['tro']))):
         kn=(20+x+sw*.3,30-6*kick*(1 if q else -1)*sin(t*5));f=(12+x+sw,68);c.drawPath(tube([hip,kn,f],[12,10,8]),pt(h_));c.drawPath(ell(f[0]+6,f[1]+4,13,7),pt('2A2030'))
     fill(c,tube([sh,(-20,-14),hip],[17,18,15],16),J_,5,.2)
+    if k.get('dirt'):
+        for x_,y_,a_ in((-22,-8,6),(-14,-26,4),(-26,2,5)):c.drawPath(ell(x_,y_,a_,a_*.8),pt('6E5236',.8))
+        c.drawPath(ell(5+20,30,6,5),pt('6E5236',.85));c.drawPath(ell(17,54,5,6),pt('6E5236',.85))
+    if k.get('tear'):c.drawPath(poly([(18,20),(27,24),(30,33),(22,35),(17,28)]),pt(k['skin']));c.drawPath(poly([(-30,-22),(-22,-26),(-19,-18),(-27,-15)]),pt(dk(k['jac'],.5)))
     c.drawPath(tube([(-31,4),(-14,9),(2,2)],[5,5,5]),pt(k['belt']));c.drawPath(tube([(-20,20),(-4,24),(3,4)],[3.6,3.6,3.6]),pt(k['belt']));c.drawPath(tube([(-26,-36),(-12,-14),(0,0)],[3.4,3.4,3.4]),pt(k['belt']))
     x,y=head;S=k['skin']
     if k.get('hood'):fill(c,ell(x,y,21,23),J_,5,.2);c.drawPath(ell(x+6,y,14,17),pt('F3E6D2'));c.drawPath(ell(x+7,y+1,11,13),pt(S))
@@ -29,5 +33,5 @@ def close(c,x,y,r,t,k,n=1,cols=(RES,),bg='CFE3EA'):
     """round picture with the same people, closer"""
     def f(c):
         rect(c,x-r-20,y-r-20,2*r+40,2*r+40,bg);s=r/110
-        for i in range(n):q=x+(i-(n-1)/2)*r*.8;c.drawLine(x,y-r-40,q,y-r*.55,ln('FFE08A',3.4*s));c.save();c.translate(q,y+.12*r);c.scale(s,s);c.drawLine(0,-60,0,-.67*r/s,ln('FFE08A',3.4));hang(c,t+i,cols[i%len(cols)]);c.restore()
+        for i in range(n):q=x+(i-(n-1)/2)*r*.8;c.drawLine(x,y-r-40,q,y-r*.55,ln('B07A2E',3.4*s));c.save();c.translate(q,y+.12*r);c.scale(s,s);c.drawLine(0,-60,0,-.67*r/s,ln('B07A2E',3.4));hang(c,t+i,cols[i%len(cols)]);c.restore()
     k>0 and lens(c,x,y,r,f,k)
