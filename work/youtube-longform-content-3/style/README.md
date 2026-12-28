@@ -19,6 +19,7 @@ Gevraagd door de eigenaar op 26 december 2026: gebruik dit bij elke nieuwe YouTu
 ## 3. Wat al vaststond
 
 - Rustige achtergrond: zachte klanken, een beetje piano, stille natuur. Geen drums.
+- **Bij spannende verhalen** mag de muziek spannender zijn, zoals in de goedgekeurde survival-test: de spanning groeit mee met het verhaal, wordt stil vlak voor het antwoord en laat daarna los. De stem blijft altijd goed te verstaan.
 - Rustige mannenstem, het logo klein in de hoek, neon alleen op een paar momenten.
 - Bij elk nummer een echte foto die gratis gebruikt mag worden, met de maker in beeld.
 - Een thumbnail in tekenstijl met logo en een pakkende titel.
@@ -77,6 +78,7 @@ Gevraagd door de eigenaar (S-603). Geldt voor elke nieuwe video en voor elke ope
 - **De emotie verandert op het juiste moment**, samen met de stem. Opluchting komt pas als iemand echt veilig is.
 - **Begin rustig als het verhaal rustig begint.** Dan voel je de verandering.
 - **Bij een raadsel of illusie** verklapt een gezicht nooit het antwoord.
+- **Wie stilstaat, staat met de voeten naast elkaar.** Niemand stopt midden in een stap.
 - **Soepele overgang:** gezicht, armen en benen bewegen rustig naar de volgende houding.
 - **Echte mensen met respect:** geen overdreven lijden, geen verzonnen reacties en geen gezicht dat op de echte persoon moet lijken.
 
