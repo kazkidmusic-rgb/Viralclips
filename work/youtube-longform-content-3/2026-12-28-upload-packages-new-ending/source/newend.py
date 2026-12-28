@@ -8,9 +8,16 @@ C=dict(alien=(15898,16158,0,2.25,'bt601','bt470bg'),animal=(15899,16193,3,81/24,
 cut,N,off,ending.JOIN,mat,vui=C;n=N-cut;B=NEW+'.part.mp4'
 x=f'stitchable=1:open-gop=0:colormatrix={vui}'+(':colorprim=bt709:transfer=bt709' if K=='mind' else ':sps-id=1')+':range=tv'
 p=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','rgba','-s','1920x1080','-r','24','-i','-','-vf',f'scale=out_color_matrix={mat}:out_range=tv:flags=accurate_rnd+full_chroma_int,format=yuv420p,setsar=1','-c:v','libx264','-preset','slow','-tune','animation','-crf','17','-maxrate','6M','-bufsize','12M','-g','240','-x264-params',x,'-video_track_timescale','12288',B],stdin=subprocess.PIPE)
+FADE=.8
+def soft(c,t):
+    """S-608 end screen v2, same places; the big logo fades into the finished layout instead of moving there (fewer flashes)"""
+    J=ending.JOIN;u=t-J;ending.JOIN=1e6;ending.draw(c,t)
+    if u>0:
+        ending.JOIN=t-10;c.saveLayerAlpha(None,int(round(255*ending.sm(u/FADE))));ending.draw(c,t);c.restore()
+    ending.JOIN=J
 sf=skia.Surface(1920,1080)
 for i in range(n):
-    c=sf.getCanvas();c.clear(0xFF000000);c.save();ending.draw(c,(i+off)/24);c.restore();p.stdin.write(sf.makeImageSnapshot().convert(colorType=skia.kRGBA_8888_ColorType).tobytes())
+    c=sf.getCanvas();c.clear(0xFF000000);c.save();soft(c,(i+off)/24);c.restore();p.stdin.write(sf.makeImageSnapshot().convert(colorType=skia.kRGBA_8888_ColorType).tobytes())
 p.stdin.close();assert p.wait()==0
 def sets(e):  # headers in an avcC box
     r=[[],[]];i=5
@@ -30,4 +37,4 @@ a2=av.open(OLD);au=[q for q in a2.demux(a2.streams.audio[0]) if q.size]
 for q in V:q.stream=ov
 for q in au:q.stream=oa
 for q in sorted(V+au,key=lambda q:float(q.dts*q.time_base)):o.mux(q)
-o.close();print(K,'headers',len(S_),len(P_),'| all three places complete from',round(cut/24-off/24+ending.JOIN+1.6,2),'to',round(N/24,2),'| sha',hashlib.sha256(open(NEW,'rb').read()).hexdigest())
+o.close();print(K,'headers',len(S_),len(P_),'| all three places complete from',round(cut/24-off/24+ending.JOIN+FADE,2),'to',round(N/24,2),'| sha',hashlib.sha256(open(NEW,'rb').read()).hexdigest())

@@ -1,19 +1,20 @@
-# Upload packages with the new end screen: NOT approved yet
+# S-611: four upload packages with the new end screen
 
-Made after S-607 was approved and closed. The approved packages, without the new ending, are in [`2026-12-28-youtube-upload-packages`](../../2026-12-28-youtube-upload-packages/). These four wait here for a follow-up story to S-607, Lui's review and the owner's approval.
+**Candidates until the owner approves S-611.** Follow-up to S-607. The packages approved in S-607, with the old ending, are unchanged in [`2026-12-28-youtube-upload-packages`](../2026-12-28-youtube-upload-packages/).
 
-One ZIP per approved Top10Flipbook video. Only the owner uploads and publishes.
-
-**28 December 2026:** the owner asked for the new end screen (S-608, version 2) in these four videos too ([8162110003](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8162110003)).
-
-| ZIP | Story | Approved version | New ending starts at | All three places complete |
+| ZIP | Story | Made from the approved | New ending starts at | All three places complete |
 |---|---|---|---|---|
-| `1-real-places-another-planet.zip` | S-591 | `2026-12-27-alien-places-repair/video-v4.mp4` | frame 15,898 (11:02.4) | 11:06.3–11:13.3 |
-| `2-animals-real-life-superpowers.zip` | S-590 | `2026-12-27-animal-superpowers-repair/video-v4.mp4` | frame 15,899 (11:02.5) | 11:07.3–11:14.7 |
-| `3-real-places-in-america-nightmare.zip` | S-592 | `2026-12-27-real-places-nightmares-video/video-v3.mp4` | frame 15,544 (10:47.7) | 10:52.6–10:59.3 |
-| `4-mind-tricks.zip` | S-593 | `2026-12-27-mind-tricks-video/video-v6.mp4` (thumbnail v3) | frame 17,113 (11:53.0) | 11:58.0–12:04.7 |
+| `1-real-places-another-planet.zip` | S-591 | `2026-12-27-alien-places-repair/video-v4.mp4` | frame 15,898 (11:02.4) | 11:05.5 to the end (11:13.3) |
+| `2-animals-real-life-superpowers.zip` | S-590 | `2026-12-27-animal-superpowers-repair/video-v4.mp4` | frame 15,899 (11:02.5) | 11:06.5 to the end (11:14.7) |
+| `3-real-places-in-america-nightmare.zip` | S-592 | `2026-12-27-real-places-nightmares-video/video-v3.mp4` | frame 15,544 (10:47.7) | 10:51.8 to the end (10:59.3) |
+| `4-mind-tricks.zip` | S-593 | `2026-12-27-mind-tricks-video/video-v6.mp4` | frame 17,113 (11:53.0) | 11:57.2 to the end (12:04.7) |
 
-The approved files in the closed stories were not changed; the new videos exist only in the ZIPs.
+## Second candidate, after Lui's review ([8163682345](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8163682345))
+
+- **Calmer ending:** the big logo fades into the finished layout in 0.8 s. In the first candidate it moved, and the places popped in. The places are the same as in S-608 version 2.
+- **Flashes** in the last 19 to 21 seconds, full size: at most 2 in one second (Mind Tricks 1), red 0. The first candidate had 3. This is not a safety certificate.
+- **Texts:** guide, rights and file list say that this version only counts as approved after the owner's yes on S-611. The guide lets the buttons run to the real end.
+- The first candidate is in commit `bf4ea3e864dbdc8508c85601a98ce03b585c7290`, under `2026-12-28-youtube-end-screens/upload-packages-new-ending/`.
 
 Each ZIP holds: Dutch guide, example picture of the end screen, video, thumbnail, English subtitles, title, description, tags, rights and sources, and SHA-256 of every file. `checksums.txt` has the SHA-256 of each ZIP.
 
@@ -29,7 +30,6 @@ Each ZIP holds: Dutch guide, example picture of the end screen, video, thumbnail
 
 - **Only the ending differs from the approved videos.** Every decoded frame before it is identical (all frames compared), the sound data is identical, and frame count and length are the same. The four new files decode without messages.
 - In S-591 the old last scene (explorer with "YOUR #1?" and "COMMENT!") was replaced as a whole, because that video never had video boxes. The voice still asks for comments.
-- Flashes, measured from about 5 seconds before each new ending to the end: at most 3 in one second (limit 3; the old endings had 1 or 2). Not a safety certificate.
 - Titles, descriptions and subtitles are unchanged.
 - Chapters start at 0:00 and each lasts at least 10 seconds. Titles are under 100 characters, descriptions under 5,000, tags under 480. Subtitles end before the video does.
 - Every ZIP was unpacked and its files compared with the list. Chapters and subtitles still fit, because the length did not change. The guide was opened at phone and computer width, and the copy button was used.
@@ -42,7 +42,6 @@ Each ZIP holds: Dutch guide, example picture of the end screen, video, thumbnail
 
 ## Not certain
 
-- Lui has not reviewed these packages yet.
 - The end-screen places were measured, but not tested with real video buttons in the owner's YouTube Studio. The owner chose not to wait for that test. The guide says so.
 - YouTube Help has no clear rule for a generic computer voice with drawings. The guide advises "yes" and leaves the choice to the owner.
 - The approved descriptions of S-590, S-591 and S-592 don't mention the computer voice. The guide offers a sentence; the approved text was not changed.
