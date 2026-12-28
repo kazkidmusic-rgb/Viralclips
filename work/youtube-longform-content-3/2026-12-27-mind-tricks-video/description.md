@@ -9,30 +9,30 @@
 ```text
 Ten small tests, and your brain is your opponent. Beat the trick and you get the point. If it fools you, your brain gets it.
 
-Keep score. How many points out of ten did your brain take? Tell us in the comments.
+Keep score. How many points out of ten did your brain take? Tell us in the comments. No spoilers, please.
 
-Good to know: #7 has small marks that light up once a second, #4 has a turning spiral and #3 has a picture that blinks. Feel dizzy? Look away and skip to the next number.
+Sensitive to flashes or movement? A mark flashes once a second at #7: skip to 4:25. A spiral turns at #4: skip to 7:55. The picture blinks at #3: skip to 8:53.
 
 CHAPTERS
 0:00 You against your brain
-0:44 #10 The wrong word
-1:43 #9 Two circles
-2:30 #8 Two squares
-3:21 #7 The late flash
-4:14 #6 The wrong balloon
-5:21 #5 The vanishing dot
-6:36 #4 The town
-7:43 #3 What changed?
-8:40 #2 Twelve spots
-9:41 #1 Just count
-11:25 Who won?
+0:51 #10 The wrong word
+1:51 #9 Two circles
+2:38 #8 Two squares
+3:30 #7 The late flash
+4:25 #6 The wrong balloon
+5:32 #5 The vanishing dot
+6:47 #4 The town
+7:55 #3 What changed?
+8:53 #2 Twelve spots
+9:55 #1 Just count
+11:38 Who won?
 
 The tests are our own drawings, based on published research. They do not work for everyone. The voice is computer-made.
 
-PHOTOS (only cropped)
+PHOTOS (cropped and resized)
 #10 Evan-Amos, public domain: https://commons.wikimedia.org/wiki/File:Colored-Pencils.jpg
 #9 Jorge Barrios, public domain: https://commons.wikimedia.org/wiki/File:Botones.jpg
-#8 che, CC BY-SA 2.5: https://commons.wikimedia.org/wiki/File:Chess_board_0957.jpg
+#8 che, Nolanus, Danny B., CC BY-SA 2.5: https://commons.wikimedia.org/wiki/File:Chess_board_0957.jpg
 #7 Illymarry, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Old_Clock_Close_Up.jpg
 #6 Kupono Kuwamura, CC0: https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_(Unsplash).jpg
 #5 Matt Ming, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Iris_Macro,_Eye_close-up_(11622304153).jpg
@@ -61,6 +61,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v3.mp4`
+- Video: `video-v4.mp4`
 - Thumbnail: `thumbnail-v3.jpg`
-- English subtitles: `video-v3.srt`
+- English subtitles: `video-v4.srt`

@@ -6,7 +6,7 @@ Every photo was opened and checked for the maker and the licence before it went 
 |---|---|---|---|---|
 | 10 | Evan-Amos | public domain | [page](https://commons.wikimedia.org/wiki/File:Colored-Pencils.jpg) | colored pencils, only an example |
 | 9 | Jorge Barrios | public domain | [page](https://commons.wikimedia.org/wiki/File:Botones.jpg) | buttons of different sizes, only an example |
-| 8 | che | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [page](https://commons.wikimedia.org/wiki/File:Chess_board_0957.jpg) | a chessboard with shadows, not the board from the trick |
+| 8 | che, Nolanus, Danny B. | [CC BY-SA 2.5](https://creativecommons.org/licenses/by-sa/2.5/) | [page](https://commons.wikimedia.org/wiki/File:Chess_board_0957.jpg) | a chessboard with shadows, not the board from the trick |
 | 7 | Illymarry | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) | [page](https://commons.wikimedia.org/wiki/File:Old_Clock_Close_Up.jpg) | an old clock, not from the study |
 | 6 | Kupono Kuwamura | [CC0](https://creativecommons.org/publicdomain/zero/1.0/) | [page](https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_(Unsplash).jpg) | a hot-air balloon over Napa Valley, not from the study |
 | 5 | Matt Ming | [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/) | [page](https://commons.wikimedia.org/wiki/File:Iris_Macro,_Eye_close-up_(11622304153).jpg) | a human eye, close up, not from the study |
