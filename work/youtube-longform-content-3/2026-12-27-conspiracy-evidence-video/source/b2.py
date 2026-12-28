@@ -21,7 +21,7 @@ def traffic(c,t,T):
     b=v(44)-.1;c.drawPaint(pt('3E8FB4'));[c.drawLine((i*211+t*20)%2100-100,(i*83)%1080,(i*211+t*20)%2100,(i*83)%1080,ln('7FC3DE',6,.5)) for i in range(26)];c.drawLine(960,-20,960,1100,ln('FFFFFF',8,.7));n=0
     for i in range(16):
         x=-200+(t*250+0)-i*190+420;y=300+(i*137)%600;x>960 and (n:=n+1);tship(c,x,y,1.5,0,('F4F6F8','FFE08A','F28AB0')[i%3])
-    rr(c,1290,620,460,230,30,pt(NV));text(c,'PASSED',1520,690,52,CY);text(c,str(n),1520,820,140,'FFFFFF');label(c,'COUNT THE TRAFFIC TOO',800,120,t-.3 if T<b else -1,76,bg=YE);label(c,'HOW MUCH, AND OVER WHAT PERIOD?',800,120,T-b,68,bg=YE);T>b+1.6 and clock(c,1520,400,130,2+(T-b)*1.4,back((T-b-1.6)/.4))
+    rect(c,1230,-20,720,1120,'1B2A56');rect(c,1230,-20,8,1120,'7FC3DE');rr(c,1290,620,460,230,30,pt(NV));text(c,'PASSED',1520,690,52,CY);text(c,str(n),1520,820,140,'FFFFFF');label(c,'COUNT THE TRAFFIC TOO',800,120,t-.3 if T<b else -1,76,bg=YE);label(c,'HOW MUCH, AND OVER WHAT PERIOD?',800,120,T-b,68,bg=YE);T>b+1.6 and clock(c,1520,400,130,2+(T-b)*1.4,back((T-b-1.6)/.4))
 @shot(v(45)-.2)
 def storm(c,t,T):
     st=.55+.45*sm(t/1.5);swell(c,t,st);freighter(c,860+20*sin(t),730+34*sin(t*1.4),1.25,t,7*sin(t*1.4+.7));rainf(c,t,110,sl=-60);label(c,'STORMS AND HAZARDS CAN MATTER',800,130,t-.3,70,bg=YE);0<(t-2.2)%9<.14 and c.drawPaint(pt('FFFFFF',.35))
@@ -56,7 +56,7 @@ def viking(c,t,T):
     c.drawPaint(pt('0E1230'));stars(c,t,140);marsball(c,240,900,520,t);sat(c,lerp(300,560,min(1,t/6)),lerp(330,260,min(1,t/6)),1.1,-16);k=back((t-.8)/.4);photo(c,VK,1240,560,860,600,k,(.53,.3,1.+1.3*sm((t-2.6)/2.4)),2,'REAL PHOTO: VIKING 1, NASA / JPL, 1976');label(c,'1976: A FACE IN THIS LIGHT?',760,110,t-.6,72,bg=YE)
 @shot(v(50)-.2)
 def built(c,t,T):
-    mars(c,t);c.save();c.translate(1130,860);k=sm((t-.4)/1.2);c.scale(1,max(.01,k));fill(c,smooth([(-330,40),(-300,-240),(-170,-400),(0,-440),(170,-400),(300,-240),(330,40)],90),'C9774E',16,.25);[c.drawPath(ell(d*110,-230,54,34),pt('7A3A24')) for d in(-1,1)];c.drawPath(poly([(0,-220),(-34,-110),(34,-110)]),pt('A85A38'));rr(c,-100,-70,200,24,12,pt('7A3A24'));[c.drawLine(-290+i*0,-330+i*90,290,-330+i*90,ln('A85A38',4,.6)) for i in range(4)];c.restore();ex(c,('bu',1),t,420,g=1030,s=1.4,pose=P(awe=(0.,(1.,.4,1.)),smile=.1,gaze=(1,-.6),arm=((40,-20),(1.2,.4,(88,-96))),bl=(1.6,3.6)));label(c,'“SOMEBODY BUILT IT”',800,130,t-.3,78);badge(c,'claim',t-.5,560);label(c,'DRAWING OF THE CLAIM',1600,985,t-.7,46)
+    mars(c,t);c.save();c.translate(1130,860);k=sm((t-.4)/1.2);c.scale(1,max(.01,k));fill(c,smooth([(-330,40),(-300,-240),(-170,-400),(0,-440),(170,-400),(300,-240),(330,40)],90),'C9774E',16,.25);[c.drawPath(ell(d*110,-230,54,34),pt('7A3A24')) for d in(-1,1)];c.drawPath(poly([(0,-220),(-34,-110),(34,-110)]),pt('A85A38'));rr(c,-100,-70,200,24,12,pt('7A3A24'));[c.drawLine(-290+i*0,-330+i*90,290,-330+i*90,ln('A85A38',4,.6)) for i in range(4)];c.restore();ex(c,('bu',1),t,520,g=936,s=.5,pose=P(awe=(0.,(1.,.4,1.)),smile=.1,gaze=(1,-.6),arm=((40,-20),(1.2,.4,(88,-96))),bl=(1.6,3.6)));label(c,'“SOMEBODY BUILT IT”',800,130,t-.3,78);badge(c,'claim',t-.5,560);label(c,'DRAWING OF THE CLAIM',1600,985,t-.7,46)
 @shot(v(51)-.2)
 def surveyor(c,t,T):
     c.drawPaint(pt('0E1230'));stars(c,t,140);marsball(c,900,1300,820,t);a=-1.9+.16*t;x,y=900+cos(a)*1010,1300+sin(a)*1010;c.drawPath(poly([(x,y+50),(x-90,y+320),(x+90,y+320)]),pt('FFF3C4',.25+.08*sin(t*5)));sat(c,x,y,1.5,math.degrees(a)+90);p=ln('FFFFFF',5,.4);p.setPathEffect(skia.DashPathEffect.Make([20,18],0));c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(-110,290,1910,2310),200,140),p);label(c,'MARS GLOBAL SURVEYOR LOOKS AGAIN',800,120,t-.4,68,bg=YE)
@@ -104,13 +104,13 @@ def around(c,t,T):
 card(ve(59)+.45,5)
 @shot(v(60)-.2)
 def visitors(c,t,T):
-    nev(c,t,1.,0,False);[man_(c,'v%d'%i,t,300+230*i,1000,1.25,(VIS[2],VIS[0])[i],f=1,pose=P(awe=(0.,(.7+.6*i,.4,1.)),smile=.1,gaze=(1,-.9),arm=((40,-20),(.8+.6*i,.4,(96,-150))),bl=(1.4,3.2))) for i in(0,1)];u=t-.5;x=1150+140*sin(t*.9);y=300+30*sin(t*1.7);k=sm(u/.5);[c.drawCircle(x,y,r,pt('FFF3C4',a*k)) for r,a in((110,.1),(60,.22),(24,.9))];k=back((t-1.8)/.4);k>0 and (c.save(),c.translate(1480,620),c.scale(k,k),rr(c,-230,-170,460,330,70,pt('FFFFFF')),c.save(),c.scale(.6,.6),s1.ufo(c,0,-90,1.,t,1.),c.restore(),c.restore());label(c,'“VISITORS FROM OTHER WORLDS”',800,130,t-1.6,70);badge(c,'claim',t-1.8,760)
+    nev(c,t,1.,0,False);[man_(c,'v%d'%i,t,210+350*i,1000,1.25,(VIS[2],VIS[0])[i],f=1,pose=P(awe=(0.,(.7+.6*i,.4,1.)),smile=.1,gaze=(1,-.9),arm=((40,-20),(.8+.6*i,.4,(96,-150))),bl=(1.4,3.2))) for i in(0,1)];u=t-.5;x=1150+140*sin(t*.9);y=300+30*sin(t*1.7);k=sm(u/.5);[c.drawCircle(x,y,r,pt('FFF3C4',a*k)) for r,a in((110,.1),(60,.22),(24,.9))];k=back((t-1.8)/.4);k>0 and (c.save(),c.translate(1480,620),c.scale(k,k),rr(c,-230,-170,460,330,70,pt('FFFFFF')),c.save(),c.scale(.6,.6),s1.ufo(c,0,-90,1.,t,1.),c.restore(),c.restore());label(c,'“VISITORS FROM OTHER WORLDS”',800,130,t-1.6,70);badge(c,'claim',t-1.8,760)
 @shot(v(61)-.2)
 def testing(c,t,T):
     nev(c,t,0.,20*t);x=lerp(-300,1500,min(1,t/6.));y=lerp(700,260,sm((t-1.2)/4.));spy(c,x,y,1.5,t,-14*hump(min(1,max(0,(t-1.)/4.6))),'5A6684');label(c,'SECRET SPY PLANES, TESTED HERE',800,120,t-.6,70,bg=YE);badge(c,'ev',t-.8);label(c,'CIA HISTORY',1600,985,t-1.,48)
 @shot(v(62)-.2)
 def reason(c,t,T):
-    nev(c,t,.5+.5*sm(t/2),160,True);guide(c,'rs',t,330,g=1040,s=1.45,at=(.8,));report(c,1330,540,.98,t-.2,back((t-.2)/.4),7,title='CIA HISTORY');[label(c,s,760,y,T-a,54) for s,y,a in(('UNUSUAL ACTIVITY: EXPLAINED',430,wd(62,'unusual')),('SECRECY: EXPLAINED',550,wd(62,'secrecy')))] if 0 else None;label(c,'A DOCUMENTED REASON',800,120,t-.4,76,bg=YE);badge(c,'ev',t-.6,560)
+    nev(c,t,.5+.5*sm(t/2),160,True);guide(c,'rs',t,330,g=1040,s=1.45,at=(.8,));board(c,1330,540,620,740,back((t-.2)/.35));report(c,1334,532,.95,t-.2,back((t-.2)/.4),7,title='CIA HISTORY');[label(c,s,760,y,T-a,54) for s,y,a in(('UNUSUAL ACTIVITY: EXPLAINED',430,wd(62,'unusual')),('SECRECY: EXPLAINED',550,wd(62,'secrecy')))] if 0 else None;label(c,'A DOCUMENTED REASON',800,120,t-.4,76,bg=YE);badge(c,'ev',t-.6,560)
 @shot(v(63)-.2)
 def which(c,t,T):
     nev(c,t,1.,60,False);L_=[(330,300,1),(730,230,0),(1130,330,0),(1450,420,1),(930,500,0)]
@@ -128,15 +128,15 @@ def rumor(c,t,T):
 @shot(v(65)-.2)
 def really(c,t,T):
     b=v(66)+.35;nev(c,t,0.,0,True);fence(c,t,0.);q=T-b;label(c,'THE SITE REALLY WAS SECRET',780,130,t if T<b else -1,74,bg=YE);T<b and badge(c,'ev',t-.05)
-    if q>0:c.drawPaint(pt(NV,.45*sm(q/.4)));[(panel(c,430+520*i,520,440,340,back((q-.25*i)/.35)),q>.25*i+.3 and (c.save(),c.translate(430+520*i,520),[s1.ufo(c,0,-60,.5,t,1.) if i==0 else rr(c,-120,-80+j*46,240-(j%2)*70,18,9,pt('B9BFCC')) if i==1 else None for j in range(4 if i==1 else 1)],i==2 and question(c,0,20,200,1),c.restore())) for i in range(3)];label(c,'IS EVERY STORY ABOUT IT TRUE?',800,130,q-.1,72,bg=YE);label(c,'SECRECY ALONE CAN’T TELL US',950,1000,q-1.4,62)
+    if q>0:c.drawPaint(pt(NV,.45*sm(q/.4)));[(panel(c,430+520*i,470,440,340,back((q-.25*i)/.35)),q>.25*i+.3 and (c.save(),c.translate(430+520*i,470),[s1.ufo(c,0,-60,.5,t,1.) if i==0 else rr(c,-120,-80+j*46,240-(j%2)*70,18,9,pt('B9BFCC')) if i==1 else None for j in range(4 if i==1 else 1)],i==2 and question(c,0,20,200,1),c.restore())) for i in range(3)];label(c,'IS EVERY STORY ABOUT IT TRUE?',800,130,q-.1,72,bg=YE);label(c,'SECRECY ALONE CAN’T TELL US',950,1000,q-1.4,62)
 # ================================================================ 4 Piltdown Man
 card(ve(66)+.45,4)
 @shot(v(67)-.2)
 def gravel(c,t,T):
-    b=wd(67,'evidence')-.6;pit(c,t);man_(c,'g1',t,560,1000,1.25,OLD[0],pose=P(crouch=(0.,(.6,.6,.6)),arm=(60,0),gaze=(1,.8),bl=(1.6,4.)));man_(c,'g2',t,1330,1000,1.25,OLD[1],f=-1,pose=P(gaze=(1,.5),bl=(1.,3.6)));c.save();c.translate(870,960);c.scale(.42,.42);c.rotate(-14);skull(c,0,0,1,.05,stain=.45);c.restore();label(c,'FOUND IN ENGLAND',800,120,t-.4 if T<b else -1,76);label(c,'“AN EARLY HUMAN ANCESTOR”',800,120,T-b,72);badge(c,'claim',T-b-.2)
+    b=wd(67,'evidence')-.6;pit(c,t);man_(c,'g1',t,560,1000,1.25,OLD[0],pose=P(crouch=(0.,(.6,.6,.6)),arm=(60,0),gaze=(1,.8),bl=(1.6,4.)));man_(c,'g2',t,1330,1000,1.25,OLD[1],f=-1,pose=P(gaze=(1,.5),bl=(1.,3.6)));c.save();c.translate(880,985);c.scale(.14,.14);c.rotate(-14);skull(c,0,0,1,.05,stain=.45);c.restore();k=back((t-1.)/.4);k>0 and (c.drawLine(890,955,930,560,ln('F4EBD6',6)),board(c,950,420,460,340,k),c.save(),c.translate(950,405),c.scale(.62*k,.62*k),c.rotate(-8),skull(c,0,0,1,.05,stain=.45),c.restore());label(c,'FOUND IN ENGLAND',800,120,t-.4 if T<b else -1,76);label(c,'“AN EARLY HUMAN ANCESTOR”',800,120,T-b,72);badge(c,'claim',T-b-.2)
 @shot(v(68)-.2)
 def oakley(c,t,T):
-    lab(c,t);skull(c,1240,640,.72,0,stain=.35);man_(c,'ok',t,470,1060,1.6,dict(ped('F4F6F8','6B5644')),pose=P(focus=(1.,(2.6,.4,0.)),awe=(0.,(2.6,.4,.9)),smile=.1,gaze=(1,0),arm=((40,-20),(.8,.5,(92,-70))),bl=(1.6,4.1)));lens(c,900+40*sin(t),600,86,lambda c:(c.drawPaint(pt('CFE3E6')),skull(c,1040+40*sin(t),640,1.2,0,stain=.35)),back((t-.9)/.4),NV,True);label(c,'LATER TESTS QUESTION ITS AGE',800,120,t-.5,72,bg=YE);badge(c,'ev',t-.8,660)
+    lab(c,t);skull(c,860,772,.18,0,stain=.35);c.drawLine(885,740,1000,620,ln('22305E',6));board(c,1310,500,680,560,back((t-.2)/.35));t>.4 and skull(c,1330,490,.95,0,stain=.35);man_(c,'ok',t,470,1060,1.6,dict(ped('F4F6F8','6B5644')),pose=P(focus=(1.,(2.6,.4,0.)),awe=(0.,(2.6,.4,.9)),smile=.1,gaze=(1,0),arm=((40,-20),(.8,.5,(92,-70))),bl=(1.6,4.1)));lens(c,1230+50*sin(t),470,92,lambda c:(c.drawPaint(pt('22305E')),c.translate(1230+50*sin(t),470),c.scale(1.4,1.4),c.translate(-1230-50*sin(t),-470),skull(c,1330,490,.95,0,stain=.35)),back((t-.9)/.4),NV,True);label(c,'LATER TESTS QUESTION ITS AGE',800,120,t-.5,72,bg=YE);badge(c,'ev',t-.8,660)
 @shot(v(69)-.2)
 def pieces_(c,t,T):
     a=wd(69,'a human skull')-.1;b=wd(69,'orangutan')-.2;d=wd(69,'with altered')-.5;lab(c,t,'E6DCEB','DACCE0');rr(c,560,190,900,780,34,pt('FFFFFF'));q=sm((T-a)/1.);skull(c,960,480,1.,1.25*q,stain=.35*(1-q));label(c,'HUMAN SKULL',1560,390,T-a-.4,54,bg='E9D8B4');label(c,'ORANGUTAN JAW',1560,790,T-b,54,bg='F0A66A');label(c,'ALTERED TEETH',340,690,T-d,54);label(c,'ARTIFICIAL STAINING',310,390,T-d-.5,50);T>d and pulse(c,870,800,130,46,T-d-.2,'E0453A');label(c,'TWO DIFFERENT ANIMALS' if 0 else 'NOT ONE CREATURE',800,110,T-b-.8,72,bg=YE);badge(c,'ev',t-.4);label(c,'SIMPLE DRAWING',1620,985,t-.5,46)
@@ -154,6 +154,6 @@ def compare(c,t,T):
 @shot(v(73)-.2)
 def order(c,t,T):
     a=v(74)-.1;b=v(75)-.1;dots(c,'4A5A8A','546596',t);label(c,'THE ORDER OF THE CHECKS',800,120,t-.1 if T<b else -1,72,bg=YE);label(c,'A LATER TEST: ANOTHER KIND OF EVIDENCE',800,120,T-b,62,bg=YE)
-    k=back((T-a)/.35);panel(c,340,520,420,440,k);k>.8 and (c.save(),c.translate(340,540),c.scale(.62,.62),skull(c,0,0,1,0,stain=.35),c.restore());label(c,'FIRST IDEA',340,800,T-a-.2,56)
+    k=back((t-.35)/.35);panel(c,340,520,420,440,k);k>.8 and (c.save(),c.translate(340,540),c.scale(.62,.62),skull(c,0,0,1,0,stain=.35),c.restore());label(c,'FIRST IDEA',340,800,T-a-.1,56)
     q=T-wd(74,'influence')+.1;arrow(c,(580,520),(700,520),'FFFFFF',sm(q/.4));k=back((q-.3)/.35);panel(c,940,520,420,440,k,'F6E2C2');k>.8 and (c.save(),c.translate(940,540),c.scale(.5,.5),c.saveLayerAlpha(None,int(120+60*sin(t*3))),skull(c,0,0,1,0,stain=.6),c.restore(),c.restore());label(c,'WHAT YOU EXPECT NEXT',940,800,q-.5,52)
     q=T-b;arrow(c,(1180,520),(1300,520),'FFFFFF',sm(q/.4));k=back((q-.3)/.35);panel(c,1540,520,420,440,k,'CFF0DA');k>.8 and micro(c,1540,700,.95);label(c,'LATER TEST',1540,800,q-.5,56,bg=EVD)

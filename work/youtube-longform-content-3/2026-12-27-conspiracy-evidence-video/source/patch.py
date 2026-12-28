@@ -1,0 +1,72 @@
+import sys;sys.path.insert(0,'..')
+
+def r(f,*q):
+    s=open(f).read()
+    for a,b in q:
+        if s.count(a)!=1:print('MISS',f,s.count(a),a[:90]);continue
+        s=s.replace(a,b)
+    open(f,'w').write(s)
+r('b1.py',
+("c.save();c.translate(1130,1000-460*u);sheet(","board(c,1180,570,620,760,back((t-.3)/.35));c.save();c.translate(1180,lerp(640,570,u));sheet("),
+("sheet(c,0,0,1.02*max(.01,k),1,-4,t=t-.9)","sheet(c,0,0,1.0*max(.01,k),1,-3,t=t-.9)"),
+("ex(c,('or',1),t,560,","ex(c,('or',1),t,500,"),
+("[rr(c,1180+i*150,210,120,180,8,pt(h)) for i,h in enumerate(('E0703A','3E8FC9','5FAE6A'))];rect(c,1150,390,540,20,'A8703E');",""),
+("(report(c,1420,640,.86,T-b,back((T-b)/.4),7,title='MEASURED')","(board(c,1420,540,560,640,back((T-b)/.35)),report(c,1424,535,.8,T-b,back((T-b)/.4),7,title='MEASURED')"),
+("[dot_man(c,1000+250*i+26*t*(1 if i%2 else -1),940+30*i,2.5,h,t","[dot_man(c,960+230*i+16*t*(1 if i%2 else -1),862+8*i,(47+8*i)*.0287,h,t"),
+("paper(c,x+104*s,y-262*s+sw,.24*s,'SUN','',9,1,8+sw*.6)","paper(c,x+128*s,y-262*s+sw,.135*s,'SUN','',9,1,8+sw*.6)"),
+("scope(c,820,1000,1.5,-36+3*sin(t*.9));man_(c,'he',t,420,1010,1.4,ped('5A4A6A','C9B9A4'),pose=P(focus=.6,curious=(0.,(1.5,.5,1.)),gaze=(1,-.6),lean=.1,arm=(70,-60)","scope2(c,516,548,300,26+2*sin(t*.9),1010,44);man_(c,'he',t,420,1010,1.4,ped('5A4A6A','C9B9A4'),pose=P(focus=.6,curious=(0.,(1.5,.5,1.)),gaze=(1,-.3),lean=.06,arm=(74,-86)"),
+("c.translate(1180,650);c.scale(k,k);rr(c,-250","c.translate(1330,700);c.scale(k,k);rr(c,-250"),
+("report(c,1100,590,1.08,t,back(t/.4),7,title='LIBRARY')","board(c,1150,560,640,760,back(t/.35));report(c,1154,552,.98,t,back(t/.4),7,title='LIBRARY')"),
+("(330,wd(27,'First')),(860,v(28)),(1390,","(290,v(26)-.15),(900,v(28)),(1450,"),
+("arrow(c,(A[i-1][0]+170,560),(x-190,560)","arrow(c,(A[i-1][0]+(330 if i==1 else 200),560),(x-160,560)"),
+("man_(c,'c0',t,x-30,840","scope2(c,x+72,434,124,24,840,20);man_(c,'c0',t,x-30,840"),
+("pose=P(gaze=(1,-.7),bl=(2.,5.)));scope(c,x+110,840,.7,-40)","pose=P(gaze=(1,-.3),arm=(74,-86),bl=(2.,5.)))"),
+("rr(c,x+60,650+3*sin(t*8),90,110,8,pt('FFFDF6'));[rr(c,x+72,668+i_*22,66*min(","rr(c,x+82,488+2*sin(t*8),62,84,6,pt('FFFDF6'));[rr(c,x+90,500+i_*16,46*min("),
+("0,q-.4*i_)),8,4,","0,q-.4*i_)),6,3,"),("paper(c,x+96,640,.22,","paper(c,x+118,560,.17,"),
+("[man_(c,'lw%d'%i,t,260+220*i,1000","[man_(c,'lw%d'%i,t,190+350*i,1000"),("humps(c,1130+20*t,815","humps(c,1190+18*t,815"),("(700,960),(980,1100)","(760,955),(1000,1100)"),
+("label(c,'FROM THE LAKE',480,250","label(c,'FROM THE LAKE',1240,250"),
+("280+(i*151)%600],1)" if 0 else "280+(i*151)%600]","(262,720,775,830,888,300,935)[i]]"),
+("[(-500+t*(130+14*i)" if 0 else "humps_ghost(c,960,620,T-b)","humps_ghost(c,960,600,T-b)"),
+)
+r('b2.py',
+("    rr(c,1290,620,460,230,30,pt(NV));","    rect(c,1230,-20,720,1120,'1B2A56');rect(c,1230,-20,8,1120,'7FC3DE');rr(c,1290,620,460,230,30,pt(NV));"),
+("ex(c,('bu',1),t,420,g=1030,s=1.4","ex(c,('bu',1),t,520,g=936,s=.5"),
+("[man_(c,'v%d'%i,t,300+230*i,1000","[man_(c,'v%d'%i,t,210+350*i,1000"),
+("report(c,1330,540,.98,t-.2,","board(c,1330,540,620,740,back((t-.2)/.35));report(c,1334,532,.95,t-.2,"),
+("panel(c,430+520*i,520,440,340","panel(c,430+520*i,470,440,340"),("c.translate(430+520*i,520)","c.translate(430+520*i,470)"),
+("c.save();c.translate(870,960);c.scale(.42,.42);c.rotate(-14);skull(c,0,0,1,.05,stain=.45);c.restore();","c.save();c.translate(880,985);c.scale(.14,.14);c.rotate(-14);skull(c,0,0,1,.05,stain=.45);c.restore();k=back((t-1.)/.4);k>0 and (c.drawLine(890,955,930,560,ln('F4EBD6',6)),board(c,950,420,460,340,k),c.save(),c.translate(950,405),c.scale(.62*k,.62*k),c.rotate(-8),skull(c,0,0,1,.05,stain=.45),c.restore());"),
+("skull(c,1240,640,.72,0,stain=.35);","skull(c,860,772,.18,0,stain=.35);c.drawLine(885,740,1000,620,ln('22305E',6));board(c,1310,500,680,560,back((t-.2)/.35));t>.4 and skull(c,1330,490,.95,0,stain=.35);"),
+("lens(c,900+40*sin(t),600,86,lambda c:(c.drawPaint(pt('CFE3E6')),skull(c,1040+40*sin(t),640,1.2,0,stain=.35))","lens(c,1230+50*sin(t),470,92,lambda c:(c.drawPaint(pt('22305E')),c.translate(1230+50*sin(t),470),c.scale(1.4,1.4),c.translate(-1230-50*sin(t),-470),skull(c,1330,490,.95,0,stain=.35))"),
+)
+r('b3.py',
+("960,1000+90*(1-sm((t-1.)/2.)),.86)","960,1000+90*(1-sm((t-1.)/2.)),.98)"),
+("c.drawPath(ell(960,960,520,110),pt('7A5032'));c.drawPath(ell(960,980,470,86),pt('5E3A24'))","c.drawPath(ell(960,960,560,118),pt('7A5032'));c.drawPath(ell(960,978,516,94),pt('5E3A24'))"),
+("c.clipPath(ell(960,970,480,92)","c.clipPath(ell(960,970,522,100)"),("enumerate((330,1590)):man_(c,'dg","enumerate((290,1630)):man_(c,'dg"),
+("dot_man(c,180+120*i+26*t,925+14*(i%2)","dot_man(c,180+118*i+20*t,890+14*(i%2)"),
+("rr(c,520,700,960,110,14,pt('A8703E'));giant(c,960,716,.98);man_(c,'cv',t,360,1010","rr(c,500,700,1100,40,10,pt('A8703E'));[rect(c,q,738,44,150,'8A5A32') for q in(540,1040,1516)];giant(c,1040,716,1.1);man_(c,'cv',t,350,1010"),
+("spark(c,560,630","spark(c,585,630"),
+("c.drawPath(poly([(480,560),(1440,560),(1400,860),(520,860)]),pt('3E2A24'));giant(c,960,lerp(500,850,q),.95)","c.drawPath(poly([(640,560),(1280,560),(1256,800),(664,800)]),pt('3E2A24'));giant(c,960,lerp(530,790,q),.62)"),
+("lerp(870,560,f),1500,880)","lerp(810,560,f),1500,820)"),("poly([(480,560),(1440,560),(1400,870),(520,870)]),pt('6E4A34')","poly([(640,560),(1280,560),(1256,802),(664,802)]),pt('6E4A34')"),
+("[dot_man(c,x,566,2.,h,t) for x,h in((400,'4A3A5A'),(1520,'3A4A4A'))]","[man_(c,'by%d'%i,t,x,566,.78,OLD[(3,2)[i]],f=1-2*i,pose=P(gaze=(1,.8),arm=(70,-10),bl=(1.5,))) for i,x in enumerate((520,1400))]"),
+("c.drawPath(poly([(480,560),(1440,560),(1400,860),(520,860)]),pt('6E4A34'));c.save();c.clipRect(skia.Rect.MakeLTRB(400,550,1500,lerp(560,864,q)));c.drawPath(poly([(480,560),(1440,560),(1400,860),(520,860)]),pt('4A3228'))","c.drawPath(poly([(640,560),(1280,560),(1256,800),(664,800)]),pt('6E4A34'));c.save();c.clipRect(skia.Rect.MakeLTRB(400,550,1500,lerp(560,804,q)));c.drawPath(poly([(640,560),(1280,560),(1256,800),(664,800)]),pt('4A3228'))"),
+("giant(c,960,850,.95,a=.35+.65*q)","giant(c,960,790,.62,a=.35+.65*q)"),
+("[dot_man(c,x,566,2.,h,t,1.) for x,h in((360,'4A5A7A'),(460,'7A5C4A'),(1500,'5E6E4E'))]","[man_(c,'oc%d'%i,t,x,566,.78,OLD[i],f=(1,1,-1)[i],pose=P(awe=(0.,(.5+.3*i,.4,1.)),smile=.2,gaze=(1,.6),arm=((40,-20),(.6+.3*i,.4,(92,-150 if i!=1 else -70))),bl=(1.4,3.))) for i,x in enumerate((300,520,1400))]"),
+("report(c,1050,580,1.05,t,back(t/.4),7,title='GUIDE')","board(c,980,560,600,740,back(t/.35));report(c,984,552,.94,t,back(t/.4),7,title='GUIDE')"),("c.translate(1530,560);c.scale(k*.42,k*.42)","c.translate(1540,560);c.scale(k*.42,k*.42)"),
+("pose=P(arm=((40,-20),(1.4,.6,(92,-60))),bl=(1.6,4.4)))","pose=P(arm=(92,-60),bl=(1.6,4.4)))"),
+("rr(c,1080,560,280,420,20,pt('B8863E'))","rr(c,1080,560,280,420,20,pt('B8863E'))"),
+("q=sm((t-1.8)/.8);sheet(c,lerp(1040,760,q),620,.62,back((t-1.2)/.4),-4,t=t-1.4,seal=True);man_(c,'rc',t,360,1000,1.35","q=0;k=back((t-1.)/.4);k>0 and (c.drawLine(560,520,960,620,ln('8A6E4C',6)),board(c,360,510,500,620,k),sheet(c,360,500,.84*min(1,k),1,-2,t=t-1.2,seal=True));man_(c,'rc',t,790,1000,1.35"),
+("study(c,t);man_(c,'va',t,640,1090,1.75","study(c,t);man_(c,'va',t,600,1090,1.75"),
+("sheet(c,1120,720,.72,1,3,t=9,seal=True);","rect(c,820,872,1140,300,'6A3E26');rect(c,800,852,1160,30,'B87A48');fill(c,poly([(930,850),(1130,850),(1160,866),(910,866)]),'F2DFB4',0,0);[c.drawLine(950+i*4,853+i*4,1112+i*6,853+i*4,ln('8A6E4C',2)) for i in range(3)];c.drawLine(1035,846,1060,790,ln('F4EBD6',6));board(c,1090,470,560,640,1.);sheet(c,1090,462,.86,1,2,t=9,seal=True);"),
+("lens(c,1090+70*sin((T-b)*1.1),640+60*sin((T-b)*.7),100","lens(c,1080+70*sin((T-b)*1.1),440+60*sin((T-b)*.7),100"),("300,10,pt" if 0 else "960+(i%2)*30,560+i*46","950+(i%2)*30,340+i*46"),
+("badge(c,'ev',T-b-.3,920)","badge(c,'ev',T-b-.3,1240)"),
+("back((t-.2-.22*i)/.3);k>0 and (c.save(),c.translate(270","back((t-.1-.03*i)/.3);k>0 and (c.save(),c.translate(270"),
+("n=int(2196*sm((T-b)/2.2))","n=2196"),
+("rocks(c,1260,612,1.,5)","rr(c,1130,600,260,20,8,pt('6B7A92'));rocks(c,1260,604,.7,5);rect(c,1000,790,60,14,'8FA0B8');rect(c,1460,790,60,14,'8FA0B8')"),
+("rocks(c,lerp(290,960,q),lerp(520,770,q)-160*sin(pi*q),1.1,4)","rr(c,860,784,200,18,8,pt('6B7A92'));rocks(c,lerp(290,960,q),lerp(540,786,q)-160*sin(pi*q),.7,4)"),
+("c.save();c.translate(960,470);c.scale(k,k);rr(c,-120","rr(c,1096,310,26,492,8,pt('3A4468'));rr(c,1010,320,110,26,8,pt('3A4468'));rr(c,1050,786,120,18,6,pt('3A4468'));c.save();c.translate(960,470);c.scale(k,k);rr(c,-120"),
+("label(c,'NEW TECHNIQUE',1230,340","label(c,'NEW TECHNIQUE',1340,320"),("k=back((T-d)/.4);k>0 and (panel(c,1530,570,440,380,k)","k=back((T-d)/.4);k>0 and (panel(c,1530,570,440,380,k),label(c,'ILLUSTRATIVE CHART',1530,790,T-d-.3,42)"),
+("u<1 and guide(c,'dt',t,380-900*u","T<b-.02 and guide(c,'dt',t,380-900*sm((T-b+.8)/.8)"),
+("label(c,'JODRELL BANK","T>0 and label(c,'JODRELL BANK"),
+)
+s=open('b3.py').read()
+i=s.index("def jodrell");j=s.index("badge(c,'ev',t-.6)",i);s=s[:j]+"badge(c,'ev',t-.6,1160)"+s[j+18:];open('b3.py','w').write(s)

@@ -195,3 +195,10 @@ def dish(c,x,y,s,r=-30,t=0.):
     c.save();c.translate(float(x),float(y));c.scale(s,s);[c.drawPath(poly([(d*230,0),(d*150,-270),(d*110,0)],False),ln('D5DAE4',18)) for d in(-1,1)];c.drawLine(-230,-6,230,-6,ln('AEB7C8',16));[c.drawLine(d*200,-100,d*122,-100,ln('AEB7C8',10)) for d in(-1,1)];c.translate(0,-280);c.rotate(float(r));p=poly(spline([(-270,-120),(-190,-10),(0,46),(190,-10),(270,-120)],50));fill(c,p,'F4F6F8',14,.2);c.drawPath(ell(0,-120,270,40),pt('C3CAD8'));c.drawPath(ell(0,-114,230,28),pt('AEB7C8'));c.drawLine(0,-100,0,-262,ln('8E96A8',11));c.drawCircle(0,-268,18,pt('E0703A'));c.restore()
 def rocks(c,x,y,s,seed=1,k='8A8F9E'):
     boulder(c,x,y,120*s,84*s,k,seed);g=np.random.default_rng(seed);[c.drawPath(ell(x+g.uniform(-40,40)*s,y-g.uniform(14,56)*s,g.uniform(4,9)*s,g.uniform(3,7)*s),pt(dk(k,.25))) for _ in range(6)]
+# ---- enlarged things always sit in a frame, so nobody mistakes them for the real size
+def board(c,x,y,w,h,k=1.,tag='ENLARGED',bg='22305E'):
+    if k<=0:return
+    c.save();c.translate(float(x),float(y));c.scale(float(k),float(k));rr(c,-w/2+10,-h/2+14,w,h,30,pt(NV,.25));rr(c,-w/2,-h/2,w,h,30,pt('F4EBD6'));rr(c,-w/2+14,-h/2+14,w-28,h-28,22,pt(bg));c.restore();tag and k>.9 and label(c,tag,x,y+h/2+4,9,40)
+def scope2(c,ex_,ey,L,deg,g,h=30.):
+    """telescope with the small end at the eye (ex_, ey); it rests on a tripod that stands on the ground g"""
+    a=math.radians(deg);px,py=ex_+L*cos(a),ey-L*sin(a);[c.drawPath(tube([(px,py),(px+q,g)],[h*.3,h*.22]),pt('6B4E36')) for q in(-h*2.6,h*2.6,0)];c.save();c.translate(px,py);c.rotate(-deg);rr(c,-L*.8,-h,L*1.75,2*h,10,pt('C9973E'));rr(c,-L*.8,h*.2,L*1.75,h*.8,10,pt('A87A2E'));rr(c,L*.93,-h*1.3,h,h*2.6,8,pt('8A6224'));rr(c,-L,-h*.5,L*.22,h,6,pt('8A6224'));c.restore()
