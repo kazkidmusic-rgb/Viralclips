@@ -1,0 +1,44 @@
+# S-606 · Narration Work v1
+
+Draft. Read at a measured pace. Bracketed production notes are not spoken. Sources and unresolved checks follow in research-check-v2.md. Two replacement leads are documented below. This is not a production handoff.
+
+## Opening
+Imagine being the president of the United States and getting a present so large that getting it through the door becomes part of the story. Now imagine a fairground on a river, a space station raining pieces onto Australia, and a border confrontation that began with a pig in a garden. These events sound as though somebody made them up. Each has a record behind it. The interesting part is how ordinary decisions turned into extraordinary scenes. Let's start with a gift that took a whole community to make.
+
+## 1 · The cheese
+On New Year's Day in 1802, Thomas Jefferson received a cheese from the people of Cheshire, Massachusetts. The community had made it as a gift for the president. John Leland, a Baptist preacher, helped bring the gift to Washington. And this was some cheese. Its weight was estimated at 1,235 pounds. The wheel measured more than four feet across and seventeen inches high. Imagine trying to set that on an ordinary dinner table. The gift reached the White House on the first day of the new year, when Jefferson received it from Leland. A wheel made in a Massachusetts community had become a presidential presentation. The cheese was a physical expression of the donors' admiration for the man who had become president.
+
+## 2 · The pig
+In June 1859, an American named Lyman Cutlar was living on San Juan Island. A pig belonging to the Hudson's Bay Company got into his garden. Cutlar shot it. The island was already disputed territory, claimed by both Britain and the United States. The killing turned a local quarrel into a confrontation over the boundary. American troops landed on the island, and British naval forces were nearby. Neither side wanted the confrontation to become a battle. General Winfield Scott came to negotiate, and the two countries agreed to share the island's occupation while they settled the dispute. The boundary was eventually decided in favor of the United States. The pig had been killed, but the soldiers and sailors did not fight a war over it.
+
+## 3 · The printing press on ice
+In early February 1814, Londoners could visit a fair on the frozen River Thames. Ice had blocked the river between London Bridge and Blackfriars Bridge. Stalls appeared on the ice, and visitors could buy food, drink and souvenirs. Some printers brought their presses onto the river. They could print a keepsake for a visitor, adding a name or message within a decorative border. One surviving sheet identifies Stephen Warner's press at the Frost Fair on February fourth. The fair lasted four days in those conditions. As the ice broke up, the temporary marketplace disappeared. The printed pieces could go home with the visitors, carrying the date and place of a fair that had existed on the river itself.
+
+## 4 · The burning archive
+During the early hours of December fifteenth, 1836, a fire broke out in the US Patent Office. The building held records of inventions that had been granted patents. Stored firewood and hot ashes were part of the conditions that led to the blaze. The fire destroyed much of the original record collection. An inventor might still possess a copy of the patent or its drawings, and those surviving documents offered a way to rebuild the archive. Congress passed a restoration law in 1837. Inventors could submit documents for the office to use in reconstructing its records. The restoration continued into the following years. The National Archives reports that 2,845 patents were restored, leaving a distinctive group now known as the X-Patents.
+
+## 5 · The falling space station
+On July eleventh, 1979, NASA's Skylab space station came back down through Earth's atmosphere. The station had been expected to remain in orbit for years longer. Increased solar activity affected its orbit, and the planned opportunity to raise it with a space shuttle did not arrive in time. Flight controllers sent a final command to change its orientation, sending it into a slow tumble. They hoped to bring it down over the Indian Ocean. Much of the station burned up during reentry. Most surviving debris landed in the ocean, but some pieces came down in sparsely populated parts of Western Australia. The station's last journey ended across a broad stretch of ocean and land, far from the launch site where it had begun.
+
+## 6 · The missing painting
+In August 1911, the Mona Lisa disappeared from the Louvre. Reports of the theft spread through newspapers. The empty place on the wall became part of the story as people followed the search. In December 1913 the painting was recovered in Florence. The man arrested, Vincenzo Perugia, claimed he had acted to return it to Italy. That was his explanation, and the account should distinguish it from what the investigation established. The painting returned to public view. A single missing object had become news across the world, and the recovery gave the long-running story an ending.
+
+## 7 · The street of molasses
+In January 1919 a storage tank failed in Boston. Molasses flooded the surrounding streets, damaging buildings and leaving a scene that photographers recorded. A surviving photograph in the Library of Congress shows the aftermath. The event hurt real people, and the strange material involved can distract us from the seriousness of what happened. Look at the tank and the streets around it. A substance normally associated with a kitchen had been stored in industrial quantities. When the structure failed, the contents had somewhere to go. The surviving pictures show why this was a disaster, even without adding dramatic details about the height or speed of the wave. Those figures need to be tied to the investigation before we use them.
+
+## 8 · Twelve seconds
+On December seventeenth, 1903, the Wright brothers made their first successful flight near Kitty Hawk. The first flight lasted twelve seconds. Three further flights followed that day. Twelve seconds sounds almost too short to count as a journey, yet the experiment was about controlling a powered aircraft. The National Archives preserves the patent that describes the flying machine. A clock would barely have time to reach twelve seconds before the first flight was over. The event's importance lies in what the brothers could demonstrate and repeat.
+
+## 9 · The telegraph storm
+In September 1859, people saw unusually widespread displays of the northern lights. The disturbance was also felt through the telegraph network. The National Weather Service describes excess currents on the lines, shocks to operators and equipment fires in some cases. The wires connected distant towns, and a disturbance originating in space could affect the equipment on the ground. This was long before anyone had a satellite telephone. The event is a reminder that the history of communications includes the environment around the wires as well as the inventions attached to them.
+
+## 10 · The summer that froze
+In June 1816, snow fell in Albany, New York, and in Dennysville, Maine, according to the National Park Service. For people relying on a growing season, a cold spell could arrive at the worst possible time. The previous year, Mount Tambora had erupted in Indonesia. Material reaching high into the atmosphere affected the amount of sunlight reaching the surface. The effects were felt far beyond the volcano. The name Year Without a Summer makes the whole year sound like one long winter. The evidence is more local and more complicated. Different places had different weather, and the timing mattered to farmers. The Park Service describes frost damaging crops in several northeastern states. A field that looked promising in spring could be damaged by cold after the plants had started growing. The surprising connection is between a distant eruption and the weather people encountered close to home. We don't need to invent a snow depth or a witness's exact words to make that connection clear.
+
+## Closing
+A wheel of cheese, a pig, a piece of paper and a falling space station all make history feel tangible. The best surprise comes from seeing what the records actually support. Which of these events would you have found hardest to believe before seeing the evidence?
+
+## Editorial review
+Sources: research-check-v2.md plus https://www.nps.gov/articles/000/1816-the-year-without-summer.htm . NPS supports June snow in Albany and Dennysville without specifying a day. The Massachusetts Historical Society diary lead could not be opened and is not cited as verified.
+
+This remains a short draft. Expand the human sequence and outcomes, verify semantic overlap, and time the spoken read before READY. No production authorization.
