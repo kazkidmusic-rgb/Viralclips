@@ -1,0 +1,165 @@
+{
+ "video": "s593w",
+ "cards": {
+  "10": {
+   "kind": "REAL PHOTO",
+   "name": "THE WRONG WORD",
+   "place": "Example photo: colored pencils",
+   "photo": "card10.jpg",
+   "maker": "Evan-Amos",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Colored-Pencils.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "bbeea2556a44f71b17363feb96bd1af62b8509e03b396a5d85ab03c56a797746"
+  },
+  "9": {
+   "kind": "REAL PHOTO",
+   "name": "TWO CIRCLES",
+   "place": "Example photo: buttons of different sizes",
+   "photo": "card9.jpg",
+   "maker": "Jorge Barrios",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Botones.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "1a61fa232ea1a9aecb8627350f09ccfe3eb85a7a2a80b264ec6db437a58e567c"
+  },
+  "8": {
+   "kind": "REAL PHOTO",
+   "name": "TWO SQUARES",
+   "place": "Example photo: a chessboard with shadows",
+   "photo": "card8.jpg",
+   "maker": "che",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Chess_board_0957.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "f874f92742c550a75ca00f4928e981ff956f5eac29ff9ae0f5fc8760af7481b2"
+  },
+  "7": {
+   "kind": "REAL PHOTO",
+   "name": "THE LATE FLASH",
+   "place": "Example photo: an old clock",
+   "photo": "card7.jpg",
+   "maker": "Illymarry",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_Clock_Close_Up.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "733b3f4aaf6c440a5ea6f200e49a3298c6099dfaea052732548d0d1a7d4011da"
+  },
+  "6": {
+   "kind": "REAL PHOTO",
+   "name": "THE WRONG BALLOON",
+   "place": "Example photo: a balloon over Napa Valley",
+   "photo": "card6.jpg",
+   "maker": "Kupono Kuwamura",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_(Unsplash).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.7,
+    "fit": false
+   },
+   "sha256": "1de87a8208a4c4d3b96503db7d213bb3bdcf8494486200225185ce4c3a171763"
+  },
+  "5": {
+   "kind": "REAL PHOTO",
+   "name": "THE VANISHING DOT",
+   "place": "Example photo: a human eye, close up",
+   "photo": "card5.jpg",
+   "maker": "Matt Ming",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Iris_Macro,_Eye_close-up_(11622304153).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "903349201aa983287e664bfc01f2dc7ff8c02bcfa64e44fc4af1fe79d74b23f7"
+  },
+  "4": {
+   "kind": "REAL PHOTO",
+   "name": "THE TOWN",
+   "place": "Example photo: a spiral staircase",
+   "photo": "card4.jpg",
+   "maker": "Grendelkhan",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spiral_staircase_at_Melville_Castle.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "8fcca920907c743800941857e61c62798a655e73727905e237ae6b9a7d7e18fe"
+  },
+  "3": {
+   "kind": "REAL PHOTO",
+   "name": "WHAT CHANGED?",
+   "place": "Example photo: a living room",
+   "photo": "card3.jpg",
+   "maker": "Pixel.la",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Couch-furniture-living-room-sofa_(24300293356).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "eebef4b731379a25ded016ed1e0b69b17dd49fe6524c8894617a0b0316c69070"
+  },
+  "2": {
+   "kind": "REAL PHOTO",
+   "name": "TWELVE SPOTS",
+   "place": "Example photo: city lights, out of focus",
+   "photo": "card2.jpg",
+   "maker": "Pixel.la",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Lights-night-unsharp-blured_(23700092723).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "f7488d5cfc0b70752720b96471cf1073be85999adf34ff557fb9a54df82d9c54"
+  },
+  "1": {
+   "kind": "REAL PHOTO",
+   "name": "JUST COUNT",
+   "place": "Example photo: a basketball court",
+   "photo": "card1.jpg",
+   "maker": "Aphaxia",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Basketball_court_view.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "540425af13df233d78501b0f86fce5389013bbf56df1ea5da6e6d76ecc0da99a"
+  }
+ }
+}
