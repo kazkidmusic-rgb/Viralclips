@@ -1,0 +1,680 @@
+1
+00:00:03,875 --> 00:00:04,456
+Quick.
+
+2
+00:00:05,002 --> 00:00:06,490
+Don't read these words.
+
+3
+00:00:06,953 --> 00:00:08,358
+Say the color of the ink.
+
+4
+00:00:13,172 --> 00:00:14,557
+Felt strange, didn't it?
+
+5
+00:00:15,075 --> 00:00:16,521
+That was only a warm-up.
+
+6
+00:00:17,920 --> 00:00:22,327
+In the next few minutes, your own brain will
+try to fool you ten times.
+
+7
+00:00:22,901 --> 00:00:24,750
+You may see colors that aren't there.
+
+8
+00:00:25,323 --> 00:00:27,502
+A dot may vanish while you're looking for
+it.
+
+9
+00:00:27,965 --> 00:00:31,759
+And number one looks so simple that you'll
+wonder why it's number one.
+
+10
+00:00:38,972 --> 00:00:39,770
+Keep score.
+
+11
+00:00:40,344 --> 00:00:42,002
+Ten rounds, one point each.
+
+12
+00:00:42,630 --> 00:00:45,885
+If your brain fools you, the point goes to
+your brain.
+
+13
+00:00:46,349 --> 00:00:48,273
+If it doesn't, the point is yours.
+
+14
+00:00:54,486 --> 00:00:55,297
+Round one.
+
+15
+00:00:55,761 --> 00:00:57,074
+Here are twelve squares.
+
+16
+00:00:57,647 --> 00:01:00,669
+Say the colors out loud, as fast as you can.
+
+17
+00:01:01,188 --> 00:01:01,724
+Go.
+
+18
+00:01:10,338 --> 00:01:10,923
+Easy.
+
+19
+00:01:11,552 --> 00:01:14,448
+Now the same twelve colors, in the same
+order.
+
+20
+00:01:14,912 --> 00:01:16,546
+Only this time, they're words.
+
+21
+00:01:17,009 --> 00:01:17,902
+Say the ink.
+
+22
+00:01:18,421 --> 00:01:18,957
+Go.
+
+23
+00:01:27,571 --> 00:01:28,845
+How far did you get?
+
+24
+00:01:29,583 --> 00:01:33,968
+You've been reading for so long that the
+word pushes its way in first.
+
+25
+00:01:34,432 --> 00:01:39,727
+In nineteen thirty-five, John Ridley Stroop
+timed people on a hundred colors.
+
+26
+00:01:40,300 --> 00:01:42,388
+With squares, it took them about a minute.
+
+27
+00:01:42,851 --> 00:01:45,083
+With the wrong words, it took almost two.
+
+28
+00:01:46,481 --> 00:01:47,808
+Slower with the words?
+
+29
+00:01:48,712 --> 00:01:50,183
+One point for your brain.
+
+30
+00:01:54,326 --> 00:01:56,252
+Look at the two circles in the middle.
+
+31
+00:01:56,715 --> 00:01:57,893
+Which one is bigger?
+
+32
+00:01:58,467 --> 00:01:59,740
+Left, right, or neither?
+
+33
+00:02:00,368 --> 00:02:02,367
+Pick one, and don't change your mind.
+
+34
+00:02:10,780 --> 00:02:13,979
+Watch what happens when we take everything
+else away.
+
+35
+00:02:18,392 --> 00:02:19,351
+Same size.
+
+36
+00:02:20,309 --> 00:02:22,409
+Now we put the other circles back.
+
+37
+00:02:27,222 --> 00:02:28,525
+Does it still look wrong?
+
+38
+00:02:29,538 --> 00:02:32,427
+Your brain judges a size by what's next to
+it,
+
+39
+00:02:32,427 --> 00:02:35,128
+and knowing the answer doesn't always help.
+
+40
+00:02:41,942 --> 00:02:43,033
+Look at square A.
+
+41
+00:02:43,771 --> 00:02:45,024
+Now look at square B.
+
+42
+00:02:45,817 --> 00:02:47,146
+Which one looks darker?
+
+43
+00:02:47,994 --> 00:02:49,107
+Would you bet on it?
+
+44
+00:02:57,320 --> 00:02:58,638
+Here comes the bridge.
+
+45
+00:03:00,366 --> 00:03:02,608
+It's one gray, all the way across.
+
+46
+00:03:03,071 --> 00:03:06,218
+We painted A and B in exactly the same
+color.
+
+47
+00:03:07,177 --> 00:03:09,165
+Take the bridge away, and look again.
+
+48
+00:03:14,378 --> 00:03:18,168
+Your brain sees a shadow and corrects for
+it, without asking you.
+
+49
+00:03:18,631 --> 00:03:21,320
+Edward Adelson, a scientist at MIT,
+
+50
+00:03:21,320 --> 00:03:25,161
+made the famous picture that this one is
+based on.
+
+51
+00:03:25,790 --> 00:03:28,693
+If you lost that bet, you know who gets the
+point.
+
+52
+00:03:34,906 --> 00:03:36,188
+Now it starts moving.
+
+53
+00:03:36,816 --> 00:03:38,355
+Keep your eyes on the middle.
+
+54
+00:03:38,819 --> 00:03:42,257
+Every second, a small mark lights up next to
+the pointer.
+
+55
+00:03:42,720 --> 00:03:46,648
+Is the pointer behind the mark, ahead of it,
+or exactly in line?
+
+56
+00:03:59,261 --> 00:04:02,258
+Let's stop it at the exact moment the mark
+appears.
+
+57
+00:04:04,042 --> 00:04:06,510
+Exactly in line, every single time.
+
+58
+00:04:07,193 --> 00:04:09,430
+Many people see the pointer running ahead.
+
+59
+00:04:09,893 --> 00:04:12,064
+It's called the flash-lag effect,
+
+60
+00:04:12,064 --> 00:04:15,223
+and scientists still argue about why it
+happens.
+
+61
+00:04:16,401 --> 00:04:18,337
+Did you see it behind, or ahead?
+
+62
+00:04:18,965 --> 00:04:20,192
+Point for your brain.
+
+63
+00:04:20,820 --> 00:04:22,119
+Did you see them in line?
+
+64
+00:04:22,748 --> 00:04:24,422
+Then this round is yours.
+
+65
+00:04:28,511 --> 00:04:30,473
+This balloon has the wrong colors.
+
+66
+00:04:30,936 --> 00:04:33,887
+Maybe you can fix it, without touching
+anything.
+
+67
+00:04:34,351 --> 00:04:36,341
+Look at the dot for twenty seconds.
+
+68
+00:04:36,914 --> 00:04:40,474
+If it gets uncomfortable, just look away and
+skip this one.
+
+69
+00:05:00,887 --> 00:05:02,002
+Stay on the dot.
+
+70
+00:05:10,215 --> 00:05:12,096
+Do you see a balloon in new colors?
+
+71
+00:05:12,999 --> 00:05:14,444
+The screen is plain gray.
+
+72
+00:05:14,907 --> 00:05:16,705
+There's nothing on it but a dot.
+
+73
+00:05:18,048 --> 00:05:21,440
+While you looked, your eyes got used to the
+first colors.
+
+74
+00:05:21,903 --> 00:05:25,446
+Take those away, and for a moment you may
+see the opposite.
+
+75
+00:05:25,909 --> 00:05:28,994
+If your page stayed empty, you win this
+round.
+
+76
+00:05:29,623 --> 00:05:31,170
+It doesn't work for everyone.
+
+77
+00:05:35,258 --> 00:05:35,966
+Halfway.
+
+78
+00:05:36,595 --> 00:05:37,657
+What's the score?
+
+79
+00:05:39,330 --> 00:05:40,289
+Time to move.
+
+80
+00:05:40,917 --> 00:05:44,296
+On a phone, turn it sideways and hold it at
+arm's length.
+
+81
+00:05:45,089 --> 00:05:46,296
+Cover your left eye.
+
+82
+00:05:47,090 --> 00:05:50,711
+With your right eye, look at the cross, and
+only at the cross.
+
+83
+00:05:51,615 --> 00:05:54,450
+Now bring the screen toward you, very
+slowly.
+
+84
+00:06:14,863 --> 00:06:16,740
+Did the dot disappear for a moment?
+
+85
+00:06:17,533 --> 00:06:19,495
+Then you've just found your blind spot.
+
+86
+00:06:19,959 --> 00:06:21,383
+It's there all day long.
+
+87
+00:06:21,956 --> 00:06:25,125
+At the back of each eye, there's a place
+that can't see,
+
+88
+00:06:25,125 --> 00:06:28,068
+because that's where the nerve leaves for
+the brain.
+
+89
+00:06:28,531 --> 00:06:30,489
+Your other eye usually covers it.
+
+90
+00:06:30,953 --> 00:06:35,686
+And with one eye closed, your brain fills
+the gap with whatever is around it.
+
+91
+00:06:37,085 --> 00:06:39,909
+If the dot stayed, try it more slowly later.
+
+92
+00:06:40,372 --> 00:06:43,474
+On a big screen, you have to stand much
+farther back.
+
+93
+00:06:50,887 --> 00:06:52,776
+Look at the center of this spiral.
+
+94
+00:06:53,240 --> 00:06:55,521
+It turns slowly, and that's all it does.
+
+95
+00:06:56,150 --> 00:06:57,922
+The strange part comes after.
+
+96
+00:06:58,386 --> 00:07:02,471
+If moving pictures bother you, look away
+until you hear me again.
+
+97
+00:07:20,884 --> 00:07:21,760
+Now look here.
+
+98
+00:07:30,174 --> 00:07:31,459
+Is the tower growing?
+
+99
+00:07:32,143 --> 00:07:32,879
+Shrinking?
+
+100
+00:07:33,563 --> 00:07:34,461
+Not at all?
+
+101
+00:07:35,254 --> 00:07:37,135
+This picture is completely still.
+
+102
+00:07:37,598 --> 00:07:39,205
+Not one line of it moves.
+
+103
+00:07:40,549 --> 00:07:44,938
+Part of your brain watches for movement, and
+it got used to the spiral.
+
+104
+00:07:45,401 --> 00:07:50,017
+When the spiral stops, that part can swing
+the other way for a few seconds.
+
+105
+00:07:50,480 --> 00:07:53,795
+If your town moved, that's another point for
+your brain.
+
+106
+00:08:00,008 --> 00:08:03,489
+One thing in this room keeps changing, right
+in front of you.
+
+107
+00:08:03,952 --> 00:08:05,936
+It isn't small, and it isn't hidden.
+
+108
+00:08:06,400 --> 00:08:07,143
+Find it.
+
+109
+00:08:27,556 --> 00:08:28,472
+Still looking?
+
+110
+00:08:29,320 --> 00:08:30,127
+Here it is.
+
+111
+00:08:34,740 --> 00:08:35,413
+The lamp.
+
+112
+00:08:36,207 --> 00:08:38,686
+Without the gray gap, it's hard to miss.
+
+113
+00:08:39,149 --> 00:08:42,646
+Normally a change catches your eye because
+something moves.
+
+114
+00:08:43,109 --> 00:08:47,102
+The gap hides that, so you have to search
+the room piece by piece.
+
+115
+00:08:48,446 --> 00:08:49,513
+Found it in time?
+
+116
+00:08:50,142 --> 00:08:51,078
+Take the point.
+
+117
+00:08:51,541 --> 00:08:52,471
+You may need it.
+
+118
+00:08:56,560 --> 00:09:00,331
+There are twelve soft spots on the screen,
+and we won't touch them.
+
+119
+00:09:00,794 --> 00:09:04,731
+Look at the dot in the middle, and keep your
+eyes as still as you can.
+
+120
+00:09:25,144 --> 00:09:27,864
+Without looking away, how many can you still
+see?
+
+121
+00:09:31,477 --> 00:09:33,106
+Now look straight at the spots.
+
+122
+00:09:33,789 --> 00:09:34,958
+All twelve are there.
+
+123
+00:09:35,421 --> 00:09:36,488
+They never left.
+
+124
+00:09:37,831 --> 00:09:41,623
+When your eyes hold still, soft things at
+the edge can fade.
+
+125
+00:09:42,086 --> 00:09:44,887
+Your eyes make tiny movements all the time,
+
+126
+00:09:44,887 --> 00:09:47,362
+and those help keep the world in view.
+
+127
+00:09:47,825 --> 00:09:51,294
+If you lost even one spot, your brain scores
+again.
+
+128
+00:09:52,582 --> 00:09:53,651
+One round to go.
+
+129
+00:09:57,739 --> 00:09:59,567
+The last one is only counting.
+
+130
+00:10:00,030 --> 00:10:01,353
+Watch the yellow team.
+
+131
+00:10:01,816 --> 00:10:04,961
+Count every time a yellow player throws the
+ball
+
+132
+00:10:04,961 --> 00:10:07,386
+and another yellow player catches it.
+
+133
+00:10:07,959 --> 00:10:08,892
+Ignore blue.
+
+134
+00:10:09,576 --> 00:10:10,155
+Ready?
+
+135
+00:10:10,893 --> 00:10:11,430
+Go.
+
+136
+00:10:31,843 --> 00:10:32,473
+Stop.
+
+137
+00:10:33,101 --> 00:10:34,114
+What's your number?
+
+138
+00:10:37,927 --> 00:10:39,436
+The answer is fourteen.
+
+139
+00:10:40,229 --> 00:10:41,212
+Did you get it?
+
+140
+00:10:41,896 --> 00:10:42,659
+Well done.
+
+141
+00:10:44,002 --> 00:10:46,705
+But the counting was only there to keep you
+busy.
+
+142
+00:10:47,169 --> 00:10:48,420
+Did you see the penguin?
+
+143
+00:10:50,533 --> 00:10:51,562
+Watch it again.
+
+144
+00:10:52,026 --> 00:10:53,356
+Don't count this time.
+
+145
+00:11:08,369 --> 00:11:09,462
+Right through the middle.
+
+146
+00:11:10,145 --> 00:11:11,565
+It even waved at you.
+
+147
+00:11:12,028 --> 00:11:13,611
+In nineteen ninety-nine,
+
+148
+00:11:13,611 --> 00:11:17,304
+two scientists did this with a person in a
+gorilla suit.
+
+149
+00:11:17,768 --> 00:11:22,230
+In their films with the gorilla, about half
+of the people never noticed it.
+
+150
+00:11:23,464 --> 00:11:26,904
+If you missed the penguin, there's nothing
+wrong with your eyes.
+
+151
+00:11:27,368 --> 00:11:29,749
+You were busy, so your brain left it out.
+
+152
+00:11:30,212 --> 00:11:31,391
+And it didn't tell you.
+
+153
+00:11:32,130 --> 00:11:33,370
+That's the last point.
+
+154
+00:11:37,568 --> 00:11:38,468
+So, who won?
+
+155
+00:11:39,316 --> 00:11:41,901
+How many points out of ten did your brain
+take?
+
+156
+00:11:42,695 --> 00:11:43,952
+Tell us in the comments.
+
+157
+00:11:47,565 --> 00:11:52,309
+Then show this video to someone else, and
+don't say a word about number one.
+
+158
+00:11:53,048 --> 00:11:57,183
+For another countdown, join the next
+Top10Flipbook episode.

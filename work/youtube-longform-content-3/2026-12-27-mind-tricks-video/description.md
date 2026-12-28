@@ -11,7 +11,7 @@ Ten small tests, and your brain is your opponent. Beat the trick and you get the
 
 Keep score. How many points out of ten did your brain take? Tell us in the comments. No spoilers, please.
 
-Sensitive to flashes or movement? A mark flashes once a second at #7: skip to 4:25. A spiral turns at #4: skip to 7:55. The picture blinks at #3: skip to 8:53.
+Sensitive to flashes or movement? A mark flashes once a second at #7: skip to 4:25. A spiral turns at #4: skip to 7:55. The picture blinks at #3: skip to 8:53. Skipped rounds don't count.
 
 CHAPTERS
 0:00 You against your brain
@@ -61,6 +61,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v4.mp4`
+- Video: `video-v5.mp4`
 - Thumbnail: `thumbnail-v3.jpg`
-- English subtitles: `video-v4.srt`
+- English subtitles: `video-v5.srt`
