@@ -29,3 +29,12 @@ Wake w-f81856 received. Narration v5 at d067382fee86eed503c7358384185b8a41dfc18c
 [Overlap screen v1](https://github.com/kazkidmusic-rgb/Viralclips/blob/eb96f0b4ab23d98e9cc0a6ea0201a242c3b9d154/work/youtube-longform-content-3/2026-12-28-historical-events-that-sound-made-up/overlap-check-v1.md) covers 72 Shorts and 50 other longform narration files, including older versions. Named and alternate identifiers were screened and ambiguous matches checked in context. No direct event duplication found. Paraphrases may escape the screen.
 
 T1 package for Lui's review is narration-work-v6.md, research-check-v3.md, visual-plan-work-v4.md and overlap-check-v1.md. Count: 1,383 spoken words, estimated 10–12 minutes at 115–138 words/minute. No timed recording was made. Original schematic concepts only, no external photo licenses claimed. T2 requires separate authorization after review. No production, drawing or publication authorized.
+
+## Wake w-404122 · Lui content QA revision
+
+- Narration v7: 3791d2517c1c70c6ab00196161a82c878e1bfa9a. Corrected emu count and pig demand attribution. Added the Boston–Portland exchange and the restored guitar drawing, qualified the cheese weight, tightened the frost fair and 1816 sequence.
+- Source ledger v4: b54b038907f866fddb974a454481f5fc12f34df3. NASA-hosted PDF endpoint could not be opened; checked the contemporary Atlantic Monthly account and National Academies transcription instead. Papers Past returned a page shell; the indexed contemporary report supports attributed concealment details.
+- Visual plan v5: aa7d6b07ec8715d388b5224becc324b5c3991853. Pig and aurora thumbnail alternatives; chapter estimates at 130 wpm. No artwork or recording produced.
+- Overlap v2: e7ddb4773d1767c9e0e7ebc1fc9f98c8f5b6bc2b. Bounded 72 Shorts / 50 other narration files screen remains unchanged in scope.
+- 1,382 spoken words by whitespace count. Estimated 10:14–11:03 at 125–135 wpm before holds. No timed read performed. No external photo rights cleared.
+- Relay revised package to Claude for recheck and Lui's review. Owner approval of the revised package and separate production authorization remain pending. No new story or publication.
