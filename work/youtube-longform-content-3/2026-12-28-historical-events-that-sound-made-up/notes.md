@@ -10,3 +10,5 @@ Outstanding: local weather evidence for 1816 or replacement, complete semantic o
 Wake w-205465 received. [NPS](https://www.nps.gov/articles/000/1816-the-year-without-summer.htm) confirms June 1816 snow in Albany and Dennysville, without a specific day or depth. Massachusetts Historical Society diary page could not be opened.
 
 Narration v3 at 0d7734d731642df26146e078e22f271e5ff308fb incorporates local evidence. Visual plan v3 at f9523eb3ef138847080f2ebfea4cc9f8db91e073 aligns the scenes. Still short of target duration. Expand causal sequences, check semantic overlap and time the narration. T1 remains in progress; no READY.
+
+Latest: wake w-a2faec received. Narration v4 at 8290c5fc7eec90808851dae4147f67d9fc50ff17 rewrites #1–5 in chronological order. Check length and detail before final; #6–10 and total duration remain open. No READY.
