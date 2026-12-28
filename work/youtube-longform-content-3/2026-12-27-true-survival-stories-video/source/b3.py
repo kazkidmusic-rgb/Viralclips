@@ -105,7 +105,7 @@ def m_hang(c,t,T):
     elif T<f:p=T-e;h=.62*sm(p/1.1)-.58*sm((p-1.35)/.35)
     else:p=T-f;h=lerp(lerp(.04,.7,sm(p/.8))-.28*sm((p-.85)/.25),1.,sm((p-1.2)/max(.3,g-f-1.2)))
     if T>=g:   # a clear cut: a close view on the ice, he sits well away from the edge and the sledge
-        u=T-g;c.save();cam_(c,1.04+.02*u,900,760);antar(c,t,.2,.35);cut_(c,900);crev(c,1690,300,900);hsled(c,1290,904,1.35);c.drawPath(poly(spline([(1290+150,860),(1330,908),(1180,914),(1000,908),(860,916),(740,900),(640,800)],40),False),ln('5E4634',6)) if 0 else c.drawPath(poly(spline([(1170,868),(1100,912),(980,918),(860,910),(760,914),(640,790)],40),False),ln('5E4634',6));hooded(c,'mo',t,640,900,1.6,cols=wz(HOOD,frost=1.,tear=1.,snow=.5),pose=P(crouch=.98,head=(.3,(u*0+t-u+.5,.7,-.05)),gaze=(1,.1),arm=(34,-40),bl=(1.,)));c.restore();blow(c,t,40,'FFFFFF',.5,900,0,260);vign(c,.4);label(c,'HE’S OUT',1240,150,u,104,bg=GR);label(c,'ILLUSTRATION',1700,1010,9,38);return
+        u=T-g;c.save();cam_(c,1.04+.02*u,900,760);antar(c,t,.2,.35);cut_(c,900);crev(c,1690,300,900);hsled(c,1290,904,1.35);c.drawPath(poly(spline([(1290+150,860),(1330,908),(1180,914),(1000,908),(860,916),(740,900),(640,800)],40),False),ln('5E4634',6)) if 0 else c.drawPath(poly(spline([(1170,868),(1110,914),(1030,926),(950,916),(900,932),(930,952),(985,944)],40),False),ln('5E4634',6));hooded(c,'mo',t,640,900,1.6,cols=wz(HOOD,frost=1.,tear=1.,snow=.5),pose=P(crouch=.98,head=(.3,(u*0+t-u+.5,.7,-.05)),gaze=(1,.1),arm=(34,-40),bl=(1.,)));c.restore();blow(c,t,40,'FFFFFF',.5,900,0,260);vign(c,.4);label(c,'HE’S OUT',1240,150,u,104,bg=GR);label(c,'ILLUSTRATION',1700,1010,9,38);return
     c.save();cam_(c,1.02+.05*sm(t/8),1000,475);antar(c,t,.35,.0);rect(c,-60,300,2040,1000,'DCE8F8');rect(c,-60,300,2040,14,'FFFFFF');[c.drawPath(poly(spline([(-60,430+i*120),(500,418+i*120),(1000,440+i*120),(1980,424+i*120)],24),False),ln('C2D4EE',7)) for i in range(7)];crev(c,1080,430,300);S=.62;sx_=lerp(560,815,sl);jit=0. if T<b or T>d else 2*sin(t*40)
     hsled(c,sx_,302+jit,S);c.drawLine(sx_+70,282,906,300,ln('5E4634',4));y=lerp(300+510,310,h);sw=16*sin(t*1.3)*(1-h);x=1010 if 0 else 960+sw
     if h<.995:
@@ -180,13 +180,13 @@ def e_ship(c,t,T):
     if T<e:
         c.save();cam_(c,1.04+.02*t,960,640);ele(c,t);T>b-.4 and ship(c,lerp(200,420,sm((T-b+.4)/6)),790,.26,t,1,'3E5A72',True,2);hooded(c,'es',t,1010,1000,1.35,f=-1,cols=wz(HOOD,soot=1.,patch=1.,frost=.6),pose=P(crouch=(.7,(1.3,.5,0.)),head=(.24,(1.2,.4,-.06)),gaze=((1,.8),(1.2,.3,(1,0))),arm=((40,-20),(o+.2,.35,(94,-110)),(o+1.2,.3,(60,-160)))));T>d and (smoke(c,1420,930,t,560*sm((T-d)/2.),.9),fire(c,1420,1006,1.*back((T-d)/.4),t),hooded(c,'ef',t,1640,1004,1.3,f=-1,cols=wz(dict(HOOD,jac=CO[2]),soot=1.,patch=1.),pose=P(arm=(80,-40),lean=.14)));c.restore();vign(c,.4-.2*u);T>b and pulse(c,lerp(200,420,sm((T-b+.4)/6))-10,690,130,90,T-b)
     else:
-        k=sm((T-f-.3)/1.4);c.save();cam_(c,1.02,960,640);ele(c,t);ship(c,520,790,.34,t,1,'3E5A72',True,2);c.drawLine(1180,1010,1180,330,ln('6B5240',16));c.drawLine(1168,344,1168,960,ln('D9CBB0',4));[boulder(c,q_,1022,s_,s_*.6,h_,91+i) for i,(q_,s_,h_) in enumerate(((1146,86,'8A8486'),(1204,74,'77727A')))];y=lerp(860,470,k)
+        k=1.;c.save();cam_(c,1.02,960,640) if T<f else cam_(c,1.3+.02*(T-f),1120,560,960,470);ele(c,t);ship(c,520,790,.34,t,1,'3E5A72',True,2);c.drawLine(1180,1010,1180,330,ln('6B5240',16));c.drawLine(1168,344,1168,960,ln('D9CBB0',4));[boulder(c,q_,1022,s_,s_*.6,h_,91+i) for i,(q_,s_,h_) in enumerate(((1146,86,'8A8486'),(1204,74,'77727A')))];y=392.
         # frozen flag: a stiff folded lump at the foot; the jersey goes up
         fill(c,smooth([(1190,1000),(1196,940),(1250,926),(1310,950),(1300,1004)],40),'9FB3C8',8,.2);[c.drawLine(1204+22*i,936,1210+22*i,998,ln('DDEBF5',5)) for i in range(4)]
         if T>f:
             w_=8*sin(t*4);c.save();c.translate(1186,y);fill(c,poly([(0,0),(110,8+w_),(118,130+w_),(6,130)]),'B04A3E',8,.2);fill(c,poly([(0,0),(-6,6),(20,84),(44,76),(30,2)]),'9A3E34',5,.2);fill(c,poly([(96,8+w_),(150,60+w_*1.5),(128,84+w_*1.5),(92,50+w_)]),'9A3E34',5,.2);c.restore()
-        hooded(c,'ej',t,1062,1010,1.3,cols=wz(dict(HOOD,jac=CO[1]),soot=1.,patch=1.),pose=lambda q:dict(P(gaze=(1,-.6),head=-.12)(q),arm=(78,-112+(34*sin(q*5.2) if q>f-T+t+.2 and q<f-T+t+1.9 else 0)),arm2=(80,-78-(34*sin(q*5.2) if q>f-T+t+.2 and q<f-T+t+1.9 else 0))));c.restore();vign(c,.3)
-    lab(c,[(b,'A SHIP!',110,GR),(d,'THEY LIGHT A FIRE',78),(e,'THE FLAG IS FROZEN STIFF',70),(f,'A JERSEY GOES UP',76,YE)],T,740)
+        hooded(c,'ej',t,1062,1010,1.3,cols=wz(dict(HOOD,jac=CO[1]),soot=1.,patch=1.),pose=lambda q:dict(P(gaze=(1,-.6),head=-.12)(q),arm=(78,-112),arm2=(80,-78)));c.restore();vign(c,.3)
+    lab(c,[(b,'A SHIP!',110,GR),(d,'THEY LIGHT A FIRE',78),(e,'THE FLAG IS FROZEN STIFF',70),(f,'A JERSEY AS A FLAG',76,YE)],T,740)
 def fire(c,x,y,s,t):
     import b2;b2.fire(c,x,y,s,t)
 def smoke(c,x,y,t,L=520,s=1.):

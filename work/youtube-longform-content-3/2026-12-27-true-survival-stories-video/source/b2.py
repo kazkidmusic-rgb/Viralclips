@@ -195,7 +195,7 @@ def f_break(c,t,T):
     b=wd(108,'and the Coast')-.1;k=1-sm((t-.6)/2.4);seven(c,t,k,200);stormc(c,t,k,60,'5E6884');k>.15 and rainf(c,t,int(140*k));glow(c,1300,240,900,'FFE9B8',.5*(1-k));T>b and hel(c,lerp(-300,1250,sm((T-b)/2.8)),400,.9,t,band_=OR if 0 else None) if 0 else (T>b and heli(c,lerp(-400,1250,sm((T-b)/2.8)),400,.9,t,body='F4F6F8',band_='E0453A',tilt=6));[dot_man(c,300+130*i,1000,2.1,OR,t,1.*(T>b)) for i in(0,1)];vign(c,.3);lab(c,[(v(108),'A BREAK IN THE STORM',76,YE),(b,'THE COAST GUARD SENDS HELP',68)],T,740)
 @shot(v(109)-.2)
 def f_spot(c,t,T):
-    b=wd(109,'on a hill')-.1;c.save();u=sm((t-2.2)/1.6);cam_(c,1.+.3*u,lerp(960,1200,u),lerp(540,640,u));hill4(c,t,.1);c.drawPaint(pt('4A3A7A',.22));dot_man(c,1410,hy(1410)+4,1.,FI['jac'],t,1.);heli(c,lerp(900,1300,sm(t/2.8)),462,.95,t,band_='E0453A');c.restore();T>b and pulse(c,1233,575,110,120,T-b-.6);t<2.6 and clock(c,330,430,140,7.25,back((t-.2)/.4)*(1-sm((t-2.2)/.3)));vign(c,.45);lab(c,[(v(109),'7:15 P.M.',90),(b,'ON A HILLSIDE',84,YE)],T,440)
+    b=wd(109,'on a hill')-.1;c.save();u=sm((t-2.2)/1.6);cam_(c,1.+.3*u,lerp(960,1200,u),lerp(540,640,u));hill4(c,t,.1);c.drawPaint(pt('4A3A7A',.22));dot_man(c,1410,hy(1410)+4,1.,FI['jac'],t,1.);heli(c,lerp(900,1300,sm(t/2.8)),462,.95,t,band_='E0453A');c.restore();T>b and pulse(c,1233,575,110,120,T-b-.6);t<2.6 and clock(c,330,430,140,7.25,back((t-.2)/.4)*(1-sm((t-2.2)/.3)));vign(c,.45);lab(c,[(v(109),'ABOUT 7:15 P.M.',84),(b,'ON A HILLSIDE',84,YE)],T,440)
 @shot(v(110)-.2)
 def f_lift(c,t,T):
     b=wd(110,'and he')-.1;c.save();cam_(c,1.06,1000,560);hill4(c,t);c.drawPaint(pt('4A3A7A',.25));y=hy(1410);k=.95;gone=min(1,max(0,(t-3.)/3.2))**1.6;x=1410-1900*gone;Y=340-20*gone
