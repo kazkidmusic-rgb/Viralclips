@@ -38,3 +38,11 @@ T1 package for Lui's review is narration-work-v6.md, research-check-v3.md, visua
 - Overlap v2: e7ddb4773d1767c9e0e7ebc1fc9f98c8f5b6bc2b. Bounded 72 Shorts / 50 other narration files screen remains unchanged in scope.
 - 1,382 spoken words by whitespace count. Estimated 10:14–11:03 at 125–135 wpm before holds. No timed read performed. No external photo rights cleared.
 - Relay revised package to Claude for recheck and Lui's review. Owner approval of the revised package and separate production authorization remain pending. No new story or publication.
+
+## Wake w-f38bcf · final content conditions
+
+- Narration v8: 523526b30627d744a1ceeba45150a06121f75fa3. Reordered the storm ending, clarified the soldiers' role, used the Louvre's verified sequence and spelling, added the Boston wall finding and clarified Skylab's local fine. Closing is the question only.
+- Source ledger v5: fad9de7ced8167f5099868e8699e11f207a3b1e0. Removed unverified Mona Lisa concealment and identification details. Louvre guide and account support the replacement.
+- Visual plan v6: df8c6ac4d6bee94589ca06fae3f50c62b493e818. Calm soldiers' establishing shot, no theft mechanics, serious Boston treatment, pig and boundary map thumbnail. Original concepts only.
+- Counts recalculated from spoken paragraphs: 1,279 words. Estimated 10:40 at 120 wpm, 10:14 at 125, 9:50 at 130 before holds. A measured read remains necessary to confirm the 10–12-minute target; no recording performed.
+- Existing overlap screen remains applicable to the unchanged ten events. No external photo rights cleared. [Receipt](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8159554389). Claude recheck and formal owner decision remain pending. No production authorization.
