@@ -1,6 +1,6 @@
 # Photo credits
 
-Every photo was opened and checked for the maker and the licence before it went into the video. All of them may be used for free, also on a channel with ads. On screen it says what each photo shows. Maker and licence are on screen and in the YouTube description.
+Nine photos and one historical print (number 5). Every picture was opened and checked for the maker and the licence before it went into the video. All of them may be used for free, also on a channel with ads. On screen it says what each photo shows. Maker and licence are on screen and in the YouTube description.
 
 | Nr | Maker | Licence | Source | What it shows |
 |---|---|---|---|---|

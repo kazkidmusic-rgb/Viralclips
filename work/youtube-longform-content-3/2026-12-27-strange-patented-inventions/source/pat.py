@@ -8,7 +8,7 @@ def pp(c,key,t,x,g,s,cols,f=1,w=None,D=18,hold=None,shade=True,**p):
 MUS=cl('3E6A8A','2E3350','5B3A2A','F0BFA0',mo='5B3A2A');EAR=cl('8E7BEA','3A3A6A','7A3A2A','E9B592');COOL=cl('2E3350','23263E','2B1D2E','8A5636');LAKE=cl('E0703A','3A5A7A','D9A24B','F2C9A8');SWN=cl('4C9A66','3A4668','4A3226','E9B592')
 KD=[cl('E77C8A','3A4A7A','7A4A32','F0BFA0'),cl('FFCD40','2E5E6E','2B1D2E','8A5636'),cl('6FA0D0','4A3B54','D9A24B','F2C9A8'),cl('5FAE6A','3A3A5A','2B1D2E','B87A52')]
 GN='4FA08A';GN2='F2D9A0'
-A1=cl('E8743B',GN,'5A3A2A','F0BFA0');A2=cl('5A6FC0',GN,'2B1D2E','B87A52')
+A1={**cl('E8743B',GN,'5A3A2A','F0BFA0'),'fard':.46};A2={**cl('5A6FC0',GN,'2B1D2E','B87A52'),'fard':.46}
 def rec(c,s,t,y=1002,x=800):
     """the patent number and the inventors, low on the screen"""
     label(c,s,x,y,t,40,CR,bg=NV)
@@ -58,16 +58,21 @@ TOE=[None]
 def dino(c,x,y,s,t,X=95.*2+9.5,op=0.,turn=0.,sil=None,cut=0.,mid=None,lid=0.,wag=1.,f=1,h=GN,nod=0.,legs=True,head=True):
     """the costume; X = distance walked (units of the people inside). cut = the side becomes an opening, mid(c) draws what is inside"""
     c.save();c.translate(float(x),float(y));c.scale(s*f,s);TOE[0]=sil;k=sil or h;b=3*sin(4*pi*X/LC);w1=26*sin(t*1.9)*wag;w2=52*sin(t*1.9-.6)*wag
+    la=int(255*(1-sm(cut)));legs=legs and la>0
     if legs:
+        c.saveLayerAlpha(None,la)
         for kx,hx,bd in((1,-168,1),(1,150,-1)):dleg(c,X,kx,hx,-200,dk(k,.28) if not sil else k,bd)
+        c.restore()
     nx,ny=318,-470+b+nod
     tw=lambda q:w1*(q+360)/-140 if q>-500 else w1+(w2-w1)*(q+500)/-140
     B=[(-640,-256+w2),(-500,-262+w1),(-360,-306+b),(-220,-372+b),(-40,-398+b),(140,-388+b),(224,-424+b),(286,-500+b+nod),(352,-500+b+nod),(372,-440+b+nod),(330,-350+b),(272,-250+b),(180,-168+b),(20,-150+b),(-150,-160+b),(-280,-196+b),(-420,-226+tw(-420)),(-560,-244+tw(-560))]
     P_=smooth(B,150);dk_=(lambda c:([c.drawPath(ell(q,yy+b,rr_*1.2,rr_),pt(dk(h,.16))) for q,yy,rr_ in((-250,-320,20),(-150,-356,26),(-30,-372,22),(90,-360,28),(-320,-282,14),(200,-380,16),(270,-430,14))],c.drawPath(smooth([(-300,-190+b),(-150,-196+b),(20,-190+b),(190,-206+b),(290,-290+b),(360,-420+b),(380,-300+b),(250,-120+b),(-150,-120+b)],80),pt(GN2,.9)))) if not sil else None
     fill(c,P_,k,0 if sil else 14,.2,extra=dk_)
     if not sil:[c.drawPath(poly([(q-20,yy+b+8),(q,yy+b-34),(q+22,yy+b+8)]),pt(OG)) for q,yy in((-300,-338),(-210,-376),(-110,-396),(0,-403),(110,-396),(196,-410))]
-    if legs and cut<1:
+    if legs:
+        c.saveLayerAlpha(None,la)
         for kx,hx,bd in((0,-172,1),(0,146,-1)):dleg(c,X,kx,hx,-206,k,bd)
+        c.restore()
     if cut>0 and mid:
         O=smooth([(-300,-300+b),(-220,-352+b),(-40,-380+b),(130,-372+b),(214,-396+b),(262,-330+b),(214,-206+b),(120,-172+b),(-60,-164+b),(-230,-186+b)],90)
         c.saveLayerAlpha(None,int(255*sm(cut)));c.save();c.clipPath(O,skia.ClipOp.kIntersect,True);c.drawPaint(pt('5A3E4E'));[c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(q-30,-420,q+30,-60),0,360),ln('7A5A66',6)) for q in(-230,-70,80,210)];c.restore();mid(c);c.drawPath(O,ln(dk(h,.35),9));c.drawPath(O,ln_('FFE9B8',5,(20,14)));c.restore()
@@ -151,12 +156,26 @@ def lanes(c,t,d,xs=960,s=1.,rider=True,key='rd',cols=None,flat_=False,D=18,**p):
     for (dx,a,_),y in zip(L,Y):
         o=d*a/70
         if flat_:rect(c,-20,y,1960,56,'B9BFCC');rect(c,-20,y-4,1960,9,'7A8296');z,th=flatroll(o,a)
-        else:track(c,y,a,o-(xs+dx),('B9824E','C98F5A','D9A06A')[L.index((dx,a,_))],b=70 if y<900 else 400);z,th=catroll(o,a)
+        else:track(c,y,a,o-(xs+dx),('9A6638','C08850','E6B884')[L.index((dx,a,_))],b=70 if y<900 else 400);z,th=catroll(o,a)
         R.append((xs+dx,y-z,a,th))
     sqw(c,*R[0],'B8452F',False);bx,by=xs-160,(R[0][1]+R[2][1])/2;fx,fy=R[1][0],R[1][1];r=math.atan2(fy-by-40,fx-bx)*.6;S=(xs-112,by-44);hb=(xs+16,by-66)
-    c.drawPath(tube([(bx,by),(xs-30,by-16),(xs+70,by-84)],[13,13,11],14),pt(BL));c.drawLine(bx,by,S[0],S[1],ln(BL,20));c.drawLine(hb[0],hb[1],fx,fy,ln(BL,20));sqw(c,*R[1]);c.drawLine(xs-34,by-18,xs-62,by+112,ln("2E6FA8",14))
-    if rider:pp(c,key,t,xs-96,by+110,.98,cols or KD[2],D=D,shade=False,crouch=.36,lean=.16,arm=(88,-96),arm2=(84,-90),**p)
-    rr(c,S[0]-52,S[1]-10,110,28,14,pt('3A2E3A'));c.drawPath(tube([(hb[0]-4,hb[1]+8),(hb[0]+10,hb[1]-22),(hb[0]-26,hb[1]-34)],[9,8,8],8),pt('3A2E3A'));rr(c,xs-122,by+108,96,16,7,pt('3A2E3A'));sqw(c,*R[2])
+    # one crank under the seat: both pedals and both feet are computed from the same turned angle
+    hipw=np.array([xs-98.,by-62.]);C=np.array([xs-14.,by+50.]);ph=d/62.;PD=[C+(27*cos(ph+e),27*sin(ph+e)) for e in(0,pi)];gr=np.array([xs+4.,by-104.])
+    c.drawPath(tube([(bx,by),(xs-30,by-16),(xs+70,by-84)],[13,13,11],14),pt(BL));c.drawLine(bx,by,S[0],S[1],ln(BL,20));c.drawLine(hb[0],hb[1],fx,fy,ln(BL,20));sqw(c,*R[1]);c.drawLine(xs-40,by-18,float(C[0]),float(C[1]),ln("2E6FA8",14))
+    far_,near=PD[1],PD[0]
+    def ped(p):c.drawLine(*map(float,C),*map(float,p),ln('5A6478',9));rr(c,float(p[0])-24,float(p[1])-5,48,10,5,pt('3A2E3A'))
+    def grip():c.drawPath(tube([(hb[0]-4,hb[1]+8),(hb[0]+12,hb[1]-20),(gr[0]+16,gr[1]+2),(gr[0]-14,gr[1])],[9,8,8,8],12),pt('3A2E3A'))
+    ped(far_);grip()
+    if rider:
+        sc=.98;pz=P(**{**dict(bl=(1.3,3.9,6.6,9.4)),**{k:(q[0] if isinstance(q,tuple) and len(q)==1 else q) for k,q in p.items()}})(t);pz={**pz};pz.setdefault('lean',.16)
+        M=Man(0,lambda u:0.,flat(0),sc,1,pose=lambda u:pz,cols=cols or KD[2],hatless=True);M.d=lambda u:0.;M.pose=lambda u:pz;fr=M.fr(t);fr['m']=0;fr['X']=0.;loc=lambda q:(np.asarray(q,float)-hipw)/sc
+        fr['hip']=np.array([0.,0.]);fr['nk']=fr['R']@np.array([2,-112.]);fr['ft']=[(loc(near-(6,20)),0.),(loc(far_-(6,20)),0.)];fr['hair']=np.zeros((M.n,13,2));Ri=np.linalg.inv(fr['R'])
+        for nm,o,g_ in(('arm',-2,gr),('arm2',6,gr+(12,2))):sh=fr['R']@np.array([o,-96.]);h=loc(g_);fr['P'][nm]=Ri@(h-12*nz(h-sh))
+        c.save();c.translate(float(hipw[0]),float(hipw[1]));M.wx=lambda l:0.;man.draw(c,fr,M);c.restore();c.save();c.clipRect(skia.Rect.MakeXYWH(float(gr[0])-16,float(gr[1])-30,40,60));c.restore()
+    ped(near) if not rider else rr(c,float(near[0])-24,float(near[1])-5,48,10,5,pt('3A2E3A'))
+    rr(c,S[0]-52,S[1]-8,110,26,13,pt('3A2E3A'));sqw(c,*R[2])
+    if not flat_:
+        for (dx,a,_),y in list(zip(L,Y))[1:]:yy=y-hump(a,np.array([d*a/70]))[0];c.drawCircle(float(xs+dx),float(yy),8,pt('FFFFFF'))
     return R
 # ------------------------------------------------ 7 ears
 def ears(c,x,y,s,fold=0.,r=0.,fold2=0.,h='F4F6F8'):
@@ -187,13 +206,17 @@ def stand(c,x,y,s,see=0.,tr=0.,t=0.):
     if see>0:c.saveLayerAlpha(None,int(255*see));rr(c,-14,-664,118,54,12,pt(CR));[c.drawLine(4+15*i,-662,4+15*i,-612,ln('D98A3A',8)) for i in range(7)];rect(c,-2,-606,94,14,'E0453A');c.restore()
     c.restore()
 def fay(c,x,y,s,t,wing=0.,mag=0.,f=1,r=0.):
-    """a small made up figure with light wings; wing 0 = still, 1 = beating fast"""
-    G(c,x,y,s,r);c.scale(f,1);w=[.12] if wing<=0 else [.0,.2,.4,.6,.8,1.,.5+.5*sin(t*9)]
+    """our own toy figure: a round little pilot with goggles, a flying suit and paddle wings; wing 0 = still, 1 = beating fast"""
+    G(c,x,y,s,r);c.scale(f,1);w=[.12] if wing<=0 else [.0,.2,.4,.6,.8,1.,.5+.5*sin(t*9)];SU='E8743B'
     for i,u in enumerate(w):
-        for d in(-1,1):A=(.55 if wing<=0 else .13 if i<6 else .22);c.save();c.translate(-6,-66);c.scale(d,1);c.rotate(-34+70*u*(1 if wing>0 else .2));fill(c,smooth([(0,0),(60,-46),(130,-60),(150,-24),(90,8)],40),'DFF6FF',0,0,A);fill(c,smooth([(0,6),(60,10),(104,44),(60,50)],30),'C2ECFF',0,0,A);c.restore()
-    [fill(c,tube([(d*9,-18),(d*11+4*sin(t*1.6),26),(d*10-6,58)],[10,8,6],10),'F0BFA0',3,.14) for d in(-1,1)];fill(c,smooth([(-20,-80),(20,-80),(26,-40),(46,-2),(0,10),(-46,-2),(-26,-40)],50),'5FAE6A',7,.18);[fill(c,tube([(d*18,-72),(d*44,-54+4*sin(t*2+d)),(d*62,-76)],[8,7,6],10),'F0BFA0',3,.14) for d in(-1,1)]
-    c.drawCircle(0,-112,34,pt('F0BFA0'));fill(c,smooth([(-38,-108),(-40,-140),(-10,-160),(26,-152),(40,-120),(34,-104),(20,-130),(-14,-132)],50),'E8A23E',5,.18);o=1-bl(t,1.4,4.2,7.);[c.drawPath(ell(d*13,-108,4,max(1,6*o)),pt('17152E')) for d in(-1,1)];c.drawPath(poly(spline([(-9,-94),(0,-89),(9,-94)],8),False),ln('8A3A3E',3.4))
-    if mag>0:rr(c,-24,-150,48,20,5,pt('E0453A',mag));rr(c,0,-150,24,20,5,pt('F4F6F8',mag))
+        for d in(-1,1):A=(.62 if wing<=0 else .13 if i<6 else .22);c.save();c.translate(-2,-52);c.scale(d,1);c.rotate(-34+70*u*(1 if wing>0 else .2));fill(c,smooth([(0,-5),(50,-12),(100,-34),(146,-26),(152,4),(110,24),(50,10),(0,7)],50),'E7DCFF',0,0,A);c.drawLine(8,0,128,-6,ln('B7A2E8',4,A));c.restore()
+    for d in(-1,1):fill(c,tube([(d*13,0),(d*14+3*sin(t*1.6),24),(d*14,40)],[13,12,11],10),SU,4,.18);rr(c,d*14-14+3*d,36,28,20,8,pt('3A2E4A'))
+    fill(c,smooth([(-24,-80),(24,-80),(36,-40),(32,2),(0,12),(-32,2),(-36,-40)],50),SU,7,.18);c.drawLine(0,-74,0,6,ln('FFD23E',5));rr(c,-33,-26,66,11,5,pt('3A2E4A'))
+    for d in(-1,1):fill(c,tube([(d*26,-68),(d*48,-50+3*sin(t*2+d)),(d*58,-66)],[10,9,8],10),SU,4,.16);c.drawCircle(d*60,-70,10,pt('3A2E4A'))
+    c.drawPath(ell(0,-114,38,36),pt('C98A5E'));fill(c,smooth([(-42,-104),(-42,-138),(0,-158),(42,-138),(42,-104),(36,-86),(30,-112),(0,-124),(-30,-112),(-36,-86)],60),'5A3E8A',5,.18)
+    [c.drawCircle(d*16,-134,13,pt('FFD23E')) or c.drawCircle(d*16,-134,8.5,pt('9CE4F2')) for d in(-1,1)];o=1-bl(t,1.4,4.2,7.);[c.drawPath(ell(d*13,-106,4.4,max(1,6.4*o)),pt('17152E')) for d in(-1,1)];c.drawPath(poly(spline([(-10,-93),(0,-87),(10,-93)],8),False),ln('5A2A2E',3.6))
+    fill(c,smooth([(-26,-86),(0,-78),(26,-86),(24,-72),(0,-66),(-24,-72)],30),'3DBE9A',3,.16)
+    if mag>0:rr(c,-24,-160,24,20,5,pt('E0453A',mag));rr(c,0,-160,24,20,5,pt('F4F6F8',mag))
     c.restore()
 def field(c,x,y0,y1,t,k=1.,h=YE,n=3):
     """pull of the magnet as moving lines, an idea and not a measurement"""

@@ -125,7 +125,7 @@ def level(c,t,T):
     b=v(38)-.1;road(c,t);a=130;y=870
     if T<b:
         D=170*t;off=D-760;track(c,y,a,off,b=300);z,th=catroll(D,a);yy=y-z;c.drawPath(poly([(-20,yy),(760,yy)],False),ln(YE,10));p=ln('FFFFFF',7,.9);p.setPathEffect(skia.DashPathEffect.Make([24,18],0));c.drawPath(poly([(760,yy),(1940,yy)],False),p);sqw(c,760,yy,a,th);u=((D/(2*a*AS)+.5)%1);abs(u-.0)<.14 or abs(u-1)<.14;label(c,'EVERY CORNER DROPS INTO A DIP',800,120,T-wd(37,'every') if T<wd(37,'and the')-.1 else -1,62);label(c,'THE MIDDLE STAYS LEVEL',800,120,T-wd(37,'and the'),72,bg=YE)
-    else:cam_(c,1.62,960,740,960,620);lanes(c,t,30+165*(T-b),940,key='lv',joy=(0.,(.4,.5,.9)),smile=1.,gaze=(1,-.1));c.resetMatrix();label(c,'SMOOTH!',800,120,T-wd(38,'smoothly'),90,bg=YE)
+    else:cam_(c,1.62,960,740,960,620);lanes(c,t,30+165*(T-b),940,key='lv',joy=(0.,(.4,.5,.9)),smile=1.,gaze=(1,-.1));c.resetMatrix();label(c,'SMOOTH!',800,120,T-wd(38,'smoothly'),90,bg=YE);label(c,'EVERY WHEEL HAS ITS OWN LANE OF HUMPS',800,1010,T-b-.4,48)
 @shot(v(39)-.2)
 def chain(c,t,T):
     a1=v(40)-.1;b=v(41)-.1;dots(c,'2F7F8A','388A95',t);A=230;x=np.linspace(-A*AS*1.0,A*AS,60);h=A*np.cosh(x/A)-A;f=sm((T-b-.3)/1.);sag=lambda s:np.stack([960+x*1.25,560+s*(h.max()-h)*1.25],1);w=1+.02*sin(t*3)*(1-f)

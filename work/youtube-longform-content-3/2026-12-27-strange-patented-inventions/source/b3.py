@@ -67,7 +67,7 @@ def cutd(c,t,T,X,cu=1.,s=1.45,x=860,y=985,op=0.,turn=0.,nod=0.,lid=0.,legs=False
 @shot(v(121)-.2)
 def two(c,t,T):
     o=v(121)-.1;a=v(122)-.1;f=wd(123,'in the front')-.1;b=wd(123,'and one')-.1;p=v(124)-.1;w=wd(124,'and the packs')-.1;spot(c,t);k=sm((T-o)/.6);z=lerp(1.,1.12,sm(t/2.));cam_(c,z,900,640,960,640)
-    pop=dict(joy=.9*(1-sm((T-a)/1.)),smile=1.,awe=0.);dino(c,840,985,1.4,t,199.5,cut=k,mid=crew(t,199.5,a=dict(**pop,gaze=(1,0)),b=dict(**pop,gaze=(1,0)),look=0),lid=1-k if k>0 and k<1 else 0,legs=k<.5)
+    pop=dict(joy=.9*(1-sm((T-a)/1.)),smile=1.,awe=0.);dino(c,840,985,1.4,t,199.5,cut=k,mid=crew(t,199.5,a=dict(**pop,gaze=(1,0)),b=dict(**pop,gaze=(1,0)),look=0),legs=k<1)
     c.resetMatrix();label(c,'TWO PEOPLE!',560,130,t-.2 if T<a else -1,100,bg=YE);label(c,'A DINOSAUR COSTUME',560,130,T-a if T<f else -1,78);label(c,'FRONT LEGS',1480,900,T-f if T<p else -1,60,bg=YE);label(c,'BACK LEGS',320,900,T-b if T<p else -1,60,bg=YE)
     if T>p:
         label(c,'EACH WEARS A PACK',520,130,T-p if T<w else -1,72);label(c,'TOGETHER THEY CARRY IT ALL',560,130,T-w,64,bg=YE)
@@ -102,6 +102,9 @@ def bar(c,x,y,s,sq):
     fill(c,smooth([(-210,-70),(-150,-96),(-20,-92),(10,-40),(-20,-6),(-190,-6),(-226,-36)],60),'F0BFA0',12,.16);h=lerp(1,.62,sq)
     for i in range(4):q=-182+48*i;fill(c,tube([(q,-30),(q+4,40*h),(q+8,(106-6*i)*h+12)],[25,24,21],16),dk('F0BFA0',.03*(i%2)),6,.16)
     fill(c,tube([(-190,-60),(-300,-90),(-420,-100)],[52,60,66],16),A1['jac'],12,.18) if 0 else None;c.restore()
+def scr(c,sx,sy,k,z=1.):
+    if k<=0:return
+    G(c,sx,sy,k*z);rr(c,-62,-44,124,88,10,pt('17152E'));rr(c,-54,-36,108,72,6,pt('9CD0EA'));c.save();c.clipRect(skia.Rect.MakeXYWH(-54,-36,108,72));rect(c,-54,12,108,40,'8A93B8');[(c.drawCircle(-36+24*i,6,8,pt(KD[i%4]['skin'])),rr(c,-45+24*i,14,18,26,5,pt(KD[i%4]['jac']))) for i in range(4)];c.restore();c.restore()
 @shot(v(134)-.2)
 def screen_(c,t,T):
     b=v(135)-.1;w=wd(134,'they watch')-.1;cm=wd(135,'from a small')-.1;spot(c,t);z=sm(t/1.6);cam_(c,lerp(1.,1.22,z),lerp(960,1010,z),lerp(540,575,z),960,560);x,y,s=780,1000,1.35;dino(c,x,y,s,t,199.5,cut=1.,mid=crew(t,199.5,look=1.,a=dict(focus=1.,smile=.4,gaze=(1,.5)),b=dict(smile=.7,gaze=(1,.2))),legs=False)
@@ -119,7 +122,9 @@ def row(c,t,T):
     g=min(max(0,T-a),lk-a+.2);end=lk-a+.2;X=199.5-88*(end-g) if T<b else 199.5+0;s=1.25
     if T<b:x=850-88*s*(end-g);T>a-.1 and dino(c,x,960,s,t,X+LC*4,op=sm((T-o)/.35),turn=sm((T-lk)/.6));crowd(c,t,sm((T-o-.2)/.4))
     else:
-        u=T-b;z=sm(u/2.);cam_(c,lerp(1.,1.2,z),lerp(960,1000,z),lerp(540,600,z),960,590);X=199.5+LC*4+88*u;x=850;k=sm((T-b-.2)/.6);dino(c,x,960,s,t,X,op=max(0,sin((T-w3)*3.))**.7 if T>w3 else 0.,cut=k,mid=crew(t,X,a=dict(focus=1.,smile=.2),b=dict(smile=.9,joy=.4)),legs=k<.5);c.resetMatrix()
+        u=T-b;z=sm(u/2.);cam_(c,lerp(1.,1.2,z),lerp(960,1000,z),lerp(540,600,z),960,590);X=199.5+LC*4+88*u;x=850;k=sm((T-b-.2)/.6);dino(c,x,960,s,t,X,op=max(0,sin((T-w3)*3.))**.7 if T>w3 else 0.,cut=k,mid=crew(t,X,look=1. if T>w2 else 0.,a=dict(focus=1.,smile=.2),b=dict(smile=.9,joy=.4)),legs=k<1);scr(c,x+s*24,960-s*212,back((T-w2)/.35),s/1.35);c.resetMatrix()
+        kb=back((T-w3)/.35)
+        if kb>0:panel(c,1560,680,480,360,kb);c.save();c.clipRect(skia.Rect.MakeXYWH(1330,510,460,340));bar(c,1570,700,.72*kb,max(0,sin((T-w3)*3.))**.7);c.restore();label(c,'THE LEVER',1560,900,T-w3-.2,48)
     label(c,'FROM THE FRONT ROW',620,120,t-.2 if T<a else -1,72);[label(c,q,330,h,T-w if T>b else -1,52,bg=YE) for q,h,w in(('WALKING BACKWARD',190,w1),('WATCHING A SCREEN',270,w2),('SQUEEZING A BRAKE',350,w3))]
 # ================================================================ close
 def ic1(c):c.save();c.scale(.17,.17);dino(c,40,330,1.,1.,199.5);c.restore()

@@ -21,4 +21,5 @@ for n,(a,b,m,l,f) in A.items():
     try:im=Image.open(p).convert('RGB');im.load()
     except Exception:miss.append(n);im=Image.new('RGB',(1200,800),(150+n,)*3)
     im.thumbnail((1920,1920),1);im.save(o,quality=93,subsampling=0);C[str(n)]=dict(kind='REAL PHOTO',name=a,place=b,photo=f'card{n}.jpg',maker=m,licence=l,source=W+f if f else 'own drawing',crop=dict(dict(cx=.5,cy=.5,z=1.,fit=False),**CR.get(str(n),{})),sha256=hashlib.sha256(open(o,'rb').read()).hexdigest())
+if '5' in C:C['5'].update(kind='HISTORICAL PRINT',place='A steamship, print from about 1890 to 1900')
 json.dump(dict(video='s600w',cards=C),open('photos/cards.json','w'),indent=1);print('missing',miss)

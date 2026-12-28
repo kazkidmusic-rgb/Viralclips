@@ -7,7 +7,7 @@ def shop(c,t,a='2A3260',b='323C70'):dots(c,a,b,t);c.drawPath(ell(960,965,820,60)
 def float_(c,t,T):
     a=v(53)-.1;g=wd(53,'no glass')-.1;b=v(54)-.1;q=ve(54)+.35;shop(c,t);y=600+6*sin(t*1.4);stand(c,960,960,1.35);fay(c,1010,y,1.55,t)
     if T>a and T<b:u=T-a-.5;c.save();no(c,'NO STRING',400,330,T-a,64);no(c,'NO GLASS',400,450,T-g,64);c.restore()
-    label(c,'HANGING IN THE AIR',400,140,T-wd(52,'hanging') if T<a else -1,62);label(c,'WHAT’S HOLDING IT?',400,140,T-b,68,bg=YE);guess(c,T-q)
+    label(c,'HANGING IN THE AIR',400,140,T-wd(52,'hanging') if T<a else -1,62);label(c,'WHAT’S HOLDING IT?',400,140,T-b,68,bg=YE);label(c,'IDEA DRAWING, NOT TO SCALE',350,1000,t-.6,36,CR,bg=NV);guess(c,T-q)
 @shot(v(55)-.2)
 def magnet(c,t,T):
     b=wd(55,'pulling')-.1;d=wd(55,'hidden')-.1;shop(c,t);z=lerp(1.,1.04,sm(t/2.));cam_(c,z,960,560,960,575);y=600+6*sin(t*1.4);stand(c,960,960,1.35,see=sm((t-.3)/.5));field(c,1024,155,378,t,sm((T-b)/.5));fay(c,1010,y,1.55,t,mag=sm((T-d)/.4));c.resetMatrix();label(c,'MAGNET',1400,190+60,t-.4,60,bg=YE);label(c,'SECOND MAGNET',1420,450,T-d,60,bg=YE);label(c,'IDEA DRAWING, NOT TO SCALE',350,1000,t-.6,36,CR,bg=NV)
@@ -15,7 +15,7 @@ def magnet(c,t,T):
 def flyb(c,t,T):
     a=v(57)-.1;b=v(58)-.1;h=wd(58,'like a')-.1;w=wd(58,'with the')-.1
     if T<h:
-        shop(c,t);y=600+6*sin(t*1.4);stand(c,960,960,1.35);fay(c,1010,y,1.55,t);rec(c,'US PATENT 8,258,663 · SMOOT, SCHNUCKLE, FOR DISNEY · 2012',t-.4);label(c,'IT FLOATS',340,330,t-.3 if T<b else -1,70);T<b and T>wd(56,'patented') and (c.save(),c.translate(340,450),check_ok(c,T-wd(56,'patented'),50),c.restore());label(c,'NOT ENOUGH',340,580,T-a if T<b else -1,76,bg=YE);label(c,'NOW MAKE IT FLY',340,420,T-b,70,bg=YE)
+        shop(c,t);y=600+6*sin(t*1.4);stand(c,960,960,1.35);fay(c,1010,y,1.55,t);rec(c,'US PATENT 8,258,663 · SMOOT, SCHNUCKLE, FOR DISNEY · 2012',t-.4);label(c,'IT FLOATS',340,330,t-.3 if T<b else -1,70);T<b and T>wd(56,'patented') and (c.save(),c.translate(340,450),check_ok(c,T-wd(56,'patented'),50),c.restore());label(c,'NOT ENOUGH',340,580,T-a if T<b else -1,76,bg=YE);label(c,'NOW MAKE IT FLY',340,420,T-b,70,bg=YE);label(c,'IDEA DRAWING, NOT TO SCALE',1560,900,t-.6,36,CR,bg=NV)
     else:
         u=T-h;sky(c,[(0,'9AD6C4'),(400,'BDE6CE'),(760,'DDF2D8')]);[c.drawPath(ell(200+420*i,1100,300,170),pt('7DB86C')) for i in range(5)];c.drawPath(tube([(1500,1100),(1450,800),(1370,640)],[12,10,8],20),pt('4C8A56'));[c.drawPath(ell(1370+cos(q)*62,610+sin(q)*62,44,30,q),pt('E0517A')) for q in np.linspace(0,2*pi,6,endpoint=False)];c.drawCircle(1370,610,34,pt(YE));humb(c,900,600+7*sin(t*2),1.9,t);label(c,'WINGS: A BLUR',560,300,T-w,64);label(c,'BODY: ALMOST STILL',560,900,T-wd(58,'and the body'),64,bg=YE)
 def humb(c,x,y,s,t):
@@ -30,7 +30,7 @@ def tremble(c,t,T):
 @shot(v(62)-.2)
 def show_(c,t,T):
     b=wd(62,'with nothing')-.1;c.drawPaint(pt('8A5A7A'));[rect(c,i*160,-10,80,1100,'93648A') for i in range(13)];rect(c,-20,900,1960,200,'5A3A52');rr(c,620,760,700,40,10,pt('C98F5A'));rect(c,680,800,34,300,'A8703E');rect(c,1226,800,34,300,'A8703E');stand(c,952,756,.50);fay(c,970,622+2*sin(t*1.5),.58,t,wing=1.);u=T-b
-    pp(c,'w1',t,380,1120,1.75,KD[1],awe=(0.,(.4,.4,1.)),joy=(0.,(b-T+t+.9,.4,.8)),arm=((40,-20),(1.2,.5,(70,-120))),gaze=(1,-.1),lean=(.04,(1.,.5,.12)));pp(c,'w2',t,1540,1120,1.75,KD[0],-1,awe=(0.,(.9,.4,1.)),arm=((40,-20),(b-T+t,.6,(104,-86))),gaze=(1,-.1),lean=(.04,(b-T+t,.6,.10)));label(c,'NOTHING TOUCHES IT',800,120,T-b,80,bg=YE)
+    pp(c,'w1',t,380,1120,1.75,KD[1],awe=(0.,(.4,.4,1.)),joy=(0.,(b-T+t+.9,.4,.8)),arm=((40,-20),(1.2,.5,(70,-120))),gaze=(1,-.1),lean=(.04,(1.,.5,.12)));pp(c,'w2',t,1540,1120,1.75,KD[0],-1,awe=(0.,(.9,.4,1.)),arm=((40,-20),(b-T+t,.6,(104,-86))),gaze=(1,-.1),lean=(.04,(b-T+t,.6,.10)));label(c,'NOTHING TOUCHES IT',800,120,T-b,80,bg=YE);label(c,'IDEA DRAWING, NOT TO SCALE',960,1020,t-.4,36,CR,bg=NV)
 # ================================================================ 5 the ship
 card(ve(62)+.95,5)
 @shot(v(63)-.2)
@@ -53,7 +53,7 @@ def screw(c,t,T):
 def rough(c,t,T):
     b=v(72)-.1;s=wd(72,'support')-.1;r=8*sin(t*1.35);belowd(c,t,r);c.translate(900,890);c.rotate(-r*.0);c.translate(-900,-890);k=sm((T-s)/.6);d=70*t;horse(c,900,880,1.35,d,t)
     if k>0:P_=spline([(720,560),(740,700),(900,716),(1040,700),(1060,560)],40);c.drawPath(poly(P_[:max(2,int(40*k))],False),ln('E0703A',34));[c.drawLine(q,-60,q+0,570,ln('E8D9BC',9,k)) for q in(722,1058)]
-    c.resetMatrix();label(c,'ROUGH SEAS',800,120,t-.4 if T<b else -1,76);label(c,'A SUPPORT KEEPS IT STEADY',800,120,T-s,72,bg=YE)
+    c.resetMatrix();label(c,'ROUGH SEAS',800,120,t-.4 if T<b else -1,76);label(c,'SUPPORT INTENDED TO STEADY IT',800,120,T-s,66,bg=YE)
 @shot(v(73)-.2)
 def manger(c,t,T):
     b=v(74)-.1;belowd(c,t,2*sin(t*1.2));d=60*t if T<b else 60*(t)+130*max(0,T-b);eat=lerp(.9,0,sm((T-b)/.5));horse(c,640,900,1.4,d,t,eat=eat*(.92+.08*sin(t*7)),joy=1.);fill(c,poly([(1090,720),(1420,720),(1370,890),(1140,890)]),'7E5438',12,.2);[c.drawPath(tube([(1110+i*22,722),(1104+i*23+8*sin(i),676-14*(i%3))],[7,2]),pt('E8C860' if i%2 else 'D2A840')) for i in range(14)];label(c,'DINNER IS SERVED',800,132,t-.2 if T<b else -1,76)
@@ -103,15 +103,15 @@ def poles(c,t,T):
 def kite(c,t,T):
     b=wd(89,"there's a")-.1;k=wd(89,'kite')-.1;u=max(0,T-k);lake(c,t,60*t+230*max(0,u-.2));e=sm(u/.8);x=620;kx,ky=lerp(900,1270,e)+16*sin(t*1.7),lerp(900,330,e)+18*sin(t*2.1)
     if T>k:0
-    HO={};wader(c,'ki',t,x,985,1.65,out=HO,sail=1. if T>k else 0.,poles=T<k,relief=(0.,(.2,.4,.8),(k-T+t,.3,0.)),joy=(0.,(k-T+t+.3,.4,1.)),lean=(.16,(k-T+t,.5,-.22)),arm=((60,-60),(k-T+t,.3,(94,-92))),arm2=((56,-50),(k-T+t,.3,(94,-84))),gaze=(1,-.3))
-    if T>k:[c.drawLine(*map(float,HO['h'][i]),kx-30+d*50,ky+46,ln('FFFFFF',5)) for i,d in((0,-1),(1,1))];G(c,kx,ky,1.25,-14+6*sin(t*2));fill(c,smooth([(-150,40),(-110,-50),(0,-96),(110,-50),(150,40),(70,6),(0,20),(-70,6)],90),'E0453A',12,.2);[c.drawLine(q,-70+abs(q)*.4,q*.9,10,ln('FFCD40',10)) for q in(-60,0,60)];c.restore()
-    label(c,'TIRED OF WALKING?',560,120,t-.2 if T<k else -1,72);label(c,'ADD A KITE SAIL',560,120,T-k,80,bg=YE)
+    HO={};wader(c,'ki',t,x,985,1.65,out=HO,sail=1. if T>k else 0.,poles=True,relief=(0.,(.2,.4,.8),(k-T+t,.3,0.)),joy=(0.,(k-T+t+.3,.4,1.)),lean=(.16,(k-T+t,.5,-.22)),arm=(60,-60),arm2=(56,-50),gaze=(1,-.3))
+    if T>k:[(c.drawLine(X_,Y_,kx-30+d*70,ky+40,ln('FFFFFF',5)),c.drawCircle(X_,Y_,11,pt('3A4258')),c.drawCircle(X_,Y_,5,pt(YE))) for d,X_,Y_ in((-1,x+(44*.25+238*.62)*1.65,985-30*1.65*.62),(1,x+(-44*.25+238*.62)*1.65,985-16*1.65-30*1.65*.62))];G(c,kx,ky,1.25,-14+6*sin(t*2));fill(c,smooth([(-150,40),(-110,-50),(0,-96),(110,-50),(150,40),(70,6),(0,20),(-70,6)],90),'E0453A',12,.2);[c.drawLine(q,-70+abs(q)*.4,q*.9,10,ln('FFCD40',10)) for q in(-60,0,60)];c.restore()
+    label(c,'TIRED OF WALKING?',560,120,t-.2 if T<k else -1,72);label(c,'ADD A KITE SAIL',560,120,T-k,80,bg=YE);label(c,'IDEA DRAWING OF THE PROPOSAL',1540,1020,T-k-.4,36,CR,bg=NV)
 # ================================================================ 3 the tail
 card(ve(89)+.95,3)
 def sw_(u,f=7.):return sin(u*f)*max(0,min(1,u*3))
 @shot(v(90)-.2)
 def tail_(c,t,T):
-    a=v(91)-.1;n=wd(91,'and nobody')-.1;b=v(92)-.1;q=ve(92)+.35;dots(c,'2B4A5E','34566C',t);u=T-a;w=sw_(u)*(1-.0) if T>a and T<b+99 else .05*sin(t*1.5);w=w*(1-sm((T-a-1.6)/.5)) if T>a else w;w+=sw_(T-q)*(1-sm((T-q-1.2)/.5)) if T>q else 0;c.drawLine(1080,-20,1080,190,ln('8E95A8',14));tailp(c,1080,230,2.0,w,t=t);label(c,'PART OF A COSTUME',640,130,t-.3 if T<a else -1,72);label(c,'IT JUST WAGGED!',560,130,T-a if T<n else -1,80,bg=YE);T<b and no(c,'NO STRING',560,130,T-n,76);label(c,'WHAT IS SUPPOSED TO MOVE IT?',560,960,T-b,70,bg=YE);guess(c,T-q)
+    a=v(91)-.1;n=wd(91,'and nobody')-.1;b=v(92)-.1;q=ve(92)+.35;dots(c,'2B4A5E','34566C',t);u=T-a;w=sw_(u)*(1-.0) if T>a and T<b+99 else .05*sin(t*1.5);w=w*(1-sm((T-a-1.6)/.5)) if T>a else w;w+=sw_(T-q)*(1-sm((T-q-1.2)/.5)) if T>q else 0;(rr(c,1250,900,300,30,12,pt('3A4668')),rr(c,1384,190,32,716,12,pt('5A6A94')),rr(c,1100,212,310,36,14,pt('5A6A94')),rr(c,1100,212,310,12,6,pt('8E9CC4')));tailp(c,1080,230,2.0,w,t=t);label(c,'PART OF A COSTUME',640,130,t-.3 if T<a else -1,72);label(c,'IT JUST WAGGED!',560,130,T-a if T<n else -1,80,bg=YE);T<b and label(c,'NOBODY PULLED A STRING',560,130,T-n,70);label(c,'WHAT IS SUPPOSED TO MOVE IT?',560,960,T-b,70,bg=YE);guess(c,T-q)
 def rob(c,key,t,x,g,s,a,sig=0.,f=1,cols=COOL,glass=False,**p):
     """person in a costume with the tail and the headband; both sit exactly on the body"""
     import w
@@ -145,7 +145,7 @@ def gear(c,x,y,r,a,h):
     c.save();c.translate(x,y);c.rotate(math.degrees(a));[ (c.save(),c.rotate(45*i),rr(c,-r*.18,-r*1.22,r*.36,r*.5,5,pt(h)),c.restore()) for i in range(8)];c.drawCircle(0,0,r,pt(h));c.drawCircle(0,0,r*.38,pt('FFFFFF'));c.restore()
 @shot(v(97)-.2)
 def cool(c,t,T):
-    b=wd(97,'while')-.1;party(c,t,'4A2E5E');k=sw_(T-b,10.) if T>b else 0;pp(c,'c1',t,1330,1080,1.6,KD[0],-1,joy=(0.,(b-T+t+.6,.4,1.)),smile=1.,arm=((40,-20),(b-T+t+.7,.4,(60,-130))),gaze=(1,0));pp(c,'c2',t,1590,1080,1.6,KD[3],-1,joy=(0.,(b-T+t+.9,.4,1.)),smile=.8,arm=((40,-20),(b-T+t+1.,.4,(98,-100))),gaze=(1,.1));rob(c,'cl',t,700,1090,2.,k*1.2,glass=True,smile=(.5,(b-T+t+1.,.5,-.3)),lean=-.06,arm=(26,-20),head=(-.05,),bl=(99.,100.));label(c,'LOOKING COOL…',620,130,t-.3 if T<b else -1,76);label(c,'…WITH A WAGGING TAIL',660,130,T-b-.2,72,bg=YE)
+    b=wd(97,'while')-.1;party(c,t,'4A2E5E');k=sw_(T-b,10.) if T>b else 0;pp(c,'c1',t,1330,1080,1.6,KD[0],-1,joy=(0.,(b-T+t+.6,.4,1.)),smile=1.,arm=((40,-20),(b-T+t+.7,.4,(60,-130))),gaze=(1,0));pp(c,'c2',t,1590,1080,1.6,KD[3],-1,joy=(0.,(b-T+t+.9,.4,1.)),smile=.8,arm=((40,-20),(b-T+t+1.,.4,(98,-100))),gaze=(1,.1));rob(c,'cl',t,700,1090,2.,k*1.2,glass=True,smile=(.5,(b-T+t+1.,.5,-.3)),lean=-.06,arm=(26,-20),head=(-.05,),bl=(99.,100.));label(c,'LOOKING COOL…',620,130,t-.3 if T<b else -1,76);label(c,'…WITH A WAGGING TAIL',660,130,T-b-.2,72,bg=YE);label(c,'PROPOSED EXAMPLE',1010,1030,t-.4,38,CR,bg=NV)
 @shot(v(98)-.2)
 def long_(c,t,T):
     b=v(99)-.1;d=wd(99,'the patent')-.1;dots(c,'2F7F8A','388A95',t);n=14

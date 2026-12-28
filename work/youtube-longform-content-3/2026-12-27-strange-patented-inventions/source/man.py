@@ -42,7 +42,7 @@ class Man:
 def boot(c,p,a,h,L):
     c.save();c.translate(*map(float,p));c.rotate(math.degrees(a));fill(c,smooth([(-13,-14),(8,-16),(13,-3),(31,3),(36,14),(-15,15)],40),h,5,.28,light=L);c.drawPath(poly([(-16,13),(37,13),(37,18),(-16,18)]),pt(dk(h,.5)));c.restore()
 def draw(c,f,d,bare=False,hold=None):
-    K=d.C;P=f['P'];c.save();c.translate(float(d.wx(f['X'])),0);c.scale(d.s*d.flip,d.s);L=nz(np.array([LIGHT[0]*d.flip,LIGHT[1]]));far=lambda h:dk(h,.24);same=lambda h:h;hip,R=f['hip'],f['R'];B=lambda x,y:hip+R@np.array([x,y],float)
+    K=d.C;P=f['P'];c.save();c.translate(float(d.wx(f['X'])),0);c.scale(d.s*d.flip,d.s);L=nz(np.array([LIGHT[0]*d.flip,LIGHT[1]]));far=lambda h:dk(h,K.get('fard',.24));same=lambda h:h;hip,R=f['hip'],f['R'];B=lambda x,y:hip+R@np.array([x,y],float)
     def lg(k,o,q):
         (ft,a)=f['ft'][k];h0=hip+np.array([o,0]);kn,an=ik(h0,ft,L1,L2,1);boot(c,an,a,q(K['boot']),L);fill(c,tube([h0,(h0+kn)/2,kn,(kn+an)/2,an+(kn-an)*.08],[26,23,18,16.5,13],28),q(K['tro']),7,.26,light=L)
     def ar(o,ang,q,hand=None):

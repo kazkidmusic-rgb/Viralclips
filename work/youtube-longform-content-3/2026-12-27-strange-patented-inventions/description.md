@@ -27,7 +27,7 @@ CHAPTERS
 
 The people and the drawings are our own and simplified. A patent doesn't mean something was ever made, sold or worked well, and we don't say anything about whether a patent is still in force. The claims of the swing patent were cancelled in 2003. The voice is computer-made.
 
-PHOTOS (only cropped and resized)
+PHOTOS AND ONE HISTORICAL PRINT (only cropped and resized)
 #10 Stewart Butterfield, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Bookshelf.jpg
 #9 Al Silonov, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Drying_clothes.jpg
 #8 denisbin, CC0: https://commons.wikimedia.org/wiki/File:Belalie_North._Old_steel_ringed_wooden_bullock_cart_wheel_from_the_19th_century._(44257616134).jpg
@@ -38,6 +38,7 @@ PHOTOS (only cropped and resized)
 #3 Roswitha Budde, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Siberian_cat_tail.JPG
 #2 Mateusz Giełczyński, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Filipowice_-_swing_on_a_tree.jpg
 #1 epSos.de, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Beautiful_Chair_from_Wood.jpg
+#5 is a photochrom print from about 1890 to 1900: https://www.loc.gov/pictures/item/2002708357/
 Cropped photos keep their own licence. Licences: https://creativecommons.org/licenses/by/2.0/, https://creativecommons.org/licenses/by-sa/3.0/, https://creativecommons.org/publicdomain/zero/1.0/, https://creativecommons.org/licenses/by-sa/4.0/
 
 SOURCES
@@ -58,6 +59,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v2.mp4`
+- Video: `video-v3.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v2.srt`
+- English subtitles: `video-v3.srt`
