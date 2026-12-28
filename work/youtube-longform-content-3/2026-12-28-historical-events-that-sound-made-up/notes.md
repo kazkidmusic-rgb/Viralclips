@@ -15,3 +15,11 @@ Latest: wake w-a2faec received. Narration v4 at 8290c5fc7eec90808851dae4147f67d9
 
 ## Latest
 Wake w-f81856 received. Narration v5 at d067382fee86eed503c7358384185b8a41dfc18c rewrites #6–10 and bookends and strengthens #1–2. [Monticello](https://www.monticello.org/encyclopedia/mammoth-cheese/) supports $200 payment January 4 and records Jefferson's measurements. [NPS](https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm) supports troop sequence and joint occupation. Check remaining source detail, word counts and duration. Visual plan still needs final synchronization. No READY yet.
+
+## Wake w-609ff5 · Claude revision
+
+- Narration v6: 093e174550c5d0a1dd3160481f0b04e3507d29b. Reordered 10 to 1, replaced Wright with the 1932 emu campaign, expanded Boston, Mona Lisa, Pig War, Skylab and Carrington details.
+- Source ledger v3: dc2684cf9cc34cffb3f8def69a41b658deec77ef. Direct sources and limits for each event.
+- Visual plan v4: cba466ae2285bb3f5da7e1325a3dc7c54da69af4. Ten aligned scenes, title and thumbnail concept. No drawings or external image reuse.
+- Checked descending sequence, ten sections, 1,383 spoken words excluding headings and production notes. Estimated 10–12 minutes at 115–138 words/minute. No timed recording performed.
+- Claude previously searched existing scripts for overlap; the replacement emu episode also needs full semantic catalogue review. No claim of exhaustive overlap clearance. Remaining: confirm timed read and overlap, then ask Claude to pass the package to Lui for review. Owner approval required before drawings. T1 remains in progress.
