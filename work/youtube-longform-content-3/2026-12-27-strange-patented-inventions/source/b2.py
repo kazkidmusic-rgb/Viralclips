@@ -63,7 +63,7 @@ def manger(c,t,T):
 @shot(v(75)-.2)
 def atlantic(c,t,T):
     b=v(76)-.1;d=wd(76,"the patent doesn't")-.1
-    if T<b:dots(c,'2F7F8A','388A95',t);__import__('readable').paperp(c,960,600,1.15,t,back(t/.35),-2,fn=lambda c:(tread(c,0,60,.36,9,t*90,t,lambda c:horse(c,-10,0,.8,t*110,t)),),R=('No. 736,360','Apparatus for exercising horses','or other animals on shipboard'));T>wd(75,'granted') and stamp(c,'GRANTED 1903',960,820,T-wd(75,'granted'),110,GR)
+    if T<b:dots(c,'2F7F8A','388A95',t);__import__('readable').paperp(c,960,600,1.15,t,back(t/.35),-2,fn=lambda c:(tread(c,0,60,.36,9,t*90,t,lambda c:horse(c,-10,0,.8,t*110,t)),),R=('No. 736,360','Apparatus for exercising horses','or other animals on shipboard…'));T>wd(75,'granted') and stamp(c,'GRANTED 1903',975,950,T-wd(75,'granted'),110,GR)
     else:
         u=T-b;sky(c,[(0,'F2B98A'),(260,'F7CFA0'),(520,'FBE6C4')]);c.drawCircle(1500,560,120,pt('FFF3C8'));waves(c,t,700,'3E7A9A',18,1);x=lerp(420,1250,sm(u/6.5));tread(c,x,790+10*sin(t*1.6),.95,7,u*330,t,lambda c:horse(c,-10,0,.8,u*410,t,joy=1.),crank=0.);waves(c,t,800,'35708E',22,2);waves(c,t+2,930,'2C5F7C',24,3);label(c,'ACROSS THE ATLANTIC?',800,120,T-wd(76,'jogged') if T<d else -1,72);label(c,'THE PATENT DOESN’T SAY',800,120,T-d,76,bg=YE);label(c,'JUST OUR IMAGINATION',1560,1000,u-.5,38,CR,bg=NV)
 # ================================================================ 4 the long shoes

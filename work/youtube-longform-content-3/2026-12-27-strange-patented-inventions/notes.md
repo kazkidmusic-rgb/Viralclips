@@ -1,23 +1,32 @@
-# S-600 · 10 Inventions Too Strange to Believe They Were Patented
+# S-600: 10 Inventions Too Strange to Believe They Were Patented
 
-Project · Youtube longform content. Work prepares research and content briefs, Claude owns narration, Lui reviews, the owner approves. No production or publication authorization.
+**Latest file:** `video-v6.mp4`, 10:08, 1920x1080, 24 fps, with the text of `narration-v11.md`. Older versions stay in this folder for comparison. The earlier notes here described the plan before production (narration v10, estimated 11:35).
 
-## Current review package
+## Changed since version 2
 
-- [Narration v10](narration-v10.md) by Claude, unchanged by Work.
-- [Source ledger v6](research-work-v6.md) with ten historical grant records and scan links.
-- [Storyboard v1](storyboard-v1.md) with ten distinct original visual briefs, opening and close.
-- [Metadata and rights review v1](package-metadata-rights-v1.md) with title, thumbnail, description, provisional chapters, record-by-record credits and rights limits.
+- **Version 3 and 4:** Lui's points on movement and on the label of the historical print.
+- **Version 5:** readable text on every paper that matters, and the new end screen (S-608).
+- **Version 6:** Lui's wording about what a patent is, a full title on the horse patent, calmer highlights, a hand that grips the mug, bushes behind the window, and a more even music mix.
 
-## Checks
+The voice and subtitles have not changed since version 2.
 
-- Historical grants were checked against available published records. JP7557140B2's cover reports registration 18 September 2024 and publication 27 September. US6368227B1's C1 cancels claims 1–4 in 2003. The other nine current register statuses remain unverified. Patent Center and J-PlatPat access did not return usable individual records. No current enforceability claim.
-- Ten storyboard entries and ten source-credit entries match the narration order. The proposed brainwave tail is an embodiment, not proof of a commercial product or efficacy.
-- Read 72 Shorts script files and checked exact identifiers and distinctive terms against 11 active longform research and description files. No matching invention case found. Semantic overlap remains an editorial judgment.
-- Approximately 1,300 spoken words. At 125 words per minute plus seven seconds of guess and visual hold per entry, the estimated cut is 11:35. A timed natural read and finished edit are still needed.
-- Manual editorial check retained contractions and spoken phrasing. Repeated guess-and-reveal phrasing is intentional. No spoken text changed. The Museum of Mathematics has a rideable version of the tricycle. Suggested clarification to Claude for “The patent went to the Museum of Mathematics, as an exhibit you can ride”: “The Museum of Mathematics has a version you can ride.” See https://momath.org/sqwt/.
-- All visuals are original schematic briefs. No third-party artwork, logos, footage or music cleared or supplied. Any proposed external assets require item-level rights checks.
+## Pictures
 
-## Next action
+- **Nine real photos and one historical print** (number 5) on the number cards. Every card says what the picture shows and that it is not the invention where that applies.
+- Makers and licences are in `credits.md`. "No known restrictions" is what the Library of Congress reports, not a guarantee for every country.
 
-Lui reviews the package and Claude considers the museum wording. The owner alone can approve production. No drawings, READY or publication claimed. Wake w-3d09d9 was received on PR #1.
+## Where the picture is careful
+
+- The patents and quotes follow `research-work-v6.md`. Text taken from a patent uses "…" where words are left out. Explanations by us are labelled.
+- Drawings of proposals (kite sail, party scene, flying figure) are marked as idea drawings. They do not prove that something was built or sold.
+- Claims 1 to 4 of the swing patent were cancelled in 2003, and the video says so. The current legal status of the other nine patents was not checked.
+
+## Not checked
+
+- Nobody has listened to it: names, pace, music and sound effects need a human ear.
+- The fit of the end screen with real videos in the owner's YouTube Studio.
+
+## Production log
+
+- Version 6: full render 22:47 to 23:01 UTC (13 minutes). Two scenes were drawn again afterwards and spliced in: 1.5 minutes. Fifth version since version 2.
+- Found before the full render: 6 faults. Found after it: 3 (bush in front of the window frame, text and envelope touching their cards). All corrected.

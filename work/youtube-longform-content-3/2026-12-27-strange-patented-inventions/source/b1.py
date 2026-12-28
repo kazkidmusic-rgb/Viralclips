@@ -38,10 +38,10 @@ def sipper(c,key,t,x,sip,wet=0.,shelf=False,**p):
     """man who lifts the cup to his mouth; sip 0..1"""
     A=np.array([lerp(88,97,sip),lerp(-48,-100,sip)])
     def hold(c,h1,h2):
-        G(c,float(h1[0])-46,float(h1[1])-2,.135,-20*sip);cup(c,0,0,1.,side=1,ad=1. if shelf else 0.);c.restore()
+        G(c,float(h1[0])-36,float(h1[1])-2,.135,-20*sip);cup(c,0,0,1.,side=1,ad=1. if shelf else 0.);c.restore();x,y=map(float,h1);[c.drawPath(tube([(x+9,y-9+5.6*j),(x-1,y-10+5.6*j),(x-7,y-8+5.6*j)],[3.6,3.6,3.2]),pt(dk('F0BFA0',.05+.05*(j%2)))) for j in range(4)];c.drawPath(tube([(x+8,y-12),(x-3,y-15)],[4,3.4]),pt('F0BFA0'))
     pp(c,key,t,x,1500,3.5,MUS,hold=hold,arm=(tuple(A),),D=14,shade=False,**p)
 def cafe(c,t,wall='7A4A5E',st='84536A'):
-    c.drawPaint(pt(wall));[rect(c,i*160,-10,80,1100,st) for i in range(13)];rr(c,1180,240,470,420,20,pt('F4E8D4'));rr(c,1204,264,422,372,12,pt('9CD0EA'));[c.drawPath(ell(1300+170*i,640,150,90),pt('7DB86C')) for i in(0,1)];rect(c,1405,250,16,400,'F4E8D4');rect(c,-20,930,1960,200,'5B3626');rect(c,-20,920,1960,18,'8A5432')
+    c.drawPaint(pt(wall));[rect(c,i*160,-10,80,1100,st) for i in range(13)];rr(c,1180,240,470,420,20,pt('F4E8D4'));rr(c,1204,264,422,372,12,pt('9CD0EA'));c.save();c.clipRect(skia.Rect.MakeXYWH(1204,264,422,372));[c.drawPath(ell(1300+170*i,640,150,90),pt('7DB86C')) for i in(0,1)];c.restore();rect(c,1405,250,16,400,'F4E8D4');rect(c,-20,930,1960,200,'5B3626');rect(c,-20,920,1960,18,'8A5432')
 @shot(v(11)-.2)
 def keeps(c,t,T):
     b=wd(11,'out of')-.1;cafe(c,t);sip=sm((t-.3)/.7)*(1-sm((T-v(12)+.9)/.5));sipper(c,'kp',t,640,sip,shelf=True,smile=(.6,(1.6,.5,1.)),joy=(0.,(2.2,.5,.9)),gaze=(1,.35),lean=(.02,));t>.8 and steam(c,960,440,t,5,30,170,.35,.5,2);label(c,'IT KEEPS COFFEE OUT OF YOUR MUSTACHE',800,120,T-b,62,bg=YE)
@@ -193,8 +193,8 @@ def slip(c,x,y,s,t=0.,h='F4F6F8'):
     G(c,x,y,s);fill(c,smooth([(-86,30),(-90,-20),(-40,-44),(20,-40),(80,-10),(100,26),(60,42),(-60,42)],60),h,9,.16);c.drawPath(ell(-46,-24,36,14),pt('E0A0B0'));[fill(c,tube(spline([(24+22*i,-34),(14+22*i,-78),(2+22*i,-108-5*sin(t*4))],12),[8,13,5] if 0 else np.interp(np.linspace(0,1,12),[0,.5,1],[8,12,5])),h,4,.14) for i in(0,1)];c.drawCircle(66,-6,5,pt('17152E'));c.drawCircle(98,14,6,pt('E77C8A'));c.restore()
 @shot(v(51)-.2)
 def rabbit(c,t,T):
-    a=wd(51,'in an official')-.1;b=wd(51,"you'll find")-.1;d=wd(51,'the Monty')-.1;c.drawPaint(pt('6E4630'));[rect(c,-20,i*150,1960,6,'5E3A28') for i in range(8)];z=sm((T-b)/1.);cam_(c,lerp(1.+.012*min(t,5),1.25,z)+.006*max(0,min(5,T-b)),lerp(960,760,z),lerp(540,592,z));paperp(c,760,600,1.5,9.,1.,0,'UNITED STATES PATENT',fn=None) if 0 else None
-    rect(c,330,-60,880,1300,'FFFDF4');text(c,'UNITED STATES PATENT',770,120,64,NV);rect(c,380,150,780,6,NV);text(c,'OTHER PUBLICATIONS',770,240,46,'46507A')
+    a=wd(51,'in an official')-.1;b=wd(51,"you'll find")-.1;d=wd(51,'the Monty')-.1;c.drawPaint(pt('6E4630'));[rect(c,-20,i*150,1960,6,'5E3A28') for i in range(8)];z=sm((T-b+.3)/2.4);cam_(c,lerp(1.,1.12,z),lerp(960,860,z),lerp(540,532,z))
+    rect(c,330,-60,880,1300,'FFFDF4');text(c,'UNITED STATES PATENT',770,120,64,NV);rect(c,380,150,780,6,NV);text(c,'OTHER PUBLICATIONS',770,240,46,'46507A');rect(c,390,280+72*min(4.,max(0,t-.6)*1.05),760,62,'CDEBF6',sm((t-.4)/.6)*(1-sm((T-d+.5)/.7)))
     for i,q in enumerate(('Act One Costume novelty hats web page,','www.actonecostumes.net,','2 pages, Dec. 7, 2010.','Rees, Herbert, Mold Engineering','Second Edition, pp. 135-136, 2002.','','BunnySlippers.com webpage, 1 page, Dec. 15, 2010.','Tom Worsnopp, Hand Masters Reference Page,','8 pages, Dec. 20, 2010.')):text(c,q,410,326+72*i,min(42,42*720/max(1,font(42).measureText(q))),'46507A',1.,'l')
-    T<d and rect(c,390,246+72*min(4.,max(0,t-.6)*1.1),760,62,'9FD8EE',.45*sm((t-.5)/.3));k=sm((T-d)/.5);k>0 and rect(c,390,626,760*k,84,'FFE27A');text(c,'Monty Python Killer Rabbit Slippers',770,684,47,NV);c.resetMatrix();label(c,'THE LIST OF EARLIER WORK',1530,520,t-.3 if T<b else -1,54)
+    k=sm((T-d)/.9);k>0 and rect(c,390,626,760*k,84,'FFE27A');text(c,'Monty Python Killer Rabbit Slippers',770,684,47,NV);c.resetMatrix();label(c,'THE LIST OF EARLIER WORK',1530,520,t-.3 if T<b else -1,54)
     if T>d+.9:[slip(c,1636+136*j,850-26*abs(sin(t*4+j)),.88*back((T-d-.9)/.4),t) for j in(0,1)]

@@ -37,6 +37,9 @@ if not os.path.exists('auto.pkl'):
 Cu=[(t+(.10 if n in('pop','drip','plop','thud','shutter','stamp') else .04),n,g,p,q) for t,n,g,p,q in pickle.load(open('auto.pkl','rb'))+cues.cues(T0)];Cu=[(t-(.10 if n in('pop','drip','plop','thud','shutter','stamp') else .04)+.03,n,g,p,q) for t,n,g,p,q in Cu]
 MAN=[c[0] for c in cues.cues(T0)];Cu=[c for c in Cu if c[1]!='pop' or all(abs(c[0]-m)>.6 for m in MAN)]
 sx=sfx.mix(N,Cu)
+# no jumps: the slow level of the music may still rise and fall, but never at once
+from scipy.ndimage import gaussian_filter1d as gf
+h_=480;q_=(mus**2).mean(1)[:N//h_*h_].reshape(-1,h_).mean(1);L_=10*np.log10(gf(q_,34)+1e-7);md=np.median(L_);G_=gf(np.clip((md-L_)*.8,-8,16),28);mus*=10**(np.interp(np.arange(N),(np.arange(len(G_))+.5)*h_,G_)/20)[:,None]
 mus/=np.sqrt((mus**2).mean());vr=np.sqrt((vo[abs(vo)>.02]**2).mean());v=vo*.74;mg=.74*vr*10**(-12.5/20);fade=(np.clip(tt/.8,0,1)*np.clip((D-tt)/3.,0,1))[:,None]
 SG=.74*vr*10**(SFX_DB/20)/.1                       # an effect of gain 1 peaks SFX_DB relative to the voice
 bg=mus*mg*duck[:,None]+fx*.42*(.6+.4*duck[:,None])+sx*SG*(.72+.28*duck[:,None]);

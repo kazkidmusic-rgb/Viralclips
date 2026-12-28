@@ -24,6 +24,7 @@ def serious(c,t,T):
         u=T-sh_;jungle(c,t);yl=u>.7;an=.5*sin(t*2.3);swing(c,960,-40,640,an,1.5,{**SP[0],'mood':'yell' if yl else 'joy'},t,cos(t*2.3));x=960+sin(an)*640;y=cos(an)*640-40-300;yl and echo(c,x,y+40,(u*.7)%1.3,360,YE,10);label(c,'YOU MAY SHOUT LIKE TARZAN',760,960,u-.1,66,bg=YE)
     else:
         jungle(c,t,1.);panel(c,960,520,1240,420,back((T-q)/.4),'FFFDF4');T>q+.3 and text(c,'A REAL QUOTE',960,400,54,'8A93B8')
+        T>q+.3 and T<qq and [c.drawCircle(890+70*j,560+9*sin(t*4-j*.9),15,pt(NV,.35+.4*max(0,sin(t*4-j*.9)))) for j in range(3)]
         if T>qq:text(c,'“Actual jungle forestry',960,520,104,NV,sm((T-qq)/.3));text(c,'is not required.”',960,634,104,NV,sm((T-qq-.7)/.3))
         rec(c,'US PATENT 6,368,227 · STEVEN OLSON · 2002',T-q-.3)
 def jungle(c,t,dim_=0.):
@@ -137,7 +138,7 @@ def closing(c,t,T):
     if T<b:
         for i in range(10):x=230+365*(i%5);y=440+370*(i//5);k=back((t-.1-.07*i)/.3);k>0 and tile(c,i,x,y,k);T>wd(139,'every one') and (c.save(),c.translate(x+100,y+100),check_ok(c,T-wd(139,'every one')-.07*i,36),c.restore())
         label(c,'EVERY ONE IS REAL',800,110,T-wd(139,'and every'),76,bg=YE)
-    elif T<d:__import__('readable').paperp(c,520,600,1.2,9.,back((T-b)/.35),-2,fn=lambda c:gearq(c,t),R=('This paper protects an idea.','It is no proof of sales','and no quality test.'));no(c,'EVER SOLD?',1240,430,T-wd(140,'it was ever'),76) if 0 else None;label(c,'A PATENT DOESN’T MEAN…',1240,330,T-b-.2,64);label(c,'…IT WAS SOLD',1240,500,T-wd(140,'it was ever'),76,bg=YE);label(c,'…IT WORKED WELL',1240,650,T-w,76,bg=YE)
+    elif T<d:__import__('readable').paperp(c,520,600,1.2,9.,back((T-b)/.35),-2,fn=lambda c:gearq(c,t),R=('A patent describes a','claimed invention.','It is not proof of','sales or quality.'));label(c,'PAPER: OUR OWN EXPLANATION',1240,820,9.,40);no(c,'EVER SOLD?',1240,430,T-wd(140,'it was ever'),76) if 0 else None;label(c,'A PATENT DOESN’T MEAN…',1240,330,T-b-.2,64);label(c,'…IT WAS SOLD',1240,500,T-wd(140,'it was ever'),76,bg=YE);label(c,'…IT WORKED WELL',1240,650,T-w,76,bg=YE)
     else:
         label(c,'IT MEANS SOMEBODY…',760,130,T-d-.05,76,bg=YE)
         for i in range(4):k=back((T-d-.05-.07*i)/.35);k>0 and (c.save(),c.translate(290+450*i,560),c.scale(k,k),rr(c,-195,-215,390,430,30,pt('FFFFFF',.14)),c.restore())
@@ -147,8 +148,8 @@ def closing(c,t,T):
             panel(c,x,y,390,430,k,YE if i==3 else 'FFFFFF')
             if u>.25:
                 if i==0:sqw(c,x,y,80,.2);c.drawPath(tube([(x+150,y-150),(x+62,y-62)],[14,14]),pt('E0703A'));c.drawPath(poly([(x+74,y-70),(x+66,y-78),(x+44,y-44)]),pt(NV))
-                elif i==1:[scrib(c,x-140,y-120+56*j,(270,240,270,190,250)[j],u-.25-.12*j,j+2,'46507A',1.,7) for j in range(5)]
-                elif i==2:env(c,x+60*sin(t*2),y,1.05,6*sin(t*3))
+                elif i==1:[text(c,s_[:max(0,int((u-.25-.16*j)*70))],x-160,y-130+58*j,44,'46507A',1.,'l') for j,s_ in enumerate(('A square wheel can','roll smoothly on a','track of small','round humps. Each','corner drops','into a dip.'))]
+                elif i==2:env(c,x+14*sin(t*2),y,1.05,4*sin(t*3))
                 else:stamp(c,'YES',x,y,u-.25,150,GR)
             label(c,s,x,860,u-.2,50 if i<3 else 48,bg='FFFFFF')
 def gearq(c,t):b2.gear(c,-60,20,66,t*.8,'E0703A');b2.gear(c,40,50,44,-t*1.2,'8E7BEA')

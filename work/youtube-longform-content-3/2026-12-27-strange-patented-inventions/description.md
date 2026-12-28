@@ -33,7 +33,7 @@ PHOTOS AND ONE HISTORICAL PRINT (only cropped and resized)
 #8 denisbin, CC0: https://commons.wikimedia.org/wiki/File:Belalie_North._Old_steel_ringed_wooden_bullock_cart_wheel_from_the_19th_century._(44257616134).jpg
 #7 Spring9910, CC BY-SA 4.0: https://commons.wikimedia.org/wiki/File:Stainless_steel_wire_rope.jpg
 #6 Jeffrey Betts, CC0: https://commons.wikimedia.org/wiki/File:Blue_Sky_with_Clouds.jpg
-#5 Library of Congress, No known restrictions: https://commons.wikimedia.org/wiki/File:RMS_Campania.jpg
+#5 Library of Congress, No known restrictions: https://www.loc.gov/pictures/item/2002708357/
 #4 Menswear Market, CC BY 2.0: https://commons.wikimedia.org/wiki/File:Wingtips.jpg
 #3 Roswitha Budde, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Siberian_cat_tail.JPG
 #2 Mateusz Giełczyński, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Filipowice_-_swing_on_a_tree.jpg
@@ -59,6 +59,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v5.mp4`
+- Video: `video-v6.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v5.srt`
+- English subtitles: `video-v6.srt`
