@@ -27,7 +27,7 @@ def news(c,x,y,s,title,date,R,t,k,r=0.):
     c.save();c.translate(float(x),float(y));c.scale(s*k,s*k);c.rotate(r);rect(c,-268,-348,560,740,NV,.2);rect(c,-280,-360,560,740,'F3E7CC');text(c,title,0,-278,74,'3A3030');rect(c,-250,-256,500,5,'3A3030');text(c,date,0,-216,34,'6B5C50');rect(c,-250,-202,500,3,'3A3030');rows_(c,R,0,-196,490,t,al='m');c.restore()
 RED='FFB3A6'
 # words of the Donation of Constantine; Latin from the edition used by Coleman, English is our own translation
-LAT=[('“quam Romanam urbem,',44),('et omnes Italiae seu',44),('occidentalium regionum',44),('provincias…”',44),None,('OUR TRANSLATION',30,'8A5A32'),('“the city of Rome and all',40),('the provinces of Italy or',40),('the western regions…”',40)]
+LAT=[('“quam Romanam urbem,',44),('et omnes Italiae seu',44),('occidentalium regionum',44),('provincias…”',44),None,('OUR TRANSLATION',30,'8A5A32'),('“the city of Rome and all',40),('the provinces of Italy and',40),('the western regions…”',40)]
 def two(t=9.,t1=None):
     """two real words from the text; t1 = when they are marked"""
     m=(lambda w,q:(w,58,None,RED,w,t1+q)) if t1 is not None else (lambda w,q:(w,58))

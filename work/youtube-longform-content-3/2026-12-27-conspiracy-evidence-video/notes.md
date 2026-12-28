@@ -1,65 +1,28 @@
-# S-596: 10 Famous Myths, Hoaxes & Conspiracy Theories Explained, version 4 (test version)
+# S-596: 10 Famous Myths, Hoaxes & Conspiracy Theories Explained
 
-`video-v4.mp4`: 11:04, 1920x1080, 24 fps. Narration v5, no sentence changed.
+**Latest file:** `video-v8.mp4`, 11:04, 1920x1080, 24 fps. Older versions stay in this folder for comparison.
 
-## Changed in version 4 (Lui's tips on version 3)
+## Changed since version 4
 
-- **2:35:** small label "ILLUSTRATION OF REPORTS" at Loch Ness.
-- **Music:** the opening hit, the rhythm and speed, and the way to the short hush now differ per claim, so they don't get predictable.
-- Nothing else changed. Narration and picture times are the same.
+- **Version 5 and 6:** real sizes for people, papers, the skull, the statue and the telescope. Nothing overlaps that shouldn't.
+- **Version 7:** nobody walks over the tent at 7:21. Every paper that is shown large has readable text. New end screen (S-608).
+- **Version 8:** labels only. Exact translation at 8:19, the right time in both labels at 8:54, arrows on the red words, and DRAWN EXAMPLE or MADE-UP EXAMPLE wherever an invented paper returns.
 
-## Changed in version 3
+The voice, music and subtitles have not changed since version 4.
 
-- **New music.** Each claim opens with a hit and builds up with low and short strings. Just before the answer the music goes quiet. The evidence gets calm, clear chords with a light walking pulse, about 8 dB softer than the claim.
-- **Faces that fit (S-603)** in 11 scenes: curiosity, amazement and concentration. No fear at a debunked claim, except mild unease at Loch Ness (2:35) and in the last figures of the rumor scene (6:03). See `review-v3/before-after-small.jpg` (left version 2, right version 3).
-- Narration, labels and photo cards are the same as in version 2.
-- This is a test version. The owner hasn't chosen the music direction yet (the S-595 test).
+## Sources for the words on the papers
 
-## Changed in version 2 (Lui's review of version 1)
+- **Moon hoax of 1835:** [Library of Congress](https://blogs.loc.gov/folklife/2014/08/the-great-moon-hoax/)
+- **Area 51:** [CIA](https://www.cia.gov/stories/story/ask-molly-what-really-went-on-at-area-51/)
+- **Cardiff Giant:** [American Antiquarian Society](https://www.americanantiquarian.org/Findingaids/cardiff_giant_scrapbook.pdf)
+- **Donation of Constantine:** [Latin text](https://history.hanover.edu/texts/vallapart1.html) and [Valla's Discourse](https://history.hanover.edu/texts/vallapart2.html). The English line is our own translation.
+- Summaries, newspapers and letters marked SUMMARY, DRAWN EXAMPLE or MADE-UP EXAMPLE are ours. They are not real documents.
 
-- **3:51:** the label now says "NO EVIDENCE OF MORE FREQUENT DISAPPEARANCES".
-- **7:10:** the card of the Cardiff Giant now says "Historical photo, negative c. 1910–15", credit Bain News Service.
-- **Credits:** the Library of Congress record is linked, and the color correction of 2017 in the Groom Lake file is named.
-- Narration, sound and all other scenes are the same as in version 1.
+## Pictures
 
-## The pictures
-
-All scenes are new drawings. Nothing is taken from the Bermuda or flat-earth Shorts.
-
-- **Pink label "THE CLAIM", green label "THE EVIDENCE".** A drawing that shows a false claim also says so: "DRAWING OF THE CLAIM" for the built face on Mars and the Moon landing studio, "MADE UP" over the Moon story of 1835.
-- **Apollo:** right after the claim it says "THE LANDINGS HAPPENED". Then six landings, 2,196 samples, about 382 kilograms. Jodrell Bank is shown with Apollo 11 only.
-
-## Where the evidence has limits
-
-- **Loch Ness:** three cards say what the study can't tell: how big an eel is, what each witness saw, and that it caught every animal.
-- **Bermuda Triangle:** a count is not a rate. The numbers in that scene (4 of 20 trips, 1 of 5 trips) are ours and say "our example numbers".
-- **Area 51:** "NOT EVERY SIGHTING HAS A KNOWN FLIGHT". The secret site was real, and that alone does not make every story true.
-
-## Checked in the finished MP4
-
-- **Texts (Playwright):** 379 checked, none on the logo or outside the margins.
-- **Thumbnail:** 1280 x 720, readable at 168 x 94 pixels.
-- **Sound:** -15.9 LUFS, LRA 2.8, peak -2.6 dBFS. No black gaps.
-- **Still pictures:** no stretch of 2.5 seconds or longer in which nothing moves.
-- **Chapters:** each time was checked with a frame (`review-v1/chapters.jpg`).
-- **Speech recognition:** all 114 sentences followed. The differences are the spelling of names and numbers and a few endings.
-- **Words with two pronunciations:** "record" as a verb was wrong in two sentences and was recorded again.
-
-## Photos
-
-Each picture was opened and checked. The card on screen says what it is: a real photo, an old print, an old drawing or a fresco. Three choices differ from the photo review:
-
-- **#6, second picture (2001):** the listed file `Cydonia_hres.jpg` is a processed scan of a picture from 1998 according to its own page. The video uses NASA picture PIA03225 of 8 April 2001, with its date.
-- **#5:** the listed photo does not say where it was taken from. It is replaced by a photo of Groom Lake from an aircraft (Doc Searls, CC BY 2.0).
-- **#3:** the listed file is very small. It is replaced by a photo from the Library of Congress. The year 1869 is written on it, but the negative dates from about 1910 to 1915.
-
-Both Mars pictures are only cropped. In the video and on the thumbnail they carry their year and source. The model with the moving sun at 5:15 is our own and says "our own model, not Mars".
-
-## Good to know
-
-- NASA's own site can't be opened from here, so the two Mars pictures come from Wikimedia Commons, with NASA's picture numbers on their pages.
-- The public domain status of the old pictures can differ per country.
+Makers and licences are in `credits.md`. For the Cardiff photo the Library of Congress says it knows of no restrictions. That is no guarantee for every country, and the same goes for the other old pictures.
 
 ## Not checked
 
-- Nobody has listened to it. The owner should listen for the names Otago, Oakley, Valla and Jodrell Bank.
+- Nobody has listened to it. The owner should listen for Otago, Oakley, Valla and Jodrell Bank. `final-check-v8.md` lists the words that speech recognition heard differently.
+- The fit of the end screen with real videos in the owner's YouTube Studio.

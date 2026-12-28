@@ -62,6 +62,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v7.mp4`
+- Video: `video-v8.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v7.srt`
+- English subtitles: `video-v8.srt`
