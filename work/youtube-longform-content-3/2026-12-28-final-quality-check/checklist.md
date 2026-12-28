@@ -11,10 +11,15 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 - Is een maat belangrijk voor het verhaal, dan komt hij uit een bron en staat die maat in de lijst. Anders staat er "not to scale" bij.
 - **Een uitvergroot voorwerp** zit in een duidelijk kader of ligt op een tafel. Het zweeft niet los naast een persoon.
 
+- **Papier heeft echte tekst.** Is een krant, brief, kaart of ander voorwerp met tekst groot in beeld of wordt het aangewezen, dan staat er echte, leesbare tekst op. Kleine papieren op de achtergrond mogen strepen houden. Is de tekst van onszelf, dan staat dat erbij. (Eigenaar, S-596.)
+- **Alles staat ergens op.** Niets hangt los in de lucht zonder tafel, plank, haak of hand.
+- **Deuren passen:** iemand kan rechtop door de deur, en een deur is open als er iemand doorheen gaat.
+
 ## 2. Beweging
 
 - Bekijk de hele gemaakte video met elke 2 seconden een beeld. Dat is een eerste ronde.
 - Bekijk daarna elke overgang, elke loop en elk moment waarop iets wordt vastgepakt met elke 0,1 tot 0,25 seconde een beeld. Kijk naar begin, midden en eind van de beweging.
+- Volg elke wandelaar van begin tot eind. Niemand loopt over of door een tent, auto, tafel of ander voorwerp heen. (Eigenaar, S-596.)
 - Niets loopt door elkaar: geen handen door voorwerpen, geen tekst over gezichten, handen of voeten.
 - Wat iemand vasthoudt, blijft in de hand. Wat op de grond hoort, raakt de grond.
 - Lichamen kloppen, en niets springt.
@@ -44,6 +49,12 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 
 - In de lijst staat apart wat alleen gemeten is en wat een mens echt beluisterd heeft.
 - Heeft nog niemand geluisterd, dan staat dat ook in het bericht aan de eigenaar.
+
+## 7. Eindscherm
+
+- Elke nieuwe video krijgt het vaste eindscherm van S-608 (`2026-12-28-youtube-end-screens`): twee videoplekken onderaan, de abonneerknop rechtsboven.
+- De drie plekken staan minstens 5 seconden volledig in beeld.
+- In het bericht staat dat de eigenaar de knoppen zelf in YouTube Studio op de plekken zet.
 
 ## De ingevulde lijst
 
