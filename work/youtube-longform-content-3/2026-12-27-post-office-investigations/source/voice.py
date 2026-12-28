@@ -1,7 +1,7 @@
 """one section per process: v_<i>.npy + json; then join"""
 import re,json,sys,numpy as np,soundfile as sf
-SAY={'Ingenbleek':'ˈɪŋənblˌeɪk','Georg':'ɡˈeɪɔːɹɡ','Herzog':'hˈɜːtsɔːɡ','Streich':'stɹˈaɪk','Fahy':'fˈeɪhi','Ennis':'ˈɛnɪs','Spokane':'spoʊkˈæn','A. B. Potter':'ˈeɪ bˈiː pˈɑːɾɚ','St. Louis':'sˌeɪnt lˈuːɪs'}
-YR={'1950':'nineteen fifty','1897':'eighteen ninety-seven','1912':'nineteen twelve','1909':'nineteen oh nine','1924':'nineteen twenty-four','1979':'nineteen seventy-nine','2009':'two thousand nine','2020':'twenty twenty','2024':'twenty twenty-four','2026':'twenty twenty-six'}
+SAY={'Ingenbleek':'ˈɪŋənblˌeɪk','Georg':'ɡˈeɪɔːɹɡ','Herzog':'hˈɜːtsɔːɡ','Streich':'stɹˈaɪk','Fahy':'fˈeɪhi','Ennis':'ˈɛnɪs','Spokane':'spoʊkˈæn','A. B. Potter':'ˈeɪ bˈiː pˈɑːɾɚ','Hamilton':'hˈæməltən','McClendon':'məklˈɛndən','Callahan':'kˈæləhæn','Rondout':'ɹˈɑːndaʊt','Melcroft':'mˈɛlkɹɔft','St. Louis':'sˌeɪnt lˈuːɪs'}
+YR={'1911':'nineteen eleven','1950':'nineteen fifty','1897':'eighteen ninety-seven','1912':'nineteen twelve','1909':'nineteen oh nine','1924':'nineteen twenty-four','1979':'nineteen seventy-nine','2009':'two thousand nine','2020':'twenty twenty','2024':'twenty twenty-four','2026':'twenty twenty-six'}
 rx=re.compile('('+'|'.join(sorted(map(re.escape,SAY),key=len,reverse=True))+')(?![a-z])');SR=24000
 txt=open('nar.txt').read();secs=re.split(r'^\[(.+?)\]\s*$',txt,flags=re.M)[1:];S=list(zip(secs[::2],secs[1::2]))
 def rec(ix):

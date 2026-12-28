@@ -18,12 +18,15 @@ def ik(a,b,l1,l2,s=1):
     v=b-a;d=min(np.linalg.norm(v),l1+l2-.5);h=math.atan2(v[1],v[0]);q=math.acos(max(-1,min(1,(l1*l1+d*d-l2*l2)/(2*l1*d))));e=a+l1*np.array([cos(h-s*q),sin(h-s*q)]);u=nz(b-a);return e,a+u*d
 class Man:
     def __init__(s,x0,dist,ground=lambda x:0.,sc=1.,flip=1,pose=None,wind=(-70,60),warm=1.5,seed=5,cols=None,hatless=False):
-        s.x0,s.d,s.g,s.s,s.flip,s.pose,s.wind=x0,dist,ground,sc,flip,pose or(lambda t:{}),wind;s.C={**C,**(cols or{})};s.hatless=hatless;s.t=-warm;s.F=[];g=np.random.default_rng(seed);s.n=8;s.L=g.uniform(95,140,s.n);s.off=np.linspace(-1,1,s.n);s.ph=g.uniform(0,.9,s.n);f=s.fr(s.t);r,d=s.roots(f);s.h=Chains(r,d,s.L,13,7.5,1.1,.42)
+        s.x0,s.d,s.g,s.s,s.flip,s.pose,s.wind=x0,dist,ground,sc,flip,pose or(lambda t:{}),wind;s.still=max(abs(dist(q)-dist(0.)) for q in(1.,3.,6.,10.,20.))<1;s.C={**C,**(cols or{})};s.hatless=hatless;s.t=-warm;s.F=[];g=np.random.default_rng(seed);s.n=8;s.L=g.uniform(95,140,s.n);s.off=np.linspace(-1,1,s.n);s.ph=g.uniform(0,.9,s.n);f=s.fr(s.t);r,d=s.roots(f);s.h=Chains(r,d,s.L,13,7.5,1.1,.42)
     def wx(s,l):return s.x0+s.flip*s.s*l
     def gy(s,l):return s.g(s.wx(l))/s.s
     def fr(s,t):
         P=dict(lean=.05,head=0.,arm=None,arm2=None,crouch=0.,hat=0.,blink=0.,gaze=(1,0),jump=0.);P.update(s.pose(t));X=s.d(t);v=(s.d(t+.02)-s.d(t-.02))/.04;m=min(1,abs(v)/160);ft=[]
-        for k in(0,1):x,l,a=foot(X,k);ft.append((np.array([x-X,s.gy(x)-l-P['jump']-15]),a))
+        for k in(0,1):
+            x,l,a=foot(X,k)
+            if s.still:x=X+(x-X)*.42;l=a=0.          # someone who stands still stands, instead of stopping in the middle of a step
+            ft.append((np.array([x-X,s.gy(x)-l-P['jump']-15]),a))
         base=(s.gy(X-45)+s.gy(X+45))/2;low=max(q[0][1] for q in ft);y=min(base-15,low)-HH-P['jump']+P['crouch']*78+4*sin(4*pi*X/LC+.6)*m+1.2*sin(t*2.1)
         slope=(s.gy(X+60)-s.gy(X-60))/120;le=P['lean']+.07*m-.25*slope;hip=np.array([-P['crouch']*26,y]);R=rot(le);nk=hip+R@np.array([2,-112.]);return dict(P=P,X=X,m=m,ft=ft,hip=hip,le=le,R=R,nk=nk,ha=P['head']+.02*sin(t*1.6),t=t)
     def roots(s,f):
@@ -39,7 +42,7 @@ class Man:
 def boot(c,p,a,h,L):
     c.save();c.translate(*map(float,p));c.rotate(math.degrees(a));fill(c,smooth([(-13,-14),(8,-16),(13,-3),(31,3),(36,14),(-15,15)],40),h,5,.28,light=L);c.drawPath(poly([(-16,13),(37,13),(37,18),(-16,18)]),pt(dk(h,.5)));c.restore()
 def draw(c,f,d,bare=False,hold=None):
-    K=d.C;P=f['P'];c.save();c.translate(float(d.wx(f['X'])),0);c.scale(d.s*d.flip,d.s);L=nz(np.array([LIGHT[0]*d.flip,LIGHT[1]]));far=lambda h:dk(h,.24);same=lambda h:h;hip,R=f['hip'],f['R'];B=lambda x,y:hip+R@np.array([x,y],float)
+    K=d.C;P=f['P'];c.save();c.translate(float(d.wx(f['X'])),0);c.scale(d.s*d.flip,d.s);L=nz(np.array([LIGHT[0]*d.flip,LIGHT[1]]));far=lambda h:dk(h,K.get('fard',.24));same=lambda h:h;hip,R=f['hip'],f['R'];B=lambda x,y:hip+R@np.array([x,y],float)
     def lg(k,o,q):
         (ft,a)=f['ft'][k];h0=hip+np.array([o,0]);kn,an=ik(h0,ft,L1,L2,1);boot(c,an,a,q(K['boot']),L);fill(c,tube([h0,(h0+kn)/2,kn,(kn+an)/2,an+(kn-an)*.08],[26,23,18,16.5,13],28),q(K['tro']),7,.26,light=L)
     def ar(o,ang,q,hand=None):

@@ -189,9 +189,9 @@ def silh(c,x,y,s,h='2A2440',long=True,q=True,t=9.):
     G(c,x,y,s);c.drawPath(smooth([(-150,0),(-138,-110),(-56,-158),(56,-158),(138,-110),(150,0)],50),pt(h));c.drawPath(tube([(0,-190),(0,-140)],[30,34]),pt(h));c.drawPath(ell(0,-258,68,82),pt(h));long and (c.drawPath(ell(0,-290,84,64),pt(h)),c.drawPath(ell(0,-356,36,30),pt(h)));q and question(c,0,-246,130,t/.4);c.restore()
 def hand(c,x,y,s,f=1,skin='F0BFA0',missing=False,r=0.,cuff='6E4A3A'):
     """a hand with fingers around a cup or on the counter, seen from above"""
-    G(c,x,y,s,r);c.scale(f,1);fill(c,tube([(-300,40),(-120,20)],[70,62]),cuff,10,.2);fill(c,tube([(-130,20),(-60,10)],[46,50]),skin,6,.18);L=[(-70,-44,66,-92),(-10,-58,150,-84),(0,-22,176,-26),(0,16,160,34),(-14,52,118,84)]
+    G(c,x,y,s,r);c.scale(f,1);fill(c,tube([(-300,40),(-120,20)],[70,62]),cuff,10,.2);fill(c,tube([(-130,20),(-60,10)],[46,50]),skin,6,.18);L=[(-70,-44,*((-18,-128) if missing else (66,-92))),(-10,-58,150,-84),(0,-22,176,-26),(0,16,160,34),(-14,52,118,84)]
     for i,(a,b,d,e) in enumerate(L):
-        if i==1 and missing:fill(c,tube([(a,b),(a+34,b-6)],[25,22]),skin,5,.18);continue
+        if i==1 and missing:fill(c,tube([(a,b),(a+36,b-5),(a+76,b-10)],[26,25,23],14),skin,5,.18);c.drawPath(poly(spline([(a+62,b-24),(a+72,b-10),(a+64,b+6)],8),False),ln(dk(skin,.2),4));continue
         fill(c,tube([(a,b),((a+d)/2,(b+e)/2-5),(d,e)],[26,23,20],14),skin,5,.18);c.drawPath(ell(d+4,e-1,11,12),pt(lt(skin,.45)))
     fill(c,smooth([(-90,-50),(0,-76),(34,-20),(26,50),(-20,84),(-90,66)],60),skin,8,.18);c.restore()
 def foots(c,P_,n,h='A9BCD6',s=1.):
