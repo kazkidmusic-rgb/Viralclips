@@ -1,49 +1,29 @@
-# S-595: 10 True Survival Stories That Sound Impossible, version 2
+# S-595: 10 True Survival Stories That Sound Impossible
 
-`video-v2.mp4`: 10:14, 1920x1080, 24 fps, 87 MB. Narration v6 with one sentence changed.
+**Latest file:** `video-v5.mp4`, 10:03, 1920x1080, 24 fps, with the approved text of `narration-v9.md`. Older versions stay in this folder for comparison.
 
-## Changed after the review of version 1
+## Changed since version 2
 
-- **9:09, the sentence about 138 days.** Old: "With overturned boats for shelter, the twenty-two men waited one hundred and thirty-eight days before rescue." New: "The twenty-two men survived one hundred and thirty-eight days on Elephant Island, using overturned boats for shelter." On screen it now also says "On the island: 15 April - 30 August 1916".
-- **Chapters** now start when the number is on screen (see `review-v2/chapters.jpg`).
-- Everything else is the same.
+- **Version 3:** new voice recording, suspense music, faces that fit the story, and the owner's chosen script.
+- **Version 4:** rescuers and Mawson hang from the body, boats float, a hand writes on the hat, papers have readable text, new end screen (S-608).
+- **Version 5:** the title at 1:46 is clear of the rescuers, a clear cut at 7:46, a calmer zoom at 3:26 and a calmer change to the end screen.
 
-## The pictures
+The voice, music and subtitles have not changed since version 3.
 
- All scenes are new drawings; every story has its own landscape, weather and light.
+## Pictures
 
-## Checked in the finished MP4
-
-- **Texts (Playwright):** 260 checked, none on the logo or outside the margins.
-- **Thumbnail:** 1280 x 720, readable at 168 x 94 pixels.
-- **Sound:** -15.7 LUFS, LRA 3.1, peak -2.4 dBFS. No black gaps.
-- **Still pictures:** one stretch in which almost nothing moves, 3.1 seconds at 1:58 (looking down into the drop; only small stones fall).
-- **Speech recognition:** all 111 sentences heard right, except the spelling of some names. "Sol Duc" is spoken as "sol duck".
-- **Words with two pronunciations:** "records" as a verb and "coordinate" were wrong and were recorded again.
+- **Seven real photos** on the cards of #9 to #3. Every card says what the photo shows, and that it is not the rescue site where that applies.
+- **Three own drawings** on the cards of #10, #2 and #1, marked ORIGINAL ILLUSTRATION. The photos used there before had uncertain rights outside the United States.
+- Makers and licences are in `credits.md`. "Public domain" is no guarantee for every country.
 
 ## Where the picture is careful
 
-- The people are drawings, not portraits. The video says so on screen at 0:27.
-- Nothing is filled in where the source is silent: the days Jerren Fisher spent alone, the recovery of the climber on Denali and what exactly helped Edilberto Lopez are shown as empty lines in a report.
-- Fisher's week starts with "...", because the source does not say on which day he went missing.
-- Maps are sketches and say so.
-- Sol Duc: fall on Saturday, overdue on Sunday, search on Tuesday, rescue on Wednesday.
-- No blood and no invented conversations.
-
-## Photos
-
-Ten real photos, each opened and checked. Every card says what the photo shows, and four say that it is not the rescue site. Two differ from the photo review: 
-
-- **#9:** the listed file shows a visitor center. It is replaced by a photo of Echo Canyon itself (CC BY-SA 2.0).
-- **#1:** replaced by Frank Hurley's photo of the real group on 24 April 1916, waving goodbye to the boat (public domain, State Library of New South Wales).
-
-See `credits.md`.
-
-## Good to know
-
-- **138 days:** this is the number in the approved script and on the Australian Antarctic Program's page about Frank Wild. The reviewer opened that page and confirmed the number. It counts from 15 April to 30 August 1916 with both days included. Another page of the Antarctic Program gives a shorter time for living under the boats, so the video does not say that the boats sheltered them the whole time.
-- The public domain status of the old photos can differ per country.
+- The people are drawings, not portraits. Maps are sketches.
+- **The hat (#7):** the hiker wrote on it, as told in the [CBS interview](https://www.cbsnews.com/news/hiker-found-in-miracle-rescue/) and the [press conference](https://www.youtube.com/watch?v=jnkOyH1w4v4). The words shown are ours, labelled OUR OWN WORDS.
+- **Mawson (#2):** the fall and the climbs follow the [Australian Antarctic Division](https://mawsonshuts.antarctica.gov.au/cape-denison/mawsons-fatal-journey/hanging-by-a-thread/). How it looked is our drawing, labelled ILLUSTRATION. It is not climbing advice.
+- **138 days (#1):** counted from 15 April to 30 August 1916, both days included.
 
 ## Not checked
 
-- Nobody has listened to it. The owner should listen for the names.
+- Nobody has listened to it. `final-check-v5.md` lists the words that speech recognition heard differently.
+- The fit of the end screen with real videos in the owner's YouTube Studio.

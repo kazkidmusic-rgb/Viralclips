@@ -107,7 +107,7 @@ def z_ropes(c,t,T):
         td=.25*i+2.5;ed=(700,700,520,470)[i];y=lerp(-160-130*i,ed,sm((t-.25*i)/2.6));x=(800,165,1010,700)[i];q=sm((t-td)/.5) if i<2 else 0.;s=(.95,.95,.8,.8)[i];S_=dict(SR_[i%3],nopack=1)
         c.drawLine(x+20*s,-200,x+20*s,y-120*s,ln('FFE08A',5));c.save();c.translate(0,y-702);pers(c,'zd%d'%i,t,x,702,s,S_,hat=True,f=1,crouch=(.62,(td,.5,0.)) if i<2 else .62,head=.1,gaze=(-1,.4),smile=.4,arm=(46,-120),arm2=(40,-86),bl=(1.2+.3*i,3.));q<1 and c.drawLine(x+20*s,-120*s+702,x+20*s,702-(150-46*(1-q))*s,ln('FFE08A',5));c.restore()
     [pers(c,'zr%d'%i,t,(330,560)[i],702,.95,(ZB,ZA)[i],hat=True,gaze=(1,-1),head=-.16,joy=(0.,(.9,.4,.8)),arm=((40,-20),(1.+.2*i,.4,(56,-160))),bl=(1.6,3.2)) for i in(0,1)]
-    c.restore();vign(c,.35);label(c,'FOUR RESCUERS COME DOWN',760,130,t-.4,72,bg=YE)
+    c.restore();vign(c,.35);label(c,'FOUR RESCUERS',1600,470,t-.4,70,bg=YE);label(c,'COME DOWN',1600,580,t-.6,70,bg=YE)
 @shot(v(31)-.2)
 def z_over(c,t,T):
     b=v(32)-.1;c.save();cam_(c,1.06,960,560);sky(c,[(0,'9FD4EC'),(180,'A86444')]);[c.drawLine(880+q,200,890+q,1000,ln('96563A',10)) for q in(90,220,330)];c.drawPath(poly([(-60,1250),(-60,130),(860,140),(880,400),(862,700),(884,1050),(890,1250)]),pt('D27A48'));c.drawPath(poly([(1240,1250),(1260,700),(1230,300),(1260,-60),(2000,-60),(2000,1250)]),pt('B65A38'));[c.drawPath(poly(spline([(-60,240+i*120),(400,226+i*120),(872,250+i*120)],12),False),ln('BE6A3C',8)) for i in range(7)];rect(c,-60,124,924,14,'EDB080');rect(c,860,1010,420,200,'E2A878')

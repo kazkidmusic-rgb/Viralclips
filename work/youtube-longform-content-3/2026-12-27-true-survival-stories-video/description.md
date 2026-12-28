@@ -43,6 +43,7 @@ SOURCES
 #9 https://www.nps.gov/zion/learn/news/sarholiday.htm
 #8 https://www.nps.gov/bibe/learn/news/missing-hiker-found.htm
 #7 https://www.nps.gov/jotr/learn/news/rosenthal5.htm
+#7 (the hat) https://www.cbsnews.com/news/hiker-found-in-miracle-rescue/
 #6 https://www.nps.gov/mora/learn/news/sar-3-2-2020.htm
 #5 https://www.nps.gov/olym/learn/news/overduehikerfound.htm
 #4 https://www.nps.gov/olym/learn/news/search-for-overdue-backpacker-missing-for-a-week-ends-with-a-rescue.htm
@@ -55,6 +56,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v4.mp4`
+- Video: `video-v5.mp4`
 - Thumbnail: `thumbnail-v4.jpg`
-- English subtitles: `video-v4.srt`
+- English subtitles: `video-v5.srt`

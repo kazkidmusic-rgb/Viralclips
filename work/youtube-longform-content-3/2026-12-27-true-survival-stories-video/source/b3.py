@@ -95,6 +95,8 @@ def m_hang(c,t,T):
     if T<e:h=0.
     elif T<f:p=T-e;h=.62*sm(p/1.1)-.58*sm((p-1.35)/.35)
     else:p=T-f;h=lerp(lerp(.04,.7,sm(p/.8))-.28*sm((p-.85)/.25),1.,sm((p-1.2)/max(.3,g-f-1.2)))
+    if T>=g:   # a clear cut: a close view on the ice, he sits well away from the edge and the sledge
+        u=T-g;c.save();cam_(c,1.04+.02*u,900,760);antar(c,t,.2,.35);cut_(c,900);crev(c,1690,300,900);hsled(c,1290,904,1.35);hooded(c,'mo',t,640,900,1.6,pose=P(crouch=.98,head=(.3,(u*0+t-u+.5,.7,-.05)),gaze=(1,.1),arm=(34,-40),bl=(1.,)));c.restore();blow(c,t,40,'FFFFFF',.5,900,0,260);vign(c,.4);label(c,'HE’S OUT',1240,150,u,104,bg=GR);label(c,'ILLUSTRATION',1700,1010,9,38);return
     c.save();cam_(c,1.02+.05*sm(t/8),1000,475);antar(c,t,.35,.0);rect(c,-60,300,2040,1000,'DCE8F8');rect(c,-60,300,2040,14,'FFFFFF');[c.drawPath(poly(spline([(-60,430+i*120),(500,418+i*120),(1000,440+i*120),(1980,424+i*120)],24),False),ln('C2D4EE',7)) for i in range(7)];crev(c,1080,430,300);S=.62;sx_=lerp(560,815,sl);jit=0. if T<b or T>d else 2*sin(t*40)
     hsled(c,sx_,302+jit,S);c.drawLine(sx_+70,282,906,300,ln('5E4634',4));y=lerp(300+510,310,h);sw=16*sin(t*1.3)*(1-h);x=1010 if 0 else 960+sw
     if h<.995:
@@ -211,4 +213,5 @@ def most(c,t,T):
 def tell(c,t,T):
     olym(c,t);pers(c,'te',t,480,1000,1.75,HK,arm=((40,-20),(.4,.4,(94,-130))),smile=1.,bl=(1.,3.));panel(c,1230,480,860,280,back((t-.1)/.4));t>.4 and text(c,'I’LL REMEMBER NO. _',1230,512,84,NV);label(c,'TELL US IN THE COMMENTS',1230,760,t-.3,62,bg=YE)
 @shot(ending.start(wd(174,'join')))
-def outro(c,t,T):ending.draw(c,t)
+def outro(c,t,T):
+    _=8;ending.draw(c,t)
