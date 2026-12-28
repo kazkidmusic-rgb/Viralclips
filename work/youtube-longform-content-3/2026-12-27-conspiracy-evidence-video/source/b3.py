@@ -9,7 +9,18 @@ def dug(c,t,T):
     label(c,'CARDIFF, NEW YORK, 1869',800,120,t-.4 if T<wd(76,'was unc')+.6 else -1,72,bg=YE);label(c,'A HUGE FIGURE IN THE GROUND',800,120,T-wd(76,'was unc')-.6,68)
 @shot(v(77)-.2)
 def show(c,t,T):
-    farm(c,t);tent(c,1250,980,1.35,t);[dot_man(c,180+118*i+20*t,890+14*(i%2),2.3,h,t,0,step=t*5+i) for i,h in enumerate(('4A5A7A','7A4A5A','5E6E4E','8A6A4A','6E7A8A','9A5A4A'))];label(c,'“A REMARKABLE FIND”',800,120,t-.2,76);badge(c,'claim',t-.4)
+    from math import sin
+    farm(c,t);X,Y,Z=1230,980,1.75                       # the tent stands with its open side to the left: people go in there and are gone behind the cloth
+    c.save();c.translate(X,Y);c.scale(Z,Z);c.drawPath(ell(0,2,360,20),pt(NV,.18));c.drawPath(poly([(-330,0),(-330,-150),(-292,-182),(-120,-182),(-120,0)]),pt('2E2230'));c.restore()
+    L=X-330*Z                                           # left edge of the tent
+    P_=[(k,L+40-118*k+58*t) for k in range(9)];C_=('4A5A7A','7A4A5A','5E6E4E','8A6A4A','6E7A8A','9A5A4A','4A5A7A','8A6A4A','5E6E4E')
+    c.save();c.clipRect(skia.Rect.MakeLTRB(-50,0,L+112*Z,1080));[dot_man(c,x,968,2.3,C_[k],t,0,step=t*5+k*1.3) for k,x in reversed(P_) if x<L+140*Z];c.restore()
+    c.save();c.translate(X,Y);c.scale(Z,Z);H_=('F6EEDC','D9583E')
+    for k in range(5):c.drawPath(poly([(0,-420),(-220+k*110,-150),(-110+k*110,-150)]),pt(H_[(k+1)%2]));rect(c,-220+k*110,-152,111,152,('E8DEC8','BF4A34')[(k+1)%2])
+    c.drawPath(poly([(0,-420),(-330,-150),(-220,-150)]),pt(H_[0]));c.drawLine(-328,0,-328,-152,ln('6B4E36',9))   # roof above the open side, with its pole
+    c.drawPath(poly([(-222,-150),(-222,0),(-196,0),(-206,-80)]),pt('8E3226'))
+    c.drawLine(0,-420,0,-500,ln('6B4E36',8));c.drawPath(poly([(0,-498),(45,-490+8*sin(t*4)),(90,-494),(90,-452),(45,-448+8*sin(t*4)),(0,-452)]),pt('FFCD40'));c.restore()
+    label(c,'“A REMARKABLE FIND”',700,120,t-.2,76);badge(c,'claim',t-.4,1380)
 def carve(c,t,x=560,y=640):
     giant(c,x,y,.8);man_(c,'cv',t,x+20,y+10,.95,OLD[3],pose=lambda q:dict(gaze=(-1,.8),arm=(70,-30-40*abs(sin(q*5))),lean=.12));spark(c,x-40,y-120,(t*1.0)%1.25*.8,'FFFFFF',n=6,R=70)
 def tools(s,x,tip,t):
@@ -31,15 +42,15 @@ def october(c,t,T):
     cut_(c,t,0.);q=sm(t/1.6);c.drawPath(poly([(640,560),(1280,560),(1256,800),(664,800)]),pt('6E4A34'));c.save();c.clipRect(skia.Rect.MakeLTRB(400,550,1500,lerp(560,804,q)));c.drawPath(poly([(640,560),(1280,560),(1256,800),(664,800)]),pt('4A3228'));giant(c,960,790,.62);c.restore();[man_(c,'oc%d'%i,t,x,566,.78,OLD[i],f=(1,1,-1)[i],pose=P(awe=(0.,(.5+.3*i,.4,1.)),smile=.2,gaze=(1,.6),arm=((40,-20),(.6+.3*i,.4,(92,-150 if i!=1 else -70))),bl=(1.4,3.))) for i,x in enumerate((300,520,1400))];label(c,'OCTOBER 1869: “DISCOVERED”',800,120,t-.2,74,bg=YE)
 @shot(v(80)-.2)
 def guide_(c,t,T):
-    dots(c,'B9D8D2','A9CCC5',t);guide(c,'gg',t,360,s=1.5,at=(.9,));board(c,980,560,600,740,back(t/.35));report(c,984,552,.94,t,back(t/.4),7,title='GUIDE');k=back((t-1.6)/.35);k>0 and (c.save(),c.translate(1555,560),c.scale(k*.4,k*.4),rr(c,-500,-260,1000,440,60,pt('FFFFFF')),giant(c,0,60,.9),c.restore());label(c,'THE DISCOVERY WAS STAGED',800,120,t-.5,74,bg=YE);badge(c,'ev',t-.7,1400)
+    dots(c,'B9D8D2','A9CCC5',t);guide(c,'gg',t,360,s=1.5,at=(.9,));board(c,980,560,600,740,back(t/.35));__import__('readable').rep(c,984,552,.94,t,back(t/.4),'SUMMARY',[('Made of gypsum',50),('Carved in 1868',50),('Secretly buried in 1868',50),('“Found” in October 1869',50),None,('American Antiquarian',38,'6B5C50'),('Society',38,'6B5C50')]);k=back((t-1.6)/.35);k>0 and (c.save(),c.translate(1555,560),c.scale(k*.4,k*.4),rr(c,-500,-260,1000,440,60,pt('FFFFFF')),giant(c,0,60,.9),c.restore());label(c,'THE DISCOVERY WAS STAGED',800,120,t-.5,74,bg=YE);badge(c,'ev',t-.7,1400)
 @shot(v(81)-.2)
 def press(c,t,T):
     b=wd(81,'including')-.1;d=wd(81,'record the')-.1;dots(c,'5E3E4E','6A4858',t)
-    for i,x in enumerate((380,960,1540)):a=t-.4*i;paper(c,x,590,.78,('THE NEWS','JOURNAL','GAZETTE')[i],('GIANT FOUND','THE GIANT?','IS IT REAL?')[i],a,back(a/.35),(-4,2,4)[i],date='1869' if i!=1 else 'DECEMBER 1869');i==1 and pulse(c,970,430,190,40,T-b-.4,'E0453A')
-    label(c,'PAPERS FROM THAT TIME',800,110,t-.4 if T<b else -1,70);label(c,'DECEMBER 1869',800,110,T-b if T<d else -1,76,bg=YE);label(c,'THEY RECORD THE CONTROVERSY',800,110,T-d,68,bg=YE);label(c,'DRAWN PAPERS',1690,1010,t-.6,40)
+    for i,x in enumerate((380,960,1540)):a=t-.4*i;__import__('readable').news(c,x,590,.78,('THE NEWS','JOURNAL','GAZETTE')[i],'1869' if i!=1 else 'DECEMBER 1869',((('A GIANT',84),('IS DUG UP',84),None,('Farm in Cardiff,',56),('New York',56)),(('WHO MADE',84),('THE GIANT?',84),None,('People argue',56),('about the find',56)),(('IS IT REAL?',84),None,('Some say yes.',56),('Some say it is',56),('a trick.',56)))[i],a,back(a/.35),(-4,2,4)[i]);i==1 and T>b+.4 and c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x-140,394,280,46),12,12),ln('E0453A',9,min(1,(T-b-.4)*4)))
+    label(c,'PAPERS FROM THAT TIME',800,110,t-.4 if T<b else -1,70);label(c,'DECEMBER 1869',800,110,T-b if T<d else -1,76,bg=YE);label(c,'THEY RECORD THE CONTROVERSY',800,110,T-d,68,bg=YE);label(c,'DRAWN EXAMPLES',1690,1010,t-.6,40)
 @shot(v(82)-.2)
 def saying(c,t,T):
-    b=v(83)-.1;dots(c,'F2D9A8','EACF9A',t);k=back(t/.35);paper(c,480,560+6*sin(t*1.5),.86,'THE NEWS','GIANT FOUND',t,k,-3+1.8*sin(t*1.2),date='1869');label(c,'WHAT PEOPLE SAID',480,960,t-.5,60);q=back((T-b)/.35);panel(c,1360,560,780,440,q);q>.8 and (giant(c,1350,650,.78),lens(c,1090+520*(.5+.5*sin((T-b)*.9-1.4)),590,88,lambda c:(c.drawPaint(pt('FFFFFF')),c.save(),c.translate(1090+520*(.5+.5*sin((T-b)*.9-1.4)),590),c.scale(1.7,1.7),c.translate(-(1090+520*(.5+.5*sin((T-b)*.9-1.4))),-590),giant(c,1350,650,.78),c.restore()),1,NV,True));label(c,'WHAT THE OBJECT SHOWS',1360,960,T-b-.3,60,bg=EVD);label(c,'CHECK ONE AGAINST THE OTHER',800,120,T-b-.5,70,bg=YE)
+    b=v(83)-.1;dots(c,'F2D9A8','EACF9A',t);k=back(t/.35);__import__('readable').news(c,480,560+6*sin(t*1.5),.86,'THE NEWS','1869',(('A GIANT',84),('IS DUG UP',84),None,('Farm in Cardiff,',56),('New York',56)),t,k,-3+1.8*sin(t*1.2));label(c,'WHAT PEOPLE SAID',480,960,t-.5,60);q=back((T-b)/.35);panel(c,1360,560,780,440,q);q>.8 and (giant(c,1350,650,.78),lens(c,1090+520*(.5+.5*sin((T-b)*.9-1.4)),590,88,lambda c:(c.drawPaint(pt('FFFFFF')),c.save(),c.translate(1090+520*(.5+.5*sin((T-b)*.9-1.4)),590),c.scale(1.7,1.7),c.translate(-(1090+520*(.5+.5*sin((T-b)*.9-1.4))),-590),giant(c,1350,650,.78),c.restore()),1,NV,True));label(c,'WHAT THE OBJECT SHOWS',1360,960,T-b-.3,60,bg=EVD);label(c,'CHECK ONE AGAINST THE OTHER',800,120,T-b-.5,70,bg=YE)
 @shot(v(84)-.2)
 def lines2(c,t,T):
     b=v(85)-.1;d=v(86)-.1;dots(c,'2E4A66','365474',t);X=lambda m:260+m*62           # months since January 1868
@@ -48,16 +59,16 @@ def lines2(c,t,T):
     if T>b:
         q=sm((T-b)/.9);c.drawLine(260,740,260+1400*q,740,ln('FFFFFF',10));label(c,'WHAT REALLY HAPPENED',570,610,T-b-.1,52,bg=EVD);u=T-wd(85,'carving')+.1
         for m,s,z,off in((4,'CARVED',0,0),(10.5,'BURIED, 1868',.6,0),(21.5,'DUG UP',1.2,0)):u_=u-z;u_>0 and (c.drawCircle(X(m),740,30*back(u_/.3),pt(EVD)),label(c,s,X(m),830,u_-.1,54))
-        q>.9 and u>1.6 and c.drawLine(X(21.5),420,X(21.5),700,ln(YE,6))
+        q>.9 and u>1.6 and c.drawLine(X(21.5),520,X(21.5),700,ln(YE,6))
     label(c,'SAME FIGURE, TWO VERY DIFFERENT STORIES',860,985,T-d,60,bg=YE);label(c,'TWO TIMELINES' if 0 else 'PUT IT ON A TIMELINE',800,120,t-.2,72,bg=YE)
 # ================================================================ 2 the Donation of Constantine
 card(ve(86)+.45,2)
 @shot(v(87)-.2)
 def grant(c,t,T):
-    rome(c,t);sheet(c,1010,668,.30,1,-3,t=9,seal=True);rr(c,1080,560,280,420,20,pt('B8863E'));rr(c,1110,590,220,300,16,pt('B5332F'));man_(c,'em',t,1220,1000,1.45,dict(ped('B5332F','C9B9A4'),tro='F3E7CF'),f=-1,pose=P(arm=(92,-60),bl=(1.6,4.4)));c.save();c.translate(1220,1000-1.45*352);k_=1;[c.drawPath(ell(d*40*cos(q),-20*0-34*sin(q)+0,13,7,d*(50-30*q)),pt('7AA84E')) for d in(-1,1) for q in(.1,.6,1.1)];c.restore();q=0;k=back((t-1.)/.4);k>0 and (board(c,360,510,500,620,k),sheet(c,360,500,.84*min(1,k),1,-2,t=t-1.2,seal=True));man_(c,'rc',t,815,1000,1.35,ped('F3E7CF','6B5644'),pose=P(arm=((40,-20),(1.4,.5,(96,-58))),gaze=(1,-.1),bl=(1.3,3.9)));label(c,'“A GIFT FROM THE EMPEROR”',800,110,t-.8,72);badge(c,'claim',t-1.,1500)
+    rome(c,t);sheet(c,1010,668,.30,1,-3,t=9,seal=True);rr(c,1080,560,280,420,20,pt('B8863E'));rr(c,1110,590,220,300,16,pt('B5332F'));man_(c,'em',t,1220,1000,1.45,dict(ped('B5332F','C9B9A4'),tro='F3E7CF'),f=-1,pose=P(arm=(92,-60),bl=(1.6,4.4)));c.save();c.translate(1220,1000-1.45*352);k_=1;[c.drawPath(ell(d*40*cos(q),-20*0-34*sin(q)+0,13,7,d*(50-30*q)),pt('7AA84E')) for d in(-1,1) for q in(.1,.6,1.1)];c.restore();q=0;k=back((t-1.)/.4);k>0 and (board(c,360,510,500,620,k),__import__('readable').parch(c,360,500,.84*min(1,k),1,-2,__import__('readable').LAT,t-1.2,seal=True));man_(c,'rc',t,815,1000,1.35,ped('F3E7CF','6B5644'),pose=P(arm=((40,-20),(1.4,.5,(96,-58))),gaze=(1,-.1),bl=(1.3,3.9)));label(c,'“A GIFT FROM THE EMPEROR”',800,110,t-.8,72);badge(c,'claim',t-1.,1500)
 @shot(v(88)-.2)
 def valla(c,t,T):
-    b=wd(88,'by examining')-.1;study(c,t);man_(c,'va',t,600,1090,1.75,ped('4A2F5E','3A2A22'),pose=P(focus=(1.,(b-T+t+1.6,.5,0.)),curious=(0.,(b-T+t+1.6,.5,1.)),smile=.1,head=.1,gaze=(1,.6),lean=(.05,(.8,.6,.12)),arm=((60,-30),(b-T+t+.3,.5,(92,-60))),bl=(1.4,4.,6.8)));rect(c,820,872,1140,300,'6A3E26');rect(c,800,852,1160,30,'B87A48');fill(c,poly([(930,850),(1130,850),(1160,866),(910,866)]),'F2DFB4',0,0);[c.drawLine(950+i*4,853+i*4,1112+i*6,853+i*4,ln('8A6E4C',2)) for i in range(3)];c.drawLine(1035,846,1060,740,ln('F4EBD6',6));board(c,1090,440,500,550,1.);sheet(c,1090,434,.74,1,2,t=9,seal=True);T>b and lens(c,1080+70*sin((T-b)*1.1),420+50*sin((T-b)*.7),90,lambda c:(c.drawPaint(pt('F2DFB4')),[rr(c,950+(i%2)*30,340+i*46,300-(i%3)*60,22,10,pt('8A6E4C')) for i in range(6)]),back((T-b)/.35),'C9973E',True);label(c,'LORENZO VALLA, CENTURIES LATER',800,1000 if 0 else 90,t-.4 if T<b else -1,64,bg=YE);label(c,'HE CHECKS THE LANGUAGE',800,90,T-b if T<wd(88,'historical') else -1,70,bg=YE);label(c,'AND THE HISTORICAL DETAILS',800,90,T-wd(88,'historical'),68,bg=YE);badge(c,'ev',T-b-.3,1240)
+    b=wd(88,'by examining')-.1;study(c,t);man_(c,'va',t,600,1090,1.75,ped('4A2F5E','3A2A22'),pose=P(focus=(1.,(b-T+t+1.6,.5,0.)),curious=(0.,(b-T+t+1.6,.5,1.)),smile=.1,head=.1,gaze=(1,.6),lean=(.05,(.8,.6,.12)),arm=((60,-30),(b-T+t+.3,.5,(92,-60))),bl=(1.4,4.,6.8)));rect(c,820,872,1140,300,'6A3E26');rect(c,800,852,1160,30,'B87A48');fill(c,poly([(930,850),(1130,850),(1160,866),(910,866)]),'F2DFB4',0,0);[c.drawLine(950+i*4,853+i*4,1112+i*6,853+i*4,ln('8A6E4C',2)) for i in range(3)];c.drawLine(1035,846,1060,740,ln('F4EBD6',6));board(c,1090,440,500,550,1.);__import__('readable').parch(c,1090,434,.74,1,2,__import__('readable').two());T>b and lens(c,lerp(1030,lerp(1050,1140,sm((T-b-2.6)/1.4)),sm((T-b-1.7)/.6)),lerp(331,441,sm((T-b-1.7)/.6)),104,lambda c:(c.drawPaint(pt('F2DFB4')),__import__('readable').big(c,lerp(1030,lerp(1050,1140,sm((T-b-2.6)/1.4)),sm((T-b-1.7)/.6)),lerp(331,441,sm((T-b-1.7)/.6)),1090,434,.74,2)),back((T-b)/.35),'C9973E',True);label(c,'LORENZO VALLA, CENTURIES LATER',800,1000 if 0 else 90,t-.4 if T<b else -1,64,bg=YE);label(c,'HE CHECKS THE LANGUAGE',800,90,T-b if T<wd(88,'historical') else -1,70,bg=YE);label(c,'AND THE HISTORICAL DETAILS',800,90,T-wd(88,'historical'),68,bg=YE);badge(c,'ev',T-b-.3,1240)
 @shot(v(89)-.2)
 def anach(c,t,T):
     b=v(90)-.1;d=wd(90,'and Valla')-.1;dots(c,'3E5A4A','486654',t);k=sm(t/1.);c.drawLine(220,600,220+1480*k,600,ln('FFFFFF',14))
@@ -66,15 +77,15 @@ def anach(c,t,T):
     q=T-wd(89,'impossible')+.2;q>0 and T<b+9 and (lambda z:(c.drawLine(X(330)-70*z,340,X(330)+70*z,480,ln('E0453A',22)),c.drawLine(X(330)+70*z,340,X(330)-70*z,480,ln('E0453A',22))))(sm(q/.25));u=T-b;k=back((u-.3)/.35);k>0 and (c.save(),c.translate(X(750),410),c.scale(k,k),sheet(c,0,0,.42,1,3+3*sin(t*1.2+1),t=9,seal=True),c.restore());label(c,'WRITTEN IN THE 700s',X(750)-60,770,u-.4,58,bg=EVD);label(c,'WORDS FROM THE WRONG TIME',800,120,t-1.2 if T<b else -1,72);label(c,'AN EIGHTH-CENTURY FORGERY',800,120,u if T<d else -1,74,bg=YE);label(c,'THE LANGUAGE DIDN’T FIT THE EMPEROR’S ERA',800,120,T-d,60,bg=YE);badge(c,'ev',u-.2)
 @shot(v(91)-.2)
 def clue_(c,t,T):
-    b=v(92)-.1;d=wd(92,'while containing')-.1;dots(c,'E6CFA6','DCC396',t);sheet(c,820,570,1.25,back(t/.4),-1,t=t,lines=9,hot=((3,'E0453A'),(6,'E0453A')) if T>d else (),seal=False);u=t-.8;x,y=(700+260*(.5+.5*sin(u*.9)),420+300*(.5+.5*cos(u*.6)));T<d and lens(c,x,y,110,lambda c:(c.drawPaint(pt('F2DFB4')),[rr(c,x-140,y-70+i*62,260-(i%2)*70,30,14,pt('8A6E4C')) for i in range(3)]),back(u/.35),NV,True)
-    label(c,'THE CLUE WAS IN THE TEXT',800,110,t-.2 if T<b else -1,74,bg=YE);label(c,'IT CAN LOOK OLD…',800,110,T-b if T<d else -1,76);label(c,'…AND STILL USE LATER WORDS',800,110,T-d,70,bg=YE);T>d and [arrow(c,(1480,p),(1130,p2),'E0453A',sm((T-d-.4)/.5)) for p,p2 in((500,500),(720,712))];label(c,'FROM A LATER TIME',1560,610,T-d-.6,54)
+    b=v(92)-.1;d=wd(92,'while containing')-.1;dots(c,'E6CFA6','DCC396',t);__import__('readable').parch(c,820,570,1.25,back(t/.4),-1,__import__('readable').two(T-d+t if 0 else t,d-T+t),t);u=t-.8;g=sm((u-1.6)/.7);x,y=lerp(730,720+190*sm((u-2.4)/1.6),g),lerp(396,582,g);T<d and lens(c,x,y,168,lambda c:(c.drawPaint(pt('F2DFB4')),__import__('readable').big(c,x,y,820,570,1.25,-1)),back(u/.35),NV,True)
+    label(c,'THE CLUE WAS IN THE TEXT',800,110,t-.2 if T<b else -1,74,bg=YE);label(c,'IT CAN LOOK OLD…',800,110,T-b if T<d else -1,76);label(c,'…AND STILL USE LATER WORDS',800,110,T-d,70,bg=YE);T>d and [(arrow(c,(1340,p),(1110,p2),'E0453A',sm((T-d-.4-.5*i)/.4)),label(c,s,1610,p-34,T-d-.6-.5*i,44),label(c,q,1610,p+36,T-d-.6-.5*i,44)) for i,(p,p2,s,q) in enumerate(((455,455,'NO ROMAN OFFICE','HAD THIS NAME'),(700,700,'THIS CHURCH SEAT','DIDN’T EXIST YET')))]
 @shot(v(93)-.2)
 def twoq(c,t,T):
     b=wd(93,'and dating')-.1;dots(c,'2F4A6E','37557C',t)
     for i,(x,u,s) in enumerate(((500,t-.2,'WHEN WAS THIS COPY MADE?'),(1370,T-b,'WHEN WERE THE WORDS WRITTEN?'))):
         k=back(u/.35);panel(c,x,520,640,520,k)
         if k>.8:
-            if i==0:sheet(c,x-60,530,.62,1,-4,bg='FFFDF6',t=9);clock(c,x+190,640,80,3+t*.8)
+            if i==0:__import__('readable').parch(c,x-60,530,.62,1,-4,__import__('readable').LET,bg='FFFDF6');clock(c,x+190,640,80,3+t*.8)
             else:c.drawPath(poly([(x-180,700),(x+150,330),(x+200,376),(x-120,720)]),pt('FFFFFF'));c.drawPath(smooth([(x-150,690),(x+40,400),(x+190,300),(x+210,360),(x+110,520),(x-110,700)],60),pt('8CB4E0'));c.drawLine(x-190,730,x+180,320,ln('5E7FA8',9));c.drawPath(poly(spline([(x-190,730),(x-60+20*sin(t*3),742),(x+80,730),(x+200,738)],14),False),ln(NV,8))
         label(c,s,x,850,u-.2,52,bg=YE)
     label(c,'TWO SEPARATE QUESTIONS',800,120,T-b-.9,74)
@@ -82,9 +93,9 @@ def twoq(c,t,T):
 def letter(c,t,T):
     a=v(95)-.1;b=v(96)-.1;d=v(97)-.1;dots(c,'E9B7A0','E0AA92',t)
     if T<d:
-        sheet(c,440,560,.88,back(t/.35),-3+2*sin(t*1.2),t=9);arrow(c,(690,560),(860,560),NV,sm((t-.7)/.5));sheet(c,1130,560,.88,back((t-1.1)/.35),2+2*sin(t*1.2+1),bg='FFFFFF',t=9);label(c,'OLD LETTER',440,900,t-.3,56);label(c,'MODERN COPY',1130,900,t-1.2,56);label(c,'NEW PAPER, OLD WORDS',800,120,T-a if T<b else -1,76,bg=YE);T>b and (stamp(c,'FALSE NAME',440,560,T-b-1.2,72),arrow(c,(690,690),(860,690),'E0453A',sm((T-b-2.)/.5)));label(c,'OR THE OLD TEXT WAS ALREADY FALSE',800,120,T-b,66,bg=YE)
+        __import__('readable').parch(c,440,560,.88,back(t/.35),-3+2*sin(t*1.2),__import__('readable').LET);arrow(c,(690,560),(860,560),NV,sm((t-.7)/.5));__import__('readable').parch(c,1130,560,.88,back((t-1.1)/.35),2+2*sin(t*1.2+1),__import__('readable').LET,bg='FFFFFF');label(c,'OLD LETTER',440,900,t-.3,56);label(c,'MODERN COPY',1130,900,t-1.2,56);label(c,'MADE-UP EXAMPLE',1640,1010,t-.5,40);label(c,'NEW PAPER, OLD WORDS',800,120,T-a if T<b else -1,76,bg=YE);T>b and (stamp(c,'FALSE NAME',532,696,T-b-1.2,50),arrow(c,(690,690),(860,690),'E0453A',sm((T-b-2.)/.5)));label(c,'OR THE OLD TEXT WAS ALREADY FALSE',800,120,T-b,66,bg=YE)
     else:
-        u=T-d;sheet(c,500,540,.8,back(u/.35),-3,t=0 if 0 else -9);k=back((u-.5)/.35);k>0 and (c.save(),c.translate(1300,540),c.scale(k,k),[rr(c,-230,-200+i*60,460-(i%3)*90,26,12,pt('6B4A36')) for i in range(8)],c.restore());label(c,'THE OBJECT',500,900,u-.2,60);label(c,'THE CONTENTS',1300,900,u-.7,60);c.drawLine(900,300,900,800,ln(NV,8));label(c,'EXAMINE BOTH',800,120,u-.3,78,bg=YE)
+        u=T-d;sheet(c,500,540,.8,back(u/.35),-3,t=9,lines=0);k=back((u-.5)/.35);k>0 and (c.save(),c.translate(1300,540),c.scale(k,k),__import__('readable').rows_(c,__import__('readable').LET,-230,-260,460,9.),c.restore());label(c,'THE OBJECT',500,900,u-.2,60);label(c,'THE CONTENTS',1300,900,u-.7,60);c.drawLine(900,300,900,800,ln(NV,8));label(c,'EXAMINE BOTH',800,120,u-.3,78,bg=YE)
 # ================================================================ 1 Apollo
 card(ve(97)+.45,1)
 @shot(v(98)-.2)

@@ -52,6 +52,8 @@ SOURCES
 #3 https://www.americanantiquarian.org/Findingaids/cardiff_giant_scrapbook.pdf
 #3 https://blogs.loc.gov/law/2011/08/the-hoax-is-on-you-a-short-question-about-a-tall-tale/
 #2 https://www.loc.gov/exhibits/vatican/arch.html
+#2 https://history.hanover.edu/texts/vallapart1.html
+#2 https://history.hanover.edu/texts/vallapart2.html
 #1 https://science.nasa.gov/astrobiology/missions/
 #1 https://jodrellbank.net/heritage/the-story-of-jodrell-bank/
 
@@ -60,6 +62,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v4.mp4`
+- Video: `video-v7.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v4.srt`
+- English subtitles: `video-v7.srt`

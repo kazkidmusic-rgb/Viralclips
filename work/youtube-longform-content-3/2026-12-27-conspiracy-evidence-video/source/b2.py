@@ -110,7 +110,7 @@ def testing(c,t,T):
     nev(c,t,0.,20*t);x=lerp(-300,1500,min(1,t/6.));y=lerp(700,260,sm((t-1.2)/4.));spy(c,x,y,1.5,t,-14*hump(min(1,max(0,(t-1.)/4.6))),'5A6684');label(c,'SECRET SPY PLANES, TESTED HERE',800,120,t-.6,70,bg=YE);badge(c,'ev',t-.8);label(c,'CIA HISTORY',1600,985,t-1.,48)
 @shot(v(62)-.2)
 def reason(c,t,T):
-    nev(c,t,.5+.5*sm(t/2),160,True);guide(c,'rs',t,330,g=1040,s=1.45,at=(.8,));board(c,1330,540,620,740,back((t-.2)/.35));report(c,1334,532,.95,t-.2,back((t-.2)/.4),7,title='CIA HISTORY');[label(c,s,760,y,T-a,54) for s,y,a in(('UNUSUAL ACTIVITY: EXPLAINED',430,wd(62,'unusual')),('SECRECY: EXPLAINED',550,wd(62,'secrecy')))] if 0 else None;label(c,'A DOCUMENTED REASON',800,120,t-.4,76,bg=YE);badge(c,'ev',t-.6,560)
+    nev(c,t,.5+.5*sm(t/2),160,True);guide(c,'rs',t,330,g=1040,s=1.45,at=(.8,));board(c,1330,540,620,740,back((t-.2)/.35));__import__('readable').rep(c,1334,532,.95,t-.2,back((t-.2)/.4),'CIA',[('“a secret testing site for',46),('CIA’s highly classified',46),('U-2 and A-12 OXCART',46,None,'FFE27A','U-2 and A-12 OXCART',1.8),('reconnaissance aircraft',46),('programs”',46),None,('“What really went on at',36,'6B5C50'),('Area 51?”, cia.gov',36,'6B5C50')]);[label(c,s,760,y,T-a,54) for s,y,a in(('UNUSUAL ACTIVITY: EXPLAINED',430,wd(62,'unusual')),('SECRECY: EXPLAINED',550,wd(62,'secrecy')))] if 0 else None;label(c,'A DOCUMENTED REASON',800,120,t-.4,76,bg=YE);badge(c,'ev',t-.6,560)
 @shot(v(63)-.2)
 def which(c,t,T):
     nev(c,t,1.,60,False);L_=[(330,300,1),(730,230,0),(1130,330,0),(1450,420,1),(930,500,0)]

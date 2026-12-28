@@ -23,14 +23,14 @@ def clues(c,t,T):
     ex(c,('cl',1),t,330,g=1040,s=1.65,pose=P(curious=(0.,(.9,.5,1.)),head=(0.,(.9,.6,.12)),lean=(.05,(.9,.6,.14)),arm=((40,-20),(1.,.5,(90,-120)),(4.,.4,(60,-60))),gaze=(1,-.6),bl=(1.4,3.6,6.)));label(c,'CLUES IN A MYSTERY',860,110,t-.4 if T<b else -1,72);label(c,'SOME START WITH SOMETHING REAL',860,110,T-b,68,bg=YE)
 @shot(v(4)-.2)
 def original(c,t,T):
-    c.drawPaint(pt('4A3A4E'));[(rect(c,60+i*380,60,340,860,'6B4E3E'),[rect(c,60+i*380,150+j*150,340,16,'8A6750') for j in range(6)],[rr(c,76+i*380+q*52,60+j*150+(q*7+j*5+i)%16,42,88-(q*7+j*5+i)%16,4,pt(('B5483E','4C7A5E','C9973E','4A5A8A','E8DCC0','8A5A7A')[(q+j+i)%6])) for j in range(6) for q in range(6)]) for i in range(5)];rect(c,-20,920,1960,300,'33283C');k=back((t-.5)/.5);u=sm((t-.5)/.7);board(c,1180,570,620,760,back((t-.3)/.35));c.save();c.translate(1180,lerp(640,570,u));sheet(c,0,0,1.0*max(.01,k),1,-3,t=t-.9);c.restore();ex(c,('or',1),t,500,g=1040,s=1.7,pose=P(curious=(0.,(.5,.4,1.)),lean=(.05,(.6,.6,.18)),head=.08,arm=((40,-20),(.5,.5,(92,-110))),gaze=(1,-.4),bl=(1.5,)));label(c,'THE ORIGINAL RECORDS',820,110,t-.5,74,bg=YE)
+    c.drawPaint(pt('4A3A4E'));[(rect(c,60+i*380,60,340,860,'6B4E3E'),[rect(c,60+i*380,150+j*150,340,16,'8A6750') for j in range(6)],[rr(c,76+i*380+q*52,60+j*150+(q*7+j*5+i)%16,42,88-(q*7+j*5+i)%16,4,pt(('B5483E','4C7A5E','C9973E','4A5A8A','E8DCC0','8A5A7A')[(q+j+i)%6])) for j in range(6) for q in range(6)]) for i in range(5)];rect(c,-20,920,1960,300,'33283C');k=back((t-.5)/.5);u=sm((t-.5)/.7);board(c,1180,570,620,760,back((t-.3)/.35));c.save();c.translate(1180,lerp(640,570,u));__import__('readable').parch(c,0,0,1.0*max(.01,k),1,-3,[('Newspapers from 1835',46),('Photos of Mars, 1976',46),('Tests on a skull, 1953',46),('Reports from 1869',46),('Moon rocks, 1969–1972',46)],t-.9);c.restore();ex(c,('or',1),t,500,g=1040,s=1.7,pose=P(curious=(0.,(.5,.4,1.)),lean=(.05,(.6,.6,.18)),head=.08,arm=((40,-20),(.5,.5,(92,-110))),gaze=(1,-.4),bl=(1.5,)));label(c,'THE ORIGINAL RECORDS',820,110,t-.5,74,bg=YE)
 @shot(v(5)-.2)
 def tenclaims(c,t,T):
     dots(c,'1E7F8C','27909C',t);b=wd(5,'what research')-.1
     for i in range(10):
         k=back((t-.12*i)/.3);x=190+(i%5)*190;y=390+(i//5)*300
         if k>0:c.save();c.translate(x,y);c.scale(k,k);rr(c,-78,-110,156,220,18,pt('FFFFFF'));rr(c,-78,-110,156,60,18,pt(CLM));rect(c,-78,-70,156,20,CLM);text(c,'?',0,-66,52,'FFFFFF');text(c,str(10-i),0,60,110,NV);q=back((T-b-1.2-.1*i)/.3);q>0 and (c.save(),c.scale(q,q),c.drawLine(74,108,96,132,ln(NV,13)),c.drawCircle(62,96,28,pt(NV)),c.drawCircle(62,96,20,pt('BFE6F5')),c.restore());c.restore()
-    k=back((T-b)/.4);report(c,1450,560,1.05,T-b,k,7,title='THE RECORDS');label(c,'TEN CLAIMS',570,170,t-.4,76,bg=YE);badge(c,'claim',t-.8);T>b+.6 and (c.save(),c.translate(1190,0),badge(c,'ev',T-b-.6),c.restore())
+    k=back((T-b)/.4);__import__('readable').rep(c,1450,560,1.05,T-b,k,'THE RECORDS',[('NASA',60),('NOAA',60),('CIA',60),('Library of Congress',54),('Natural History Museum',54),('University of Otago',54)]);label(c,'TEN CLAIMS',570,170,t-.4,76,bg=YE);badge(c,'claim',t-.8);T>b+.6 and (c.save(),c.translate(1190,0),badge(c,'ev',T-b-.6),c.restore())
 @shot(v(6)-.2)
 def bins(c,t,T):
     a=v(7)-.1;b=v(8)-.1;dots(c,'F2D9A8','EACF9A',t)
@@ -81,7 +81,7 @@ def patch(c,t,T):
     if T>b:c.save();c.translate(1560,560);k=back((T-b-.6)/.4);c.scale(k,k);rr(c,-46,-300,92,600,46,pt('FFFFFF'));text(c,'+',0,-230,90,NV);text(c,'–',0,274,90,NV);c.drawLine(0,-190,0,190,ln('C9D2DA',12));c.drawCircle(0,lerp(-180,180,u),30,pt('E0453A'));c.restore()
 @shot(v(19)-.2)
 def desk(c,t,T):
-    b=wd(19,'and the meas')+.25;c.drawPaint(pt('F0C9A0'));rect(c,-20,840,1960,30,'A8703E');rect(c,-20,868,1960,300,'8A5A32');c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(520,220,1040,740),-80,200),ln('C9973E',20));c.drawLine(780,730,780,820,ln('C9973E',22));c.drawPath(ell(780,836,150,24),pt('A87A2E'));globe(c,780,480,215,t*26);ex(c,('de',1),t,330,g=1050,s=1.55,pose=P(arm=((40,-20),(.4,.5,(90,-90)),(2.,.5,(40,-20))),gaze=(1,-.4),bl=(1.5,4.)));label(c,'A SCALE MODEL',800,130,t-.05 if T<b else -1,74);T>b and (board(c,1420,540,560,640,back((T-b)/.35)),report(c,1424,535,.8,T-b,back((T-b)/.4),7,title='MEASURED'),label(c,'THE MEASUREMENTS ESTABLISH THE SHAPE',800,130,T-b,64,bg=YE),badge(c,'ev',T-b-.4,620))
+    b=wd(19,'and the meas')+.25;c.drawPaint(pt('F0C9A0'));rect(c,-20,840,1960,30,'A8703E');rect(c,-20,868,1960,300,'8A5A32');c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(520,220,1040,740),-80,200),ln('C9973E',20));c.drawLine(780,730,780,820,ln('C9973E',22));c.drawPath(ell(780,836,150,24),pt('A87A2E'));globe(c,780,480,215,t*26);ex(c,('de',1),t,330,g=1050,s=1.55,pose=P(arm=((40,-20),(.4,.5,(90,-90)),(2.,.5,(40,-20))),gaze=(1,-.4),bl=(1.5,4.)));label(c,'A SCALE MODEL',800,130,t-.05 if T<b else -1,74);T>b and (board(c,1420,540,560,640,back((T-b)/.35)),__import__('readable').rep(c,1424,535,.8,T-b,back((T-b)/.4),'MEASURED BY NASA',[('Middle to equator:',52),('6,378 km',72,'2F6B57'),None,('Middle to pole:',52),('6,357 km',72,'2F6B57')]),label(c,'THE MEASUREMENTS ESTABLISH THE SHAPE',800,130,T-b,64,bg=YE),badge(c,'ev',T-b-.4,620))
 # ================================================================ 9 Great Moon Hoax
 card(ve(19)+.45,9)
 def boy(c,t,x,y,s):
@@ -97,13 +97,13 @@ def hersch(c,t,T):
 @shot(v(23)-.2)
 def install(c,t,T):
     b=v(24)-.1;dots(c,'D9CDBB','CFC1AC',t)
-    if T<b:guide(c,'lo',t,380,s=1.55,at=(.8,));board(c,1150,560,640,760,back(t/.35));report(c,1154,552,.98,t,back(t/.4),7,title='LIBRARY');label(c,'A FAMOUS NEWSPAPER HOAX',800,120,t-.5,72,bg=YE);badge(c,'ev',t-.7,560)
+    if T<b:guide(c,'lo',t,380,s=1.55,at=(.8,));board(c,1150,560,640,760,back(t/.35));__import__('readable').rep(c,1154,552,.98,t,back(t/.4),'LIBRARY OF CONGRESS',[('“a series of articles',56),('now known as the',56),('Great Moon Hoax”',56,None,'FFE27A','Great Moon Hoax”',1.6),None,('Folklife Today blog, 2014',38,'6B5C50')]);label(c,'A FAMOUS NEWSPAPER HOAX',800,120,t-.5,72,bg=YE);badge(c,'ev',t-.7,560)
     else:
         for i in range(5):a=T-b-.55*i;paper(c,270+345*i,600,.52,'THE SUN','PART %d'%(i+1),a,back(a/.35),(-3,2,-2,3,-1)[i],pic=(lambda c,i=i:(c.translate(-240,-150),c.scale(.26,.26),moonscape(c,t,.6),batman_(c,500+200*i,560,2.2,t) if i>1 else None)))
         label(c,'DAY AFTER DAY, NEW DETAILS',800,170,T-b-.3,70,bg=YE)
 @shot(v(25)-.2)
 def notproof(c,t,T):
-    b=wd(25,"doesn't")-.1;dots(c,'2B3A66','33447A',t);paper(c,480,530,.9,'THE SUN','A NEW DISCOVERY!',t,back(t/.4),-3);k=back((T-b)/.4);k>0 and (c.save(),c.translate(1330,540),c.scale(k,k),c.drawCircle(0,0,300,pt('FFFFFF')),c.drawCircle(0,0,284,pt('C9CDD8')),[c.drawCircle(x,y,r,pt('AAB0BF')) for x,y,r in((-90,-90,60),(110,-30,80),(-60,110,70),(90,150,40),(-190,30,30),(30,-190,34))],c.restore());c.save();u=T-b;x=1330+90*sin(u*1.5);y=540+50*cos(u*1.2);u>.5 and (lens(c,x,y,110,lambda c:(c.drawPaint(pt('C9CDD8')),c.drawCircle(x-40,y+20,50,pt('AAB0BF'))),1,NV,True));c.restore();label(c,'IN THE PAPER',480,980,t-.5,64);label(c,'ON THE MOON: NOTHING',1330,920,T-b-.6,64,bg=YE)
+    b=wd(25,"doesn't")-.1;dots(c,'2B3A66','33447A',t);__import__('readable').news(c,480,520,.98,'THE SUN','1835',[('A NEW',72),('DISCOVERY!',72),None,('There is life',48),('on the Moon,',48),('says this paper.',48)],t-.3,back(t/.4),-3);label(c,'DRAWN EXAMPLE',1700,1010,t-.4,40);k=back((T-b)/.4);k>0 and (c.save(),c.translate(1330,540),c.scale(k,k),c.drawCircle(0,0,300,pt('FFFFFF')),c.drawCircle(0,0,284,pt('C9CDD8')),[c.drawCircle(x,y,r,pt('AAB0BF')) for x,y,r in((-90,-90,60),(110,-30,80),(-60,110,70),(90,150,40),(-190,30,30),(30,-190,34))],c.restore());c.save();u=T-b;x=1330+90*sin(u*1.5);y=540+50*cos(u*1.2);u>.5 and (lens(c,x,y,110,lambda c:(c.drawPaint(pt('C9CDD8')),c.drawCircle(x-40,y+20,50,pt('AAB0BF'))),1,NV,True));c.restore();label(c,'IN THE PAPER',480,980,t-.5,64);label(c,'ON THE MOON: NOTHING',1330,920,T-b-.6,64,bg=YE)
 @shot(v(26)-.2)
 def chain(c,t,T):
     dots(c,'F0C9A8','E8BD9A',t);A=[(290,v(26)-.15),(900,v(28)),(1450,wd(28,'describing')+1.6)];b=v(29)-.1;label(c,'HOW THE CLAIM TRAVELS',800,120,t-.2 if T<b else -1,74)
