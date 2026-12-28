@@ -17,7 +17,7 @@ def rec(ix):
                     elif q.strip():x=K.tokenizer.phonemize(q,'en-us').strip();x=x.replace('koʊˈɔːɹdᵻnət','koʊˈɔːɹdᵻnˌeɪt') if 'had to coordinate' in s else x;x=x.replace('sˈʌmɚɹi ɹˈɛkɚdz','sˈʌmɚɹi ɹᵻkˈɔːɹdz');ph+=('' if x[:1] in ",.?!'" or not ph else ' ')+x
                 x=K.create(ph.strip(),voice='am_michael',speed=.92,is_phonemes=True)[0];e=np.where(np.abs(x)>.012)[0];out.append((ip,s,x[max(0,e[0]-600):e[-1]+1400],ph))
         import pickle;pickle.dump(out,open(f'v_{i}.pkl','wb'));print(i,S[i][0],len(out),flush=True)
-PAUSE={10:.6,103:.8,108:1.1,109:.8}
+PAUSE={0:.25,1:.3,2:.5,3:.2,4:.35,5:.6,6:.1,8:.5,9:.35,10:.35,11:.9,12:.45,14:.5,15:.3,16:1.1,17:.3,18:.5,19:.4,20:.5,21:1.7,22:.3,23:.2,24:.9,25:.3,26:.3,27:.5,28:2.2,29:.9,30:.7,31:.4,32:.6}
 def join():
     import pickle;o=[];T=0.;J=[]
     def sil(d):

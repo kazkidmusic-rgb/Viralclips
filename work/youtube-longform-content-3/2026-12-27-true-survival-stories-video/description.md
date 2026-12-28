@@ -7,23 +7,23 @@
 ## Description
 
 ```text
-Ten real accounts of survival and rescue, from a canyon in Zion to 138 days on Elephant Island. We follow the published records, and where a report leaves a detail unknown, we leave it unknown too.
+Ten real accounts of survival and rescue, from a night on a cliff in Yosemite to 138 days on Elephant Island. We follow the published records, and where a report leaves a detail unknown, we leave it unknown too.
 
-Which account surprised you most? Tell us in the comments.
+Which one will you remember? Tell us in the comments.
 
 CHAPTERS
 0:00 Ten real accounts
-0:33 #10 Tenaya Canyon
-1:29 #9 Lower Echo Canyon, Zion
-2:08 #8 Big Bend
-3:02 #7 Joshua Tree
-3:51 #6 Mount Rainier
-4:47 #5 Sol Duc, Olympic
-5:43 #4 Seven Stream, Olympic
-6:57 #3 Denali
-7:59 #2 Douglas Mawson, Antarctica
-8:50 #1 Elephant Island
-9:56 Which one surprised you?
+0:20 #10 Yosemite
+1:09 #9 Echo Canyon, Zion
+1:57 #8 Big Bend
+2:45 #7 Joshua Tree
+3:31 #6 Mount Rainier
+4:38 #5 Sol Duc, Olympic
+5:27 #4 Seven Stream, Olympic
+6:16 #3 Denali
+7:07 #2 Douglas Mawson, Antarctica
+8:19 #1 Elephant Island
+9:47 Which one will you remember?
 
 The people in this video are drawings, not portraits. Maps are sketches, not to scale. This is not safety advice: ask the park before you go. The voice is computer-made.
 
@@ -57,6 +57,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v2.mp4`
-- Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v2.srt`
+- Video: `video-v3.mp4`
+- Thumbnail: `thumbnail-v3.jpg`
+- English subtitles: `video-v3.srt`

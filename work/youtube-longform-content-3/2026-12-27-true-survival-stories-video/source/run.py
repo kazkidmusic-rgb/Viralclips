@@ -1,6 +1,6 @@
 import sys,os
 from base import *
-import b1,ending
+import b1,b2,ending
 for m in ('b2','b3','b4'):
     if os.path.exists(m+'.py'):__import__(m)
 SHOTS=[(a,b) for a,b,n in SH];NAME=[n for *_,n in SH];END=SH[-1][0]+ending.LEN;T0=[a for a,_ in SHOTS]+[END]

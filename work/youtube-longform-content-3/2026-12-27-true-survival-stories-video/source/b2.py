@@ -1,182 +1,190 @@
-from w import *
-def walkers(c,L,t,s=1.6,sp=7,k=OR):[dot_man(c,x,y,s,k,t,0,step=t*sp+i*1.7) for i,(x,y) in enumerate(L)]
-def pole(c,x,y,L=150):c.drawLine(x,y,x+6,y-L,ln('5B4334',7))
+"""numbers 7, 6, 5 and 4"""
+from fx import *
 # ================================================================ 7 Joshua Tree
-card(ve(31)+.45,7)
+card(ve(45)+.6,7)
 RO=dict(HK,jac='4C8C9A',jac2='3A7482',tro='6B5A46',hair='8A8F98',skin='F0BFA0',hat='F4EEDC',band='7A5C44')
-@shot(v(32)-.2)
-def jday(c,t,T):
-    josh(c,t,70*t);man_(c,'j1',t,420,1010,1.35,RO,w=(0,460,0,8.),hatless=False,pose=P(bl=(1.4,4.)));label(c,'EDWARD ROSENTHAL',760,120,t-.4 if T<wd(32,'after') else -1,72);label(c,'THE PLAN: A DAY HIKE',760,120,T-wd(32,'after'),72,bg=YE)
-@shot(v(33)-.2)
-def ravines(c,t,T):
-    josh(c,t,300);[(c.drawPath(poly([(x-w,1200),(x-w*.7,y+140),(x-w*.2,y),(x+w*.3,y+40),(x+w*.8,y+170),(x+w,1200)]),pt(k)),c.drawPath(poly([(x-w*.2,y),(x+w*.3,y+40),(x+w*.8,y+170),(x+w,1200),(x+w*.1,1200)]),pt(dk(k,.2)))) for x,w,y,k in((300,520,610,'D9A878'),(1580,560,560,'D0986A'),(940,420,740,'E4BC8C'))]
-    q=t*16;walkers(c,[(170+q+75*i,625+165-1.05*(170+q+75*i)*.42+70) for i in range(3)],t,1.35);walkers(c,[(1360+q*.8+80*i,640-.12*(q+80*i)) for i in range(2)],t,1.35);walkers(c,[(820+q+80*i,800-22*i-q*.2) for i in range(2)],t,1.35)
-    label(c,'STEEP HILLS',420,440,T-wd(33,'steep')+.1,62);label(c,'RAVINES',1210,880,T-wd(33,'ravines')+.1,62);label(c,'SEARCH TEAMS IN ROUGH COUNTRY',780,120,t-.4,68,bg=YE)
-@shot(v(34)-.2)
-def tracks(c,t,T):
-    c.drawPaint(pt('E8C99C'));[c.drawPath(ell((i*379)%1960,(i*227)%1090,26+(i*13)%44,7+(i*5)%9),pt(('DDB888','F1D8B0')[i%2])) for i in range(70)];[c.drawCircle((i*523)%1940,(i*311)%1080,4+i%5,pt('B99468')) for i in range(46)]
-    def prints(k=1.):
-        for i in range(7):
-            x,y=180+260*i,(640 if i%2 else 500);a=sm((t-.15*i)/.3);c.save();c.translate(x,y);c.rotate(84);c.drawPath(smooth([(-26,24),(-42,-20),(-40,-70),(-10,-104),(26,-92),(42,-50),(34,0),(22,26)],50),pt('BC8E5A',a));c.drawPath(smooth([(-26,48),(22,48),(28,86),(0,106),(-30,88)],40),pt('BC8E5A',a));[c.drawLine(-22,q+6,24,q-4,ln('9C7040',8,a)) for q in(-70,-44,-18)];c.drawLine(-16,76,14,76,ln('9C7040',8,a));c.restore()
-    prints();x=lerp(300,1130,sm((t-.6)/2.2));lens(c,x,570,190,lambda c:(c.translate(x,570),c.scale(1.35,1.35),c.translate(-x,-570),c.drawPaint(pt('F0D3A6')),prints()),1.,NV,True);label(c,'TRACKS, BELIEVED TO BE HIS',800,140,T-wd(34,'found'),72,bg=YE)
-@shot(v(35)-.2)
-def ravine(c,t,T):
-    b=wd(35,'a county')-.2;josh(c,t,420,.15);c.drawPath(poly([(-20,1200),(-20,520),(360,560),(560,900),(700,985),(1200,985),(1360,880),(1560,500),(1960,460),(1960,1200)]),pt('D9A070'));c.drawPath(poly([(1200,985),(1360,880),(1560,500),(1960,460),(1960,1200),(1200,1200)]),pt('B97A56'));c.drawPath(poly([(840,985),(1200,985),(1360,880),(1500,610),(1180,800)]),pt('7A4E4A',.6))
-    man_(c,'r7',t,1040,1010,1.0,RO,hatless=False,f=-1,pose=P(crouch=(.85,(b-T+t+1.6,.7,0.)),arm=((44,-10),(b-T+t+2.,.4,(56,-165))),bl=(1.2,3.6,6.)));x=lerp(-420,640,sm((T-b)/2.4));heli(c,x,300,1.15,t,band_='3E78B8',tilt=7*(1-sm((T-b-1.6)/.8)))
-    T>b+2.4 and pulse(c,1040,880,170,190,T-b-2.4);label(c,'NEARLY SIX DAYS LATER',800,120,t-.3 if T<b+.3 else -1,74);label(c,'SPOTTED IN THE SHADE, THURSDAY MORNING',790,110,T-wd(35,'alive')+.2,62,bg=YE)
-@shot(v(36)-.2)
-def aid(c,t,T):
-    josh(c,t,420);b=wd(36,'and was')-.1
-    if T<b+.35:man_(c,'q1',t,820,1000,1.35,RO,hatless=False,pose=P(crouch=.8,bl=(1.,2.4),gaze=(1,0)));man_(c,'q2',t,1130,1000,1.35,SR_[1],f=-1,pose=P(crouch=.55,arm=((60,-30),(.6,.4,(84,-60))),bl=(1.6,)));rr(c,1240,900,150,100,16,pt('E0453A'));rect(c,1300,920,30,60,'FFFFFF');rect(c,1285,935,60,30,'FFFFFF');label(c,'FIRST AID',800,130,t-.3,80,bg=YE)
-    k=sm((T-b)/.35)
-    if k>0:
-        c.save();c.translate(0,1100*(1-k));rect(c,-20,-20,1960,1140,'BFE3E6');rect(c,-20,900,1960,300,'8A8FA0');rr(c,980,300,760,620,14,pt('FFFFFF'));[rr(c,1040+i%4*165,370+i//4*150,100,90,8,pt('8CC7E8')) for i in range(8)];rr(c,1270,730,180,190,8,pt('5E7FA8'));rr(c,1290,190,140,140,20,pt('E0453A'));rect(c,1346,212,28,96,'FFFFFF');rect(c,1312,246,96,28,'FFFFFF')
-        x=lerp(-300,520,sm((T-b)/1.8));rr(c,x-230,700,460,200,28,pt('FFFFFF'));rect(c,x-230,800,460,30,'E0453A');rr(c,x+90,724,110,70,12,pt('8CC7E8'));rr(c,x-40,676,70,26,10,pt('3E8FC9'));[(c.drawCircle(x+q,904,44,pt(NV)),c.drawCircle(x+q,904,18,pt('C9D2DA'))) for q in(-130,130)];label(c,'TO A MEDICAL CENTER',780,130,T-b-.1,74,bg=YE);c.restore()
-@shot(v(37)-.2)
-def together(c,t,T):
-    b=v(38)-.1;dots(c,'2F6B57','387762',t);topo(c,960,720,900,420,back(t/.4),11,'F6EBCF','D2BC8E',lambda:[pin(c,x,y,(T-wd(38,'many')-.3*i)/.3,h,.9) for i,(x,y,h) in enumerate(((-250,40,OR),(-60,-60,'3E8FC9'),(120,80,'4C9A66'),(290,-30,'8B5FC4')))],None)
-    for i,(x,f,q) in enumerate(((230,1,SR_[0]),(560,1,VIS[1]),(1380,-1,SR_[1]),(1690,-1,dict(VIS[2],short=1)))):man_(c,'tg%d'%i,t,x,1010,1.3,q,f=f,pose=P(gaze=(1,.5),head=.1,bl=(1.+.7*i,4.+.5*i,8.),arm=((40,-20),(1.2+1.9*i,.5,(84,-50)),(3.+1.9*i,.5,(40,-20)))))
-    label(c,'SEVERAL ORGANIZATIONS',800,130,t-.4 if T<b else -1,74,bg=YE);label(c,'ONE AIRCRAFT SEES HIM…',800,130,T-b if T<wd(38,'the work') else -1,70);label(c,'…MANY PEOPLE COMPARE WHAT THEY KNOW',800,130,T-wd(38,'the work'),62,bg=YE)
-@shot(v(39)-.2)
-def airground(c,t,T):
-    josh(c,t,200+40*t);heli(c,lerp(300,1000,sm(t/4)),330,1.1,t,band_='3E78B8');walkers(c,[(420+60*t+190*i,1000-14*(i%2)) for i in range(5)],t,2.);label(c,'ON THE GROUND',820,730,t-.7,68,bg=YE);label(c,'AND IN THE AIR',700,140,T-wd(39,'as well'),68,bg=YE)
-# ================================================================ 6 Mount Rainier
-card(ve(39)+.45,6)
-VI=dict(jac='8B45C4',jac2='6E35A0',tro='2E3A5E',hair='7A4A32',skin='F0BFA0',hat='FFFFFF',band='E77C8A')
-@shot(v(40)-.2)
-def white(c,t,T):
-    n=sm((T-wd(40,'became'))/1.6)*.8;rain_(c,t,1.,n);man_(c,'v1',t,560,1000,1.25,VI,w=(0,360,0,6.),hatless=False,pose=P(lean=.18,head=.12,bl=(1.,2.8,4.3)));fog(c,t*3,820,.55,mixc('FFFFFF','5A6A94',n),9,3);blow(c,t,90,'FFFFFF',.8,900);label(c,'SEVERE WEATHER',780,130,t-.4 if n<.1 else -1,74);label(c,'LOST OVERNIGHT',780,130,T-wd(40,'became')-.3,78,bg=YE)
-@shot(v(41)-.2)
-def hole(c,t,T):
-    rain_(c,t,1.,.7,False);blow(c,t,70,'FFFFFF',.8,900,0,620);c.drawPath(poly([(-20,1200),(-20,600)]+[(x,600+20*sin(x*.005)) for x in range(0,1960,60)]+[(1960,1200)]),pt('E6EEF8'));[c.drawPath(poly(spline([(-20,700+i*110),(700,690+i*110),(1300,716+i*110),(1960,700+i*110)],20),False),ln('CBD8EA',8)) for i in range(4)]
-    c.drawPath(smooth([(560,1010),(520,860),(640,730),(900,690),(1180,730),(1290,860),(1250,1010),(900,1030)],80),pt('7F97C4'));c.drawPath(poly([(1130,740),(1330,596),(1450,596),(1260,830)]),pt('7F97C4'));c.drawPath(smooth([(600,1000),(570,870),(680,766),(900,728),(1140,764),(1236,870),(1204,1000),(900,1016)],80),pt('A9BEE0'))
-    man_(c,'v2',t,850,1000,1.,VI,hatless=False,pose=P(crouch=.95,bl=(1.2,3.1,4.8),gaze=(1,-.3),arm=(40,-34)));label(c,'WIND AND SNOW ABOVE',520,480,t-.6,56);label(c,'SHELTER IN A HOLE IN THE SNOW',800,130,T-wd(41,'sheltered'),68,bg=YE)
-@shot(v(42)-.2)
-def went(c,t,T):
-    b=wd(42,'eventually')-.1;rain_(c,t,.85,.0);walkers(c,[(260+70*min(t,3.2)+170*i,980-26*(i%2)) for i in range(4)],t if T<b+.6 else 0,2.);fog(c,t*2,860,.45,'FFFFFF',7,4);blow(c,t,45,'FFFFFF',.6,600)
-    if T>b:k=back((T-b)/.4);man_(c,'v3',t,1390,1000,1.1,VI,f=-1,hatless=False,pose=P(arm=((40,-20),(b-T+t+.3,.4,(56,-160))),bl=(1.,3.)));label(c,'FOUND',1390,510,T-b-.2,80,bg='9BE08A')
-    label(c,'OUT WHEN THE WEATHER ALLOWED',780,130,t-.4,70,bg=YE)
-@shot(v(43)-.2)
-def phone_(c,t,T):
-    rain_(c,t,1.);b=v(44)-.1;walkers(c,[(300+90*i,960) for i in range(3)],0,1.9);fog(c,t*2,840,1.*(1-.3*sm((T-b)/.5)),'F2F6FA',12,5,2.);label(c,'LOW VISIBILITY',780,130,t-.3 if T<b else -1,78)
-    if T>b:
-        k=back((T-b)/.4);c.save();c.translate(1080,600);c.scale(k,k);c.rotate(3*sin(t));rr(c,-170,-330,340,660,44,pt(NV));rr(c,-148,-296,296,590,22,pt('DDEBF5'));on=int(t*1.6)%3
-        for i in range(4):rr(c,-96+i*52,-190-26*i,38,60+26*i,8,pt('2E9E4F' if i<=on and on<2 or i==0 else 'B4C2D2'))
-        q=T-wd(44,'relay')
-        if q>0:pin(c,0,70,q/.35,s=1.1);[c.drawCircle(-90+i*36,150,9,pt('46507A',sm((q-.2-.08*i)/.2))) for i in range(6)];[c.drawCircle(-90+i*36,196,9,pt('46507A',sm((q-.7-.08*i)/.2))) for i in range(6)]
-        c.restore();label(c,'A PATCHY CALL',780,130,T-b if q<0 else -1,76);label(c,'LONG ENOUGH FOR HER COORDINATES',790,130,q if T<wd(44,"couldn't") else -1,66,bg=YE);label(c,'STILL HARD TO REACH',780,130,T-wd(44,"couldn't"),74)
-@shot(v(45)-.2)
-def hidden6(c,t,T):
-    sky(c,[(0,'DDE6EE'),(300,'E6EDF3')]);c.drawPath(poly([(-20,1200),(-20,860),(700,560),(1960,260),(1960,1200)]),pt('F4F8FC'));c.drawPath(poly([(-20,1200),(-20,990),(700,760),(1960,560),(1960,1200)]),pt('E9F0F7'));q=sm((T-wd(45,'a person')-.3)/.8);c.save();c.saveLayerAlpha(None,int(255*(.06+.94*q)));dot_man(c,1230,660,1.7,VI['jac'],t,1.);c.restore();c.restore();walkers(c,[(360+90*i,940-26*i) for i in range(2)],0,1.9)
-    fog(c,t*2,640,.8*(1-q),'FFFFFF',10,7,1.6);pulse(c,1230,590,110,130,T-wd(45,'a person')-.8);k=sm((T-wd(45,'surprisingly'))/.8);k>0 and c.drawLine(540,860,540+590*k,860-190*k,ln('E0453A',9));label(c,'A SURPRISINGLY SHORT DISTANCE',800,130,T-wd(45,'surprisingly')+.2,68,bg=YE)
-@shot(v(46)-.2)
-def landmarks(c,t,T):
-    dots(c,'BFD6EA','AFC9E0',t);b=wd(46,'when')-.1
-    for i,(s_,fn,a) in enumerate((('SHELTER',0,wd(46,'Shelter')+.1),('A COORDINATED SEARCH',1,wd(46,'a coord')),('FEW LANDMARKS',2,b+.6))):
-        k=back((T-a)/.4);x=340+580*i
-        if k<=0:continue
-        panel(c,x,540,510,520,k)
-        def g():
-            c.translate(x,540);c.scale(k,k)
-            if fn==0:rect(c,-260,-260,520,520,'8FA6CE');c.drawPath(poly([(-260,260),(-260,-40),(260,-60),(260,260)]),pt('F4F8FF'));c.drawPath(ell(0,140,150,96),pt('7F97C4'));c.drawPath(ell(0,150,110,70),pt('5E76A8'));dot_man(c,0,206,1.1,VI['jac'],t)
-            if fn==1:rect(c,-260,-260,520,520,'E9F0F7');[c.drawLine(-260+j*104,-260,-260+j*104,260,ln('B9CADB',6)) for j in range(6)];[c.drawLine(-260,-260+j*104,260,-260+j*104,ln('B9CADB',6)) for j in range(6)];[rect(c,-256+(j%5)*104,-256+(j//5)*104,96,96,OR,.4) for j in range(int(max(0,(T-a-.3)*4))%26)]
-            if fn==2:rect(c,-260,-260,520,520,'F4F8FC');fog(c,t*3,0,.9,'DCE5EE',5,8);question(c,0,20,240,(T-a-.4)/.4)
-        clip_(c,x-235*k,540-240*k,470*k,480*k,24,g);label(c,s_,x,860,T-a-.15,54,bg=(YE,OR,'FFFFFF')[i])
-    label(c,'WHAT CAN MAKE THE DIFFERENCE',800,130,t-.5,68)
-@shot(v(47)-.2)
-def volun(c,t,T):
-    b=v(48)-.1;rain_(c,t,.6);n=2+min(5,int(max(0,T-wd(47,'volunteers')+.4)/.4));H=(OR,OR,'2E9E8C','E8A23E','8B5FC4','3E78B8','E77C8A')
-    for i in range(n):dot_man(c,300+190*i,1000-22*(i%2),2.2,H[i],t,0.,step=0)
-    label(c,'VOLUNTEERS JOIN THE SEARCH',780,130,t-.5 if T<b else -1,72,bg=YE);label(c,'THE MOUNTAIN SETS THE CONDITIONS',790,130,T-b,68);blow(c,t,30+int(60*sm((T-b)/1.5)),'FFFFFF',.7,700);fog(c,t*2,760,.6*sm((T-b)/2),'F2F6FA',9,9,1.6)
-@shot(v(49)-.2)
-def clears(c,t,T):
-    k=1-sm((t-.4)/2.6);rain_(c,t,k);fog(c,t*3,640,k,'F2F6FA',12,10,2.4);walkers(c,[(420+190*i,1000-16*(i%2)) for i in range(4)],0,2.);dot_man(c,1500,930,1.7,VI['jac'],t,1.) if k<.5 else 0;pulse(c,1500,860,110,130,t-2.7);label(c,'A BREAK IN THE WEATHER',780,130,t-.4,74,bg=YE)
-# ================================================================ 5 Sol Duc
-card(ve(49)+.45,5)
-TB=dict(jac='3E78B8',jac2='2F6098',tro='5B4A3E',hair='4A3226',skin='F0BFA0',short=1)
-DY=('FRI','SAT','SUN','MON','TUE','WED')
+def heat(c,t,k=1.):
+    glow(c,1480,190,760,'FFF6D8',.55*k)
+    for i in range(3):c.drawPath(poly([(x,760+34*i+7*sin(x*.02+t*4+i)) for x in range(-20,1960,40)],False),ln('FFFFFF',5,.22*k))
+@shot(v(47)-.15)
+def j_start(c,t,T):
+    b=v(48)-.1;d=v(49)-.1;o=d-T+t;c.save();cam_(c,1.+.015*t,960,640);josh(c,t,60*t);heat(c,t);pers(c,'j1',t,330,1010,1.25,RO,w=(0,760,0,9.),hat=True,smile=(.4,(o+.6,.6,-.5)),gaze=((1,0),(o+1.2,.2,(-1,0)),(o+2.2,.2,(1,-.3))),bl=(1.4,4.,6.8,8.8));c.restore();vign(c,.2+.3*sm((T-d)/3));lab(c,[(v(47),'JOSHUA TREE, SEPTEMBER 2010',68,YE),(b,'EDWARD ROSENTHAL, 64',74),(wd(48,'and this'),'A DAY HIKE',80),(d,'A WRONG TURN',84,YE)],T,740)
+@shot(wd(49,"and now")-.1)
+def j_wide(c,t,T):
+    c.save();cam_(c,1.4-.3*sm(t/2.6),1010,700);josh(c,t,520);heat(c,t,1.3);dot_man(c,1010,930,.9,RO['jac'],t,0,h='F4EEDC',leg='6B5A46',step=t*3);c.restore();vign(c,.35,'6B3A1E');label(c,'LOST IN THE DESERT',740,130,t-.4,84)
 @shot(v(50)-.2)
-def fri(c,t,T):
-    olym(c,t,60*t);b=v(51)-.1;man_(c,'s1',t,420,1000,1.35,TB,w=(0,400,0,7.),pose=P(bl=(1.3,4.,6.)));label(c,'TIM BAILEY',760,120,t-.4 if T<wd(50,'three') else -1,76);label(c,'THE PLAN: THREE DAYS',760,120,T-wd(50,'three') if T<b else -1,74);label(c,'FRIDAY MORNING, AURORA RIDGE TRAILHEAD',780,120,T-b-.1,62,bg=YE)
-RT_=[(-560,180),(-380,-60),(-120,-190),(160,-210),(400,-120),(470,60),(330,200),(60,240),(-240,250),(-520,210)]
-@shot(v(52)-.2)
-def route(c,t,T):
-    dots(c,'DDEFC8','CFE4B8',t);K=[(v(52)+.6,.0),(wd(52,'Aurora'),.02),(wd(52,'and Happy'),.3),(wd(52,'then'),.52),(wd(52,'by Sunday'),.97),(ve(52),1.)];k=0.
-    for (a,p),(b,q) in zip(K,K[1:]):
-        if T>=a:k=lerp(p,q,min(1,(T-a)/(b-a)))
-    topo(c,900,590,1360,780,back((t-.1)/.4),12,'DCEBC4','A2BE82',lambda:(c.drawPath(poly(spline([(-680,330),(-240,268),(60,262),(330,222),(690,260)],30),False),ln('6FC0CF',22)),path_(c,RT_,k,'E0453A',12),pin(c,-560,180,(t-.4)/.35,'3E8FC9')))
-    label(c,'AURORA RIDGE',620,330,T-wd(52,'Aurora')-.1,54);label(c,'HAPPY LAKE RIDGE',1270,340,T-wd(52,'Happy'),54);label(c,'NORTH FORK SOL DUC',800,924,T-wd(52,'North'),54);label(c,'BACK BY SUNDAY AFTERNOON',760,110,T-wd(52,'by Sunday'),70,bg=YE)
-def drain(c,t,cam=0.):
-    olym(c,t,300,False);c.drawPaint(pt('DDEFC8',.35));c.drawPath(poly([(-20,1200),(-20,330),(420,350),(560,420),(760,860),(900,985),(1420,985),(1600,800),(1740,480),(1960,430),(1960,1200)]),pt('7C6A4E'));c.drawPath(poly([(-20,330),(420,350),(560,420),(560,452),(420,384),(-20,364)]),pt('6FA05A'));c.drawPath(poly([(1740,480),(1960,430),(1960,464),(1746,520)]),pt('6FA05A'));[boulder(c,x,y,w,w*.5,k,60+i) for i,(x,y,w,k) in enumerate(((690,770,120,'8E8674'),(900,1000,160,'9A927F'),(1430,1000,180,'8E8674'),(1640,770,110,'9A927F')))];[fern(c,x,y,.55,t) for x,y in((180,345),(360,356),(1860,460))];rect(c,940,990,460,24,'6FC0CF')
-@shot(v(53)-.2)
-def fell(c,t,T):
-    drain(c,t);b=wd(53,'he fell');q=sm((T-b)/1.5);X=spline([(500,384),(620,520),(740,800),(880,960),(1040,985)],30);p=X[int(q*(len(X)-1))]
-    if q<1:c.save();c.translate(float(p[0]),float(p[1]));c.rotate(24*sin(pi*q));dot_man(c,0,0,2.,TB['jac'],t,0.);c.restore()
-    else:man_(c,'s2',t,1040,1000,1.05,TB,pose=P(crouch=.92,gaze=(1,.8),head=.16,arm=((40,-10),(.1,.1,(66,-6))),bl=(1.,3.,5.)))
-    k=sm((T-wd(53,'about'))/1.2);c.drawLine(300,384,300,384+600*k,ln('E0453A',10));k>.9 and (c.drawLine(270,384,330,384,ln('E0453A',10)),c.drawLine(270,984,330,984,ln('E0453A',10)));label(c,'ABOUT 150 FEET',300,680,T-wd(53,'150')+.1,58,bg=YE);label(c,'SATURDAY',780,120,t-.2 if T<wd(53,'and injured') else -1,80);label(c,'AN INJURED ANKLE',780,120,T-wd(53,'and injured'),74,bg=YE)
-@shot(v(54)-.2)
-def visible(c,t,T):
-    b=wd(54,'he stayed')-.1;drain(c,t);man_(c,'s3',t,1130,1000,1.25,TB,pose=P(crouch=.9,bl=(1.,3.,5.),gaze=(1,-.7),head=(.1,(b-T+t+1.8,.5,-.12)),arm=((44,-6),(b-T+t+2.,.4,(50,-160)),(b-T+t+2.8,.3,(74,-140)),(b-T+t+3.2,.3,(46,-165)))));label(c,'HE COULDN’T GET OUT',780,120,t-.3 if T<b else -1,74);label(c,'HE STAYED IN PLACE',780,120,T-b if T<wd(54,'tried') else -1,74,bg=YE);label(c,'…AND TRIED TO BE SEEN',780,120,T-wd(54,'tried'),74,bg=YE);T>wd(54,'tried') and pulse(c,1130,870,190,200,T-wd(54,'tried'))
-@shot(v(55)-.2)
-def week5(c,t,T):
-    dots(c,'2F6B57','387762',t);w_=lambda i,s:T-wd(i,s);days(c,[('FRI',t-.3,'DDEFC8','LEFT'),('SAT',t-.5,'FFB3A0','FALL'),('SUN',w_(55,'overdue'),YE,'OVERDUE'),('MON',-1,YE,''),('TUE',w_(56,'search'),OR,'SEARCH'),('WED',w_(56,'Wednesday')+.4,'9BE08A','RESCUE')],520,t+.6,280)
-    x=260;[person_icon(c,260+280*min(4.4,1+max(0,(T-v(55))*.62)),770,1.5,CY)];c.drawLine(540,860,540+280*min(3.4,max(0,(T-v(55))*.62)),860,ln(CY,14));label(c,'ON HIS OWN SINCE SATURDAY',860,950,t-1.2,62);label(c,'THE LONG WAIT',780,200,t-.4,80,bg=YE)
-@shot(wd(56,'helicopter')-.1)
-def lift5(c,t,T):
-    b=v(57)-.1;drain(c,t);x=lerp(-420,1060,sm(t/2.));u=sm((t-2.1)/1.);r=lerp(lerp(60,430,u),220,sm((t-3.4)/1.6));heli(c,x,350,1.15,t,tilt=6*(1-sm((t-1.3)/.7)),rope=r if t>2. else 0,load=rider if t>3.3 else None);t<3.3 and man_(c,'s4',t,1130,1000,1.1,TB,pose=P(crouch=.85,gaze=(1,-1),head=-.12,bl=(1.,)));label(c,'WEDNESDAY: LIFTED OUT',620,120,t-.3 if T<b else -1,72,bg=YE);label(c,'THEN A MEDICAL EXAMINATION',640,120,T-b,66)
-@shot(v(58)-.2)
-def close5(c,t,T):
-    b=wd(59,'while')-.15;dots(c,'F0D9B8','E8CDA6',t);q=sm((T-b)/.9)
-    if q<1:c.save();c.translate(0,-1000*q);topo(c,900,580,1200,700,back(t/.4),12,'DCEBC4','A2BE82',lambda:(pin(c,-90,60,(T-v(59)+.2)/.35,'3E8FC9',1.2),pin(c,110,30,(T-wd(59,'relatively'))/.35,'E0453A',1.2),T>wd(59,'close') and c.drawLine(-60,66,80,40,ln('E0453A',9))));label(c,'A LONG WAIT IN PERSPECTIVE',800,110,t-.3 if T<v(59)-.1 else -1,68);label(c,'CLOSE ON A MAP',800,110,T-v(59),72,bg=YE);c.restore()
+def j_shade(c,t,T):
+    b=v(51)-.1;q=sm((T-b)/.7);o=b-T+t
+    if T<b+.35:c.save();cam_(c,1.12,960,660);josh(c,t,700+90*t);heat(c,t,1.4);pers(c,'j2',t,700,1010,1.35,RO,w=(0,300,0,5.),hat=True,lean=.2,head=.2,smile=-.9,fear=.2,gaze=(1,.6),bl=(.7,1.5));c.restore();vign(c,.3,'6B3A1E')
     if q>0:
-        c.save();c.translate(0,1100*(1-q));rect(c,-20,-20,1960,1140,'CFE6C2');c.drawPath(poly([(-20,1200),(-20,700),(260,690),(420,420),(560,560),(700,980),(860,1000),(1000,560),(1120,300),(1290,520),(1420,900),(1600,960),(1960,940),(1960,1200)]),pt('6F8F5E'));c.drawPath(poly([(1120,300),(1290,520),(1420,900),(1500,1200),(1130,1200)]),pt('557548'));dot_man(c,180,700,2.,OR,t);dot_man(c,1640,962,2.,TB['jac'],t,1.);path_(c,[(180,650),(420,370),(700,930),(860,950),(1120,250),(1420,850),(1600,900)],sm((T-b-.4)/2.2),'E0453A',11);label(c,'HARD TO REACH ON THE GROUND',760,120,T-b-.3,70,bg=YE);c.restore()
-# ================================================================ 4 Seven Stream
-card(ve(59)+.45,4)
+        c.save();c.translate(1920*(1-q),0);c.clipRect(skia.Rect.MakeWH(1920,1080));cam_(c,1.08+.02*t,960,640);josh(c,t,980);heat(c,t,1.);boulder(c,660,1010,900,620,'C98E68',52);c.drawPath(poly([(840,1016),(1000,700),(1100,760),(1500,1016)]),pt('5A3A4A',.42));pers(c,'j3',t,1130,1012,1.3,RO,f=-1 if 0 else 1,crouch=.94,hat=True,head=.12,gaze=(1,.4),smile=-.6,arm=(40,-40),bl=(1.,2.5,4.1));c.restore();vign(c,.35,'6B3A1E')
+    lab(c,[(v(50),'HE KEEPS WALKING',76),(b,'THEN HE STAYS IN THE SHADE',72,YE)],T,740)
+@shot(v(52)-.2)
+def j_hat(c,t,T):
+    b=v(53)-.1;d=v(54)-.1;o=b-T+t;c.save();cam_(c,1.02+.02*t,960,600);josh(c,t,980,.45);boulder(c,240,1090,1100,900,'B97E5C',53);c.drawPaint(pt('5A3A4A',.22));pers(c,'j4',t,560,1190,2.1,RO,crouch=.5,smile=(-.4,(.5,.8,.35),(o+.3,.5,0.)),head=(.05,(o+.2,.5,.26)),gaze=((1,-.4),(o+.2,.3,(1,1))),arm=((44,-30),(o+.2,.5,(70,-62))),bl=(1.5,3.5,5.4,6.6))
+    k=back((T-b)/.45)
+    if k>0:
+        panel(c,1330,620,820,640,k,'CFE3EA');c.save();c.translate(1330,650);c.scale(1.15*k,1.15*k);c.rotate(-6+1.5*sin(t*1.4));c.drawPath(ell(0,84,300,96),pt(NV,.14));fill(c,ell(0,50,300,92),'F4EEDC',12,.16);fill(c,smooth([(-170,40),(-160,-110),(-70,-170),(70,-166),(160,-106),(172,40),(0,74)],60),'FBF6E8',14,.14);c.drawPath(poly(spline([(-168,22),(0,62),(170,22)],20),False),ln('7A5C44',26))
+        u=max(0,T-b-.5)
+        for j in range(5):
+            e=min(1,max(0,u*1.1-.8*j));n=int(40*e);n>1 and c.drawPath(poly([(-118+q*5.9,-112+27*j+6*sin(q*1.9+j)*(1 if q%7 else 0)) for q in range(n)],False),ln('3A4468',6))
+        e=u*1.1
+        if u>0 and e<5.2:j=min(4,int(e/.8));x=-118+236*min(1,max(0,e-.8*j));y=-112+27*j;c.drawPath(tube([(x,y),(x+40,y-54)],[4,7]),pt('E0453A'))
+        c.restore();label(c,'ENLARGED',1330,944,T-b-.4,40)
+    c.restore();vign(c,.45);lab(c,[(v(52),'HE THINKS ABOUT HIS FAMILY',70),(b,'HE WRITES TO THEM ON HIS HAT',68,YE),(d,'DAYS PASS',84)],T,740)
+@shot(v(55)-.2)
+def j_tracks(c,t,T):
+    b=v(56)-.1;d=wd(55,'find')-.1;c.drawPaint(pt('E8C99C'));[c.drawPath(ell((i*379)%1960,(i*227)%1090,26+(i*13)%44,7+(i*5)%9),pt(('DDB888','F1D8B0')[i%2])) for i in range(70)];c.save();cam_(c,1.+.02*t,960,600)
+    for i in range(6):
+        x,y=210+300*i,(680 if i%2 else 520);c.save();c.translate(x,y);c.rotate(84);c.scale(.62,.62);c.drawPath(smooth([(-26,24),(-42,-20),(-40,-70),(-10,-104),(26,-92),(42,-50),(34,0),(22,26)],50),pt('BC8E5A'));c.drawPath(smooth([(-26,48),(22,48),(28,86),(0,106),(-30,88)],40),pt('BC8E5A'));[c.drawLine(-22,q+6,24,q-4,ln('9C7040',8)) for q in(-70,-44,-18)];c.restore()
+    c.drawPath(ell(1380-60*sm(t/2),900,330,120),pt('6B4A3E',.28));k=sm((T-d)/.5);k>0 and c.drawPath(ell(1128,680,140*k,90*k),ln('FFFFFF',12));k>.9 and question(c,1130,470,170,(T-wd(55,'may be'))/.4);c.restore();dk_(c,.6*sm((T-b)/1.),'14163A');vign(c,.35);lab(c,[(v(55),'LATE TUESDAY: TRACKS',74,YE),(b,'WEDNESDAY: NOTHING',78)],T,740)
+@shot(v(57)-.2)
+def j_ravine(c,t,T):
+    b=v(58)-.1;d=v(59)-.1;u=sm((T-b)/1.6);c.save();cam_(c,1.+1.3*u,lerp(960,1010,u),lerp(540,800,u));josh(c,t,420,.15);c.drawPath(poly([(-60,1300),(-60,560),(420,600),(600,820),(730,985),(1230,985),(1370,850),(1560,560),(2020,520),(2020,1300)]),pt('D9A070'));c.drawPath(poly([(420,600),(600,820),(730,985),(860,985),(700,800),(560,620)]),pt('B97A56'));c.drawPath(poly([(800,985),(1230,985),(1370,850),(1500,650),(1160,830)]),pt('7A4E4A',.6));T>b-.6 and dot_man(c,1010,980,1.,RO['jac'],t,1.*(T>d),h='F4EEDC',leg='6B5A46');x=lerp(-500,760,sm(t/3.6));hel(c,x,360,1.,t,tilt=7*(1-sm((t-2.6)/.8)));c.restore();u>.8 and pulse(c,960,850,150,170,T-b-1.4);vign(c,.3)
+    lab(c,[(v(57),'THURSDAY, SIX DAYS LATER',72),(b,'',1),(b+1.,'IN THE SHADE: A MAN',74,YE),(d,'ALIVE',110,GR)],T,740)
+# ================================================================ 6 Mount Rainier
+card(ve(59)+1.2,6)
+@shot(v(61)-.1)
+def lost(c,t,T):
+    b=v(62)-.1;u=sm((T-b)/3.);c.save();cam_(c,1.+1.5*u,lerp(960,870,u),lerp(560,735,u));mtn(c,.12);snow_(c,790,.06);dot_man(c,870+12*t,850,.95,VI['jac'],t,0,step=t*5,h='FFFFFF');snow_(c,900,.0,16,2.);c.restore()
+    blow(c,t,int(30+70*u),'FFFFFF',.8,1100);fog(c,t*5,760,.3+.4*u,'FFFFFF',11,4,1.6);flakes(c,t,90,1300);vign(c,.35,'23305E');lab(c,[(v(61),'MOUNT RAINIER, MARCH 2020',74,YE),(b,'LOST, HIGH ABOVE PARADISE',74)],T)
+@shot(v(63)-.25)
+def allwhite(c,t,T):
+    a,b,d=(sm((T-v(i)+.1)/.9) for i in(63,64,65));e=v(65)-v(63);sx,sy=shake(t,2.);c.save();c.translate(sx,sy);cam_(c,1.+.035*t,960,560);mtn(c,.12);c.drawPaint(pt('F6F9FD',b));snow_(c,760,.0);c.drawRect(skia.Rect.MakeLTRB(-60,740,2000,1200),pt('F6F9FD',.75*a));c.restore();man_(c,'lw',t,820,1180,2.5,VI,hatless=False,pose=P(smile=-1.1,fear=(.35,(e+.2,.5,1.)),lean=(.14,(e+.2,.5,.04)),head=(.06,(e+.2,.5,-.06),(e+1.3,.5,.1)),gaze=((1,-.3),(e+.2,.3,(-1,0)),(e+1.3,.3,(1,.2))),arm=((40,-20),(.5,.4,(74,-116))),bl=(1.6,3.2,4.9)),wind=(-420,30))
+    blow(c,t,130,'DCE7F5',.9,1700,0,1080);flakes(c,t,120,1700);c.drawPaint(pt('FFFFFF',.30*d))
+@shot(v(66)-.25)
+def dark(c,t,T):
+    n=sm((T-v(66)+.3)/1.8);c.save();sx,sy=shake(t,2.5*n);c.translate(sx,sy);cam_(c,1.+.05*t,900,640);mtn(c,n);snow_(c,800,n);c.restore();man_(c,'dk',t,800,1060,1.75,VI,hatless=False,pose=P(smile=-1.1,fear=.8,lean=.2,head=.14,crouch=.18,gaze=(1,.2),arm=((40,-20),(.4,.5,(66,-104))),bl=(1.4,3.,4.4)),wind=(-460,30));blow(c,t,130,mixc('FFFFFF','A9BBE6',n),.75,1700);flakes(c,t,110,1700,.8);vign(c,.35+.5*n);label(c,'NO SHELTER',780,130,T-v(67),78)
+@shot(v(68)-.25)
+def dig(c,t,T):
+    c.save();sx,sy=shake(t,1.8);c.translate(sx,sy);cam_(c,1.12+.05*t,960,700);mtn(c,1.);snow_(c,780,.95);k=min(1,t/3.6);X=1010
+    c.drawPath(ell(X+50,985,190*(.35+.65*k),64*(.35+.65*k)),pt('1C2650'));c.drawPath(smooth([(X+190,990),(X+240,990-90*k),(X+330,990-130*k),(X+430,990-70*k),(X+480,1000)],50),pt('8FA2D0'));f=t*1.55%1.;ph=int(t*1.55)
+    man_(c,'dg',t,X-170,1010,1.5,VI,hatless=False,pose=lambda q:dict(P(smile=-1.1,fear=.45,bl=(1.,2.6)) (q),lean=.42+.10*sin(q*2*pi*1.55),head=.2,crouch=.72,gaze=(1,1),arm=(74+20*sin(q*2*pi*1.55),-22-34*max(0,sin(q*2*pi*1.55))),arm2=(70-20*sin(q*2*pi*1.55),-18-34*max(0,-sin(q*2*pi*1.55)))),wind=(-460,30))
+    g=np.random.default_rng(ph)
+    for i in range(16):a=g.uniform(-1.25,-.35);r=g.uniform(260,560);c.drawCircle(X+70+cos(a)*r*f,960+sin(a)*r*f*1.1+620*f*f,g.uniform(6,17),pt('E9F1FF',1-f*.7))
+    c.restore();blow(c,t,120,'A9BBE6',.75,1700);flakes(c,t,90,1700,.7);vign(c,.8);label(c,'SHE DIGS',780,130,T-v(68)-.3,84,bg=YE)
+@shot(v(70)-.6)
+def incave(c,t,T):
+    b=v(70)-.1;e=.5;c.save();z=1.+.10*t;cam_(c,z,960,lerp(430,700,sm(t/2.)));cave(c,t,.18);man_(c,'cv',t,900,975,1.5,VI,hatless=False,pose=P(smile=-1.1,fear=(.9,(e+.4,1.2,.25)),crouch=.98,head=(.0,(e+.4,1.2,.16)),gaze=((1,-1),(e+.4,1.,(1,.5))),arm=(34,-40),bl=(1.,2.4)),wind=(-10,60));g=np.random.default_rng(4);[c.drawCircle(g.uniform(560,1360),470+(g.uniform(0,520)+t*50)%520,3.5,pt('FFFFFF',.7)) for i in range(16)];c.restore();vign(c,.75);label(c,'OUT OF THE STORM',780,130,T-b,78)
+@shot(v(71)-.3)
+def search(c,t,T):
+    c.save();sx,sy=shake(t,1.6);c.translate(sx,sy);cam_(c,1.04+.03*t,960,700);mtn(c,1.);snow_(c,790,.95);
+    for i in range(5):
+        x=180+250*i+24*t;y=930-22*(i%2);dot_man(c,x,y,2.2,OR,t,0,step=t*5+i*1.6,h='FFE08A');q=(t-.5-.55*(i%3))%2.4;i%2==0 and 0<q<1.2 and echo(c,x+24,y-180,q/1.2,170,'FFE08A',8,2,-70,40)
+    snow_(c,1010,.85,14,1.);c.restore();fog(c,t*6,820,.3,'8FA0CC',12,6,2.);blow(c,t,130,'DCE7FF',.7,1700);flakes(c,t,110,1700,.8);vign(c,.7);label(c,'WHISTLES IN THE DARK',780,130,T-wd(71,'blowing'),76,bg=YE)
+@shot(v(72)-.2)
+def lights(c,t,T):
+    """down at Paradise: rescue vehicles on the parking lot; the mountain is far behind"""
+    c.save();cam_(c,1.+.03*t,960,620);mtn(c,1.);snow_(c,760,.95);[fir(c,x,800,.55,'22345A',t,True) for x in(60,190,1700,1840)];rect(c,-60,900,2040,300,'2A3566');c.drawPath(poly([(-60,900),(1980,880),(1980,910),(-60,930)]),pt('8FA2D0'))
+    for i,(x,k_) in enumerate(((330,'E9EEF6'),(1010,'E0523A'))):
+        W_=460;y=990;on=sin(t*9+i*2)>0;rr(c,x,y-176,W_,140,18,pt(k_));rr(c,x+W_-150,y-120,196,84,18,pt(k_));rr(c,x+W_-128,y-160,96,60,12,pt('6FB7D9'));rect(c,x+10,y-92,W_-20,16,('3E78B8','FFFFFF')[i]);[(c.drawCircle(q,y-30,40,pt('10183F')),c.drawCircle(q,y-30,17,pt('8FA2D0'))) for q in(x+100,x+W_-30)];rr(c,x+W_-240,y-206,90,30,10,pt('FF5B4D' if on else '7FB8FF'));glow(c,x+W_-195,y-200,330,'FF5B4D' if on else '7FB8FF',.5);beam(c,x+W_+40,y-70,-24-6*i,900,150,.55);glow(c,x+W_+40,y-70,70,'FFF1B8',.9)
+    dot_man(c,890,990,2.2,OR,t,h='FFE08A');c.restore();blow(c,t,90,'DCE7FF',.6,1500);flakes(c,t,90,1500,.8);vign(c,.6);label(c,'EMERGENCY VEHICLES SHINE THEIR LIGHTS',760,130,t-.4,60,bg=YE)
+@shot(v(73)-.2)
+def close(c,t,T):
+    k=sm((T-wd(73,'and still')+1.)/2.6);g=sm((T-v(74)+.2)/1.6);c.drawPaint(pt('18224C'));c.save();cam_(c,1.2+.02*t,lerp(840,1090,k),lerp(500,620,k));mtn(c,1.);snow_(c,560,.85,16,1.)
+    for i in range(3):x=300+150*i+34*min(t,4.6)-120*max(0,t-4.6);dot_man(c,x,610-14*(i%2),1.5,OR,t,0,step=t*5+i,h='FFE08A')
+    c.drawPath(poly([(-60,1300),(-60,640)]+[(x,640+12*sin(x*.006)) for x in range(-40,2000,50)]+[(2000,1300)]),pt('41538A'));[c.drawPath(poly(spline([(-60,760+i*110),(700,744+i*110),(1300,772+i*110),(2000,756+i*110)],24),False),ln('4C5F98',8)) for i in range(5)]
+    c.drawPath(poly([(1370,740),(1450,630),(1540,630),(1500,780)]),pt('27336A'));c.drawPath(ell(1310,850,220,130),pt('27336A'));glow(c,1310,850,300,'FFD98A',.3*(1-.7*g));dot_man(c,1290,960,1.55,VI['jac'],t,h='FFFFFF');c.restore();fog(c,t*6,430,.55,'8FA0CC',9,6,1.6);blow(c,t,110,'DCE7FF',.7,1700,0,620);vign(c,.7+.25*g);lab(c,[(wd(73,'and still')-.1,'CLOSE BY CAN STILL BE HIDDEN',74,YE),(v(74)+.2,'NOBODY FINDS HER',84)],T)
+@shot(v(75)-.45)
+def call(c,t,T):
+    def board(c,x,y,w,h,k=1.,tag='ENLARGED',bg='22305E'):
+        if k<=0:return
+        c.save();c.translate(float(x),float(y));c.scale(float(k),float(k));rr(c,-w/2+10,-h/2+14,w,h,30,pt(NV,.25));rr(c,-w/2,-h/2,w,h,30,pt('F4EBD6'));rr(c,-w/2+14,-h/2+14,w-28,h-28,22,pt(bg));c.restore();tag and k>.9 and label(c,tag,x,y+h/2+4,9,40)
+    a1=v(76)-v(75);a2=v(77)-v(75);L=.8+.2*sin(t*23)*(sin(t*3.1)>.2);c.drawPaint(pt('4A6AA6'));c.drawPath(smooth([(-200,1300),(-120,240),(420,60),(1300,40),(1980,260),(2100,1300)],90),pt('6F8FC8'));glow(c,1560,60,900,'EAF4FF',.75);glow(c,1240,600,620,'DDF3FF',.35*L)
+    held=lambda c,h1,h2:(c.save(),c.translate(float(h1[0])+7,float(h1[1])-9),c.rotate(12),rr(c,-8,-17,17,34,4,pt('0B1232')),rr(c,-6,-14,13,28,2,pt('BFE0F2')),c.restore())
+    man_(c,'ph',t,560,1330,2.9,VI,hold=held,hatless=False,pose=P(smile=-.6,fear=(.7,(.9,.5,.0),(a1+.4,.4,.75),(a2+1.,.6,.1)),joy=(0.,(a2+2.6,.6,.55)),crouch=.2,lean=(.05,(.8,.5,.16)),head=(.2,(.8,.4,.04)),gaze=((1,1),(.8,.3,(1,.3))),arm=((40,-30),(.5,.5,(86,-70))),bl=(1.9,4.3,6.4,8.2)),wind=(-10,60))
+    board(c,1290,600,470,590,back((t-.5)/.4));kb=back((t-.5)/.4);c.save();c.translate(1290,600);c.scale(max(.001,.68*kb),max(.001,.68*kb));rr(c,-190,-350,380,700,48,pt('0B1232'));rr(c,-168,-318,336,632,26,pt(mixc('8FA9C8','F2FAFF',L)));on=1+int(t*2.2)%3 if T<v(77) else 1+int(t*1.3)%2;[rr(c,-108+i*58,-190-28*i,42,64+28*i,8,pt('2E9E4F' if i<on else 'B4C2D2')) for i in range(4)];q=T-v(77)-.4
+    if q>0:pin(c,0,80,q/.35,s=1.2);[c.drawCircle(-100+i*40,165+50*j,11,pt('23305E',sm((q-.4-j-.16*i)/.15))) for i in range(6) for j in(0,1)]
+    c.restore();vign(c,.45);lab(c,[(v(75),'THE NEXT MORNING: A SIGNAL',72),(v(76),'A PATCHY LINE',76),(v(77)+.4,'HER COORDINATES',80,YE)],T)
+@shot(v(78)-.3)
+def morning(c,t,T):
+    b=v(80)-.15;c.save();sx,sy=shake(t,1.2);c.translate(sx,sy);cam_(c,1.02+.025*t,960,700);mtn(c,.25);snow_(c,790,.12);team(c,t,60+26*t,850,1.6,4,330,5,1);team(c,t+1,160+30*t,960,2.1,5,300,5,1);snow_(c,1030,.06,14,1.);c.restore();fog(c,t*6,820,.45+.35*sm((T-b)/.8),'F2F6FC',12,6,2.);blow(c,t,120,'FFFFFF',.85,1700);flakes(c,t,110,1700,.9);vign(c,.45,'23305E');lab(c,[(v(78),'NOW THEY KNOW WHERE TO LOOK',72,YE),(v(79),'VOLUNTEERS ARE SEARCHING',74),(b,'HOURS PASS',84)],T)
+@shot(wd(80,'before')-.1)
+def waits(c,t,T):
+    b=ve(80)-.25;o=b-T+t;u=sm((T-b)/1.);c.save();cam_(c,1.45+.07*t,930,780);cave(c,t,.35+.4*u,.3);glow(c,1500,330,520,'EAF4FF',.35);man_(c,'wt',t,900,975,1.5,VI,hatless=False,pose=P(smile=-1.3,fear=(.15,(o+.3,.3,.6),(o+1.,.4,.0)),joy=(0.,(o+1.,.4,.8)),crouch=.98,head=(.28,(o+.2,.35,-.1)),gaze=((1,.9),(o+.2,.2,(1,-1))),arm=(30,-30),bl=(.6,1.5)),wind=(-6,60));c.restore()
+    if u>0:beam(c,1580,40,132,1500,330,.75*u);glow(c,1500,120,560,'FFF1B8',.6*u)
+    vign(c,.85-.35*u)
+@shot(v(81)-.35)
+def found(c,t,T):
+    b=v(82)-.1;c.save();cam_(c,1.30-.03*t,960,660);mtn(c,.1);snow_(c,790,.03);c.drawPath(ell(1070,1003,170,44),pt('9FB3D2'));man_(c,'fd',t,1050,1000,1.4,VI,hatless=False,pose=P(joy=(.5,(.4,.4,1.)),crouch=.12,arm=((40,-20),(.4,.4,(66,-150)),(2.2,.5,(50,-40))),arm2=((40,-20),(.5,.4,(60,-140)),(2.4,.5,(46,-36))),gaze=(-1,-.2),bl=(1.6,3.9,5.6)),f=-1);man_(c,'s1',t,660,1005,1.4,SR_[0],w=(0,40,0,1.),pose=P(joy=(0.,(.3,.4,1.)),arm=((40,-20),(.9,.5,(92,-60))),bl=(2.,4.6)));man_(c,'s2',t,400,1010,1.35,SR_[1],pose=P(joy=(0.,(.5,.4,1.)),arm=((40,-20),(1.,.4,(40,-170)),(3.,.5,(40,-20))),bl=(1.2,4.)));man_(c,'s3',t,1450,1010,1.35,SR_[2],f=-1,pose=P(joy=(0.,(.7,.4,.9)),arm=((40,-20),(1.,.5,(80,-70))),bl=(1.7,5.)));c.restore()
+    blow(c,t,14,'FFFFFF',.6,800);fog(c,t*3,860,.12,'FFFFFF',7,5);lab(c,[(v(81),'ALIVE',110,GR),(b,'ONLY MINOR INJURIES',78)],T,760,120)
+@shot(v(83)-.3)
+def down(c,t,T):
+    c.save();u=sm((t-.6)/2.6);cam_(c,1.5-.4*u,lerp(900,960,u),lerp(820,600,u));mtn(c,0.);glow(c,380,260,900,'FFF1C8',.5);gy=lambda x:850+.09*(x-900)+8*sin(x*.01);c.drawPath(poly([(-60,1300)]+[(x,gy(x)) for x in range(-60,2020,40)]+[(2020,1300)]),pt(SN));[dot_man(c,q:=640+92*i+46*t,gy(q)+6,1.25,(OR,VI['jac'],OR,OR)[i],t,0,step=t*5+i,h=('FFE08A','FFFFFF')[i==1]) for i in range(4)];c.restore();blow(c,t,8,'FFFFFF',.6,500);label(c,'SHE WALKS DOWN WITH THEM',780,130,t-.6,76,bg=YE)
+# ================================================================ 5 Olympic, Tim Bailey
+card(ve(83)+1.6,5)
+TB=dict(jac='3E78B8',jac2='2F6098',tro='5B4A3E',hair='4A3226',skin='F0BFA0',short=1)
+def drain(c,t,n=0.,far=False):
+    """cut through a deep ravine in the forest; floor at y = 985"""
+    N=lambda h,q=.72:mixc(h,'16224A',q*n);(woods(c,t,0,n) if far else (olym(c,t,300,False),c.drawPaint(pt(mixc('DDEFC8','16224A',n),.35+.4*n))));c.drawPath(poly([(-60,1300),(-60,330),(420,350),(560,420),(760,860),(900,985),(1420,985),(1600,800),(1740,480),(2020,430),(2020,1300)]),pt(N('7C6A4E')));c.drawPath(poly([(-60,330),(420,350),(560,420),(560,452),(420,384),(-60,364)]),pt(N('6FA05A')));c.drawPath(poly([(1740,480),(2020,430),(2020,464),(1746,520)]),pt(N('6FA05A')));[boulder(c,x,y,w,w*.5,N(k),60+i) for i,(x,y,w,k) in enumerate(((690,770,120,'8E8674'),(880,1000,150,'9A927F'),(1450,1000,170,'8E8674'),(1640,770,110,'9A927F')))];[fern(c,x,y,.45,t,N('5E9A4E')) for x,y in((180,345),(360,356),(1860,460))]
+@shot(v(85)-.15)
+def t_hike(c,t,T):
+    b=wd(86,'when he')-.15;o=b-T+t;c.save();cam_(c,1.+.02*t,960,640);olym(c,t,50*t);pers(c,'tb1',t,430,1005,1.3,TB,w=(0,760,0,o+.2),bl=(1.3,4.),smile=(.5,(o,.2,-.6)),fear=(0.,(o,.15,1.)),lean=(.04,(o,.35,.5)),arm=(None,(o,.2,(96,-60))),arm2=(None,(o,.2,(120,-40))));c.restore();vign(c,.25+.5*sm((T-b)/.5));lab(c,[(v(85),'AUGUST 2012',74,YE),(v(86),'TIM BAILEY, DAY TWO OF THREE',68),(b,'HE FALLS',96)],T,740)
+@shot(v(87)-.2)
+def t_fall(c,t,T):
+    """46 m = the full height at this scale: a person is about 40 px"""
+    c.save();sx,sy=shake(t,3.*(t<1.6));c.translate(sx,sy);olym(c,t,300,False);c.drawPaint(pt('DDEFC8',.4));c.drawPath(poly([(-60,1300),(-60,150),(620,150),(700,190),(790,520),(880,800),(960,1000),(1480,1000),(1580,700),(1700,330),(2020,250),(2020,1300)]),pt('7C6A4E'));rect(c,-60,140,680,24,'6FA05A');[fir(c,x,150,.42,'3E6B52',t) for x in(60,170,300,430)];[c.drawPath(poly(spline([(-60,300+i*130),(400,290+i*130),(720+i*42,320+i*130)],12),False),ln('6E5D44',7)) for i in range(5)];[boulder(c,x,y,w,w*.5,k,60+i) for i,(x,y,w,k) in enumerate(((820,600,50,'8E8674'),(905,830,46,'9A927F'),(1300,1006,90,'9A927F')))]
+    X=spline([(610,150),(690,180),(790,500),(880,780),(970,985),(1060,1000)],40);q=sm((t-.1)/1.7);p=X[int(q*(len(X)-1))];c.save();c.translate(float(p[0])+8,float(p[1]));c.rotate(22*sin(pi*q));dot_man(c,0,0,.42,TB['jac'],t);c.restore();c.restore();k=sm((t-1.)/1.2);c.drawLine(1180,150,1180,150+850*k,ln('E0453A',9));k>.95 and [c.drawLine(1150,y,1210,y,ln('E0453A',9)) for y in(150,1000)];pulse(c,1068,985,48,44,t-2.,w=7);vign(c,.45);label(c,'ABOUT 150 FEET',1430,560,T-wd(87,'about'),80,bg=YE)
+@shot(v(88)-.2)
+def t_hurt(c,t,T):
+    b=v(89)-.1;d=v(90)-.1;o=b-T+t;c.save();cam_(c,1.6+.02*t,1130,800);drain(c,t);pers(c,'tb2',t,1090,992,1.15,TB,crouch=.92,smile=-1.1,fear=(.4,(o+.4,.5,.75)),head=(.24,(o+.3,.4,-.04),(o+3.4,.5,.1)),gaze=((1,1),(o+.3,.3,(1,-1)),(o+3.4,.3,(1,.2))),arm=((40,-10),(.4,.5,(62,8)),(o+3.4,.5,(36,-36))),bl=(1.,2.6,4.7,6.9));c.restore()
+    k=back((T-b-.1)/.4)*(1-sm((T-d)/.3))
+    if k>0:days(c,[('FRI',T-b,'DDEFC8','LEFT'),('SAT',T-b-.3,'FFB3A0','THE FALL'),('SUN',T-wd(89,'tomorrow'),YE,'DUE HOME')],470,T-b,230,1220,62)
+    vign(c,.55);lab(c,[(v(88),'A HURT ANKLE, AND NO WAY OUT',68),(b,'NOBODY MISSES HIM YET',74,YE),(d,'SO HE STAYS WHERE HE IS',72)],T,740)
+def fire(c,x,y,s,t):
+    c.save();c.translate(float(x),float(y));c.scale(s,s);[c.drawPath(tube([(-46,4-6*i),(46,-10+12*i)],[8,8]),pt('5B4334')) for i in(0,1)]
+    for r,h in((1.,'F0702A'),(.62,'FFCD40')):w=sin(t*9)*6;c.drawPath(smooth([(-34*r,-6),(-30*r,-44*r),(-8*r+w*.5,-70*r),(4*r+w,-112*r),(20*r+w*.4,-66*r),(34*r,-40*r),(32*r,-6)],50),pt(h))
+    c.restore();glow(c,x,y-50*s,240*s,'FFB04A',.4+.06*sin(t*11))
+def smoke(c,x,y,t,L=520,s=1.):
+    for i in range(16):u=(t*.16+i/16)%1;c.drawCircle(x+70*u*u*s+16*sin(u*9+i),y-L*u,(12+58*u)*s,pt('E6E9EE',.75*(1-u)*min(1,u*8)))
+@shot(v(91)-.2)
+def t_fire(c,t,T):
+    b=wd(91,'and he')-.1;o=b-T+t;n=.35*sm(t/3);c.save();cam_(c,1.5-.04*t,1160,760);drain(c,t,n);T>b+.3 and (smoke(c,1270,900,t,620*sm((T-b)/3),.7),fire(c,1270,992,.8*back((T-b-.3)/.5),t));pers(c,'tb3',t,1040,992,1.15,TB,crouch=.9,smile=-.2,gaze=((1,-1),(o+.2,.3,(1,.8))),head=(-.08,(o+.2,.4,.16)),arm=((44,-6),(.3,.4,(50,-160)),(1.1,.3,(74,-140)),(1.5,.3,(46,-165)),(o+.1,.4,(70,-30))),bl=(1.,3.));c.restore();vign(c,.5);lab(c,[(v(91),'EASY TO SEE',76),(b,'A SIGNAL FIRE',84,YE)],T,740)
+@shot(v(92)-.2)
+def t_days(c,t,T):
+    w_=lambda i,s:T-wd(i,s);dots(c,'2F6B57','387762',t);days(c,[('SAT',t-.1,'FFB3A0','THE FALL'),('SUN',t-.3,YE,'MISSING'),('MON',-1,YE,''),('TUE',w_(93,'Tuesday'),OR,'SEARCH'),('WED',w_(94,'Wednesday'),GR,'')],470,t+.6,300);person_icon(c,360+300*min(4.,max(0,(t-.2)*.66)),760,1.7,CY);x=360+300*min(4.,max(0,(t-.2)*.66));c.drawLine(360,850,x,850,ln(CY,14));label(c,'ALONE IN THE RAVINE',960,950,t-.8,62);vign(c,.35);label(c,'REPORTED MISSING, THEN SEARCHED FOR',760,130,t-.4,62,bg=YE)
+@shot(wd(94,'a team')-.15)
+def t_hear(c,t,T):
+    b=v(95)-.1;o=b-T+t;c.save();cam_(c,1.04+.02*t,960,640);olym(c,t,900);[pers(c,'th%d'%i,t,330+330*i,1010,1.45,SR_[i],w=(0,120,0,1.2),head=(0.,(1.4+.1*i,.3,-.1)),gaze=((1,0),(1.4,.2,(1,-.5))),arm=((40,-20),(1.5+.2*i,.4,((104,-128),(56,-150))[i]) ,(o+.1,.4,((84,-120),(60,-40))[i])),smile=(0.,(1.5,.3,-.3)),bl=(1.1,3.4,5.)) for i in(0,1)];c.restore();T<b and [echo(c,1880,520,((t-1.+.6*j)%1.8)/1.5,560,'FFFFFF',11,3,140,220) for j in(0,1) if t>1.];vign(c,.35);label(c,'SOMETHING IN THE DISTANCE',740,130,T-wd(94,'hears'),68)
+def woods(c,t,cam=0.,n=0.):
+    """over the tree tops: sky, hills and rows of firs"""
+    N=lambda h:mixc(h,'16224A',.7*n);sky(c,[(0,N('8FC6DC')),(300,N('BFE0E0')),(560,N('E6F2DC'))]);peak(c,420-cam*.1,760,1300,340,N('7E9FA0'),0,31,.8);peak(c,1500-cam*.1,760,1400,430,N('6F9294'),.12,32,.8)
+    for q,(y,s_,h) in enumerate(((700,.5,'5E8A72'),(800,.75,'477A60'),(930,1.05,'2F5D4A'))):
+        wavy(c,y-10,N(dk(h,.1)),14,.004,q*1.7);[fir(c,(x-cam*(.3+.25*q))%2300-150,y+16*sin(x),s_,N(h),t) for x in range(40+37*q,2300,int(150*s_+30))]
+@shot(v(95)-.2)
+def t_look(c,t,T):
+    c.save();cam_(c,1.+.02*t,960,560);woods(c,t,120*t);hel(c,lerp(-250,1150,sm(t/2.8)),430,.9,t,n=0,tilt=7*(1-sm((t-2.)/.8)));c.restore();vign(c,.3);label(c,'A HELICOPTER GOES TO LOOK',740,130,t-.3,68,bg=YE)
+@shot(v(96)-.25)
+def t_lift(c,t,T):
+    b=v(97)-.1;n=.45*sm((T-b)/1.);u=T-b;c.save();cam_(c,1.06,960,560);drain(c,t,n,True);y=992;up=sm((u-1.4)/3.);hel(c,lerp(500,1270,sm(t/1.5)),330,.95,t,rope=0 if u<0 else (lerp(60,y-330-95,sm(u/1.3)) if u<1.4 else lerp(y-425,120,up)),n=1 if u>1.4 else 0,tilt=6*(1-sm((t-1.)/.6)));u<1.4 and dot_man(c,1286,y,.95,TB['jac'],t,1.);u<0 and pulse(c,1286,940,90,100,t-.5);c.restore();vign(c,.35+.3*n);lab(c,[(v(96),'THERE HE IS',90,GR),(b,'LIFTED OUT THAT EVENING',72),(wd(97,'four days'),'FOUR DAYS AFTER HIS FALL',72,YE)],T,740)
+# ================================================================ 4 Olympic, Jerren Fisher
+card(ve(97)+1.4,4)
 FI=dict(jac='E8A23E',jac2='C98430',tro='3A4A7A',hair='6B4A34',skin='F2C9A8',short=1)
-@shot(v(60)-.2)
-def sept(c,t,T):
-    seven(c,t,0.,30*t);rr(c,330,690,260,150,12,pt('6B4E36'));rect(c,350,840,22,170,'5B4334');rect(c,548,840,22,170,'5B4334');text(c,'TRAIL',460,784,64,'F6E9CF');label(c,'JERREN FISHER',760,120,t-.4 if T<wd(60,'in Olympic') else -1,74);label(c,'OVERDUE',760,120,T-wd(60,'in Olympic') if T<wd(60,'in September') else -1,80,bg=YE);label(c,'SEPTEMBER 2021',760,120,T-wd(60,'in September')-.1,78)
-    k=back((t-1.)/.4)
-    if k>0:c.save();c.translate(1180,640);c.scale(k,k);rr(c,-230,-210,480,450,24,pt(NV,.2));rr(c,-240,-220,480,450,24,pt('FFFFFF'));rr(c,-240,-220,480,96,24,pt('E0453A'));[(rr(c,-206+(i%7)*60,-96+(i//7)*74,48,56,8,pt('E3E8F0' if i>t*7-7 else 'C9D6EA'))) for i in range(28)];c.restore()
-@shot(v(61)-.2)
-def aweek(c,t,T):
-    dots(c,'4A4482','54509A',t);a=[('…',t-.2,'C9C4EE',''),('MON',t-.3,'C9C4EE',''),('TUE',t-.4,'C9C4EE',''),('WED',t-.5,'C9C4EE',''),('THU',T-wd(62,'Thursday')+.5 if T>v(62) else t-.6,OR if T>wd(62,'Thursday')-.5 else 'C9C4EE','SEARCH' if T>wd(62,'Thursday')-.5 else ''),('FRI',t-.7,'C9C4EE',''),('SAT',t-.8,'C9C4EE',''),('SUN',T-wd(61,'finally'),'9BE08A','RESCUE')];days(c,a,540,t+.5,222,None,62)
-    k=sm((T-wd(61,'missing'))/1.4);c.drawLine(190,730,190+1500*k,730,ln(CY,14));label(c,'MISSING FOR ABOUT A WEEK',860,830,T-wd(61,'about'),66,bg=YE);label(c,'THE SEARCH BEGAN ON THURSDAY',800,260,T-v(62),66)
-@shot(v(63)-.2)
-def changing(c,t,T):
-    k=.5+.5*sin(t*1.1-1.4);seven(c,t,k);stormc(c,t,k,60,'5E6884');walkers(c,[(340+46*t+180*i,1000-20*(i%2)) for i in range(5)],t,2.);k>.55 and rainf(c,t,int(90*(k-.45)));label(c,'WORKING AROUND CHANGING WEATHER',790,300,t-.4,66,bg=YE)
-@shot(v(64)-.2)
-def voice4(c,t,T):
-    b=v(65)-.1;seven(c,t,.45);[dot_man(c,300+110*i,1000,2.3,OR,t,1. if i==1 else 0.) for i in range(2)];a=(t%2.8);[echo(c,440,800,a/1.3,900,'FFFFFF',12,3,-50,25)];echo(c,1560,640,(a-1.3)/1.3,900,YE,12,3,130,205);label(c,'“HELLO?”' if 0 else 'VOICE CONTACT',780,130,t-.4 if T<b else -1,80,bg=YE);clock(c,960,420,170,4.6,back((T-b)/.4));label(c,'SUNDAY, 4:36 P.M.',960,680,T-wd(65,'4:36'),74,bg=YE)
-@shot(v(66)-.2)
-def direct(c,t,T):
-    b=wd(66,'and a storm')-.1;dots(c,'4A4482','54509A',t)
-    topo(c,560,580,860,700,back(t/.4),14,'D6E4D8','9DB8A6',lambda:([arrow(c,p,q,OR,sm((T-wd(66,'more than')+.3-.3*i)/.8),18) for i,(p,q) in enumerate((((-400,-250),(-110,-60)),((400,-240),(120,-50)),((-60,320),(0,110))))],pulse(c,0,20,80,64,t-.8)))
-    if T>b:
-        k=back((T-b)/.4);panel(c,1450,580,700,700,k)
-        def g():c.translate(1450,580);c.scale(k,k);c.translate(-960,-560);c.save();c.translate(960,560);c.scale(.72,.72);c.translate(-960,-560);z=1-sm((T-wd(66,'Sunday')+.2)/1.);seven(c,t,z);stormc(c,t,z,70);z>.3 and rainf(c,t,60);heli(c,960,lerp(260,905,sm(z*1.4)),1.,t if z<.9 else 0);z>.6 and crossed(c,960,790,.9,9,'E0453A');c.restore()
-        clip_(c,1450-325*k,580-325*k,650*k,650*k,24,g);label(c,'STORM: NO FLYING',1440,990,T-b-.2 if T<wd(66,'until') else -1,60);label(c,'SUNDAY EVENING: CLEARED TO FLY',1360,990,T-wd(66,'until'),54,bg='9BE08A')
-    label(c,'IN FROM MORE THAN ONE DIRECTION',700,130,t-.5,64,bg=YE)
-def hill4(c,t,st=0.):seven(c,t,st);c.drawPath(poly([(700,1200)]+[(x,1010-.42*(x-700)+18*sin(x*.012)) for x in range(700,1961,40)]+[(1960,1200)]),pt('48776E'));[fir(c,x,1016-.42*(x-700),.62,'2C5650',t) for x in(980,1130,1690,1830)];c.drawPath(poly(spline([(760,1100),(1000,1050),(1300,1060),(1960,1010)],20),False),ln('8FC8D8',16))
-@shot(v(67)-.2)
-def spotted(c,t,T):
-    hill4(c,t);y=1010-.42*710;dot_man(c,1410,y+10,1.7,FI['jac'],t,1.);k=sm((t-1.)/1.);q=lerp(760,1410,k);c.save();c.drawCircle(q,lerp(500,y-50,k),190,ln(YE,16));c.restore();[dot_man(c,240+110*i,1000,2.2,OR,t) for i in range(2)];label(c,'SPOTTED ON A HILLSIDE',640,130,T-wd(67,'on a')+.2,72,bg=YE)
-@shot(v(68)-.2)
-def lift4(c,t,T):
-    hill4(c,t);y=1020-.42*710;x=lerp(-420,1330,sm(t/2.));r=lerp(lerp(60,y-430,sm((t-2.)/.9)),180,sm((t-3.2)/1.8));heli(c,x,270,1.05,t,tilt=6*(1-sm((t-1.3)/.7)),rope=r if t>1.9 else 0,load=rider if t>3.1 else None);t<3.1 and dot_man(c,1410,y,1.7,FI['jac'],t,1.);label(c,'HOISTED OUT',620,130,t-.4 if T<wd(68,'and the park') else -1,76,bg=YE);label(c,'IN STABLE CONDITION',620,130,T-wd(68,'and the park')-.3,74,bg='9BE08A')
-@shot(v(69)-.2)
-def silent(c,t,T):
-    b=v(70)-.1;dots(c,'E3D3EE','D8C5E6',t);guide(c,'si',t,330,s=1.5,at=(1.,b-T+t+.8));report(c,1060,600,1.05,t,back(t/.4),7,(0,1,2) if T>b else ());label(c,'FROM CONTACT TO EVACUATION',780,130,t-.5 if T<b else -1,66);label(c,'HIS DAYS ALONE: NOT DESCRIBED',780,130,T-b,66,bg=YE);T>b and pulse(c,1056,490,250,130,T-b-.3)
-@shot(v(71)-.2)
-def three4(c,t,T):
-    dots(c,'4A4482','54509A',t);label(c,'THREE STEPS',800,130,t-.3 if T<v(75)-.1 else -1,78,bg=YE);label(c,'EACH ONE SOLVED A PART',800,130,T-v(75),72,bg=YE)
-    for i,(s_,a) in enumerate((('1. VOICE',v(72)),('2. SIGHT',v(73)),('3. LIFT',v(74)))):
-        k=back((T-a)/.4);x=350+580*i
-        if k<=0:continue
-        panel(c,x,560,520,560,k)
-        def g():
-            c.translate(x,560);c.scale(k,k);rect(c,-260,-280,520,560,('BFB4E6','F0C0B0','C6D8F0')[i]);c.drawPath(poly([(-260,280),(-260,150),(260,60),(260,280)]),pt('4E7C78'))
-            if i==0:dot_man(c,-160,190,1.8,OR,t,1.);[echo(c,-120,70,((t+.8*j)%1.9)/1.6,420,'FFFFFF',11,2,-60,20) for j in(0,1)]
-            if i==1:dot_man(c,70,108,1.8,FI['jac'],t,1.);c.drawCircle(70,30,130+5*sin(t*3),ln(YE,14))
-            if i==2:heli(c,-10,-130,.62,t,rope=200,load=rider)
-        clip_(c,x-240*k,560-260*k,480*k,520*k,24,g);label(c,s_,x,910,T-a-.15,68,bg=('FFFFFF',YE,'9BE08A')[i])
+@shot(v(99)-.15)
+def f_gone(c,t,T):
+    b=wd(99,'and he')-.15;o=b-T+t;q=sm((T-b)/.8);c.save();cam_(c,1.+.02*t,960,640);seven(c,t,.75*q,40*t);T<b+.7 and pers(c,'f1',t,lerp(760,760,0),1005,1.25,FI,w=(0,1500,0,o+1.9),bl=(1.3,)) if 0 else None;q_=min(1,t/4.4);x=640+620*q_;q_<1 and dot_man(c,x,985-150*q_,lerp(2.3,.35,q_**.7),FI['jac'],t,step=t*7,h='6B4A34',leg='3A4A7A');post(c,430,985,('TRAIL',),1.);c.restore();stormc(c,t,.8*q);rainf(c,t,int(80*q));vign(c,.25+.4*q);lab(c,[(v(99),'JERREN FISHER',78,YE),(b,'NOT BACK',90)],T,740)
+@shot(v(100)-.2)
+def f_teams(c,t,T):
+    b=v(101)-.1;d=v(102)-.1;T_=T-b
+    if T<b:c.save();dots(c,'4A4482','54509A',t);topo(c,900,590,1300,760,back(t/.4),14,'D6E4D8','9DB8A6',lambda:([arrow(c,p,q,OR,sm((T-wd(100,'from two')+.5-.3*i)/1.),20) for i,(p,q) in enumerate((((-560,-250),(-190,-60)),((560,260),(200,90))))],question(c,0,60,190,(t-.8)/.4)));c.restore();vign(c,.3)
+    else:
+        sx,sy=shake(t,2.);c.save();c.translate(sx,sy);cam_(c,1.05+.02*T_,960,680);seven(c,t,1.);[pers(c,'fs%d'%i,t,300+330*i,1010,1.35,SR_[i],w=(0,260,2.,12.),lean=.26,head=.2,smile=-.6,gaze=(1,.3),wind=(-460,30),arm=((40,-20),(3.4+i*.4,.5,(80,-120))) if i==1 else None,bl=(2.,4.,6.)) if i!=2 else pers(c,'fs2',t,960,1010,1.35,SR_[2],w=(0,260,2.,12.),lean=.26,head=.2,smile=-.6,gaze=(1,.3),wind=(-460,30),bl=(3.,5.)) for i in range(3)];c.restore();stormc(c,t,1.);rainf(c,t,200,.5,'C9D6EE',-90);blow(c,t,30,'DCE6FF',.4,1500);vign(c,.6)
+    lab(c,[(v(100),'THURSDAY: IN FROM TWO SIDES',68,YE),(b,'COLD, RAIN, WIND',80),(d,'NO AIRCRAFT CAN HELP',74,YE)],T,740)
+@shot(v(103)-.2)
+def f_week(c,t,T):
+    seven(c,t,1.,300);c.drawPaint(pt('141A44',.5));stormc(c,t,1.,60,'2E3654');rainf(c,t,110,.4);dot_man(c,960,1000,1.3,FI['jac'],t,h='6B4A34');n=int(min(7,1+max(0,(t-.2)*2.6)));[days(c,[(s_,t-.2-.36*i,'FFB3A0' if i<6 else YE,'') for i,s_ in enumerate(('1','2','3','4','5','6','7'))],470,t+.6,215,sz=92)];vign(c,.6);label(c,'ABOUT A WEEK',740,130,T-wd(103,'about'),84,bg=YE)
+@shot(v(104)-.2)
+def f_voice(c,t,T):
+    b=v(105)-.1;d=v(106)-.1;e=v(107)-.1;o=b-T+t;c.save();cam_(c,1.04+.03*t,900,640);seven(c,t,.7);[pers(c,'fv%d'%i,t,330+310*i,1010,1.5,SR_[(0,2)[i]],gaze=((1,.2),(o+.3,.15,(1,-1))),head=(.1,(o+.25,.3,-.16)),smile=(-.5,(d-b+o,.4,.9),(e-b+o+.4,.5,-.4)),arm=((40,-20),(o+.4+.2*i,.35,((104,-128),(60,-60))[i]),(d-b+o,.35,((60,-150),(90,-120))[i]),(e-b+o+.5,.5,(40,-20))),wind=(-260,30),bl=(1.2,3.9,6.4,8.)) for i in(0,1)];c.restore();rainf(c,t,60,.35);T>b and T<e+.4 and [echo(c,1880,380,((T-b+.7*j)%2.)/1.6,620,YE,13,3,130,210) for j in(0,1)];T<b+.3 and clock(c,1420,470,170,4.6,back((t-.2)/.4));vign(c,.5);lab(c,[(v(104),'SUNDAY, 4:36 P.M.',82,YE),(b,'A VOICE',100),(d,'IT’S HIM',100,GR),(e,'HEARING ISN’T REACHING',74)],T,740)
+def hill4(c,t,st=0.):seven(c,t,st);c.drawPath(poly([(640,1300)]+[(x,1030-.42*(x-700)+18*sin(x*.012)) for x in range(700,2021,40)]+[(2020,1300)]),pt('48776E'));[fir(c,x,1036-.42*(x-700)+18*sin(x*.012),.62,'2C5650',t) for x in(980,1130,1690,1850)]
+hy=lambda x:1030-.42*(x-700)+18*sin(x*.012)
+@shot(v(108)-.2)
+def f_break(c,t,T):
+    b=wd(108,'and the Coast')-.1;k=1-sm((t-.6)/2.4);seven(c,t,k,200);stormc(c,t,k,60,'5E6884');k>.15 and rainf(c,t,int(140*k));glow(c,1300,240,900,'FFE9B8',.5*(1-k));T>b and hel(c,lerp(-300,1250,sm((T-b)/2.8)),400,.9,t,band_=OR if 0 else None) if 0 else (T>b and heli(c,lerp(-400,1250,sm((T-b)/2.8)),400,.9,t,body='F4F6F8',band_='E0453A',tilt=6));[dot_man(c,300+130*i,1000,2.1,OR,t,1.*(T>b)) for i in(0,1)];vign(c,.3);lab(c,[(v(108),'A BREAK IN THE STORM',76,YE),(b,'THE COAST GUARD SENDS HELP',68)],T,740)
+@shot(v(109)-.2)
+def f_spot(c,t,T):
+    b=wd(109,'on a hill')-.1;c.save();u=sm((t-2.2)/1.6);cam_(c,1.+.3*u,lerp(960,1200,u),lerp(540,640,u));hill4(c,t,.1);c.drawPaint(pt('4A3A7A',.22));dot_man(c,1410,hy(1410)+4,1.,FI['jac'],t,1.);heli(c,lerp(560,1300,sm(t/2.8)),425,.95,t,band_='E0453A');c.restore();T>b and pulse(c,1233,575,110,120,T-b-.6);t<2.6 and clock(c,330,430,140,7.25,back((t-.2)/.4)*(1-sm((t-2.2)/.3)));vign(c,.45);lab(c,[(v(109),'7:15 P.M.',90),(b,'ON A HILLSIDE',84,YE)],T,440)
+@shot(v(110)-.2)
+def f_lift(c,t,T):
+    b=wd(110,'and he')-.1;c.save();cam_(c,1.06,1000,560);hill4(c,t);c.drawPaint(pt('4A3A7A',.25));y=hy(1410);k=.95;gone=min(1,max(0,(t-3.)/3.2))**1.6;x=1410-1900*gone;Y=340-20*gone
+    heli(c,x,Y,k,t,band_='E0453A',fx=-1,tilt=8*sm(gone*4),rope=(lerp(60,y-Y-95,sm(t/1.1)) if t<1.2 else lerp(y-Y-95,90,sm((t-1.2)/2.)))/k,load=(lambda c:(c.scale(.6,.6),rider(c))) if t>1.2 else None);t<1.2 and dot_man(c,1410,y+4,.95,FI['jac'],t);c.restore();vign(c,.4);lab(c,[(v(110),'LIFTED OUT',82,YE),(b,'IN STABLE CONDITION',76,GR)],T,740)

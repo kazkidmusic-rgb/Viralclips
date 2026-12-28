@@ -84,9 +84,9 @@ def heli(c,x,y,s,t,body='F4F6F8',band_=OR,fx=1,tilt=0.,rope=0.,load=None):
 def rider(c):
     """the person on the hoist line, seen from far: no face"""
     c.drawCircle(0,34,15,pt('4A3226'));fill(c,tube([(0,52),(4,104)],[19,17],10),HK['jac'],4,.2);c.drawPath(tube([(4,100),(34,122),(30,166)],[11,10,8]),pt(HK['tro']));c.drawPath(tube([(2,100),(22,130),(12,170)],[11,10,8]),pt(dk(HK['tro'],.2)));c.drawPath(tube([(0,58),(14,28),(4,4)],[7,6,6]),pt(HK['jac2']));c.drawLine(0,0,-16,60,ln('FFE08A',6));c.drawLine(0,0,18,60,ln('FFE08A',6))
-def dot_man(c,x,y,s,k=OR,t=0.,wave=0.,h='4A3226',leg='2E3A5E',step=0.):
+def dot_man(c,x,y,s,k=OR,t=0.,wave=0.,h='4A3226',leg='2E3A5E',step=0.,sh=1):
     """tiny person for wide pictures"""
-    c.save();c.translate(float(x),float(y));c.scale(s,s);q=9*sin(step);c.drawPath(ell(0,3,24,5),pt(NV,.2));c.drawPath(tube([(-3,-34),(-4-q,0)],[6,5]),pt(dk(leg,.2)));c.drawPath(tube([(3,-34),(4+q,0)],[6,5]),pt(leg));fill(c,tube([(0,-66),(0,-32)],[12,11],10),k,3,.2)
+    c.save();c.translate(float(x),float(y));c.scale(s,s);q=9*sin(step);sh and c.drawPath(ell(0,3,24,5),pt(NV,.2));c.drawPath(tube([(-3,-34),(-4-q,0)],[6,5]),pt(dk(leg,.2)));c.drawPath(tube([(3,-34),(4+q,0)],[6,5]),pt(leg));fill(c,tube([(0,-66),(0,-32)],[12,11],10),k,3,.2)
     if wave>0:a=.5*sin(t*6);c.drawPath(tube([(6,-64),(20,-82),(22+14*sin(a),-104)],[5,4.5,4]),pt(dk(k,.12)));c.drawPath(tube([(-6,-64),(-16,-44)],[5,4]),pt(dk(k,.12)))
     else:c.drawPath(tube([(-8,-64),(-13-q*.6,-40)],[5,4]),pt(dk(k,.15)));c.drawPath(tube([(8,-64),(13+q*.6,-40)],[5,4]),pt(dk(k,.12)))
     c.drawCircle(0,-82,11,pt('E9B592'));c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(-12,-95,12,-71),180,180),pt(h));c.restore()
