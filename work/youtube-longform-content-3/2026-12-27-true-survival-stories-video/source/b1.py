@@ -67,7 +67,7 @@ def y_hear(c,t,T):
     vign(c,.3);lab(c,[(v(15),'OFF-DUTY RESCUERS HEAR VOICES',66,YE),(b,'THERE!',96)],T,760)
 @shot(v(17)-.2)
 def y_fly(c,t,T):
-    c.save();x=lerp(-300,1080,sm(t/3.6));cam_(c,1.+.02*t,960,560);wall(c,t,.12,20*t,900,900,1650);c.drawPaint(pt('F2A65E',.18));hel(c,x,400+12*sin(t),1.,t,rope=300,n=2,tilt=7*(1-sm((t-2.2)/1.)));dot_man(c,1430,898,1.1,YA['jac'],t,1.);c.restore();vign(c,.35);label(c,'TWO RANGERS ON A LONG ROPE',760,130,t-.4,68,bg=YE)
+    c.save();x=lerp(-300,1080,sm(t/3.6));cam_(c,1.+.02*t,960,560);wall(c,t,.12,20*t,900,900,1650);c.drawPaint(pt('F2A65E',.18));from harness import lifted,close;lifted(c,x,400+12*sin(t),1.,t,280,2,tilt=7*(1-sm((t-2.2)/1.)));dot_man(c,1430,898,1.1,YA['jac'],t,1.);c.restore();close(c,1560,480,185,t,back((t-1.6)/.4),2);vign(c,.35);label(c,'TWO RANGERS ON A LONG ROPE',760,130,t-.4,68,bg=YE)
 @shot(v(18)-.2)
 def y_down(c,t,T):
     b=v(19)-.1;o=b-T+t;yos(c,t,90);c.drawPaint(pt('4A3A7A',.36));pers(c,'yd1',t,560,1010,1.35,YA,f=1,joy=(.2,(.5,.4,.8),(o+2.,.6,.3)),lean=(0.,(o+.6,.6,.12)),arm=((40,-20),(o+.2,.4,(76,-140)),(o+1.9,.5,(50,-30))),gaze=(1,.1),bl=(1.6,3.8,5.8));pers(c,'yd2',t,840,1010,1.35,YB,f=-1,joy=(.2,(.7,.4,.8)),arm=((40,-20),(1.,.4,(84,-60)),(2.3,.4,(40,-20))),bl=(1.1,4.2));pers(c,'yd3',t,1180,1010,1.4,SR_[1],f=-1,smile=.8,arm=((40,-20),(o+.1,.4,(84,-60))),bl=(2.,5.));pers(c,'yd4',t,1450,1010,1.4,SR_[0],f=-1,smile=.6,bl=(1.4,4.6))
@@ -102,7 +102,11 @@ def _hang(c,t):
     for i in range(4):y=lerp(-160-130*i,(702,702,560,520)[i],sm((t-.25*i)/2.6));x=(790,120,680,215)[i];c.drawLine(x,-200,x,y-200,ln('FFE08A',7));c.drawLine(x,y-200,x,y-120,ln('FFE08A',7));dot_man(c,x,y,3.4,OR,t,0,h='FFE08A',sh=y>701)
 @shot(v(30)-.2)
 def z_ropes(c,t,T):
-    c.save();cam_(c,1.02+.02*t,960,560);ledge2(c,t,0.);_hang(c,t);[pers(c,'zr%d'%i,t,(330,560)[i],702,.95,(ZB,ZA)[i],hat=True,gaze=(1,-1),head=-.16,joy=(0.,(.9,.4,.8)),arm=((40,-20),(1.+.2*i,.4,(56,-160))),bl=(1.6,3.2)) for i in(0,1)]
+    c.save();cam_(c,1.02+.02*t,960,560);ledge2(c,t,0.)
+    for i in (3,2,1,0):
+        td=.25*i+2.5;ed=(700,700,520,470)[i];y=lerp(-160-130*i,ed,sm((t-.25*i)/2.6));x=(800,165,1010,700)[i];q=sm((t-td)/.5) if i<2 else 0.;s=(.95,.95,.8,.8)[i];S_=dict(SR_[i%3],nopack=1)
+        c.drawLine(x+20*s,-200,x+20*s,y-120*s,ln('FFE08A',5));c.save();c.translate(0,y-702);pers(c,'zd%d'%i,t,x,702,s,S_,hat=True,f=1,crouch=(.62,(td,.5,0.)) if i<2 else .62,head=.1,gaze=(-1,.4),smile=.4,arm=(46,-120),arm2=(40,-86),bl=(1.2+.3*i,3.));q<1 and c.drawLine(x+20*s,-120*s+702,x+20*s,702-(150-46*(1-q))*s,ln('FFE08A',5));c.restore()
+    [pers(c,'zr%d'%i,t,(330,560)[i],702,.95,(ZB,ZA)[i],hat=True,gaze=(1,-1),head=-.16,joy=(0.,(.9,.4,.8)),arm=((40,-20),(1.+.2*i,.4,(56,-160))),bl=(1.6,3.2)) for i in(0,1)]
     c.restore();vign(c,.35);label(c,'FOUR RESCUERS COME DOWN',760,130,t-.4,72,bg=YE)
 @shot(v(31)-.2)
 def z_over(c,t,T):
@@ -128,8 +132,9 @@ def b_shelter(c,t,T):
     b=wd(37,'and by')-.1;o=b-T+t;q=sm((T-b)/1.);n=1-q;c.save();cam_(c,1.12+.02*t,900,680);bend(c,t,1-.8*q,300,.85*n);boulder(c,470,1010,760,430,mixc('C98E68','3A3458',n*.6),44);c.drawPath(ell(660,1016,250,26),pt(NV,.22));pers(c,'bx',t,800,1012,1.25,LO,crouch=(.92,(o+.3,.6,0.)),gaze=((1,.6),(o+.9,.2,(1,0)),(o+1.7,.2,(-1,0))),head=(.2,(o+.3,.5,0.)),fear=(.7,(o+.9,.4,.45)),smile=-.8,arm=((34,-40),(o+1.,.4,(74,-116))),bl=(1.,2.3,4.));[ocot(c,q_,1000,.8,t,mixc('6E8A5A','2E3A54',n*.7)) for q_ in(1240,1560)];q>.6 and question(c,1390,520,250,(T-b-1.2)/.4);c.restore();n>.05 and rainf(c,t,int(190*n),.5,'BFD2F0',-70);vign(c,.3+.45*n);lab(c,[(v(37),'SHELTER, OFF THE TRAIL',74),(b,'WHERE IS THE TRAIL?',80,YE)],T,740)
 @shot(v(38)-.2)
 def b_search(c,t,T):
-    b=v(39)-.1;d=v(40)-.1;e=wd(40,'but a')-.1;n=sm((T-e)/1.);bend(c,t,.25,30*t,.85*n);post(c,380,985,('TRAIL-','HEAD'),1.);T>b-.2 and walkers(c,[(560+110*i+60*max(0,T-b),1000-10*(i%2)) for i in range(5)],t,2.1);T<b+.2 and [dot_man(c,640+110*i,1000,2.1,k_,t) for i,k_ in enumerate(('4C9A66','8B5FC4','E8A23E'))]
-    if T>d:x=lerp(-300,1500,(T-d)/4.2);hel(c,x,360,.7,t);n>.2 and beam(c,x+10,400,70,620,120,.5*n)
+    b=v(39)-.1;d=v(40)-.1;e=wd(40,'but a')-.1;n=sm((T-e)/1.);bend(c,t,.25,30*t,.85*n);post(c,380,985,('TRAIL-','HEAD'),1.);T>b-.2 and T<e+.6 and walkers(c,[(560+110*i+60*max(0,T-b),1000-10*(i%2)) for i in range(5)],t,2.1);T<b+.2 and [dot_man(c,640+110*i,1000,2.1,k_,t) for i,k_ in enumerate(('4C9A66','8B5FC4','E8A23E'))]
+    T>d and T<e+.6 and hel(c,lerp(-300,2300,(T-d)/(e+.5-d)),360,.7,t)
+    if T>e:o=e-T+t;c.save();c.saveLayerAlpha(None,int(255*sm((T-e)/.6)));cam_(c,1.12,900,680);bend(c,t,.2,300,.85);boulder(c,470,1010,760,430,'5A4A5C',44);c.drawPath(ell(660,1016,250,26),pt(NV,.22));pers(c,'bn',t,800,1012,1.25,LO,crouch=.92,head=.22,gaze=(1,.6),smile=-.9,fear=.3,arm=(34,-40),bl=(o+.8,));c.restore();c.restore()
     vign(c,.25+.5*n);lab(c,[(v(38),'REPORTED MISSING',78),(b,'THE SEARCH BEGINS',78,YE),(d,'AND FROM THE AIR',76),(e,'A SECOND NIGHT',80)],T,740)
 @shot(v(41)-.2)
 def b_empty(c,t,T):

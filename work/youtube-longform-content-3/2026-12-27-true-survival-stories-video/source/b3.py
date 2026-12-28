@@ -32,7 +32,10 @@ def d_help(c,t,T):
     b=v(122)-.1;d=v(123)-.1;e=wd(123,'and to')-.1;k=sm((T-b)/.8)*(1-sm((T-d)/1.2));c.save();cam_(c,1.02+.015*t,960,620);dena(c,t,k);f=ridge(c,980,860);(T<d+1.7) and lying(c,1090,f(1090)+8,.42);[dot_man(c,x,f(x)+6,1.55,SUIT[i]['jac'],t) for i,x in((0,950),(1,1240))]
     for i in range(4):x=lerp(-160-110*i,(820,700,580,460)[i],sm((t-.15*i)/3.));dot_man(c,x,f(x)+6,1.55,('8B5FC4','E0453A','4C9A66','3E78B8')[i],t,0,step=t*7 if t<3 else 0)
     if T>d:u=T-d;hx=lerp(2300,1090,sm(u/1.4)) if u<1.9 else lerp(1090,-500,sm((u-1.9)/2.8));hy_=lerp(520,430,sm((u-1.9)/2.));u<1.7 and u>1.1 and c.drawLine(1090,hy_+60,1090,f(1090)-20,ln('3A4468',5));hel(c,hx,hy_,1.3,t,fx=-1,n=0)
-    c.restore();fog(c,t*5,640,.95*k,'E6ECF2',13,12,2.4);blow(c,t,int(20+70*k),'FFFFFF',.7,1100);vign(c,.3+.2*k);lab(c,[(v(121),'OTHER CLIMBERS COME TO HELP',70),(b,'CLOUDS SLOW THEM DOWN',74),(d,'OFF THE MOUNTAIN',80,YE),(e,'TO A HOSPITAL',80)],T,740)
+    c.restore()
+    if T>e:
+        q=sm((T-e)/.45);c.saveLayerAlpha(None,int(255*q));c.drawPaint(pt('2A4A7A'));panel(c,960,590,900,620,1.,'CFE3EA');rect(c,540,800,840,70,'8FA2B8');rr(c,680,430,560,372,14,pt('F6F8FB'));[rr(c,722+i*132,j_,84,70,8,pt('6FB7D9')) for i in range(4) for j_ in(560,662) if not(j_==662 and i in(1,2))];rr(c,872,674,176,128,8,pt('3E78B8'));c.drawLine(960,674,960,802,ln('F6F8FB',6));rr(c,900,452,120,88,14,pt('3E78B8'));c.drawPath(poly([(936,472),(936,520)],False),ln('FFFFFF',13));c.drawPath(poly([(984,472),(984,520)],False),ln('FFFFFF',13));c.drawLine(936,496,984,496,ln('FFFFFF',13));c.restore();c.save();c.restore()
+    fog(c,t*5,640,.95*k,'E6ECF2',13,12,2.4);blow(c,t,int(20+70*k),'FFFFFF',.7,1100);vign(c,.3+.2*k);lab(c,[(v(121),'OTHER CLIMBERS COME TO HELP',70),(b,'CLOUDS SLOW THEM DOWN',74),(d,'OFF THE MOUNTAIN',80,YE),(e,'TO A HOSPITAL',80)],T,740)
 @shot(v(124)-.2)
 def d_report(c,t,T):
     def board(c,x,y,w,h,k=1.,tag='ENLARGED',bg='22305E'):
@@ -40,7 +43,7 @@ def d_report(c,t,T):
         c.save();c.translate(float(x),float(y));c.scale(float(k),float(k));rr(c,-w/2+10,-h/2+14,w,h,30,pt(NV,.25));rr(c,-w/2,-h/2,w,h,30,pt('F4EBD6'));rr(c,-w/2+14,-h/2+14,w-28,h-28,22,pt(bg));c.restore();tag and k>.9 and label(c,tag,x,y+h/2+4,9,40)
     b=v(125)-.1;d=v(126)-.1
     if T<d:
-        dots(c,'2B4A5E','325468',t);u=back(t/.4)*(1-sm((T-b)/.35));u>.01 and (board(c,1180,610,700,790,u),report(c,1184,612,.98,t,u,7,(5,)));T<b and pulse(c,1174,765,240,46,t-.8);k=back((T-b)/.4);k>0 and (panel(c,1180,610,860,520,k),c.save(),clip_(c,1180-414*k,610-244*k,828*k,488*k,20,lambda:(c.translate(1180,610),c.scale(.62*k,.62*k),c.translate(-960,-690),dena(c,t,.5),ridge(c,960,930),lying(c,960,962,.9))),c.restore());pers(c,'dr',t,460,1180,1.9,VIS[0],gaze=(1,.2),arm=((40,-20),(.6,.5,(84,-66))),smile=(-.2,(b-T+t+.4,.5,.4)),bl=(1.4,3.4,5.6));vign(c,.4)
+        dots(c,'2B4A5E','325468',t);u=back(t/.4)*(1-sm((T-b)/.35));u>.01 and (board(c,1180,610,700,790,u),__import__('readable').rep(c,1184,612,.98,t,u,'THE REPORT, IN SHORT',[('Denali, 2002',52),('Found: an ice axe',52),('Then: a climber, alive',52),('Other climbers help',52),('Taken to a hospital',52),None,('How well he recovered:',46),('NOT IN THE REPORT',52,'B8332F','FFE27A','NOT IN THE REPORT',1.9)]));k=back((T-b)/.4);k>0 and (panel(c,1180,610,860,520,k),c.save(),clip_(c,1180-414*k,610-244*k,828*k,488*k,20,lambda:(c.translate(1180,610),c.scale(.62*k,.62*k),c.translate(-960,-690),dena(c,t,.5),ridge(c,960,930),lying(c,960,962,.9))),c.restore());pers(c,'dr',t,460,1180,1.9,VIS[0],gaze=(1,.2),arm=((40,-20),(.6,.5,(84,-66))),smile=(-.2,(b-T+t+.4,.5,.4)),bl=(1.4,3.4,5.6));vign(c,.4)
     else:
         u=T-d;c.save();cam_(c,2.0-.9*sm(u/3.),1500,840) if 0 else cam_(c,1.7-.6*sm(u/3.2),lerp(1500,960,sm(u/3.2)),lerp(840,600,sm(u/3.2)));dena(c,t);f=ridge(c,940,880);c.drawPath(poly([(1480,870),(1510,856),(1548,858),(1566,872)]),pt(YL));pulse(c,1524,862,70,46,u);dot_man(c,560,f(560)+6,1.5,SUIT[0]['jac'],t);c.restore();vign(c,.35)
     lab(c,[(v(124),'HOW HE RECOVERED: NOT IN THE REPORT',58),(b,'WITHOUT LAEMMLE: PROBABLY NOT',66),(d,'JUST SOMETHING YELLOW',76,YE)],T,740)
@@ -62,7 +65,7 @@ def m_three(c,t,T):
     if T<b+.05:hooded(c,'mt2',t,1080,1000,1.1,w=(0,310,0,o),cols=dict(HOOD,jac='7A5C5A'))
     else:
         u=T-b;[c.drawCircle(1390+(i%7-3)*34,1004+900*u*u*(.5+.1*(i%4)),10+4*(i%3),pt('F4F8FF')) for i in range(14) if u<1.1]
-    c.restore();blow(c,t,50,'FFFFFF',.6,900);vign(c,.3+.4*sm((T-b)/.6));lab(c,[(v(128),'JANUARY 1913',84,YE),(v(129),'THREE MEN ON THE ICE',76),(b,'ONE DISAPPEARS INTO A CREVASSE',64)],T,740)
+    c.restore();blow(c,t,50,'FFFFFF',.6,900);vign(c,.3+.4*sm((T-b)/.6));lab(c,[(v(128),'EARLIER: DECEMBER 1912',76,YE),(v(129),'THREE MEN ON THE ICE',76),(b,'ONE DISAPPEARS INTO A CREVASSE',64)],T,740)
 @shot(v(131)-.2)
 def m_ill(c,t,T):
     b=wd(131,'and on')-.1;d=v(132)-.1;q=sm((T-d)/1.)
@@ -95,11 +98,11 @@ def m_hang(c,t,T):
     c.save();cam_(c,1.02+.05*sm(t/8),1000,475);antar(c,t,.35,.0);rect(c,-60,300,2040,1000,'DCE8F8');rect(c,-60,300,2040,14,'FFFFFF');[c.drawPath(poly(spline([(-60,430+i*120),(500,418+i*120),(1000,440+i*120),(1980,424+i*120)],24),False),ln('C2D4EE',7)) for i in range(7)];crev(c,1080,430,300);S=.62;sx_=lerp(560,815,sl);jit=0. if T<b or T>d else 2*sin(t*40)
     hsled(c,sx_,302+jit,S);c.drawLine(sx_+70,282,906,300,ln('5E4634',4));y=lerp(300+510,310,h);sw=16*sin(t*1.3)*(1-h);x=1010 if 0 else 960+sw
     if h<.995:
-        c.drawLine(906,300,x,y,ln('5E4634',4));c.save();c.translate(x-14,0);c.save();hooded(c,'mh',t,0,y+246,S,sh=0 if 0 else 1) if 0 else None;c.restore();c.restore();q=y
-        c.save();c.translate(x,y);c.scale(S*1.75,S*1.75);kick=7*sin(t*(5 if T>e else 1.6));c.drawPath(tube([(-2,-2),(-9,26),(-7,50)],[7,8,9]),pt('6E573E'));c.drawPath(tube([(4,-10),(9,24),(6,50)],[7,8,9]),pt('6E573E'));fill(c,tube([(0,48),(0,100)],[23,20],14),'8A6F52',6,.2);c.drawPath(tube([(-6,98),(-10-kick*.6,132),(-14-kick,164)],[12,10,9]),pt('4A3C30'));c.drawPath(tube([(6,98),(12+kick*.6,130),(10+kick,164)],[12,10,9]),pt('5B4A3E'));c.drawPath(ell(-14-kick,170,15,8),pt('4A3A30'));c.drawPath(ell(12+kick,170,15,8),pt('4A3A30'));fill(c,ell(0,26,22,25),'8A6F52',5,.2);c.drawPath(ell(6,26,14,17),pt('F3E6D2'));c.drawPath(ell(7,27,11,13),pt('D9A583'));rr(c,-3,21,22,7,3,pt('3A3448'));c.restore()
+        from harness import hang;ph=0. if T<e else ((T-e)/1.1 if T<f else (T-f)/1.2);S2=S*1.75;c.drawLine(906,300,x,min(y-78*S2,300) if 0 else y-70*S2,ln('5E4634',4)) if y-70*S2>300 else c.drawLine(906,300,x,y-20,ln('5E4634',4))
+        c.save();c.translate(x,y);c.scale(S2,S2);hang(c,t,dict(jac='8A6F52',tro='5B4A3E',skin='D9A583',belt='3A2E26',hood=1,goggles=1),kick=1. if T>e else .15,climb=ph if T>e else 0.);c.restore()
     else:hooded(c,'mo',t,760,304,S,pose=P(crouch=.9,head=.2,bl=(1.,)))
     k=sm((t-.4)/1.);T<b and (c.drawLine(1330,300,1330,300+510*k,ln('E0453A',9)),k>.95 and [c.drawLine(1300,q_,1360,q_,ln('E0453A',9)) for q_ in(300,810)]);c.restore();T<b and label(c,'14 FEET DOWN',1590,690,t-1.,66,bg=YE);T>b and T<d+1.4 and pulse(c,sx_-10,375,130,90,T-b,'E0453A');blow(c,t,50,'FFFFFF',.6,1000,0,260);vign(c,.6)
-    lab(c,[(v(135),'HANGING ON ONE ROPE',76),(b,'THE SLEDGE SLIDES TOWARD THE EDGE',62),(d,'IT STOPS',96,YE),(e,'HE PULLS HIMSELF UP…',74),(e+1.25,'…AND SLIPS BACK',74),(f,'AGAIN, AND AGAIN',80),(g,'',76)],T,740,120);T>g and label(c,'HE’S OUT',1240,150,T-g,104,bg=GR)
+    lab(c,[(v(135),'HANGING ON ONE ROPE',76),(b,'THE SLEDGE SLIDES TOWARD THE EDGE',62),(d,'IT STOPS',96,YE),(e,'HE PULLS HIMSELF UP…',74),(e+1.25,'…AND SLIPS BACK',74),(f,'AGAIN, AND AGAIN',80),(g,'',76)],T,740,120);T<g and label(c,'ILLUSTRATION',1700,1010,9,38);T>g and label(c,'HE’S OUT',1240,150,T-g,104,bg=GR)
 @shot(v(140)-.2)
 def m_weeks(c,t,T):
     b=v(141)-.1;d=wd(141,'a blizzard')-.1
@@ -133,7 +136,7 @@ def e_beach(c,t,T):
     lab(c,[(v(150),'28 MEN ON A STRIP OF ROCK',72,YE),(b,'THEIR SHIP IS GONE',78),(wd(151,'and nobody'),'NOBODY KNOWS THEY’RE HERE',72)],T,740)
 @shot(v(152)-.2)
 def e_go(c,t,T):
-    b=wd(152,'and he')-.1;c.save();cam_(c,1.03+.02*t,1000,640);ele(c,t);x=lerp(1180,320,sm((t-1.2)/6.4));boat(c,x,858,.72,t,6,sm((t-2.4)/1.),-1);crowd(c,t,12,1.15,800,985,92,1.*(t>3),12);c.restore();vign(c,.35);lab(c,[(v(152),'NINE DAYS LATER',76),(wd(152,'Ernest'),'ERNEST SHACKLETON TAKES FIVE MEN',62,YE),(b,'HE GOES FOR HELP',82)],T,740)
+    b=wd(152,'and he')-.1;c.save();cam_(c,1.03+.02*t,1000,640);ele(c,t);x=lerp(1180,320,sm((t-1.2)/6.4));c.save();c.clipRect(skia.Rect.MakeLTRB(-60,-60,1980,846));boat(c,x,816,.62,t,6,sm((t-2.4)/1.),-1,.5);c.restore();[c.drawPath(ell(x+q,846+2*sin(t*2+q),w_,5),pt('9CC0BC',.85)) for q,w_ in((-110,70),(20,90),(130,55))];crowd(c,t,22,1.1,640,985,88,1.*(t>3),11);c.restore();vign(c,.35);lab(c,[(v(152),'NINE DAYS LATER',76),(wd(152,'Ernest'),'ERNEST SHACKLETON TAKES FIVE MEN',62,YE),(b,'HE GOES FOR HELP',82)],T,740)
 @shot(v(153)-.2)
 def e_stay(c,t,T):
     b=v(154)-.1;d=v(155)-.1;k=sm((T-b-.2)/1.2);n=.5*sm((T-d)/1.6);c.save();cam_(c,1.02+.02*t,960,640);ele(c,t,night=n)
@@ -179,7 +182,7 @@ def smoke(c,x,y,t,L=520,s=1.):
     import b2;b2.smoke(c,x,y,t,L,s)
 @shot(v(167)-.2)
 def e_boat(c,t,T):
-    b=v(168)-.1;d=v(169)-.1;e=v(170)-.1;c.save();cam_(c,1.02+.3*sm((T-b)/2.5)*(1-sm((T-e)/1.2)),lerp(960,820,sm((T-b)/2.5)*(1-sm((T-e)/1.2))),640);ele(c,t);ship(c,300,772,.3,t,1,'3E5A72',True,2);x=lerp(420,700,sm(t/6.));boat(c,x,872,.72,t,4,0.,1,1-.7*sm((t-5)/1.));T>b and dot_man(c,x+150,848,1.25,'2E3A5E',t,1.,h='4A3226',sh=0);crowd(c,t,22,1.2,1010,965,78,1.,11);c.restore();vign(c,.35-.2*sm((T-d)/1.));T>b and T<d and pulse(c,(x+150-820)*(1.32)+960,(790-640)*1.32+540,80,96,T-b-1.)
+    b=v(168)-.1;d=v(169)-.1;e=v(170)-.1;c.save();cam_(c,1.02+.3*sm((T-b)/2.5)*(1-sm((T-e)/1.2)),lerp(960,820,sm((T-b)/2.5)*(1-sm((T-e)/1.2))),640);ele(c,t);ship(c,300,772,.3,t,1,'3E5A72',True,2);x=lerp(420,700,sm(t/6.));c.save();c.clipRect(skia.Rect.MakeLTRB(-60,-60,1980,846));T>b and dot_man(c,x+125,808,1.1,'2E3A5E',t,1.,h='4A3226',sh=0);boat(c,x,816,.62,t,4,0.,1,.5-.3*sm((t-5)/1.));c.restore();[c.drawPath(ell(x+q,846+2*sin(t*2+q),w_,5),pt('9CC0BC',.85)) for q,w_ in((-110,70),(20,90),(130,55))];crowd(c,t,22,1.2,1010,965,78,1.,11);c.restore();vign(c,.35-.2*sm((T-d)/1.));T>b and T<d and pulse(c,(x+125-820)*(1.32)+960,(745-640)*1.32+540,80,96,T-b-1.)
     k=back((T-wd(170,'all twenty'))/.4)
     lab(c,[(v(167),'A SMALL BOAT COMES CLOSER',70),(b,'SHACKLETON',96,YE),(d,'HE CAME BACK',96,GR),(e,'138 DAYS ON THE ISLAND',78),(wd(170,'all twenty'),'ALL 22 ALIVE',110,GR)],T,740)
 # ================================================================ the end

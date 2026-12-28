@@ -41,7 +41,7 @@ class Card2:
                 iw,ih=s.im.width(),s.im.height();sp_=skia.SamplingOptions(skia.CubicResampler.Mitchell());c.save();c.clipRect(box)
                 if s.fit:c.drawRect(box,pt('FFFFFF'));q=min(aw/iw,ah/ih)*(.97+.008*t);c.drawImageRect(s.im,skia.Rect.MakeXYWH(-iw*q/2,-h/2+24+ah/2-ih*q/2,iw*q,ih*q),sp_)
                 else:q=max(aw/iw,ah/ih)*s.z*(1.02+.016*t);dw,dh=iw*q,ih*q;x=min(0,max(aw-dw,aw/2-dw*s.cx));y=min(0,max(ah-dh,ah/2-dh*s.cy));c.drawImageRect(s.im,skia.Rect.MakeXYWH(-aw/2+x,-h/2+24+y,dw,dh),sp_)
-                c.restore();text(c,'REAL PHOTO',-aw/2,h/2+38,36,NV,al='l')
+                c.restore();text(c,'ORIGINAL ILLUSTRATION' if 'illustration' in cr else 'REAL PHOTO',-aw/2,h/2+38,36,NV,al='l')
                 f=skia.Font(skia.Typeface.MakeFromFile('../fnt/bcs.ttf'),25);wd_=f.measureText(cr);c.drawString(cr,aw/2-wd_,h/2+37,f,pt('46507A'))
             c.restore()
         e=sm((t-.35)/.35)
