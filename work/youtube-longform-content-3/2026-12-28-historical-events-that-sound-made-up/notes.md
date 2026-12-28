@@ -12,3 +12,6 @@ Wake w-205465 received. [NPS](https://www.nps.gov/articles/000/1816-the-year-wit
 Narration v3 at 0d7734d731642df26146e078e22f271e5ff308fb incorporates local evidence. Visual plan v3 at f9523eb3ef138847080f2ebfea4cc9f8db91e073 aligns the scenes. Still short of target duration. Expand causal sequences, check semantic overlap and time the narration. T1 remains in progress; no READY.
 
 Latest: wake w-a2faec received. Narration v4 at 8290c5fc7eec90808851dae4147f67d9fc50ff17 rewrites #1–5 in chronological order. Check length and detail before final; #6–10 and total duration remain open. No READY.
+
+## Latest
+Wake w-f81856 received. Narration v5 at d067382fee86eed503c7358384185b8a41dfc18c rewrites #6–10 and bookends and strengthens #1–2. [Monticello](https://www.monticello.org/encyclopedia/mammoth-cheese/) supports $200 payment January 4 and records Jefferson's measurements. [NPS](https://www.nps.gov/sajh/learn/historyculture/the-pig-war.htm) supports troop sequence and joint occupation. Check remaining source detail, word counts and duration. Visual plan still needs final synchronization. No READY yet.
