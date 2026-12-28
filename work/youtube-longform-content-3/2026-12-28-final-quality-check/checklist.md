@@ -4,15 +4,17 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 
 ## 1. Maten en diepte
 
-- **Mensen zijn de maat.** Een deur is iets hoger dan een mens, een auto komt ongeveer tot de borst of schouder, een huis is veel groter.
+- **Mensen zijn de maat.** Een deur is iets hoger dan een mens en een huis is veel groter. Auto's, kranten en gereedschap krijgen de maat die bij hun tijd en soort hoort.
 - **Papier in de hand is klein:** een brief of vel is ongeveer zo groot als een gezicht. Moet je de tekst kunnen lezen, dan komt er een apart groot beeld naast.
-- **Iedereen staat op dezelfde grond.** Wie verder weg is, staat hoger in beeld en is kleiner.
+- **Eén camera en één grondvlak per scène.** Wie verder weg is, is kleiner, en de voeten staan op de plek die daarbij hoort.
 - **Wat vooraan staat, bedekt wat erachter staat.** Niet andersom.
-- Is een maat belangrijk voor het verhaal, dan komt hij uit een bron. Anders staat er "not to scale" bij.
+- Is een maat belangrijk voor het verhaal, dan komt hij uit een bron en staat die maat in de lijst. Anders staat er "not to scale" bij.
+- **Een uitvergroot voorwerp** zit in een duidelijk kader of ligt op een tafel. Het zweeft niet los naast een persoon.
 
 ## 2. Beweging
 
-- Bekijk de hele gemaakte video, met minstens elke 2 seconden een beeld, ook tijdens overgangen.
+- Bekijk de hele gemaakte video met elke 2 seconden een beeld. Dat is een eerste ronde.
+- Bekijk daarna elke overgang, elke loop en elk moment waarop iets wordt vastgepakt met elke 0,1 tot 0,25 seconde een beeld. Kijk naar begin, midden en eind van de beweging.
 - Niets loopt door elkaar: geen handen door voorwerpen, geen tekst over gezichten, handen of voeten.
 - Wat iemand vasthoudt, blijft in de hand. Wat op de grond hoort, raakt de grond.
 - Lichamen kloppen, en niets springt.
@@ -21,18 +23,20 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 
 ## 3. Muziek
 
-- De muziek past bij het onderwerp en klinkt anders dan bij de andere video's.
+- De muziek past bij het onderwerp en klinkt anders dan bij de andere video's. Alleen het logogeluid en de vaste effecten zijn overal gelijk.
 - Ze kost niets extra. In de lijst staat waar ze vandaan komt en dat we haar mogen gebruiken.
 
 ## 4. Stem, ondertitels en beeld
 
 - De stem wordt per alinea opgenomen, zodat zinnen in elkaar overlopen.
 - Elke pauze langer dan 1,5 seconde heeft een reden: een nummerkaart, raadtijd of een spannend moment.
+- Een pauze na een vraag is niet vanzelf goed: iemand beslist of hij daar hoort.
 - Per scène: klopt het beeld met wat je hoort, op het goede moment? Kloppen de getallen en namen?
 - Ondertitels zijn gelijk aan de gesproken tekst.
 
 ## 5. Verhaal
 
+- Controleer dit vóór de stem wordt opgenomen.
 - Bij elk nummer weet je na één keer luisteren over wie het gaat, wat er misgaat en hoe het afloopt.
 - Gezichten en houding passen bij het moment (zie hoofdstuk 8 van de [stijlgids](../style/README.md)).
 
@@ -43,11 +47,13 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 
 ## De ingevulde lijst
 
+Bovenaan staat welk bestand precies is bekeken: naam, SHA-256, duur en aantal beelden. Daarna komt elk van de acht punten van de story, met **goed**, **fout** of **niet gecontroleerd**, het bewijs en wie het nakeek. Daaronder staan de gevonden fouten:
+
 | Tijd | Wat was er mis | Wat is veranderd | Nagekeken in versie |
 |---|---|---|---|
 | 2:03 | Voorbeeld: het wiel zweeft boven de weg | Het wiel raakt nu de weg | v2, door Claude en Lui |
 
-Lui noemt de exacte versie die is bekeken. Een nieuwe versie wordt op de veranderde plekken opnieuw bekeken.
+Lui noemt de exacte versie die is bekeken. Bij een nieuwe versie worden de veranderde scènes, de scènes ernaast en het geluid daarbij opnieuw bekeken.
 
 Afgeronde video's blijven zoals ze zijn, en goede delen veranderen we niet alleen om de lijst vol te krijgen.
 
@@ -55,6 +61,9 @@ Afgeronde video's blijven zoals ze zijn, en goede delen veranderen we niet allee
 
 - `tools/dense.py <video> <seconds> <out>`: contact sheets of the finished video with the time on each picture. Look at them at full size.
 - `tools/check_video.py <video> <vo.json> <boxes.json,…>`: lists every pause over 1.5 s with a reason or `CHECK`, texts that cover each other, and moments when the picture is nearly empty. The boxes come from `style/playwright-qa/label_boxes.py`.
+- `tools/motion.py <video> <out.jpg> <start-end,…> [0.2]`: a movement in small steps.
+- The files `vo.json` and `box….json` go along with each delivery, so that Lui can repeat the measurements.
+- `check_video.py` measures the voice track, not the finished mix. Speech recognition on the finished mix checks that the timing still fits.
 - Existing checks stay: Playwright for text, margins and the thumbnail; loudness; frozen and black pictures; flashes; speech recognition against the script; the two-way word check.
 - What the tools can't see: sizes, depth, bodies, hands and whether an overlap is intended. Those need someone to look.
 - Work looks up real sizes when a scene depends on them.
