@@ -11,10 +11,10 @@ All numbers are for a 1920 × 1080 video.
 
 ## 2. From a third party, not from YouTube
 
-[Mark Studios, YouTube end screen checker](https://markstudios.com/tools/youtube-end-screen-checker) says it read the end-screen data that YouTube's own player loads: 155 elements on 77 public 16:9 videos from 16 channels, on 16 October 2026. We read this through search results, because the page itself could not be opened from here.
+[Mark Studios, YouTube end screen checker](https://www.markstudios.com/tools/youtube-end-screen-checker) says it read the end-screen data that YouTube's own player loads: 155 elements on 77 public 16:9 videos from 16 channels, on 16 October 2026. Lui opened the page and confirmed the numbers below.
 
-- Video element: smallest 620 × 349, largest 862 × 485.
-- Subscribe element: 296 × 296 in all 33 cases.
+- Video elements: 93 in total. 67 of them are 620 × 349 and 18 are 862 × 485. So 620 × 349 is a common size, not an official minimum.
+- Subscribe or channel element: 296 × 296 in all 33 cases.
 - Outermost places found: x 44–1876, y 141–916.
 
 This agrees with the photo within about 10 pixels.
@@ -32,6 +32,10 @@ This agrees with the photo within about 10 pixels.
 | Subscribe | round, 300 wide, center 1440, 352 | 61 above |
 
 The outlines lie outside the openings. Between the subscribe opening and the video opening below it there are 38 pixels. Everything stands complete from 4.98 s to 11.67 s of the ending: 6.7 seconds. The length of the ending did not change. The example clip has no sound.
+
+## Where it is used
+
+The owner approved this ending on 28 December 2026 for every video that was not approved yet, and it is the standard for new videos.
 
 ## Still unproven
 
