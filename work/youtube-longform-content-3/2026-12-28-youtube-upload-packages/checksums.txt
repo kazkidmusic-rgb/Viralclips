@@ -1,4 +1,4 @@
-80da51fa132a15153b3f8d64ea3411ce7a9434d7d87e859c856278c04481f0a3  1-real-places-another-planet.zip
-878ae83ec695beca78d29a771fc44e533c57d4fc0853fc6cfb46b7a75a582509  2-animals-real-life-superpowers.zip
-d6ddfb990f24238c14ed9cab4a0ca5e347acde33918e4e979f50df91c0cc8eee  3-real-places-in-america-nightmare.zip
-ceb8f8789c479a8a34be149f552e4f388b5b59f1a29ce83ead51dd22239736b8  4-mind-tricks.zip
+07b9fb5c83b32bd07b0d0f52c4ac970429d7e04eeb15e61414f0b95efb015b5c  1-real-places-another-planet.zip
+a88c21086411db301fd9c32b73fd3d8207476f018517f013253232195172342f  2-animals-real-life-superpowers.zip
+a7c6741cd8c4f2cf388f7d732f759dd5250f5bf4de2687b046b1d1efac97d52a  3-real-places-in-america-nightmare.zip
+08c370d8f94bbb74c53020f880af4f2bba6a3b0a366b9ac84fe3a640a2b72e6e  4-mind-tricks.zip
