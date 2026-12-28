@@ -24,7 +24,7 @@ The next day, four rescuers come down to them on ropes. Together, they go over t
 ## 8 — Big Bend
 
 Big Bend, Texas. September, twenty eighteen. Edilberto Lopez is out for a day hike when he takes a wrong turn. That night, a fierce thunderstorm hits. He shelters off the trail, and by morning he can't find it again.
-That evening, his friends had reported him missing. Now the search begins on the ground. Aircraft help look for him too, but a second night passes.
+His friends have reported him missing. Now the search begins on the ground. Aircraft help look for him too, but a second night passes.
 By now, he has no food and no water. What he does have is an emergency blanket and a flashlight. And he decides to climb, back up toward the last trail he remembers.
 And up there, a team on foot finds him. He's in good condition.
 
