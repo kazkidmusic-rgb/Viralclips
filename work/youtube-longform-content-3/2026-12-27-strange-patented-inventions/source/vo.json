@@ -1,0 +1,1010 @@
+[
+{
+"sec": "Opening",
+"par": 0,
+"text": "Something is walking toward you.",
+"start": 0.621,
+"end": 2.165
+},
+{
+"sec": "Opening",
+"par": 0,
+"text": "It has four legs, a long tail, and a mouth that opens.",
+"start": 2.755,
+"end": 6.331
+},
+{
+"sec": "Opening",
+"par": 1,
+"text": "It isn't alive.",
+"start": 7.352,
+"end": 8.171
+},
+{
+"sec": "Opening",
+"par": 1,
+"text": "It isn't a robot either.",
+"start": 8.811,
+"end": 10.246
+},
+{
+"sec": "Opening",
+"par": 1,
+"text": "And somebody got a patent for what's inside.",
+"start": 10.716,
+"end": 13.179
+},
+{
+"sec": "Opening",
+"par": 2,
+"text": "Hold on to your guess, because the answer is number one.",
+"start": 14.2,
+"end": 17.229
+},
+{
+"sec": "Opening",
+"par": 2,
+"text": "Before that, nine more real patents.",
+"start": 17.989,
+"end": 20.559
+},
+{
+"sec": "Opening",
+"par": 2,
+"text": "Each time you'll see one piece first, and you get three seconds to work out what it's for.",
+"start": 20.919,
+"end": 26.551
+},
+{
+"sec": "10 · The shelf",
+"par": 0,
+"text": "Here's the first one.",
+"start": 30.522,
+"end": 31.561
+},
+{
+"sec": "10 · The shelf",
+"par": 0,
+"text": "It's a flat bit of plastic with a gap in the edge.",
+"start": 32.036,
+"end": 34.926
+},
+{
+"sec": "10 · The shelf",
+"par": 0,
+"text": "What is it for?",
+"start": 35.321,
+"end": 36.152
+},
+{
+"sec": "10 · The shelf",
+"par": 1,
+"text": "It keeps coffee out of your mustache.",
+"start": 39.923,
+"end": 41.918
+},
+{
+"sec": "10 · The shelf",
+"par": 2,
+"text": "In 1976, George Miller patented a mustache cup adaptor.",
+"start": 43.239,
+"end": 48.333
+},
+{
+"sec": "10 · The shelf",
+"par": 2,
+"text": "You snap it onto the rim of an ordinary coffee cup.",
+"start": 49.023,
+"end": 52.318
+},
+{
+"sec": "10 · The shelf",
+"par": 2,
+"text": "Your mustache rests on the little shelf, and the drink comes through the gap.",
+"start": 53.048,
+"end": 57.533
+},
+{
+"sec": "10 · The shelf",
+"par": 3,
+"text": "He thought of everybody, too.",
+"start": 58.554,
+"end": 60.263
+},
+{
+"sec": "10 · The shelf",
+"par": 3,
+"text": "The patent points out that it works for left-handed and right-handed people.",
+"start": 61.043,
+"end": 65.298
+},
+{
+"sec": "10 · The shelf",
+"par": 4,
+"text": "That one was easy.",
+"start": 66.319,
+"end": 67.438
+},
+{
+"sec": "10 · The shelf",
+"par": 4,
+"text": "They get stranger.",
+"start": 67.798,
+"end": 68.813
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 0,
+"text": "A little vest.",
+"start": 72.783,
+"end": 73.528
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 0,
+"text": "A belt.",
+"start": 74.228,
+"end": 74.623
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 0,
+"text": "A bag that clips on the back.",
+"start": 75.323,
+"end": 76.913
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 0,
+"text": "Who gets dressed in this?",
+"start": 77.308,
+"end": 78.636
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 1,
+"text": "A chicken.",
+"start": 82.407,
+"end": 83.061
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 1,
+"text": "This is a diaper for birds.",
+"start": 83.961,
+"end": 85.632
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 2,
+"text": "It's a Japanese patent, published in 2024.",
+"start": 86.653,
+"end": 90.137
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 2,
+"text": "The bag goes exactly where you think it goes.",
+"start": 90.817,
+"end": 93.621
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 3,
+"text": "But look at the problem the inventors ran into.",
+"start": 94.642,
+"end": 97.096
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 3,
+"text": "Some birds have a tall comb on their head, so you can't just pull a vest over it.",
+"start": 97.781,
+"end": 102.876
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 3,
+"text": "Their answer was to make the outfit in separate parts, and close it around the bird instead.",
+"start": 103.716,
+"end": 109.437
+},
+{
+"sec": "9 · The tiny outfit",
+"par": 4,
+"text": "Nobody asked the chicken.",
+"start": 110.658,
+"end": 112.354
+},
+{
+"sec": "8 · The worst wheel",
+"par": 0,
+"text": "This wheel is square.",
+"start": 116.325,
+"end": 117.524
+},
+{
+"sec": "8 · The worst wheel",
+"par": 0,
+"text": "On a flat road, every corner throws you up and drops you down again.",
+"start": 118.224,
+"end": 122.454
+},
+{
+"sec": "8 · The worst wheel",
+"par": 0,
+"text": "So why would anyone build a tricycle with three of them?",
+"start": 123.094,
+"end": 126.205
+},
+{
+"sec": "8 · The worst wheel",
+"par": 1,
+"text": "Because you can change the road.",
+"start": 129.975,
+"end": 131.873
+},
+{
+"sec": "8 · The worst wheel",
+"par": 2,
+"text": "Give it a track made of small round humps.",
+"start": 133.094,
+"end": 135.793
+},
+{
+"sec": "8 · The worst wheel",
+"par": 2,
+"text": "Measure over the top of a hump, and it's just as long as one side of the wheel.",
+"start": 136.323,
+"end": 141.023
+},
+{
+"sec": "8 · The worst wheel",
+"par": 2,
+"text": "Now every corner drops into a dip, and the middle of the wheel stays level.",
+"start": 141.848,
+"end": 146.588
+},
+{
+"sec": "8 · The worst wheel",
+"par": 2,
+"text": "You ride square wheels, and it rolls smoothly.",
+"start": 147.193,
+"end": 150.254
+},
+{
+"sec": "8 · The worst wheel",
+"par": 3,
+"text": "The shape of those humps is one you've seen before.",
+"start": 151.375,
+"end": 154.104
+},
+{
+"sec": "8 · The worst wheel",
+"par": 3,
+"text": "Let a chain hang between your hands.",
+"start": 154.719,
+"end": 157.009
+},
+{
+"sec": "8 · The worst wheel",
+"par": 3,
+"text": "Now turn that curve upside down.",
+"start": 157.474,
+"end": 159.595
+},
+{
+"sec": "8 · The worst wheel",
+"par": 4,
+"text": "The patent went to the Museum of Mathematics, and the museum has one you can ride.",
+"start": 160.616,
+"end": 166.024
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 0,
+"text": "A ring on your finger.",
+"start": 169.995,
+"end": 171.164
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 0,
+"text": "A thin cable that runs up your sleeve.",
+"start": 171.664,
+"end": 173.994
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 0,
+"text": "What happens when you bend that finger?",
+"start": 174.654,
+"end": 176.621
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 1,
+"text": "Your bunny ears move.",
+"start": 180.392,
+"end": 181.803
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 2,
+"text": "Peter Dilworth and Max Bogue patented ears you can work in secret.",
+"start": 183.224,
+"end": 187.338
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 2,
+"text": "Older costume hats had a string you pulled, and everybody could see you do it.",
+"start": 188.108,
+"end": 192.738
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 2,
+"text": "Here you bend one finger, and up on your head one ear folds over.",
+"start": 193.553,
+"end": 198.196
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 3,
+"text": "The same idea is in there for a tail, for wings, and for slippers.",
+"start": 199.316,
+"end": 203.915
+},
+{
+"sec": "7 · The cable in the sleeve",
+"par": 4,
+"text": "And on the list of earlier work, in an official United States patent, you'll find the Monty Python killer rabbit slippers.",
+"start": 204.936,
+"end": 213.059
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 0,
+"text": "This little figure is hanging in the air.",
+"start": 217.03,
+"end": 219.154
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 0,
+"text": "There's no string and no glass.",
+"start": 219.679,
+"end": 221.689
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 0,
+"text": "What's holding it?",
+"start": 222.119,
+"end": 222.885
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 1,
+"text": "A magnet in the top of the stand, pulling on a second magnet hidden in its head.",
+"start": 226.656,
+"end": 231.69
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 2,
+"text": "Lanny Smoot and Gary Schnuckle patented it for Disney.",
+"start": 232.811,
+"end": 235.99
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 2,
+"text": "But floating wasn't enough for them.",
+"start": 236.655,
+"end": 238.18
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 2,
+"text": "They wanted it to fly, like a hummingbird, with the wings a blur and the body almost still.",
+"start": 238.93,
+"end": 244.939
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 3,
+"text": "So they made the magnet's pull tremble, very fast.",
+"start": 245.96,
+"end": 248.949
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 3,
+"text": "The body hardly notices.",
+"start": 249.534,
+"end": 251.174
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 3,
+"text": "The light wings do, and they start to beat.",
+"start": 251.704,
+"end": 254.113
+},
+{
+"sec": "6 · Nothing holding it up",
+"par": 4,
+"text": "So it seems to fly in place, with nothing touching it.",
+"start": 255.134,
+"end": 258.479
+},
+{
+"sec": "5 · The ship",
+"par": 0,
+"text": "It's 1899.",
+"start": 262.45,
+"end": 264.829
+},
+{
+"sec": "5 · The ship",
+"par": 0,
+"text": "You're taking a horse across the ocean, and it has been standing in a small stall for days.",
+"start": 265.524,
+"end": 271.429
+},
+{
+"sec": "5 · The ship",
+"par": 0,
+"text": "How do you take it for a run?",
+"start": 271.959,
+"end": 273.467
+},
+{
+"sec": "5 · The ship",
+"par": 1,
+"text": "You put it on a treadmill.",
+"start": 277.238,
+"end": 278.66
+},
+{
+"sec": "5 · The ship",
+"par": 2,
+"text": "Neilson Burgess described a stall with a moving floor.",
+"start": 279.881,
+"end": 283.38
+},
+{
+"sec": "5 · The ship",
+"par": 2,
+"text": "Turn a screw, and one end lifts.",
+"start": 284.045,
+"end": 286.325
+},
+{
+"sec": "5 · The ship",
+"par": 2,
+"text": "The horse starts to slide back, so it walks.",
+"start": 286.865,
+"end": 289.555
+},
+{
+"sec": "5 · The ship",
+"par": 2,
+"text": "Tilt it more, and the horse has to work harder.",
+"start": 290.075,
+"end": 292.774
+},
+{
+"sec": "5 · The ship",
+"par": 3,
+"text": "He'd thought about the waves as well.",
+"start": 293.795,
+"end": 295.584
+},
+{
+"sec": "5 · The ship",
+"par": 3,
+"text": "A support is meant to keep the horse steady in rough seas.",
+"start": 296.219,
+"end": 299.764
+},
+{
+"sec": "5 · The ship",
+"par": 3,
+"text": "There's a manger, so it can eat.",
+"start": 300.344,
+"end": 302.314
+},
+{
+"sec": "5 · The ship",
+"par": 3,
+"text": "And he even suggests a way to show how fast the horse is going.",
+"start": 303.004,
+"end": 306.87
+},
+{
+"sec": "5 · The ship",
+"par": 4,
+"text": "The patent was granted in 1903.",
+"start": 307.891,
+"end": 310.745
+},
+{
+"sec": "5 · The ship",
+"par": 4,
+"text": "If a horse ever jogged across the Atlantic on one, the patent doesn't mention it.",
+"start": 311.54,
+"end": 316.727
+},
+{
+"sec": "4 · The long shoes",
+"par": 0,
+"text": "Two long shapes, each with a hole for a foot.",
+"start": 320.698,
+"end": 323.282
+},
+{
+"sec": "4 · The long shoes",
+"par": 0,
+"text": "Where would you wear these?",
+"start": 323.837,
+"end": 325.149
+},
+{
+"sec": "4 · The long shoes",
+"par": 1,
+"text": "On a lake.",
+"start": 328.919,
+"end": 329.718
+},
+{
+"sec": "4 · The long shoes",
+"par": 2,
+"text": "James DeMint patented a way to walk on water.",
+"start": 330.739,
+"end": 333.658
+},
+{
+"sec": "4 · The long shoes",
+"par": 2,
+"text": "The floating part is easy.",
+"start": 334.238,
+"end": 335.823
+},
+{
+"sec": "4 · The long shoes",
+"par": 2,
+"text": "The hard part is going forward.",
+"start": 336.463,
+"end": 338.228
+},
+{
+"sec": "4 · The long shoes",
+"par": 2,
+"text": "Push one foot back on water, and it just slides, so you stay where you are.",
+"start": 338.868,
+"end": 343.282
+},
+{
+"sec": "4 · The long shoes",
+"par": 3,
+"text": "His answer hangs behind each shoe.",
+"start": 344.302,
+"end": 346.432
+},
+{
+"sec": "4 · The long shoes",
+"par": 3,
+"text": "It's a paddle on a hinge.",
+"start": 346.912,
+"end": 348.442
+},
+{
+"sec": "4 · The long shoes",
+"par": 3,
+"text": "Push back, and it digs in.",
+"start": 348.857,
+"end": 350.372
+},
+{
+"sec": "4 · The long shoes",
+"par": 3,
+"text": "Bring your foot forward, and it floats back up and glides along.",
+"start": 351.087,
+"end": 354.572
+},
+{
+"sec": "4 · The long shoes",
+"par": 3,
+"text": "The poles in your hands work the same way.",
+"start": 355.572,
+"end": 358.141
+},
+{
+"sec": "4 · The long shoes",
+"par": 4,
+"text": "And if you get tired of walking, there's a drawing where a kite sail pulls the whole thing along.",
+"start": 359.162,
+"end": 364.754
+},
+{
+"sec": "3 · The tail",
+"par": 0,
+"text": "This tail is part of a costume.",
+"start": 368.725,
+"end": 370.564
+},
+{
+"sec": "3 · The tail",
+"par": 0,
+"text": "It just wagged, and nobody pulled a string.",
+"start": 371.134,
+"end": 373.689
+},
+{
+"sec": "3 · The tail",
+"par": 0,
+"text": "So what is supposed to move it?",
+"start": 374.304,
+"end": 375.782
+},
+{
+"sec": "3 · The tail",
+"par": 1,
+"text": "A thought.",
+"start": 379.553,
+"end": 380.276
+},
+{
+"sec": "3 · The tail",
+"par": 2,
+"text": "In a patent from 2020, Steve Mann proposes using brain waves to make things move.",
+"start": 381.697,
+"end": 388.031
+},
+{
+"sec": "3 · The tail",
+"par": 2,
+"text": "One of his examples is a Halloween costume with a robot tail.",
+"start": 388.926,
+"end": 393.076
+},
+{
+"sec": "3 · The tail",
+"par": 2,
+"text": "In his words, a person can wag their own tail \"by thoughts alone.\"",
+"start": 393.796,
+"end": 398.621
+},
+{
+"sec": "3 · The tail",
+"par": 3,
+"text": "Imagine trying to look cool while your costume is wagging.",
+"start": 399.642,
+"end": 403.253
+},
+{
+"sec": "3 · The tail",
+"par": 4,
+"text": "It's one example in a long patent.",
+"start": 404.373,
+"end": 406.388
+},
+{
+"sec": "3 · The tail",
+"par": 4,
+"text": "Whether anyone ever wore it to a party, the patent doesn't say.",
+"start": 407.133,
+"end": 411.182
+},
+{
+"sec": "2 · The swing",
+"par": 0,
+"text": "This is a normal swing.",
+"start": 415.152,
+"end": 416.537
+},
+{
+"sec": "2 · The swing",
+"par": 0,
+"text": "Two chains, one seat, one tree.",
+"start": 417.097,
+"end": 419.102
+},
+{
+"sec": "2 · The swing",
+"par": 0,
+"text": "Nothing on it is new.",
+"start": 419.497,
+"end": 420.687
+},
+{
+"sec": "2 · The swing",
+"par": 0,
+"text": "So what did somebody patent here?",
+"start": 421.292,
+"end": 423.116
+},
+{
+"sec": "2 · The swing",
+"par": 1,
+"text": "The way you swing on it.",
+"start": 426.886,
+"end": 428.145
+},
+{
+"sec": "2 · The swing",
+"par": 2,
+"text": "In 2002, Steven Olson was granted a patent for swinging sideways.",
+"start": 429.365,
+"end": 434.65
+},
+{
+"sec": "2 · The swing",
+"par": 2,
+"text": "You pull one chain, then the other.",
+"start": 435.225,
+"end": 437.17
+},
+{
+"sec": "2 · The swing",
+"par": 2,
+"text": "That's the invention.",
+"start": 437.715,
+"end": 438.755
+},
+{
+"sec": "2 · The swing",
+"par": 3,
+"text": "The document takes this very seriously.",
+"start": 439.776,
+"end": 442.135
+},
+{
+"sec": "2 · The swing",
+"par": 3,
+"text": "It explains that normal swinging can lose its appeal \"with age and experience.\" It says you may shout like Tarzan while you do it.",
+"start": 442.725,
+"end": 451.61
+},
+{
+"sec": "2 · The swing",
+"par": 3,
+"text": "Then it adds, and this is a real quote: \"Actual jungle forestry is not required.\"",
+"start": 452.41,
+"end": 458.565
+},
+{
+"sec": "2 · The swing",
+"par": 4,
+"text": "It ends by saying you can ask the inventor for a license.",
+"start": 459.586,
+"end": 463.341
+},
+{
+"sec": "2 · The swing",
+"par": 5,
+"text": "So, was half the playground suddenly in trouble?",
+"start": 464.361,
+"end": 467.186
+},
+{
+"sec": "2 · The swing",
+"par": 5,
+"text": "Not for long.",
+"start": 467.601,
+"end": 468.396
+},
+{
+"sec": "2 · The swing",
+"par": 5,
+"text": "The patent office took a second look.",
+"start": 469.101,
+"end": 471.041
+},
+{
+"sec": "2 · The swing",
+"par": 5,
+"text": "In July 2003, it cancelled every single claim.",
+"start": 471.791,
+"end": 476.055
+},
+{
+"sec": "2 · The swing",
+"par": 6,
+"text": "A whole patent for swinging sideways, and there was nothing left of it.",
+"start": 477.276,
+"end": 481.492
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 0,
+"text": "And here it is again.",
+"start": 485.463,
+"end": 486.597
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 0,
+"text": "Four legs, a long tail, a mouth that opens.",
+"start": 487.197,
+"end": 490.352
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 0,
+"text": "Last chance.",
+"start": 490.712,
+"end": 491.612
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 0,
+"text": "What's inside?",
+"start": 491.972,
+"end": 493.027
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 1,
+"text": "Two people.",
+"start": 496.798,
+"end": 497.624
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 2,
+"text": "It's a dinosaur costume.",
+"start": 499.145,
+"end": 500.729
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 2,
+"text": "One person stands in the front legs, and one stands in the back legs.",
+"start": 501.414,
+"end": 505.814
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 2,
+"text": "Each of them wears a pack, and the packs share the weight of the whole animal.",
+"start": 506.444,
+"end": 510.961
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 3,
+"text": "But look at the one in front.",
+"start": 511.982,
+"end": 513.216
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 3,
+"text": "That person is facing the wrong way.",
+"start": 513.811,
+"end": 516.015
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 4,
+"text": "Kazuya Kanemaru and Akemi Kozuka did that on purpose.",
+"start": 517.136,
+"end": 521.635
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 4,
+"text": "When the dinosaur walks forward, the person in front walks backward.",
+"start": 522.26,
+"end": 526.425
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 4,
+"text": "That way the front knees bend more like the knees of a real animal.",
+"start": 527.17,
+"end": 531.476
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 5,
+"text": "And that same person works the head.",
+"start": 532.496,
+"end": 534.446
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 5,
+"text": "There's a handle for each hand, with a wire up the neck, to turn it.",
+"start": 535.181,
+"end": 538.931
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 5,
+"text": "To open the mouth, you squeeze a lever.",
+"start": 539.571,
+"end": 542.041
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 5,
+"text": "It's the same kind of lever you use for the brakes on a bicycle.",
+"start": 542.656,
+"end": 546.076
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 6,
+"text": "To see where they're going, they watch a screen in the belly.",
+"start": 547.097,
+"end": 550.506
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 6,
+"text": "It shows the picture from a small camera on the outside.",
+"start": 551.211,
+"end": 554.566
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 7,
+"text": "So picture it from the front row.",
+"start": 555.587,
+"end": 557.321
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 7,
+"text": "A dinosaur walks in, looks straight at you, and opens its jaws.",
+"start": 558.091,
+"end": 562.531
+},
+{
+"sec": "1 · The thing with four legs",
+"par": 7,
+"text": "And inside its chest, somebody is walking backward, watching a screen, and squeezing a bicycle brake.",
+"start": 563.931,
+"end": 570.751
+},
+{
+"sec": "Close",
+"par": 0,
+"text": "Ten patents, and every one of them is real.",
+"start": 574.722,
+"end": 577.136
+},
+{
+"sec": "Close",
+"par": 0,
+"text": "A patent doesn't mean it was ever sold, or that it worked well.",
+"start": 577.836,
+"end": 581.366
+},
+{
+"sec": "Close",
+"par": 0,
+"text": "It means somebody drew it, wrote it down, sent it in, and a patent office said yes.",
+"start": 582.086,
+"end": 587.76
+},
+{
+"sec": "Close",
+"par": 1,
+"text": "So which one fooled you?",
+"start": 588.781,
+"end": 590.045
+},
+{
+"sec": "Close",
+"par": 1,
+"text": "Tell me your worst guess in the comments.",
+"start": 590.565,
+"end": 592.547
+}
+]
