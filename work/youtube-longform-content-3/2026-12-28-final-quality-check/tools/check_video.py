@@ -24,13 +24,13 @@ F=collections.defaultdict(list)
 for f in B.split(','):
     for k,s,n,x,y,w,h in json.load(open(f)):F[n].append((s,x,y,w,h))
 if not F:sys.exit('NO TEXT BOXES: nothing was checked')
-fr=sorted(F);st=min(b-a for a,b in zip(fr,fr[1:]));print(f'{len(fr)} moments with text checked, one every {st} frames, from {tc(fr[0]/FPS)} to {tc(fr[-1]/FPS)}')
+fr=sorted(F);st=12 if len(fr)>1 else 0;print(f'{len(fr)} moments with text checked, one every {st} frames or closer, from {tc(fr[0]/FPS)} to {tc(fr[-1]/FPS)}')
 op={};out=[]
 for n in fr:
     now=set();R=F[n]
     for i,(s,x,y,w,h) in enumerate(R):
         for (s2,x2,y2,w2,h2) in R[i+1:]:
-            if (x,y)==(x2,y2) and s==s2:continue
+            if s==s2 and abs(x-x2)<25 and abs(y-y2)<25:continue  # a text and its own shadow
             if min(x+w,x2+w2)-max(x,x2)>6 and min(y+h,y2+h2)-max(y,y2)>6:now.add((s,s2))
     for k in list(op):
         if k not in now or n-op[k][1]>st:out.append((*op.pop(k),k))
