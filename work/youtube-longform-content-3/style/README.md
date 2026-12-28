@@ -93,3 +93,15 @@ Gevraagd door de eigenaar (S-603). Geldt voor elke nieuwe video en voor elke ope
 Vertelt de bron niet hoe iemand reageerde, dan staat in beeld dat de tekening en de gezichten een verbeelding zijn.
 
 **Lui controleert dit bij de laatste controle van elke video.** Claude levert er voorbeeldbeelden bij van de scènes met een duidelijke emotie.
+
+## 9. Vaste eindcontrole (vanaf 28 december 2026)
+
+Gevraagd door de eigenaar (S-605). Elke open en nieuwe video krijgt een eigen ingevulde lijst. De belangrijkste punten:
+
+- **Maten kloppen:** auto's, huizen en papier in de hand hebben een geloofwaardige grootte naast mensen.
+- **Diepte klopt:** wat vooraan staat, bedekt wat erachter staat, en niets loopt zomaar door elkaar.
+- **Geen vreemde stiltes** en een stem die van zin naar zin doorloopt.
+- **Elke video heeft eigen, passende muziek.**
+- **Elk verhaal is na één keer luisteren te volgen.**
+
+Lees de hele [controlelijst](../2026-12-28-final-quality-check/checklist.md).
