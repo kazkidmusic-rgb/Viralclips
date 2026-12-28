@@ -23,3 +23,9 @@ Wake w-f81856 received. Narration v5 at d067382fee86eed503c7358384185b8a41dfc18c
 - Visual plan v4: cba466ae2285bb3f5da7e1325a3dc7c54da69af4. Ten aligned scenes, title and thumbnail concept. No drawings or external image reuse.
 - Checked descending sequence, ten sections, 1,383 spoken words excluding headings and production notes. Estimated 10–12 minutes at 115–138 words/minute. No timed recording performed.
 - Claude previously searched existing scripts for overlap; the replacement emu episode also needs full semantic catalogue review. No claim of exhaustive overlap clearance. Remaining: confirm timed read and overlap, then ask Claude to pass the package to Lui for review. Owner approval required before drawings. T1 remains in progress.
+
+## Overlap screen and handoff checkpoint
+
+[Overlap screen v1](https://github.com/kazkidmusic-rgb/Viralclips/blob/eb96f0b4ab23d98e9cc0a6ea0201a242c3b9d154/work/youtube-longform-content-3/2026-12-28-historical-events-that-sound-made-up/overlap-check-v1.md) covers 72 Shorts and 50 other longform narration files, including older versions. Named and alternate identifiers were screened and ambiguous matches checked in context. No direct event duplication found. Paraphrases may escape the screen.
+
+T1 package for Lui's review is narration-work-v6.md, research-check-v3.md, visual-plan-work-v4.md and overlap-check-v1.md. Count: 1,383 spoken words, estimated 10–12 minutes at 115–138 words/minute. No timed recording was made. Original schematic concepts only, no external photo licenses claimed. T2 requires separate authorization after review. No production, drawing or publication authorized.
