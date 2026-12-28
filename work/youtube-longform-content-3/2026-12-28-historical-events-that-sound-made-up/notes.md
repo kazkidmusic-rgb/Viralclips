@@ -5,3 +5,8 @@ Approved text 1f0877fb648d5442. [Owner approval](https://github.com/kazkidmusic-
 Narration v2 and visual plan v2 replace Cardiff Giant (S-596 overlap) with Boston molasses and Moon Hoax (S-589/S-596) with the Carrington storm. [Boston source](https://www.loc.gov/resource/anrc.14968/) and [NOAA source](https://www.weather.gov/safety/space). Claude's keyword screen is useful but cannot exclude paraphrased overlap.
 
 Outstanding: local weather evidence for 1816 or replacement, complete semantic overlap review, expand narration to 10–12 minutes, timed read, clean visual directions from narration and align final plan. Optional photo rights remain to be checked. No READY yet or production authorization.
+
+## Latest checkpoint
+Wake w-205465 received. [NPS](https://www.nps.gov/articles/000/1816-the-year-without-summer.htm) confirms June 1816 snow in Albany and Dennysville, without a specific day or depth. Massachusetts Historical Society diary page could not be opened.
+
+Narration v3 at 0d7734d731642df26146e078e22f271e5ff308fb incorporates local evidence. Visual plan v3 at f9523eb3ef138847080f2ebfea4cc9f8db91e073 aligns the scenes. Still short of target duration. Expand causal sequences, check semantic overlap and time the narration. T1 remains in progress; no READY.
