@@ -1,0 +1,21 @@
+{
+ "video": "test",
+ "cards": {
+  "3": {
+   "kind": "REAL PHOTO",
+   "name": "CARDIFF GIANT",
+   "place": "Historical photo, negative c. 1910–15",
+   "photo": "card3.jpg",
+   "maker": "Bain News Service",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Cardiff_Giant_LCCN2014693762.jpg",
+   "crop": {
+    "cx": 0.46,
+    "cy": 0.53,
+    "z": 1.28,
+    "fit": false
+   },
+   "sha256": "516d3b2e8e961ecf03417033f8c71e7db19d7c8e8de7f54c2614076d8d2eb173"
+  }
+ }
+}
