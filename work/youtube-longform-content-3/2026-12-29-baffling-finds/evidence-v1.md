@@ -33,9 +33,6 @@ Outcome: hardware origin identified. Do not generalize to other debris or claim 
 6. In 2004 a sample was sent for further analysis.
 Outcome: blubber identified. Do not infer a species from appearance. Use non-graphic diagram.
 
-## Remaining
-Lavoisier, museum tooth, Garfield phones, coded pigeon, Saddle Ridge, Toronto and Winchcombe need full six-to-eight-step source passages. Three reserves, metric checks, pronunciation, full internal overlap and bounded public comparison remain open. No recording or script authorized.
-
 ## Lavoisier portrait
 [Met conservation account](https://www.metmuseum.org/es/press-releases/lavoisier-portrait-discoveries-2021-news)
 1. Conservator Dorothy Mahon removed varnish from David's portrait.
@@ -65,3 +62,45 @@ Outcome: identification and archival context; verify accession and collection da
 5. Volunteers located remains in a coastal cave in 2019.
 6. They found complete handsets among the debris.
 Outcome: probable cargo source; ship and number of containers remain unknown. Avoid reproducing character artwork; use generic original diagrams. Seek permission for branded photographs.
+
+## Pigeon message
+[GCHQ account](https://www.gchq.gov.uk/information/pigeon-takes-secret-message-grave)
+1. David Martin found a pigeon skeleton in his Bletchingley chimney.
+2. A red canister remained attached to a leg bone.
+3. Inside was a handwritten Pigeon Service message.
+4. GCHQ examined 27 five-letter groups.
+5. The experts judged them consistent with wartime codebook encryption.
+6. Without the relevant key material they could not decode it.
+Outcome: partly solved. Sender, destination and message remain uncertain. No imagined plaintext.
+
+## Saddle Ridge
+[PCGS authentication account](https://www.pcgs.com/news/pcgs-certifies-10-million-gold-coins)
+1. A couple walking their California property in February 2013 found buried canisters.
+2. They recovered eight deteriorating metal containers.
+3. They contacted numismatist David McCarthy through Kagin's.
+4. He inventoried the coins.
+5. PCGS authenticated and graded 1,411 gold coins.
+6. Dates ranged from 1847 to 1894.
+Outcome: coins authenticated, original depositor unknown. Respect finders' anonymity and location privacy.
+
+## Toronto tunnel
+[Police statement as reported by Global News](https://globalnews.ca/news/1857955/police-identify-builders-of-mysterious-toronto-tunnel/)
+1. A conservation officer found an unexpected chamber in January 2015.
+2. Toronto police publicized the find in February.
+3. Public information received February 27 helped identify two men.
+4. Investigators checked their account of a private hangout.
+5. Police found no criminal intent or public threat and closed the case.
+Outcome: police account resolves intent to their satisfaction. Names withheld. No construction detail or speculation.
+
+## Winchcombe
+[Natural History Museum study summary](https://www.nhm.ac.uk/press-office/press-releases/winchcombe-meteorite-holds-information-about-the-origin-of-earth.html)
+1. A fireball crossed the UK in February 2021.
+2. Residents recovered dark fragments from a driveway within hours.
+3. Researchers collected and curated the material rapidly.
+4. Imaging and chemical analyses classified it as a carbonaceous chondrite.
+5. Analysis found extraterrestrial water and organic compounds.
+6. Video and chemistry helped reconstruct its orbital history.
+Outcome: solved classification, not proof of the origin of all Earth's water. Distinguish natural rock from manufactured ISS hardware.
+
+## Limits
+These are source-based outlines. Verify metric details, pronunciation, reserves, source passages and full internal overlap before handoff. No script or production started.
