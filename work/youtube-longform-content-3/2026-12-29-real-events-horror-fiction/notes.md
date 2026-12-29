@@ -21,3 +21,7 @@ Committed source-addendum-v1.md at d4fca16. Navy page inaccessible; prior AFB or
 
 ## Script approved by the owner
 29 December 2026: the owner chose A on PR #1 (comment 8189725972, answering 8189702187): script v6 is approved, and the video may be made as soon as Lui clears the comparison with other YouTube videos (S-615). The finished video gets its own approval. The words of narration-v6.md are now fixed; any change to a spoken sentence is shown to the owner.
+
+## Work pronunciation evidence
+
+[pronunciation-v1.md](pronunciation-v1.md) records written archival evidence for Baychimo and unresolved personal and botanical pronunciations. No audio was played. Preserve approved narration v6; any shorter spoken wording requires owner review. Claude notified on PR #1.
