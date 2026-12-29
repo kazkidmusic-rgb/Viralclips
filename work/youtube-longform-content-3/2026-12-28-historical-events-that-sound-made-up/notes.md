@@ -1,6 +1,6 @@
 # S-606 · Historical events that sound made up
 
-**Latest version: video-v3.mp4** (0d9cc526e2a0…), 10:56. See [final-check-v3.md](final-check-v3.md). Narration: [narration-v9.md](narration-v9.md), the owner's option A with three sentences in metric units. The owner declined version 2 on 29 December 2026 ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8183502671)): a cut in the word "work", feet instead of metres, and men who looked female.
+**Latest version: video-v3.mp4** (0d9cc526e2a0…), 10:56. See [final-check-v3.md](final-check-v3.md). Narration: [narration-v9.md](narration-v9.md), the owner's option A with three sentences in metric units. The owner declined version 2 on 29 December 2026 ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8183502671)): a cut in the word "work", feet instead of metres, and men who looked female. Lui checked version 3 ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185306678)). It now waits for the owner.
 
 ## Production log
 

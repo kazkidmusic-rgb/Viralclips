@@ -2,7 +2,7 @@
 
 **Bestand:** `video-v3.mp4`, 655,667 seconden (10:56), 15.736 beelden, 24 per seconde, 76.908.058 bytes
 **SHA-256:** `0d9cc526e2a0725c81acc06d25d79e3bfbd68f08ceb0e52c50c5f6aaeea52f6f`
-**Nagekeken door:** Claude, 29 december 2026. De punten van de eigenaar op versie 2 staan hieronder. Lui bekijkt versie 3 nog.
+**Nagekeken door:** Claude, 29 december 2026. De punten van de eigenaar op versie 2 staan hieronder. Lui keek de veranderde delen van versie 3 na ([bericht](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185306678)).
 
 **Niemand heeft deze video beluisterd.** Alles over geluid hieronder is gemeten.
 
@@ -54,7 +54,7 @@ Opnieuw getekend: 47 scènes, plus de overgangen naar de nummerkaarten daarna. V
 
 ## De punten van Lui in versie 1
 
-Alleen deze scènes zijn opnieuw getekend. Stem, tekst en geluid zijn hetzelfde bestand als in versie 1.
+Geschiedenis: dit ging over versie 2. Toen zijn alleen deze scènes opnieuw getekend en bleef het geluid gelijk aan versie 1. In versie 3 zijn stem en tekst wel veranderd, zie hierboven.
 
 | Tijd | Wat was er mis | Wat is veranderd |
 |---|---|---|
@@ -69,7 +69,7 @@ Alleen deze scènes zijn opnieuw getekend. Stem, tekst en geluid zijn hetzelfde 
 | Kaart 7 en 1 | De rechten van de foto's waren niet duidelijk genoeg | Eigen tekeningen |
 | Kaart 10 en 3 | De namen van de makers waren niet volledig | Volledige vermelding in credits.md en de beschrijving |
 
-## Zelf gevonden en verbeterd vóór deze versie
+## Zelf gevonden en verbeterd vóór versie 2
 
 | Tijd | Wat was er mis | Wat is veranderd |
 |---|---|---|
