@@ -73,3 +73,34 @@ Winchcombe — [Meteoritical Bulletin, discovery](https://www.lpi.usra.edu/meteo
 6. Camera observations enabled trajectory reconstruction.
 7. On 6 March a 152 g stone was found on farmland.
 This is a naturally arriving meteorite, distinct from the manufactured ISS stanchion. Exact family names and pronunciation need checking. Use original trajectory graphics.
+
+### Batch 2 expanded
+Pigeon — [GCHQ, opening and codebook discussion](https://www.gchq.gov.uk/information/pigeon-takes-secret-message-grave); [contemporary reporting](https://phys.org/news/2012-11-uk-codebreakers-stumped-wwii-pigeon.html).
+1. In 2012 David Martin found a pigeon skeleton while renovating his Surrey house chimney.
+2. A small red canister held a wartime message.
+3. Martin sent it to GCHQ at the beginning of November 2012.
+4. The message contained 27 groups of five letters.
+5. GCHQ examined the possibility of a specialist codebook.
+6. Such groups could represent operational meanings rather than individual letters.
+7. Without the relevant codebook the agency could not read the message.
+Code expertise reported in 2012, not a later solution. Mission, sender and fate remain unknown. Canister measurements unverified. Bletchingley pronunciation needs verification. Draw a generic message grid without reproducing personal details.
+Saddle Ridge — [PCGS authentication announcement, opening paragraphs](https://www.pcgs.com/news/pcgs-certifies-10-million-gold-coins).
+1. In February 2013 a couple walked their Northern California property.
+2. They encountered buried metal containers near a hill they called Saddle Ridge.
+3. Eight deteriorating canisters contained US gold coins.
+4. Dates on the coins ranged from 1847 to 1894.
+5. Numismatist David McCarthy assessed the find.
+6. PCGS authenticated and graded 1,411 coins for the 2014 announcement.
+7. Their original owner remains unknown.
+The grading service has a commercial interest. Do not equate an estimated sale value with realized proceeds. Exact day and container measurements unverified. Use original coin-date graphics.
+Toronto — [Global News, police statement](https://globalnews.ca/news/1857955/police-identify-builders-of-mysterious-toronto-tunnel/), [CityNews, police follow-up](https://toronto.citynews.ca/2015/03/02/toronto-tunnel-was-personal-challenge-diggers-say/).
+1. On 14 January 2015 a conservation officer found an underground chamber.
+2. It lay about 23 m from the Rexall Centre fence.
+3. Police investigated its origin without evidence of criminal intent.
+4. On 24 February police publicized the find.
+5. On 27 February public information led investigators to two men.
+6. Police interviewed them and verified their personal explanation.
+7. On 2 March police announced the investigation was closed with no threat identified.
+Reported length about 10 m. Names withheld. No construction details. Use a simple location map and date cards.
+### Batch 1 corrections
+NASA's analysis describes the Naples object as Inconel, 1.6 lb (about 0.73 kg), 4 in (10.2 cm) tall and 1.6 in (4.1 cm) diameter. Dimensions and material comparison supported the identification. Homeowner cooperation is confirmed by NASA; personal reactions remain unverified.
