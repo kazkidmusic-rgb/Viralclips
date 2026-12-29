@@ -12,3 +12,6 @@ Work checkpoint — 29 December 2026. Formal owner approval recorded [here](http
 
 ## Source batch checkpoint
 `sources-v3.md` at 0862bf7166d4f90016d29c90009bf373468da014 includes Elwood as Jack replacement and Nicklen's verified account. Elwood is an adoption case but may count as a fourth response arc; Lui must resolve the slate limit. Nicklen's daily sequence and exact Happy Feet discovery date remain unverified. Do not invent details. T1 awaits resolution and review.
+
+## Selection update
+Hvaldimir replaces Jack and Elwood in the selected ten. See [sources-v4.md](sources-v4.md). Keep whale and penguin chapters separated. AP reports the harness inscription; its purpose and origin remain unproven. Elwood remains a reserve. Final rights and unsupported details must be reviewed before production.
