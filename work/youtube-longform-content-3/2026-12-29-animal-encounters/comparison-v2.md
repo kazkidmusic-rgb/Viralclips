@@ -10,3 +10,6 @@ Review supplied by ChatGPT reports signed-out NL search, three terms, 12 distinc
 - Reported Shorts [beaver](https://www.youtube.com/shorts/biUXxAGl3Jk), [Inky](https://www.youtube.com/shorts/QBOZbhM1Ai0), [airdrop](https://www.youtube.com/shorts/9u5U4qwczqQ), [archival](https://www.youtube.com/shorts/QOkZw0W7Aeo), [cartoon](https://www.youtube.com/shorts/MuYJGtZzQ5k). No copied shots, text or footage.
 
 Use human observers and what the evidence can establish. Separate the two penguin chapters. Compare S-581 octopus camouflage with Inky's inferred route and S-606 emus with Idaho relocation. Avoid the military montage and generic escape visuals. Thumbnail proposal: small raccoon against building facade, no invented height or distress. Final design and internal Shorts comparison remain unchecked.
+
+## Selection update
+Hvaldimir replaces Jack and Elwood in the selected ten. See [sources-v4.md](sources-v4.md). Keep whale and penguin chapters separated. AP reports the harness inscription; its purpose and origin remain unproven. Elwood remains a reserve. Final rights and unsupported details must be reviewed before production.
