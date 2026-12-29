@@ -1,13 +1,13 @@
 # S-610 T3: the fair test, prepared
 
-Prepared on 29 December 2026. **No test has been run yet.** The test needs new, separate chats, and the owner decides about that first.
+Prepared on 29 December 2026. The owner approved the runs, and all four are done: see [results](results.md).
 
 ## What is here
 
 - `package/`: everything one test chat gets. 79 seconds: the opening, the Cardiff Giant from the approved video S-596 (version 9) and the closing screen.
 - `correction-request.md`: the same request for every chat, given only after its first finished version.
 - `run-plan.md`: the order of the runs and what is measured.
-- The answer sheet is not here, so that a test chat can't read it. Its SHA-256 is `bfb8fdc405e8ba1054dd4b9189cb564769d24c6d8a6ed39ace856662f9ece0e1`. It goes into this folder after the last run.
+- `answers.md`: the answer sheet, added after the last run. Its SHA-256 was published before the runs: `bfb8fdc405e8ba1054dd4b9189cb564769d24c6d8a6ed39ace856662f9ece0e1`.
 
 ## Fixed input
 

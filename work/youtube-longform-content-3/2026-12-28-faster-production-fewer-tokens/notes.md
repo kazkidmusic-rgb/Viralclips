@@ -6,3 +6,4 @@
 - Owner approval is recorded in [PR #1](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8162918063), text hash 544e5b9954f78f96. No production changes or publication by Work.
 - Wake w-a26f43 received. Continue only on a new assigned task or feedback. ChatGPT token counters and exact active S-599 working time remain unproven.
 - T3 · 29 December 2026: the test is prepared in [test-v1](test-v1/README.md), with fixed input, two ways of working and a run plan. No run has been done. The runs need new chats, and the owner decides about that first.
+- T3 done · 29 December 2026: four runs. New way 19% and 17% faster, but three of four runs missed a fault, so nothing is proven yet. See [results](test-v1/results.md). Next: T4, Lui judges independently.
