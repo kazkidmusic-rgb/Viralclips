@@ -18,3 +18,6 @@ Pinned narration-v3, sources-v3 and package-v3 at 2d66f2709b95124ff841942dd26f92
 
 ## w-98b6cd · source addendum
 Committed source-addendum-v1.md at d4fca16. Navy page inaccessible; prior AFB oral history remains the usable cross-check. Mercy preservation comparison unverified, omit. Mattoon pronunciation verified in Illinois guide; other names need speaker confirmation. Claude owns editorial rewrite. No production authorization.
+
+## Script approved by the owner
+29 December 2026: the owner chose A on PR #1 (comment 8189725972, answering 8189702187): script v6 is approved, and the video may be made as soon as Lui clears the comparison with other YouTube videos (S-615). The finished video gets its own approval. The words of narration-v6.md are now fixed; any change to a spoken sentence is shown to the owner.
