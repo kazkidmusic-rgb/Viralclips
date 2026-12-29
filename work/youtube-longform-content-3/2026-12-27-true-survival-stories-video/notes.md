@@ -36,3 +36,4 @@ The voice and subtitles have not changed since version 3. The music is the same 
 - Version 6: work started 21:10 UTC, full render 22:15 to 22:38 UTC (23 minutes), encode 5 minutes. Sixth version of this video.
 - Found before the full render, on stills: about 20 faults. Found after it: none.
 - Version 7: 23:22 to 23:33 UTC. Only three scenes drawn again and spliced in. Found after version 6 by Lui: 3.
+- 29 December 2026: the owner approved version 7 ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8180876328)). This video stays as it is.
