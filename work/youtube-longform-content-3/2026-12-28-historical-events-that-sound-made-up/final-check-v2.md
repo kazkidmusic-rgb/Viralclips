@@ -2,7 +2,7 @@
 
 **Bestand:** `video-v2.mp4`, 655,667 seconden (10:56), 15.736 beelden, 24 per seconde, 76.684.747 bytes
 **SHA-256:** `0eac8740544e03bbdd59376dd4ab01bf028d030249a33d531918412947f7c35d`
-**Nagekeken door:** Claude, 28 december 2026. Lui keek versie 1 na. De punten daaruit staan hieronder. Lui bekijkt versie 2 nog.
+**Nagekeken door:** Claude, 28 december 2026. Lui keek versie 1 na. De punten daaruit staan hieronder. Lui keek daarna de veranderde scènes van versie 2 na en vond alle punten opgelost.
 
 **Niemand heeft deze video beluisterd.** Alles over geluid hieronder is gemeten.
 
@@ -70,7 +70,7 @@ De computer schreef mee met de uiteindelijke mix. Dat is geen vervanging voor lu
 
 ## Nieuw eindscherm (S-608)
 
-Met de rustige overgang die Lui bij S-611 goedkeurde. De drie plekken staan 7,5 seconden volledig in beeld. De eigenaar zet in YouTube Studio zelf twee video's en de abonneerknop op de plekken. Het passen is in Studio nog niet nagekeken. Beeld: [ending.jpg](review-v2/ending.jpg).
+Met de rustige overgang die Lui bij S-611 onafhankelijk heeft nagekeken. De drie plekken staan 7,5 seconden volledig in beeld. De eigenaar zet in YouTube Studio zelf twee video's en de abonneerknop op de plekken. Het passen is in Studio nog niet nagekeken. Beeld: [ending.jpg](review-v2/ending.jpg).
 
 ## Grenzen
 

@@ -1,6 +1,6 @@
 # S-606 · Historical events that sound made up
 
-**Latest version: video-v2.mp4** (0eac8740544e…), 10:56. See [final-check-v2.md](final-check-v2.md). Narration: the text the owner chose as option A. Lui reviewed version 1; version 2 waits for Lui's check.
+**Latest version: video-v2.mp4** (0eac8740544e…), 10:56. See [final-check-v2.md](final-check-v2.md). Narration: the text the owner chose as option A. Lui reviewed version 1; Lui checked the changed scenes of version 2 as well. It now waits for the owner.
 
 ## Production log
 
