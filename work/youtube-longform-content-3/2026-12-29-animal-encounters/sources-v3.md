@@ -52,3 +52,18 @@ Turn: the trail suggested an exit from the enclosure. Draw the observed trail an
 6. The zoo reports a major-general promotion in 2023 (132, 150, 159).
 7. Guardsmen last visited in August 2023 according to the account (151).
 Turn: a resemblance noticed on a visit became a ceremonial tradition. Draw penguin and parade boots at the enclosure. Individual succession needs confirmation; do not imply one bird lived since 1972. Names' pronunciation unconfirmed. Zoo photographs not licensed by this research.
+
+## Happy Feet
+[NIWA, 4 September 2011](https://niwa.co.nz/news/goodbye-happy-feet-we-wish-you-well), lines 6–14, 20–25.
+1. The penguin was found exhausted and hungry at Peka Peka beach (20).
+2. Wellington Zoo cared for him for about two months (20).
+3. He left in a specially designed travel crate (20).
+4. NIWA staff fed him hoki and replenished ice (22).
+5. Rough seas ruled out an inflatable-boat release (11).
+6. Dr Lisa Argilla and NIWA staff used a stern-ramp slide on 4 September (6–11).
+7. He slid backwards then dived away (14).
+8. A satellite tracker was fitted (25).
+Turn: the improvised slide replaced the planned boat. Draw the slide. Release position was 49 miles (about 79 km) north of Campbell Island (10); mile convention not specified. Later survival unknown. Discovery date not established here. Argilla pronunciation unconfirmed. Original drawing only.
+
+## Crow mask correction
+[Study methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC3234554/) lines 98–106: full-face human mask used during capture; neutral masks were masks not used in trapping or bare faces. At four additional sites each mask served as dangerous at one site and neutral elsewhere. Do not invent facial features. Draw generic full-face masks labeled schematic. Route 2–3.8 km, surveyed over 1–2 hours (104). Mask appearance specifics remain unverified without supplementary material.
