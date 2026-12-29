@@ -154,7 +154,7 @@ def radio_(c,t,T):
     elif T>=d:
         c.save();cam_(c,1.45,900,715);esper(c,t);pp(c,'e3',t,760,1010,1.36,ESP,1,joy=1.,arm=((74,-74),(d-T+t+.5,.4,(80,-96)),(d-T+t+1.6,.4,(74,-74))),hold=lambda c,h1,h2:cheque(c,float(h1[0])+34,float(h1[1])-14,.21));c.restore();label(c,'30 YEARS LATER',800,110,T-d,84,bg=YE);cheque(c,1440,560,1.15);label(c,'ENLARGED · OUR OWN DRAWING',1440,735,9,38)
     else:
-        u=T-b;esper(c,t);pp(c,'e2',u,560,1010,1.36,ESP,1,joy=(0.,(.6,.4,1.)),arm=((50,-40),(.5,.4,(100,-64))));pp(c,'d2',u,1280,1010,1.36,DJ,-1,joy=.8,arm=(62,-60));cheque(c,1124,694,.21);k_=back((u-.5)/.35);cheque(c,850,350,.95*k_);label(c,'ENLARGED · OUR OWN DRAWING',850,494,u-.8,38);label(c,'2009: THE CHEQUE ARRIVES',800,110,u if T<d else -1,70,bg=YE)
+        u=T-b;esper(c,t);pp(c,'e2',u,560,1010,1.36,ESP,1,joy=(0.,(.6,.4,1.)),arm=((50,-40),(.5,.4,(100,-64))));pp(c,'d2',u,1280,1010,1.36,DJ,-1,joy=.8,arm=(62,-60));cheque(c,1124,694,.21);k_=back((u-.5)/.35);cheque(c,850,350,.95*k_);label(c,'ENLARGED · OUR OWN DRAWING',868,494,u-.8,32);label(c,'2009: THE CHEQUE ARRIVES',800,110,u if T<d else -1,70,bg=YE)
 # ================================================================ 4 mona lisa
 card(ve(59)+.95,4)
 from b1 import mus

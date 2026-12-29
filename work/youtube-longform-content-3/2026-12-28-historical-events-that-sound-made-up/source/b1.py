@@ -47,11 +47,11 @@ def weight(c,t,T):
     b=v(8)-.1;B=b-T+t;dairy(c,t);k=sm((T-b)/.7);x=880;s=1.62;g=1010;rect(c,x-270,g-8,540,22,'6E4A34');cheese(c,x,g-4,s)
     pp(c,'w1',t,330,1010,s,W1,1,joy=.5,smile=.8,arm=((40,-20),(.6,.4,(90,-60)),(B+.4,.4,(70,-110))));pp(c,'w2',t,1440,1010,s,W2,-1,joy=.3,curious=(0.,(B,.4,.8)),arm=((40,-20),(1.,.4,(80,-50))))
     w=1.334*M*s/2;q=.381*M*s
-    if T<b:plate(c,'ABOUT 1,230 POUNDS',800,250,T-wd(7,'about'),74);label(c,'JEFFERSON WROTE IT DOWN LATER',800,110,t-.3,58)
+    if T<b:plate(c,'ABOUT 560 KILOGRAMS',800,250,T-wd(7,'about'),74);label(c,'JEFFERSON WROTE IT DOWN LATER',800,110,t-.3,58)
     else:
-        u=sm((T-wd(8,'four feet'))/.8);y=g-q-w*.2-40;e=sm((T-wd(8,'fifteen'))/.7)
-        if u>0:c.drawLine(x-w*u,y,x+w*u,y,ln(RD,9));[c.drawLine(x+d*w*u,y-22,x+d*w*u,y+22,ln(RD,9)) for d in(-1,1)];label(c,'4 FEET 4½ INCHES ACROSS',x,y-60,T-wd(8,'four feet')-.2,54)
-        if e>0:X=x+w+34;y0=g-w*.07;c.drawLine(X,y0,X,y0-q*e,ln(RD,9));[c.drawLine(X-20,z,X+20,z,ln(RD,9)) for z in(y0,y0-q*e)];label(c,'15 INCHES THICK',x,g-q*.5,T-wd(8,'fifteen')-.2,50,bg=YE)
+        u=sm((T-wd(8,'133'))/.8);y=g-q-w*.2-40;e=sm((T-wd(8,'38'))/.7)
+        if u>0:c.drawLine(x-w*u,y,x+w*u,y,ln(RD,9));[c.drawLine(x+d*w*u,y-22,x+d*w*u,y+22,ln(RD,9)) for d in(-1,1)];label(c,'133 CM ACROSS',x,y-60,T-wd(8,'133')-.2,54)
+        if e>0:X=x+w+34;y0=g-w*.07;c.drawLine(X,y0,X,y0-q*e,ln(RD,9));[c.drawLine(X-20,z,X+20,z,ln(RD,9)) for z in(y0,y0-q*e)];label(c,'38 CM THICK',x,g-q*.5,T-wd(8,'38')-.2,50,bg=YE)
         label(c,'DRAWN AT REAL SIZE',800,110,T-b,60)
 @shot(v(9)-.2)
 def papers9(c,t,T):

@@ -1,11 +1,13 @@
 # S-606 · Historical events that sound made up
 
-**Latest version: video-v2.mp4** (0eac8740544e…), 10:56. See [final-check-v2.md](final-check-v2.md). Narration: the text the owner chose as option A. Lui reviewed version 1; Lui checked the changed scenes of version 2 as well. It now waits for the owner.
+**Latest version: video-v3.mp4** (0d9cc526e2a0…), 10:56. See [final-check-v3.md](final-check-v3.md). Narration: [narration-v9.md](narration-v9.md), the owner's option A with three sentences in metric units. The owner declined version 2 on 29 December 2026 ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8183502671)): a cut in the word "work", feet instead of metres, and men who looked female.
 
 ## Production log
 
 - Version 1: 28 and 29 December 2026, checks ready at 01:34 UTC. Two full renders, then 23 scenes and cards drawn again and spliced in. Found by Claude before the first full render: about 20 nearly still moments and two labels. Found after it: the missing rifle, the empty sign, the hand beside the telescope, invented quotation marks in 11 scenes, and cards without real photos.
 - Version 2: 29 December 2026, 01:39 to about 02:00 UTC. Previews and fixes about 8 minutes, drawing 10 scenes and 3 cards again about 4 minutes, checks about 12 minutes. Found by Lui after version 1: 10. Found by Claude in the previews: 5.
+
+- Version 3: 29 December 2026, 11:10 to 12:15 UTC, other small tasks in between. Three owner points, 47 scenes drawn again and spliced in (about 11 minutes). Found by Claude in the stills and measurements after that: 5, repaired in three small splices. The men's drawing is in `source/man.py` (`K['man']`), the voice repair in `source/vfix.py`.
 
 # Earlier notes from the research stage
 

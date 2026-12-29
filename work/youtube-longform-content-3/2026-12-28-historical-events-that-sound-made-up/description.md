@@ -7,7 +7,7 @@
 ## Description
 
 ```text
-A town makes a cheese that weighs more than a thousand pounds. An army is sent to deal with birds. Two telegraph operators switch off their batteries and keep talking. Ten events from history that sound made up, and what really happened.
+A town makes a cheese that weighs more than 500 kilograms. An army is sent to deal with birds. Two telegraph operators switch off their batteries and keep talking. Ten events from history that sound made up, and what really happened.
 
 Which one is hardest to believe? Tell us in the comments.
 
@@ -64,6 +64,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v2.mp4`
+- Video: `video-v3.mp4`
 - Thumbnail: `thumbnail-v2.jpg`
-- English subtitles: `video-v2.srt`
+- English subtitles: `video-v3.srt`

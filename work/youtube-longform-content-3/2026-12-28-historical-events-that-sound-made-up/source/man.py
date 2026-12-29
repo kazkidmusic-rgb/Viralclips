@@ -50,7 +50,7 @@ def rip(c,p,u,w,h,inner,k):
     u=nz(np.asarray(u,float));n=np.array([-u[1],u[0]]);Q=[(-1,0),(-.55,.75),(-.2,.45),(.2,1.),(.55,.5),(1,.1),(.5,-.6),(.1,-.35),(-.35,-.9)];P_=[tuple(np.asarray(p)+u*w*a+n*h*b*k) for a,b in Q];c.drawPath(poly(P_),pt(inner));c.drawPath(poly(P_),ln('3A2A3A',1.6,.55))
 MUD,SNO='6E5236','F7FAFF'
 def draw(c,f,d,bare=False,hold=None):
-    K=dict(d.C);P=f['P'];Z=wear_(K,f['t']);zg=lambda k:Z.get(k,0.)
+    K=dict(d.C);K.setdefault('man',not K.get('skirt'));wd_=1.13 if K['man'] else 1.;P=f['P'];Z=wear_(K,f['t']);zg=lambda k:Z.get(k,0.)
     if zg('wet')>0:
         for q in('jac','jac2','tro','hair','pack','hat'):K[q]=mixc(K[q],'1E2A4A',.26*zg('wet'))
     c.save();c.translate(float(d.wx(f['X'])),0);c.scale(d.s*d.flip,d.s);L=nz(np.array([LIGHT[0]*d.flip,LIGHT[1]]));far=lambda h:dk(h,K.get('fard',.24));same=lambda h:h;hip,R=f['hip'],f['R'];B=lambda x,y:hip+R@np.array([x,y],float)
@@ -72,7 +72,7 @@ def draw(c,f,d,bare=False,hold=None):
         sh=B(o,-96);l1,l2=58,54
         if hand is not None:e,h=ik(sh,hip+R@np.asarray(hand,float),l1,l2,-1)
         else:a=f['le']*-.0+pi/2+ang;e=sh+l1*np.array([cos(a),sin(a)]);b=a-.32-.25*max(0,-ang)-.12;h=e+l2*np.array([cos(b),sin(b)])
-        v=nz(h-e);n=np.array([-v[1],v[0]]);fill(c,tube([h-v*2,h+v*8,h+v*17],[8.5,9.5,6],10),q(K['skin']),3,.2,light=L);c.drawPath(tube([h+v*4-n*5,h+v*13-n*10],[4,3]),pt(q(K['skin'])));fill(c,tube([sh,(sh+e)/2,e,(e+h)/2,h],[16.5,15.5,13.5,12.5,11],26),q(K['jac']),6,.22,light=L,extra=(lambda c:armw(c,o,sh,e,h,q)) if Z else None);fill(c,tube([h-v*7,h-v*1],[12,12],6),q(K['band']),3,.3,light=L);return h+v*12
+        v=nz(h-e);n=np.array([-v[1],v[0]]);fill(c,tube([h-v*2,h+v*8,h+v*17],[8.5,9.5,6],10),q(K['skin']),3,.2,light=L);c.drawPath(tube([h+v*4-n*5,h+v*13-n*10],[4,3]),pt(q(K['skin'])));fill(c,tube([sh,(sh+e)/2,e,(e+h)/2,h],[16.5*wd_,15.5*wd_,13.5*wd_,12.5*wd_,11*wd_],26),q(K['jac']),6,.22,light=L,extra=(lambda c:armw(c,o,sh,e,h,q)) if Z else None);fill(c,tube([h-v*7,h-v*1],[12,12],6),q(K['band']),3,.3,light=L);return h+v*12
     sw=.55*sin(2*pi*f['X']/LC+.3)*f['m'];sway=.05*sin(f['t']*1.7)
     h2=ar(6,-sw+sway-.05,far,P['arm2']);lg(1,3,far)
     if not K.get('nopack'):
@@ -87,7 +87,7 @@ def draw(c,f,d,bare=False,hold=None):
         if zg('patch')>0:P_=[tuple(B(*q)) for q in((2,-36),(20,-34),(19,-14),(3,-16))];c.drawPath(poly(P_),pt(lt(K['jac'],.28)));c.drawPath(poly(P_),ln('E9DFC6',1.6,.7))
         if zg('snow')>0:c.drawPath(tube([B(-14,-114),B(2,-116),B(16,-112)],[6,8*zg('snow'),5],12),pt(SNO))
     if K.get('skirt'):q_=[f['ft'][k][0][0] if hasattr(f['ft'][k][0],'__len__') else f['ft'][k][0] for k in(0,1)];l_,r_=min(min(q_)-34,hip[0]-54),max(max(q_)+44,hip[0]+58);fill(c,smooth([tuple(hip+np.array(q)) for q in((-25,-14),(25,-14),(46,50))]+[(r_,hip[1]+150),(lerp(l_,r_,.6),hip[1]+158),(lerp(l_,r_,.4),hip[1]+158),(l_,hip[1]+150)]+[tuple(hip+np.array((-44,50)))],80),K['skirt'],9,.24,light=L)
-    tor=smooth([tuple(B(*q)) for q in((-14,-114),(12,-112),(25,-84),(26,-50),(23,-10),(26,14),(-24,14),(-22,-20),(-24,-60),(-22,-96))],90)
+    tor=smooth([tuple(B(*q)) for q in(((-20,-116),(17,-115),(33,-88),(32,-50),(29,-10),(28,14),(-25,14),(-26,-20),(-29,-60),(-29,-98)) if K['man'] else ((-14,-114),(12,-112),(25,-84),(26,-50),(23,-10),(26,14),(-24,14),(-22,-20),(-24,-60),(-22,-96)))],90)
     c.drawPath(tube([B(0,-104),f['nk']+np.array([6,-8])],[13,12],8),pt(dk(K['skin'],.15)));fill(c,tor,K['jac'],9,.22,light=L,extra=lambda c:[c.drawPath(poly([tuple(B(*q)) for q in((-40,-2),(40,-2))],False),ln(K['jac2'],5)),c.drawPath(poly([tuple(B(*q)) for q in((21,-120),(23,30))],False),ln(K['jac2'],4))]+([torw(c)] if Z else []))
     if not K.get('nopack'):c.drawPath(poly(spline([B(-13,-112),B(6,-106),B(8,-80),B(-12,-40)],20),False),ln(dk(K['pack'],.35),8))
     c.drawPath(poly([tuple(B(*q)) for q in((-16,-118),(14,-118),(17,-106),(-16,-104))]),pt(K['band']))
@@ -127,8 +127,9 @@ def hat(c,L,K):
     if K.get('beanie'):c.save();c.translate(0,-6);c.drawCircle(-2,-96,12,pt(K['band']));fill(c,smooth([(-36,-46),(-35,-76),(-8,-94),(20,-91),(37,-72),(39,-50),(4,-50)],60),K['hat'],7,.2,light=L);fill(c,tube([[-37,-49],[0,-52],[40,-53]],[9,9,9],16),K['band'],3,.2,light=L);c.restore();return
     fill(c,smooth([(-34,-56),(-30,-84),(-8,-94),(20,-90),(32,-74),(34,-54)],60),K['hat'],7,.2,light=L);c.drawPath(tube([[-33,-60],[0,-57],[34,-58]],5.5,16),pt(K['band']));fill(c,smooth([(-62,-50),(-30,-57),(4,-55),(40,-57),(68,-46),(40,-47),(2,-46),(-34,-46)],70),K['hat'],4,.24,light=L)
 def face(c,L,K,P,hatless=False):
-    fill(c,smooth([(-22,-40),(-10,-62),(14,-68),(36,-58),(42,-44),(43,-34),(53,-23),(45,-18),(47,-12),(43,-8),(44,-3),(37,5),(20,10),(2,4),(-8,2),(-20,-12)],110),K['skin'],7,.18,light=L)
-    c.drawPath(ell(1,-22,5.5,8),pt(dk(K['skin'],.18)));c.drawPath(ell(2,-22,2.6,4.6),pt(dk(K['skin'],.36)));c.drawCircle(1,-11,2.6,pt('FFD766'))
+    """K['man']: square jaw, short hair with sideburns, heavy brow, no earring and no lashes"""
+    M_=K.get('man');fill(c,smooth([(-22,-40),(-10,-62),(14,-68),(36,-58),(43,-44),(43,-34),(55,-22),(46,-17),(47,-12),(44,-8),(46,-1),(43,9),(31,14),(8,10),(-7,3),(-20,-12)] if M_ else [(-22,-40),(-10,-62),(14,-68),(36,-58),(42,-44),(43,-34),(53,-23),(45,-18),(47,-12),(43,-8),(44,-3),(37,5),(20,10),(2,4),(-8,2),(-20,-12)],110),K['skin'],7,.18,light=L)
+    c.drawPath(ell(1,-22,5.5,8),pt(dk(K['skin'],.18)));c.drawPath(ell(2,-22,2.6,4.6),pt(dk(K['skin'],.36)));None if M_ else c.drawCircle(1,-11,2.6,pt('FFD766'));M_ and not K.get('bd') and c.drawPath(smooth([(3,-8),(20,-3),(31,-1),(44,-1),(42,8),(31,13),(9,9),(-3,3)],50),pt(K['hair'],K.get('stub',.16)))
     sm_=P.get('smile',.6);fe,jo,sa,cu,re_,aw,fo=(P.get(k,0.) for k in('fear','joy','sad','curious','relief','awe','focus'));sm_=lerp(lerp(lerp(sm_,-2.1,sa),1.9,re_),-.6,max(cu,fo));cu=max(cu,aw);mo=max(fe,.85*aw);op=max(mo,jo)
     ge=re_
     if op<.98:c.drawPath(poly(spline([(45,-9-1.*ge),(39.5,lerp(-6+2*sm_,-5.2,ge)),(33.5,-5.2),(27.5,-9.8)] if ge>.5 else [(45,-9),(38,-6+2*sm_),(30,-8-3*sm_)],10),False),ln(dk(K['skin'],.5),2.6))
@@ -137,10 +138,12 @@ def face(c,L,K,P,hatless=False):
     if K.get('mo'):fill(c,smooth([(47,-14),(38,-17),(27,-10),(24,-5),(34,-9),(44,-9)],30),K['mo'],2,.2,light=L)
     if K.get('bd'):fill(c,smooth([(-12,-20),(2,-12),(20,-8),(30,-3),(44,-2),(42,14),(24,24),(4,16),(-10,2)],50),K['bd'],4,.2,light=L)
     if K.get('gl'):c.drawCircle(34,-34,12,ln('17152E',3));c.drawLine(22,-35,0,-30,ln('17152E',3))
-    fill(c,smooth([(35,-55),(26,-73),(0,-80),(-24,-68),(-34,-44),(-30,-22),(-18,-12),(-9,-20),(-6,-34),(4,-41),(16,-50),(28,-52)],90),K['hair'],7,.28,light=L);K.get('short') or fill(c,ell(-28,-46,8,10),K['red'],3,.2,light=L)
+    M_ and fill(c,smooth([(-5,-40),(7,-42),(9,-28),(8,-15),(2,-14),(3,-26)],30),K['hair'],2,.2,light=L)
+    fill(c,smooth([(36,-55),(27,-72),(0,-79),(-24,-67),(-34,-46),(-32,-26),(-23,-9),(-13,-10),(-10,-26),(-6,-38),(5,-43),(16,-52),(29,-54)] if M_ else [(35,-55),(26,-73),(0,-80),(-24,-68),(-34,-44),(-30,-22),(-18,-12),(-9,-20),(-6,-34),(4,-41),(16,-50),(28,-52)],90),K['hair'],7,.28,light=L);K.get('short') or fill(c,ell(-28,-46,8,10),K['red'],3,.2,light=L)
+    if M_:[c.drawPath(poly(spline(q,8),False),ln(dk(K['hair'],.22),1.8,.8)) for q in([(24,-66),(4,-70),(-16,-60),(-25,-44)],[(26,-60),(8,-62),(-9,-52),(-17,-36)],[(-26,-34),(-23,-24),(-18,-16)])];fill(c,smooth([(20,-60),(26,-74),(38,-72),(42,-62),(34,-54),(26,-54)],30),K['hair'],3,.24,light=L)
     ex,ey=33,-34;eye=smooth([(ex-8,ey+1),(ex-2,ey-7-2.5*max(fe,.7*cu)),(ex+5,ey-6-2.5*max(fe,.7*cu)),(ex+8,ey+1),(ex+3,ey+5+1.5*fe-3*jo),(ex-4,ey+4+1.5*fe-3*jo)],40);gx,gy=P['gaze'];c.save();c.clipPath(eye,skia.ClipOp.kIntersect,True);c.drawPaint(pt('FFFFFF'));c.drawPath(ell(ex+1+gx*3,ey+gy*3,4,5.4),pt('3B7A57'));c.drawPath(ell(ex+1.4+gx*3,ey+gy*3,2.3,3.2),pt('17152E'));c.drawCircle(ex+2.4+gx*3,ey-2+gy*3,1.3,pt('FFFFFF'))
     b=max(P['blink'],.52*sa,re_)
     if b>0:c.drawPath(poly([(ex-14,ey-12),(ex+14,ey-12),(ex+14,ey-8+b*15-5*sa),(ex-14,ey-8+b*15+4*sa)]),pt(dk(K['skin'],.08)))
-    c.restore();c.drawPath(poly(spline([(ex-8.5,ey+1+b*2+1.5*sa),(ex-2,ey-7+b*9-.5*sa),(ex+8,ey-4.5+b*7-4*sa)],14),False),ln('2A1840',2.6));c.drawPath(poly([(ex-8.5,ey+1+b*2),(ex-12,ey-2+b*3)],False),ln('2A1840',2))
-    c.drawPath(poly(spline([(ex-10,ey-12+3.5*fe-1.5*jo+7*sa-4.5*cu-1.5*re_-1.5*fo),(ex-1,ey-15-2.*jo+1.5*sa-6*cu-2.*re_),(ex+8,ey-11-6*fe-1.5*jo-7.5*sa-3.5*cu-.5*re_+2.5*fo)],12),False),ln(K['hair'],3))
+    c.restore();c.drawPath(poly(spline([(ex-8.5,ey+1+b*2+1.5*sa),(ex-2,ey-7+b*9-.5*sa),(ex+8,ey-4.5+b*7-4*sa)],14),False),ln('2A1840',2.1 if M_ else 2.6));M_ or c.drawPath(poly([(ex-8.5,ey+1+b*2),(ex-12,ey-2+b*3)],False),ln('2A1840',2))
+    c.drawPath(poly(spline([(ex-10,ey-12+3.5*fe-1.5*jo+7*sa-4.5*cu-1.5*re_-1.5*fo),(ex-1,ey-15-2.*jo+1.5*sa-6*cu-2.*re_),(ex+8,ey-11-6*fe-1.5*jo-7.5*sa-3.5*cu-.5*re_+2.5*fo)],12),False),ln(dk(K['hair'],.12) if M_ else K['hair'],5.2 if M_ else 3))
     if not hatless and P['hat']<=0:hat(c,L,K)
