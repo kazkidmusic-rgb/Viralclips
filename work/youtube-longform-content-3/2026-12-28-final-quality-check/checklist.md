@@ -15,6 +15,9 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 - **Alles staat ergens op.** Niets hangt los in de lucht zonder tafel, plank, haak of hand.
 - **Deuren passen:** iemand kan rechtop door de deur, en een deur is open als er iemand doorheen gaat.
 
+- **Meters en centimeters.** Stem, beeld, ondertitels en beschrijving gebruiken het metrieke stelsel, ook kilo's, liters en graden Celsius. Voeten, inches, ponden en gallons rekenen we om vanuit de bron. (Eigenaar, S-606.)
+- **Iedereen is te herkennen als wie het is.** Een man heeft geen oorbel, wimpers of smalle taille. Haar, baard, bouw en kleren passen bij de persoon en de tijd. Bekijk de gezichten van dichtbij. (Eigenaar, S-606.)
+
 ## 2. Beweging
 
 - Bekijk de hele gemaakte video met elke 2 seconden een beeld. Dat is een eerste ronde.
@@ -45,6 +48,7 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 ## 4. Stem, ondertitels en beeld
 
 - De stem wordt per alinea opgenomen, zodat zinnen in elkaar overlopen.
+- **Geen woord is afgebroken.** Meet na het knippen elke grens tussen zinnen: de stilte staat tussen de zinnen en nooit in een woord. (Eigenaar, S-606.)
 - Elke pauze langer dan 1,5 seconde heeft een reden: een nummerkaart, raadtijd of een spannend moment.
 - Een pauze na een vraag is niet vanzelf goed: iemand beslist of hij daar hoort.
 - Per scène: klopt het beeld met wat je hoort, op het goede moment? Kloppen de getallen en namen?
