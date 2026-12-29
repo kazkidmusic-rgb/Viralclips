@@ -26,6 +26,10 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 - Niets loopt door elkaar: geen handen door voorwerpen, geen tekst over gezichten, handen of voeten.
 - Wat iemand vasthoudt, blijft in de hand. Wat op de grond hoort, raakt de grond.
 - **Gereedschap zit echt in de hand** en raakt wat het moet raken: een pen het papier, een zaag het hout, een hamer het blok. De hand zit aan dezelfde kant als het gereedschap. (Eigenaar, S-595.)
+- **Wat in een pot, emmer of water gaat, gaat er echt in.** Het eind verdwijnt in de vloeistof of achter de voorste rand, bij de hele beweging. Het steekt nooit door de pot. (Eigenaar, S-614.)
+- **Wie zit, heeft benen.** Je ziet heupen op de stoel, gebogen knieën en voeten op de vloer. (Eigenaar, S-614.)
+- **Wie in hetzelfde beeld naar een andere plek gaat, loopt daarheen.** Iemand springt nooit ineens naar een andere plek. Dat mag alleen bij een duidelijke wissel naar een andere kant of plaats, of als er LATER in beeld staat. Vergelijk daarom elke scène met het eind van de scène ervoor. (Eigenaar, S-614.)
+- **Twee verschillende mensen dragen niet dezelfde kleren,** anders lijkt het of één persoon verspringt.
 - **Onderdelen zitten vast:** een dak aan de muren, wielen aan de auto, een touw aan iets stevigs. (Eigenaar, S-595.)
 - **Wat buiten is, blijft achter het raam.** Een struik of wolk loopt niet over het kozijn.
 - Tekst en voorwerpen passen binnen hun kaart of kader.
@@ -42,6 +46,7 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 ## 3. Muziek
 
 - De muziek past bij het onderwerp en klinkt anders dan bij de andere video's. Alleen het logogeluid en de vaste effecten zijn overal gelijk.
+- **Spannend is geen getokkel.** Bij spannende onderwerpen gebruiken we geen gitaarachtig deuntje. Wel lage, lange tonen, een rustige diepe puls en stilte op het juiste moment. (Eigenaar, S-614.)
 - Ze kost niets extra. In de lijst staat waar ze vandaan komt en dat we haar mogen gebruiken.
 - **Geen plotselinge sprong in het volume,** ook niet als de muziek zachter wordt of een nieuwe scène begint. Meet de hele mix en kijk naar elke wisseling. (Eigenaar, S-595.)
 
@@ -102,6 +107,7 @@ Afgeronde video's blijven zoals ze zijn, en goede delen veranderen we niet allee
 - `tools/dense.py <video> <seconds> <out>`: contact sheets of the finished video with the time on each picture. Look at them at full size.
 - `tools/check_video.py <video> <vo.json> <boxes.json,…>`: lists every pause over 1.5 s with a reason or `CHECK`, texts that cover each other, and moments when the picture is nearly empty. The boxes come from `style/playwright-qa/label_boxes.py`.
 - `tools/motion.py <video> <out.jpg> <start-end,…> [0.2]`: a movement in small steps.
+- `scene_check.py` (S-610) also has the rules `into` (a tool in a pot) and `seated` (legs down to the floor). `jumps.py` lists everybody who stands somewhere else at the start of a scene than at the end of the one before. Someone still has to look at each line of that list. Both are in the `source` folder of S-614, version 4.
 - The files `vo.json` and `box….json` go along with each delivery, so that Lui can repeat the measurements.
 - `check_video.py` measures the voice track, not the finished mix. Speech recognition on the finished mix checks that the timing still fits.
 - Existing checks stay: Playwright for text, margins and the thumbnail; loudness; frozen and black pictures; flashes; speech recognition against the script; the two-way word check.
