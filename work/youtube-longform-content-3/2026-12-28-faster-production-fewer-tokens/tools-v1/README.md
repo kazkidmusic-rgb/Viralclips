@@ -1,6 +1,6 @@
 # Tools for the way of working
 
-Second build, 29 December 2026, after Lui's review of the first one (comment 8176460565). Tested with the S-610 scratch scenes only: no full video was made, and no finished video was touched. **A proposal until the owner decides.**
+Second build, 29 December 2026, after Lui's review of the first one (comment 8176460565). Tested with the S-610 scratch scenes only: no full video was made, and no finished video was touched. The owner approved the way of working on 29 December 2026. The next new video is the first real use.
 
 Both tools fail closed: what is missing, unclear or only partly checked is never a pass. They are helpers. Every S-605 check stays, and someone still looks at the pictures.
 

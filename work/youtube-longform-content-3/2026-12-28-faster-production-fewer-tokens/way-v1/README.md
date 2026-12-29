@@ -1,6 +1,6 @@
 # Zo maken we een video (versie 1)
 
-Voorstel bij S-610, 29 december 2026. **De eigenaar beslist of dit de vaste werkwijze wordt.** De eisen blijven die van de [vaste controle van S-605](../../2026-12-28-final-quality-check/checklist.md). Hier staat alleen in welke volgorde we werken.
+**Goedgekeurd door de eigenaar op 29 december 2026 (S-610).** Geldt vanaf de volgende nieuwe video. De eisen blijven die van de [vaste controle van S-605](../../2026-12-28-final-quality-check/checklist.md). Hier staat alleen in welke volgorde we werken.
 
 1. **Eerst kijken.** Vul voor elke scène de [scènelijst](scene-list.md) in, met uitvergrote beelden van begin, midden, eind en elk lastig moment. Laat `scene_check.py` meten wat meetbaar is.
 2. **Eén lijst.** Zet alles wat fout is bij elkaar en herstel het in één keer. Ga pas verder als de lijst leeg is.
