@@ -13,3 +13,4 @@ The notes of the research stage are in the history of this file.
 
 - Version 5: 28 December 2026. One full render, then eight scenes drawn again and spliced in (about 2 minutes). Found before the full render: about 10. Found after it: 3 (gavel, coffee cup, bananas).
 - Version 6: 29 December 2026, 00:22 to 00:47 UTC including all checks. Six scenes drawn again and spliced in. Found by Lui after version 5: 5. Found by Claude in the preview: 3.
+- 29 December 2026: the owner approved version 6 ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8183197494)). This video stays as it is.
