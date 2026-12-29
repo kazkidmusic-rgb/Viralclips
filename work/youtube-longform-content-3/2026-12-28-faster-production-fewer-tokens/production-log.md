@@ -31,11 +31,19 @@ Vul dit in tijdens het werk, met `date -u` bij het begin en einde van elke stap:
 | Eerste hele video | | | |
 | Volledige controle | | | aantal fouten |
 | Scènes opnieuw | | | welke, hoe vaak |
-| Overdracht aan Lui | | | aantal punten van Lui |
+| Overdracht aan Lui | | | |
+| Wachten tot Lui begint | | | telt apart |
+| Controle door Lui | | | aantal punten |
 | Herstellen na Lui | | | |
-| Laatste bestand | | | SHA-256 |
+| Vraag aan de eigenaar | | | SHA-256 van het bestand |
+| Wachten op de eigenaar | | | telt apart |
+| Besluit van de eigenaar | | | goed of terug, met de punten |
 
-Wachten op een persoon staat apart en telt niet mee. Bij tokens: nieuw, opgeslagen, teruggelezen en geschreven, elk apart.
+Wachten op een persoon staat apart en telt niet mee.
+
+**Tokens van Claude, per video:** elk antwoord telt één keer, apart voor nieuw, opgeslagen, teruggelezen en geschreven. Werkt een gesprek tegelijk aan iets anders, schrijf dat erbij. Kan het niet gesplitst worden, dan staat er "niet gemeten".
+
+Eén volgende video laat zien of het werkt. Hij bewijst niet dat de werkwijze de oorzaak is van tijdwinst.
 
 ## Geleerd
 

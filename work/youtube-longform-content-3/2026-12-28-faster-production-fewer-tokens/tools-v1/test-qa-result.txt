@@ -1,5 +1,6 @@
-ok     one by one: good video passes (119 s)
-ok     side by side: good video passes (86 s)
+## Side by side is the same as one by one
+ok     one by one: the good video passes (116 s)
+ok     side by side: the good video passes (83 s)
 ok     the same six checks ran both ways
 ok     same output: texts, margins, thumbnail
 ok     same output: pauses, overlaps, empty
@@ -8,16 +9,50 @@ ok     same output: black, still, sound
 ok     same output: flashes
 ok     same output: pictures
 ok     same flash counts and text boxes
+## The limits, just inside and just outside
+ok     loudness -17.0, range 3, peak -2.0: passes
+ok     loudness -15.0, range 3, peak -2.0: passes
+ok     loudness -17.1, range 3, peak -3: fails
+ok     loudness -14.9, range 3, peak -3: fails
+ok     loudness -17.3, range 3, peak -1.2: fails
+ok     loudness -16, range 3, peak -1.9: fails
+ok     loudness -16, range 8.0, peak -3: passes
+ok     loudness -16, range 8.1, peak -3: fails
+ok     flashes at the limit pass
+ok     flashes with most_flashes_in_a_second = 4: fails
+ok     flashes with most_red = 4: fails
+ok     flashes with frames = 1900: fails
+ok     flashes with width = 640: fails
+## A check that breaks, or that saw only a part
 ok     control: with the saved flash result the run still passes
-ok     one check breaks, the run fails: texts, margins, thumbnail
-ok     one check breaks, the run fails: pauses, overlaps, empty
-ok     one check breaks, the run fails: decode
-ok     one check breaks, the run fails: black, still, sound
-ok     one check breaks, the run fails: flashes
-ok     one check breaks, the run fails: pictures
-ok     a check that says fine but gives no result fails
-ok     sound 6 dB too loud: caught by "black, still, sound"
+ok     breaks: texts, margins, thumbnail
+ok     says fine, gives no result: texts, margins, thumbnail
+ok     breaks: pauses, overlaps, empty
+ok     says fine, gives no result: pauses, overlaps, empty
+ok     breaks: decode
+ok     says fine, gives no result: decode
+ok     breaks: black, still, sound
+ok     says fine, gives no result: black, still, sound
+ok     breaks: flashes
+ok     says fine, gives no result: flashes
+ok     breaks: pictures
+ok     says fine, gives no result: pictures
+ok     texts looked at in the first half only
+ok     texts not looked at in the end screen
+ok     only 30 seconds read: decode
+ok     only 30 seconds read: black, still, sound
+ok     times without the opening: pauses, overlaps, empty
+ok     another, shorter file: pauses, overlaps, empty
+ok     another, shorter file: pictures
+ok     flashes counted in half of the frames
+ok     texts from one moment fail
+## Wrong files
+ok     video cut off after 40 s: refused at the start
+ok     no plan: refused at the start
+ok     one other byte than in the plan: refused at the start
+ok     sound 1 dB softer, -17.3 LUFS: caught by "black, still, sound"
+ok     sound 6 dB louder: caught by "black, still, sound"
 ok     one second of black: caught by "black, still, sound"
-ok     damaged file: caught by "decode"
-ok     ten white flashes: caught by "flashes" (real check)
-all as expected
+ok     ten white flashes: caught by "flashes"
+ok     20,000 damaged bytes: refused at the start
+53 of 53 as expected

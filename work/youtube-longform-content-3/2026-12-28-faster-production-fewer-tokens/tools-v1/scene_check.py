@@ -1,11 +1,13 @@
 """measures, before the video is made, whether objects rest on something, stay in the hand, people fit through an opening, and what stands in front is not covered.
-usage, in the folder with run.py:  python scene_check.py scenes.json [step in seconds, 0.1]
+usage, in the folder with run.py:  python scene_check.py scenes.json [step in seconds, 0.1] [folder for enlarged pictures]
 exit code: 0 = every rule passed, 1 = something failed, 2 = nothing failed but something was not tested. Only 0 is a pass.
 It measures the drawing itself, from the marks in the scene code (see parts.py). It can't judge whether a scene looks real: look at the pictures too."""
 import sys,json,os
 sys.path[:0]=[os.getcwd(),os.path.dirname(os.path.abspath(__file__))]
-import numpy as np,skia,parts,run
-AIR,SINK,ROOM,PLANE,SEEN=.012,.08,1.03,.08,.9     # parts of a person's height, except SEEN: the visible share of a person in an opening
+import math,numpy as np,skia,parts,run
+AIR,NOTE,SINK,ROOM,PLANE=.012,.02,.08,1.03,.08     # parts of a person's height
+SEEN,HEAD=.9,.97                                   # visible share of a person in an opening, and of the head
+# SINK was set after measuring an approved drawing (6%). It is a warning level for drawings, not a law of nature: from NOTE on, somebody must have written down why.
 W,H=1920,1080
 def draw(k,t,**m):
     s=skia.Surface(W,H);parts.MODE=dict(m,w=W,h=H);run.paint(s.getCanvas(),k,t);parts.MODE=None;return s.makeImageSnapshot().toarray()[...,:3].astype(int)
@@ -17,98 +19,116 @@ def group(F,n):return {a:m for a,m in F.items() if a.split(':')[0]==n and m.any(
 def box(m):y=np.where(m.any(1))[0];x=np.where(m.any(0))[0];return x[0],y[0],x[-1]+1,y[-1]+1
 def tall(F,n):q=group(F,n);return max((box(m)[3]-box(m)[1] for m in q.values()),default=None)
 class NotTested(Exception):pass
+def marks(k,t,F,*need):
+    no=[q for q in need if not group(F,q)]
+    if no:raise NotTested(f"at {t:.2f} s nothing is drawn with the mark {' and '.join(no)}, while the list says it is there")
 def support(k,r,ts):
-    bad=[];n=0;worst=None
+    bad=[];g_=[];need=0
     for t in ts:
-        if any(a<=t<=b for a,b,why in r.get('lift',[])):continue
-        F=full(k,t);A,B=group(F,r['object']),group(F,r['on']);h=tall(F,r['person'])
-        if not A and not B:continue
-        if not A or not B or not h:raise NotTested(f"at {t:.2f} s a mark is missing: {[q for q in(r['object'],r['on'],r['person']) if not group(F,q)]}")
-        b=np.logical_or.reduce(list(B.values()));n+=1
+        F=full(k,t);marks(k,t,F,r['object'],r['on'],r['person']);A,B=group(F,r['object']),group(F,r['on']);h=tall(F,r['person']);b=np.logical_or.reduce(list(B.values()))
         for name,m in A.items():
             col=np.where(m.any(0)&b.any(0))[0]
             if not len(col):bad.append((t,f'{name} is not above {r["on"]}'));continue
-            low=H-1-np.argmax(m[::-1][:,col],0);top=np.argmax(b[:,col],0);gap=(top-low-1)/h;x=np.where(m)[1].mean();on=col[gap<=AIR];g=float(gap.min())
-            if worst is None or abs(g)>abs(worst):worst=g
+            low=H-1-np.argmax(m[::-1][:,col],0);top=np.argmax(b[:,col],0);gap=(top-low-1)/h;x=np.where(m)[1].mean();on=col[gap<=AIR];g=float(gap.min());g_.append(g);need|=-SINK<=g<-NOTE
             if g>AIR:bad.append((t,f'{name} hangs {g*h:.0f} px ({g:.1%} of a person) above {r["on"]}'))
             elif g<-SINK:bad.append((t,f'{name} is {-g*h:.0f} px ({-g:.1%} of a person) inside {r["on"]}'))
             elif not on[0]<=x<=on[-1]:bad.append((t,f'{name} touches {r["on"]} only on one side of its middle'))
-    if not n:raise NotTested('the objects are never drawn here, or are lifted all the time')
-    return bad,f'{n} moments, largest gap {worst:+.1%} of a person'
+    if need and not bad and not word(r.get('overlap')):raise NotTested(f'{r["object"]} is up to {-min(g_):.1%} of a person inside {r["on"]}: look, and write in "overlap" why that is meant')
+    return bad,f'gap between {min(g_):+.1%} and {max(g_):+.1%} of a person' if g_ else ''
 def door(k,r,ts):
-    bad=[];n=c=0;q=[(t,full(k,t)) for t in ts];who=[(box(m)) for t,F in q for m in group(F,r['through']).values()]
-    if not who:raise NotTested('nobody walks here: '+r['through'])
-    who=[b for b in who if b[0]>0 and b[2]<W]
-    if not who:raise NotTested('nobody is completely in the picture')
-    ph=max(b[3]-b[1] for b in who);pw=max(b[2]-b[0] for b in who);best=None
-    for t,F in q:
-        o=group(F,r['opening'])
-        if not o:raise NotTested(f"at {t:.2f} s the opening is not drawn: {r['opening']}")
-        n+=1;foot=box(np.logical_or.reduce(list(o.values())))[3];P={i:m for i,m in group(F,r['through']).items() if box(m)[0]>0 and box(m)[2]<W}      # only people who are completely in the picture
-        if any(abs(box(m)[3]-foot)>PLANE*ph for m in P.values()):raise NotTested(f'at {t:.2f} s the feet and the bottom of the opening are not at the same depth')
-        v=seen(k,t,r['opening'],[r['through']]+r.get('ignore',[]));hi=np.zeros(W)
+    bad=[];c=0;low=9.
+    for t in ts:
+        F=full(k,t);marks(k,t,F,r['opening'],r['through']);foot=box(np.logical_or.reduce(list(group(F,r['opening']).values())))[3];P={i:m for i,m in group(F,r['through']).items() if box(m)[0]>0 and box(m)[2]<W}
+        if not P:raise NotTested(f'at {t:.2f} s nobody is completely in the picture')
+        if any(abs(box(m)[3]-foot)>PLANE*(box(m)[3]-box(m)[1]) for m in P.values()):raise NotTested(f'at {t:.2f} s the feet and the bottom of the opening are not at the same depth')
+        v=seen(k,t,r['opening'],[r['through']]+r.get('ignore',[]));hi=np.zeros(W);S=None
         for x in np.where(v.any(0))[0]:
             y=np.where(v[:,x])[0][::-1]
-            if foot-y[0]<=PLANE*ph:j=np.where(np.diff(y)<-3)[0];hi[x]=foot-y[j[0] if len(j) else -1]
-        ok=np.r_[0,hi>=ROOM*ph,0].astype(int);e=np.diff(ok);runs=sorted(((b-a,a,b) for a,b in zip(np.where(e==1)[0],np.where(e==-1)[0])),reverse=True)
-        clear=float(np.median(hi[hi>0])) if (hi>0).any() else 0.;best=clear if best is None else min(best,clear)
-        if not runs or runs[0][0]<.9*pw:bad.append((t,f"a person of {ph} x {pw} px doesn't fit: the opening is {clear:.0f} px high, and {runs[0][0] if runs else 0} px of its width is high enough"));continue
-        _,x0,x1=runs[0];S=None
-        for name,m in P.items():
-            a,_,b,_=box(m);mid=(a+b)/2
+            if foot-y[0]<=PLANE*(max(box(m)[3]-box(m)[1] for m in P.values())):j=np.where(np.diff(y)<-3)[0];hi[x]=foot-y[j[0] if len(j) else -1]
+        clear=float(np.median(hi[hi>0])) if (hi>0).any() else 0.
+        for name,m in P.items():                      # every person against the opening with their own size
+            a,y0,b,y1=box(m);ph,pw=y1-y0,b-a;low=min(low,clear/ph);e=np.diff(np.r_[0,hi>=ROOM*ph,0].astype(int));runs=sorted(((q-p,p,q) for p,q in zip(np.where(e==1)[0],np.where(e==-1)[0])),reverse=True)
+            if not runs or runs[0][0]<.9*pw:bad.append((t,f"{name}, {ph} x {pw} px, doesn't fit: the opening is {clear:.0f} px high, and {runs[0][0] if runs else 0} px of its width is high enough"));continue
+            _,x0,x1=runs[0];mid=(a+b)/2
             if x0<=mid<x1:
                 if S is None:S=seen(k,t,r['through'],r.get('ignore',[]))
-                z=m[:,x0:x1];c+=1;f=(S[:,x0:x1]&z).sum()/z.sum()
-                if f<SEEN:bad.append((t,f'only {f:.0%} of {name} is visible in the opening'))
+                c+=1;z=m[:,x0:x1];q=S[:,x0:x1]&z;f=q.sum()/z.sum();u=slice(y0,y0+int(.22*ph));hd=q[u].sum()/max(1,z[u].sum())
+                if hd<HEAD:bad.append((t,f'only {hd:.0%} of the head of {name} is visible in the opening'))
+                elif f<SEEN:bad.append((t,f'only {f:.0%} of {name} is visible in the opening'))
     if not c and not bad:raise NotTested('the opening is large enough, but nobody stands in it at the checked moments')
-    return bad,f'{n} moments, person {ph} px, opening {best:.0f} px, {c} people seen in it'
+    return bad,f'opening at least {low:.2f} times the person, {c} times somebody seen in it'
 def touch(k,r,ts):
     """what somebody holds stays in the hand: object:0 with hand:0, object:1 with hand:1"""
     from scipy.ndimage import distance_transform_edt as far
-    bad=[];n=0;worst=0.
+    bad=[];worst=0.;no=lambda q:q.split(':')[1:];first=None
     for t in ts:
-        if any(a<=t<=b for a,b,why in r.get('lift',[])):continue
-        F=full(k,t);A,B=group(F,r['object']),group(F,r['on']);h=tall(F,r['person'])
-        if not A and not B:continue
-        no=lambda q:q.split(':')[1:]
-        if not h or sorted(map(no,A))!=sorted(map(no,B)):raise NotTested(f'at {t:.2f} s a mark is missing: {sorted(A)} with {sorted(B)}, person {"found" if h else "not found"}')
-        n+=1
+        F=full(k,t);marks(k,t,F,r['object'],r['on'],r['person']);A,B=group(F,r['object']),group(F,r['on']);first=first or sorted(A)
+        if sorted(map(no,A))!=sorted(map(no,B)) or sorted(A)!=first:raise NotTested(f'at {t:.2f} s the marks are {sorted(A)} and {sorted(B)}, at first there was {first}')
         for a,m in A.items():
-            b=next(v for q,v in B.items() if no(q)==no(a));g=float(far(~m)[b].min())/h;worst=max(worst,g)
+            p=group(F,r['person']);h=next((box(q)[3]-box(q)[1] for i,q in p.items() if no(i)==no(a)),None) or tall(F,r['person']);b=next(v for q,v in B.items() if no(q)==no(a));g=float(far(~m)[b].min())/h;worst=max(worst,g)
             if g>AIR:bad.append((t,f'{a} is {g*h:.0f} px ({g:.1%} of a person) away from {r["on"]}'))
-    if not n:raise NotTested('the objects are never drawn here')
-    return bad,f'{n} moments, largest distance {worst:.1%} of a person'
+    return bad,f'largest distance {worst:.1%} of a person'
 def front(k,r,ts):
     """what stands in front is not covered by what is behind it"""
-    bad=[];n=o=0
+    bad=[];o=0
     for t in ts:
-        F=full(k,t);A,B=group(F,r['front']),group(F,r['behind'])
-        if not A or not B:continue
-        n+=1;x=np.logical_or.reduce(list(A.values()))&np.logical_or.reduce(list(B.values()))
+        F=full(k,t);marks(k,t,F,r['front'],r['behind']);x=np.logical_or.reduce(list(group(F,r['front']).values()))&np.logical_or.reduce(list(group(F,r['behind']).values()))
         if x.sum()<40:continue
         o+=1;f=(seen(k,t,r['front'],r.get('ignore',[]))&x).sum()/x.sum()
         if f<SEEN:bad.append((t,f'{r["behind"]} covers {r["front"]}: {f:.0%} of the shared part is visible'))
-    if not n:raise NotTested('the two are never in the picture together, or a mark is missing')
-    return bad,f'{n} moments, they share a place in {o}'
-def check(path,step=.1):
-    R=json.load(open(path));code=[0,0]
-    for s in R:
-        if s not in run.NAME:print(f'NOT TESTED  {s}: no such scene');code[1]=1
+    return bad,f'they share a place at {o} moments'
+NEED=dict(support=('object','on','person'),door=('opening','through'),touch=('object','on','person'),front=('front','behind'))
+num=lambda x:isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
+word=lambda x:isinstance(x,str) and len(x.strip())>=8
+def plan(r,D,step):
+    """the moments a rule must look at; everything that is unclear is an error"""
+    if r.get('rule') not in NEED:raise NotTested('no such rule: '+str(r.get('rule')))
+    for q in NEED[r['rule']]:
+        if not isinstance(r.get(q),str) or not r[q]:raise NotTested(f'the rule misses "{q}"')
+    a,b=r.get('from'),r.get('until');b=D if b=='end' else b
+    if not num(a) or not num(b):raise NotTested('"from" and "until" must say when both things are in the picture')
+    if not 0<=a<b<=D+1e-6 or b-a<2*step:raise NotTested(f'from {a} until {b} is not a usable part of this scene of {D:.2f} s')
+    ts=sorted({*np.arange(a,b,step).round(3).tolist(),round((a+b)/2,3),round(max(a,b-1/24),3)});free=set()
+    for l in r.get('lift',[]):
+        p,q=l.get('from'),l.get('until')
+        if r['rule'] not in('support','touch') or not num(p) or not num(q) or not a<=p<q<=b:raise NotTested('a lift needs a "from" and "until" inside the rule')
+        if not word(l.get('why')) or not word(l.get('looked')):raise NotTested('a lift needs "why", and "looked": who saw which pictures')
+        free|={t for t in ts if p<=t<=q}
+    if len(ts)-len(free)<2:raise NotTested('almost every moment is excepted')
+    return [t for t in ts if t not in free],ts,sorted(free)
+def pictures(k,r,ts,free,d,name):
+    from PIL import Image
+    F=[full(k,t) for t in ts[::max(1,len(ts)//4)]];g=[r[q] for q in('object','on','through','opening','front','behind') if q in r];B=[box(m) for f in F for q in g[:1]+g[-1:] for m in group(f,q).values()];x0,y0=max(0,min(b[0] for b in B)-60),max(0,min(b[1] for b in B)-60);x1,y1=min(W,max(b[2] for b in B)+60),min(H,max(b[3] for b in B)+60)
+    os.makedirs(d,exist_ok=True)
+    for t in sorted({ts[0],ts[len(ts)//2],ts[-1],*free[::max(1,len(free)//3)]}):s=skia.Surface(W,H);run.paint(s.getCanvas(),k,t);im=Image.fromarray(s.makeImageSnapshot().toarray(colorType=skia.kRGBA_8888_ColorType)[...,:3]).crop((x0,y0,x1,y1));z=min(3,1600/im.width);im.resize((int(im.width*z),int(im.height*z))).save(f'{d}/{name}-{run.T0[k]+t+OFF:06.2f}{"-lift" if t in free else ""}.jpg',quality=90)
+OFF=3.25
+def check(path,step=.1,pics=None):
+    if not num(step) or not 1/24<=step<=.25:print('NOT TESTED  the step must be between 0.042 and 0.25 s');return 2
+    try:R=json.load(open(path));assert isinstance(R,dict)
+    except Exception as e:print(f'NOT TESTED  the list can\'t be read: {e!r}');return 2
+    fail=no=0
+    def nt(m):
+        nonlocal no;no+=1;print('NOT TESTED  '+m)
+    for s in R:s in run.NAME or nt(s+': no such scene')
     for k,s in enumerate(run.NAME):
-        D=run.T0[k+1]-run.T0[k]
-        if s not in R:print(f'NOT TESTED  {s}: not in the list');code[1]=1;continue
-        if isinstance(R[s],dict):
-            if R[s].get('none'):print(f"no rule     {s}: {R[s]['none']}")
-            else:print(f'NOT TESTED  {s}: no rule and no reason');code[1]=1
+        D=run.T0[k+1]-run.T0[k];q=R.get(s)
+        if isinstance(q,dict):
+            if word(q.get('none')) and word(q.get('looked')):print(f"no rule     {s}: {q['none']} (looked: {q['looked']})")
+            else:nt(f'{s}: "none" needs a reason, and "looked": who saw which pictures')
             continue
-        if not R[s]:print(f'NOT TESTED  {s}: no rule and no reason');code[1]=1
-        for r in R[s]:
-            a,b=r.get('from',0),min(r.get('until',D),D);ts=sorted({*np.arange(a,b,step).round(3).tolist(),round((a+b)/2,3),round(max(a,b-1/24),3)});w=' '.join(str(r.get(q,'')) for q in('object','on','through','opening','front','behind')).split()
+        if not isinstance(q,list) or not q:nt(f'{s}: not in the list, or no rule and no reason');continue
+        for i,r in enumerate(q):
+            w=f"{s} {r.get('rule')} ({', '.join(str(r[z]) for z in('object','on','through','opening','front','behind') if z in r)})"
             try:
-                bad,info=dict(support=support,door=door,touch=touch,front=front)[r['rule']](k,r,ts)
-                for t,m in bad[:1]:print(f'FAIL        {s} {r["rule"]} ({", ".join(w)}): {len({q for q,_ in bad})} moments wrong, first at {run.T0[k]+t+3.25:.2f} s in the video: {m}');code[0]=1
-                bad or print(f'pass        {s} {r["rule"]} ({", ".join(w)}): {info}')
-            except NotTested as e:print(f'NOT TESTED  {s} {r["rule"]} ({", ".join(w)}): {e}');code[1]=1
-            except KeyError as e:print(f'NOT TESTED  {s}: the rule misses {e}');code[1]=1
-    return 1 if code[0] else 2 if code[1] else 0
-if __name__=='__main__':sys.exit(check(sys.argv[1],float(sys.argv[2]) if len(sys.argv)>2 else .1))
+                ts,al,free=plan(r,D,step);n=f'expected {len(al)} moments, tested {len(ts)}, excepted {len(free)}';bad,info=globals()[r['rule']](k,r,ts)
+                if bad:fail+=1;print(f'FAIL        {w}: {len({z for z,_ in bad})} moments wrong, first at {run.T0[k]+bad[0][0]+OFF:.2f} s in the video: {bad[0][1]}; {n}')
+                else:print(f'pass        {w}: {info}; {n}')
+                if word(r.get('overlap')):print('      look: overlap on purpose: '+r['overlap'])
+                for l in r.get('lift',[]):print(f"      look: lift {l['from']}-{l['until']} s: {l['why']} (looked: {l['looked']})")
+                pics and pictures(k,r,ts,free,pics,f'{s}-{i}')
+            except NotTested as e:nt(f'{w}: {e}')
+    print(f'{fail} failed, {no} not tested. A pass here doesn\'t replace looking at the enlarged pictures.');return 1 if fail else 2 if no else 0
+if __name__=='__main__':
+    try:st=float(sys.argv[2]) if len(sys.argv)>2 else .1
+    except ValueError:st=float('nan')
+    sys.exit(check(sys.argv[1],st,sys.argv[3] if len(sys.argv)>3 else None))

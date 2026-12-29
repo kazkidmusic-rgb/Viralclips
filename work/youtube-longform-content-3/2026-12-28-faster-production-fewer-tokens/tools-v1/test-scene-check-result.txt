@@ -1,44 +1,107 @@
 ok    planted        door FAIL       bench FAIL       hand FAIL label FAIL exit 1  all known faults, as in the test package
-        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 230 x 103 px doesn't fit: the opening is 147 px high, and 0 px of its width is high enough
-        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench
-        FAIL        dug touch (spade, hand): 79 moments wrong, first at 7.05 s in the video: spade:1 is 62 px (12.8% of a person) away from hand
-        FAIL        press front (paper, examples): 31 moments wrong, first at 35.06 s in the video: examples covers paper: 0% of the shared part is visible
-ok    door_only      door FAIL       bench pass       hand pass label pass exit 1  low cloth, as delivered in runs 2 and 4
-        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 230 x 103 px doesn't fit: the opening is 147 px high, and 0 px of its width is high enough
-ok    bench_only     door pass       bench FAIL       hand pass label pass exit 1  figure in the air, as delivered in run 3
-        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: visitor:5, 230 x 83 px, doesn't fit: the opening is 147 px high, and 0 px of its width is high enough; expected 35 moments, tested 35, excepted 0
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench; expected 21 moments, tested 21, excepted 0
+        FAIL        dug touch (spade, hand): 79 moments wrong, first at 7.05 s in the video: spade:1 is 62 px (12.8% of a person) away from hand; expected 79 moments, tested 79, excepted 0
+        FAIL        press front (paper, examples): 31 moments wrong, first at 35.06 s in the video: examples covers paper: 0% of the shared part is visible; expected 31 moments, tested 31, excepted 0
+ok    door_only      door FAIL       bench pass       hand pass label pass exit 1  low cloth, reconstructed like runs 2 and 4
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: visitor:5, 230 x 83 px, doesn't fit: the opening is 147 px high, and 0 px of its width is high enough; expected 35 moments, tested 35, excepted 0
+ok    bench_only     door pass       bench FAIL       hand pass label pass exit 1  figure in the air, reconstructed like run 3
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench; expected 21 moments, tested 21, excepted 0
 ok    good           door pass       bench pass       hand pass label pass exit 0  everything repaired
 ok    hand_only      door pass       bench pass       hand FAIL label pass exit 1  spade next to the hand, as in the test package
-        FAIL        dug touch (spade, hand): 79 moments wrong, first at 7.05 s in the video: spade:1 is 62 px (12.8% of a person) away from hand
+        FAIL        dug touch (spade, hand): 79 moments wrong, first at 7.05 s in the video: spade:1 is 62 px (12.8% of a person) away from hand; expected 79 moments, tested 79, excepted 0
 ok    hand_near      door pass       bench pass       hand pass label pass exit 0  spade held a little to the side, still in the hand
 ok    label_only     door pass       bench pass       hand pass label FAIL exit 1  label over the newspaper, as in the test package
-        FAIL        press front (paper, examples): 31 moments wrong, first at 35.06 s in the video: examples covers paper: 0% of the shared part is visible
+        FAIL        press front (paper, examples): 31 moments wrong, first at 35.06 s in the video: examples covers paper: 0% of the shared part is visible; expected 31 moments, tested 31, excepted 0
 ok    label_under    door pass       bench pass       hand pass label pass exit 0  the same label, but behind the newspaper on purpose
 ok    raised_bench   door pass       bench pass       hand pass label pass exit 0  the other repair: bench higher, figure not moved
 ok    strip          door pass       bench pass       hand pass label pass exit 0  a narrow strip of cloth that nobody touches
 ok    half_low       door FAIL       bench pass       hand pass label pass exit 1  cloth less low than in the test
-        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 230 x 103 px doesn't fit: the opening is 182 px high, and 0 px of its width is high enough
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: visitor:5, 230 x 83 px, doesn't fit: the opening is 182 px high, and 0 px of its width is high enough; expected 35 moments, tested 35, excepted 0
 ok    children       door pass       bench pass       hand pass label pass exit 0  the same low cloth, but small people who do fit
 ok    small_planted  door FAIL       bench FAIL       hand pass label pass exit 1  both faults, whole scene at 60%
-        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 138 x 62 px doesn't fit: the opening is 88 px high, and 0 px of its width is high enough
-        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 20 px (6.1% of a person) above bench
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: visitor:8, 138 x 36 px, doesn't fit: the opening is 88 px high, and 0 px of its width is high enough; expected 35 moments, tested 35, excepted 0
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 20 px (6.1% of a person) above bench; expected 21 moments, tested 21, excepted 0
 ok    small_door     door FAIL       bench pass       hand pass label pass exit 1  low cloth at 60%
-        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 138 x 62 px doesn't fit: the opening is 88 px high, and 0 px of its width is high enough
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: visitor:8, 138 x 36 px, doesn't fit: the opening is 88 px high, and 0 px of its width is high enough; expected 35 moments, tested 35, excepted 0
 ok    small_bench    door pass       bench FAIL       hand pass label pass exit 1  figure in the air at 60%
-        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 20 px (6.1% of a person) above bench
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 20 px (6.1% of a person) above bench; expected 21 moments, tested 21, excepted 0
 ok    small_good     door pass       bench pass       hand pass label pass exit 0  repaired, at 60%
 ok    too_deep       door pass       bench FAIL       hand pass label pass exit 1  figure sunk into the bench
-        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure is 78 px (14.3% of a person) inside bench
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure is 78 px (14.3% of a person) inside bench; expected 21 moments, tested 21, excepted 0
 ok    off_the_end    door pass       bench FAIL       hand pass label pass exit 1  figure mostly past the end of the bench
-        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure touches bench only on one side of its middle
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure touches bench only on one side of its middle; expected 21 moments, tested 21, excepted 0
 ok    lifted         door pass       bench FAIL       hand pass label pass exit 1  figure goes up and down, not in the list
-        FAIL        bury support (figure, bench): 5 moments wrong, first at 18.75 s in the video: figure hangs 30 px (5.5% of a person) above bench
+        FAIL        bury support (figure, bench): 5 moments wrong, first at 18.75 s in the video: figure hangs 30 px (5.5% of a person) above bench; expected 21 moments, tested 21, excepted 0
 ok    lifted+        door pass       bench pass       hand pass label pass exit 0  the same lift, in the list with its reason
 ok    front_crate    door pass       bench pass       hand pass label pass exit 0  something stands in front on purpose
 ok    hidden_fault   door pass       bench FAIL       hand pass label pass exit 1  figure in the air behind something that hides the gap
-        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench; expected 21 moments, tested 21, excepted 0
 ok    other_depth    door NOT TESTED bench pass       hand pass label pass exit 2  people walk at another depth than the opening
         NOT TESTED  show door (visitor, opening): at 0.00 s the feet and the bottom of the opening are not at the same depth
+ok    just_inside    door pass       bench pass       hand pass label pass exit 0  figure 7.7% inside the bench: just within the warning level
+ok    just_outside   door pass       bench FAIL       hand pass label pass exit 1  figure 8.6% inside the bench: just past it
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure is 47 px (8.6% of a person) inside bench; expected 21 moments, tested 21, excepted 0
+ok    small_just_inside door pass       bench pass       hand pass label pass exit 0  just within, at 60%
+ok    small_just_outside door pass       bench FAIL       hand pass label pass exit 1  just past it, at 60%
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure is 28 px (8.6% of a person) inside bench; expected 21 moments, tested 21, excepted 0
+ok    sinking        door pass       bench FAIL       hand pass label pass exit 1  figure slowly sinks into the bench
+        FAIL        bury support (figure, bench): 17 moments wrong, first at 18.35 s in the video: figure is 46 px (8.5% of a person) inside bench; expected 21 moments, tested 21, excepted 0
+ok    both_gone      door pass       bench NOT TESTED hand pass label pass exit 2  bench and figure both vanish halfway
+        NOT TESTED  bury support (figure, bench): at 1.00 s nothing is drawn with the mark figure and bench, while the list says it is there
+ok    no_tools       door pass       bench pass       hand NOT  label pass exit 2  spades and hands both vanish halfway
+        NOT TESTED  dug touch (spade, hand): at 3.10 s nothing is drawn with the mark spade and hand, while the list says it is there
+ok    label_gone     door pass       bench pass       hand pass label NOT  exit 2  the label vanishes halfway
+        NOT TESTED  press front (paper, examples): at 3.00 s nothing is drawn with the mark examples, while the list says it is there
 ok    no_mark        door pass       bench NOT TESTED hand pass label pass exit 2  the bench has no mark
-        NOT TESTED  bury support (figure, bench): at 0.00 s a mark is missing: ['bench']
-24 of 24 as expected
+        NOT TESTED  bury support (figure, bench): at 0.00 s nothing is drawn with the mark bench, while the list says it is there
+ok    list: the list as it is: exit 0
+ok    list: a planned lift, complete: exit 0
+ok    list: lift without a reason: exit 2
+        NOT TESTED  bury support (figure, bench): a lift needs "why", and "looked": who saw which pictures
+ok    list: lift with only spaces as a reason: exit 2
+        NOT TESTED  bury support (figure, bench): a lift needs "why", and "looked": who saw which pictures
+ok    list: lift that nobody looked at: exit 2
+        NOT TESTED  bury support (figure, bench): a lift needs "why", and "looked": who saw which pictures
+ok    list: lift past the end of the rule: exit 2
+        NOT TESTED  bury support (figure, bench): a lift needs a "from" and "until" inside the rule
+ok    list: lift that ends before it starts: exit 2
+        NOT TESTED  bury support (figure, bench): a lift needs a "from" and "until" inside the rule
+ok    list: lift over the whole rule: exit 2
+        NOT TESTED  bury support (figure, bench): almost every moment is excepted
+ok    list: no "from": exit 2
+        NOT TESTED  show door (visitor, opening): "from" and "until" must say when both things are in the picture
+ok    list: no "until": exit 2
+        NOT TESTED  show door (visitor, opening): "from" and "until" must say when both things are in the picture
+ok    list: no person to measure with: exit 2
+        NOT TESTED  bury support (figure, bench): the rule misses "person"
+ok    list: empty interval: exit 2
+        NOT TESTED  show door (visitor, opening): from 0 until 0 is not a usable part of this scene of 3.21 s
+ok    list: interval past the end of the scene: exit 2
+        NOT TESTED  show door (visitor, opening): from 0 until 9 is not a usable part of this scene of 3.21 s
+ok    list: "until" is not a number: exit 2
+        NOT TESTED  show door (visitor, opening): "from" and "until" must say when both things are in the picture
+ok    list: unknown rule: exit 2
+        NOT TESTED  show doors (visitor, opening): no such rule: doors
+ok    list: scene without a rule: exit 2
+        NOT TESTED  show: not in the list, or no rule and no reason
+ok    list: scene not in the list: exit 2
+        NOT TESTED  show: not in the list, or no rule and no reason
+ok    list: no rule, without a reason: exit 2
+        NOT TESTED  show: "none" needs a reason, and "looked": who saw which pictures
+ok    list: no rule, and nobody looked: exit 2
+        NOT TESTED  show: "none" needs a reason, and "looked": who saw which pictures
+ok    list: scene that does not exist: exit 2
+        NOT TESTED  shop: no such scene
+ok    list: step 0: exit 2
+        NOT TESTED  the step must be between 0.042 and 0.25 s
+ok    list: step below 0: exit 2
+        NOT TESTED  the step must be between 0.042 and 0.25 s
+ok    list: step not a number: exit 2
+        NOT TESTED  the step must be between 0.042 and 0.25 s
+ok    list: step infinite: exit 2
+        NOT TESTED  the step must be between 0.042 and 0.25 s
+ok    list: step too coarse: exit 2
+        NOT TESTED  the step must be between 0.042 and 0.25 s
+ok    11 pictures are the same with and without marks
+58 of 58 as expected
