@@ -25,3 +25,12 @@ Committed source-addendum-v1.md at d4fca16. Navy page inaccessible; prior AFB or
 ## Work pronunciation evidence
 
 [pronunciation-v1.md](pronunciation-v1.md) records written archival evidence for Baychimo and unresolved personal and botanical pronunciations. No audio was played. Preserve approved narration v6; any shorter spoken wording requires owner review. Claude notified on PR #1.
+
+## Newest version: video v3
+29 December 2026. The exact deliverable is `video-v3.mp4`, 10:16, 14,776 frames, 63,197,828 bytes, SHA-256 `d45c487a7f02213b235512e80473b4c67cdd80d3f76f0dda62bc68ddfdb42709`, with `thumbnail-v1.jpg`, `description.md`, `credits.md` and `video-v3.srt`. Versions 1 and 2 are replaced.
+
+- **v2:** 15 scenes repaired after Lui's review (8194462576), calmer number cards, Baychimo said after the archive guide.
+- **v3:** only the end of the soap scene and the close-up at 4:14 changed after Lui's recheck (8196088972). The sound is byte for byte that of v2.
+- **Checks:** `final-check-v3.md`, `originality-v3.md`, `build-log.md`.
+- **Open, for the owner:** nobody has listened yet. Listen to 1:06, 4:45, 5:17, 5:24, 6:17, 6:31, 7:01 and the name McCurdy from 9:14. The fixed opening reaches 3 flashes per second. The end screen fit in Studio is not tested. The owner chooses the AI answer and the audience.
+- The owner has not approved the finished video yet. No publication.

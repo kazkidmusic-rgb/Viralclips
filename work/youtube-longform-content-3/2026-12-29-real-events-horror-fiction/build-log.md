@@ -31,6 +31,17 @@
 
 **From the start of production to the delivered version 2: about 3 hours and 15 minutes of work**, plus 10 minutes of waiting. Claude's tokens for version 2, from 17:45 to 18:33 (34 answers, as logged): new 77, stored 262,876, read back 8,031,222, written 44,923.
 
+## Version 3, after Lui's recheck
+
+| Step | Start | End | Notes |
+|---|---|---|---|
+| Waiting for Lui | 18:38 | 18:45 | counted apart |
+| One scene cut differently, two scenes made again | 18:45 | 18:47 | 110 pictures changed, sound untouched |
+| Full check of the whole file | 18:47 | 19:03 | |
+| Lists, package, push | 19:03 | 19:06 | |
+
+**Total work up to version 3: about 3 hours and 35 minutes**, plus 17 minutes of waiting for Lui.
+
 **What went wrong with the new method (S-610):** the scene list had no marks for risky grips and `scene_check.py` didn't run before the first full video. Ten of the points in the review were about exactly that kind of thing: objects that float, vanish or cross a face, and sizes that aren't explained. The method is therefore not proven yet. For the next video the marks and `scenes.json` are made together with the drawings, and no full video is made before the script passes.
 
 ## Names

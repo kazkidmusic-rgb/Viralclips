@@ -33,10 +33,13 @@ def soap6(c,t,T):
     A_=[(84,-62)]+[(q*.5,.48,((98,-66) if q%2 else (76,-60))) for q in range(1,30) if q*.5<B-.2]+[(B+.9,.4,(70,-90))]
     pp(c,'cr6',t,900,1022,1.36,KEN[0],1,smile=(.6,(B+.4,.3,0.)),focus=.2,awe=(0.,(B+.5,.4,1.)),head=(0.,(B+.5,.4,-.16)),gaze=((1,.4),(B+.4,.3,(1,-1))),lean=(.08,(B+.6,.4,-.04)),arm=tuple(A_),hold=st)
     T_(c,'MRS. CROUCH IS MAKING SOAP',t-.2 if T<b else -1,70);T_(c,'SOMETHING FALLS FROM THE SKY',T-b,72,bg=YE);rl(c)
-@shot(v(43)-.2)
+@shot(ve(42)-.04)
 def meat6(c,t,T):
-    b=wd(43,'pieces')-.1;farm6(c,t+7);[chunk(c,x,g,.95,i*50,i) for i,(x,g,a) in enumerate(CH)]
-    pp(c,'cr7',t,560,1010,1.4,KEN[0],1,awe=.5,curious=.8,lean=(.05,(.3,.5,.34)),gaze=(1,1),arm=((40,-20),(.5,.5,(80,-20))));k=back((t-.35)/.35);lens(c,1240,560,280,lambda c:(rect(c,900,250,700,640,'A9CF7E'),[c.drawPath(poly([(960+i*62,850),(972+i*62,700+20*sin(i)),(990+i*62,850)]),pt('86B45E')) for i in range(10)],chunk(c,1240,590,13,8,0)),k);label(c,'ENLARGED VIEW',1240,848,9.,42);label(c,'SOME REPORTED PIECES: ABOUT 5 CM ACROSS',1200,925,t-.45,46);T_(c,'IT LOOKED LIKE MEAT',t-.15,84,bg=YE);rl(c)
+    """a drawing on its own, not a place: the piece much larger than life, with its size"""
+    c.drawPaint(pt('4E6A4E'));[rect(c,-20,i*150,1960,6,'466046') for i in range(8)];rr(c,392,206,1160,790,34,pt(NV,.28));rr(c,380,192,1160,790,34,pt('F4EBD6'))
+    c.save();c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(410,222,1100,560),22,22),True);rect(c,400,210,1120,590,'A9CF7E');[c.drawPath(poly([(400+i*76,790),(414+i*76+9*sin(t*1.8+i*.6),590+34*sin(i*2.1)),(440+i*76,790)]),pt('86B45E')) for i in range(15)];chunk(c,960,500,16.5+.25*sin(t*2.1),7+1.2*sin(t*1.3),0);c.restore()
+    k=sm((t-.2)/.6);x0,x1=770,1156;c.drawLine(x0,694,x0+(x1-x0)*k,694,ln(NV,9));c.drawLine(x0,672,x0,716,ln(NV,9));k>.98 and c.drawLine(x1,672,x1,716,ln(NV,9));label(c,'5 CM',963,740,9.,46)
+    label(c,'SOME REPORTED PIECES: ABOUT 5 CM ACROSS',960,868,9.,58);label(c,'ENLARGED DRAWING',960,980,9.,42);T_(c,'IT LOOKED LIKE MEAT',t-.05,84,bg=YE)
 @shot(v(44)-.2)
 def taste6(c,t,T):
     b=wd(44,'and thought')-.1;B=b-T+t;farm6(c,t+12);[chunk(c,x,g,.95,i*50,i) for i,(x,g,a) in enumerate(CH) if x not in(860,1000,1160)]
