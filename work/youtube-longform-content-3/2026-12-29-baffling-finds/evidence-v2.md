@@ -36,3 +36,40 @@ The ship, exact storm year and number of containers remain unverified. Cave repo
 Pigeon — [GCHQ, discovery and codebook paragraphs](https://www.gchq.gov.uk/information/pigeon-takes-secret-message-grave). David Martin found the skeleton in his Surrey chimney; a red canister held a message. GCHQ examined 27 five-letter groups. The pattern fits codebook encryption; without original materials the message remains unread. Find reported 2012, GCHQ account updated subsequently. No verified spoken names.
 Saddle Ridge — [PCGS, authentication announcement](https://www.pcgs.com/news/pcgs-certifies-10-million-gold-coins). In February 2013 a couple walking their California property found buried containers. Eight canisters held coins dated 1847–1894. David McCarthy inventoried them; PCGS certified 1,411 in 2014. Original owner unknown.
 Toronto — [Police statement reported by Global News](https://globalnews.ca/news/1857955/police-identify-builders-of-mysterious-toronto-tunnel/). A conservation officer found the chamber in January 2015. Police publicized it in February. Information received February 27 led to two men. Police verified their personal explanation and closed the case without criminal intent. No public threat. Avoid construction details. Five distinct steps are not yet established.
+
+### Batch 3 — source notes
+Tasmania — [Tasmanian Museum, object history](https://www.tmag.tas.gov.au/whats-on/exhibitions/past-exhibitions/shaping-tasmania/32-west-coast-sea-monster), [Pierce et al., microscopy and DNA](https://www.researchgate.net/publication/8508571_Microscopic_Biochemical_and_Molecular_Characteristics_of_the_Chilean_Blob_and_a_Comparison_With_the_Remains_of_Other_Sea_Monsters_Nothing_but_Whales).
+1. Stockmen reported a fibrous mass on the west coast in 1960 (museum object source).
+2. International attention brought a scientific party in March 1962 (museum history).
+3. CSIRO and museum and university specialists examined the remains.
+4. They identified blubber (museum history).
+5. A later stranding yielded an embedded harpoon, consistent with whale remains.
+6. In 2004 a preserved sample went to US researchers for comparison with other blobs.
+7. Microscopic and molecular comparisons supported whale origins. Do not assign a species from the Chilean DNA result to Tasmania.
+Exact discovery date and mass remain unverified. Reported estimates vary. Say TAS-may-nee-uh (English place name pronunciation requires audio check). Draw original sample timeline.
+Lavoisier — [Smithsonian object record](https://www.americanhistory.si.edu/collections/object/nmah_1842305), [Ghent museum object account](https://www.gum.gent/en/collection-object/lavoisier-laplace-calorimeter), [historical study, winter experiments](https://journals.physiology.org/doi/10.1152/advan.00121.2010).
+1. In winter 1783 Lavoisier and Laplace studied animal heat.
+2. Their ice calorimeter enclosed a chamber for the animal.
+3. Surrounding ice absorbed the heat by melting.
+4. Meltwater was collected as a measure of heat.
+5. The first experiment lasted 5 h 28 min according to the historical study.
+6. A second ran overnight for 10 h 36 min.
+7. Cold conditions could raise metabolic demand, limiting interpretation.
+The specific discovery date, apparatus measurements and pronunciation remain unverified. Use original schematic. This is an experiment, not a found object, so consider replacement.
+Museum tooth — [Smithsonian museum account, opening and archive paragraphs](https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2023/08/29/summer-summary-a-mysterious-fossil-tooth-metallic-planet-and-marine-hitchhikers/).
+1. Warren Addicott found the fossil in 1965.
+2. It entered the museum collection.
+3. In summer 2021 Kumiko Matsui searched a cabinet.
+4. She noticed a forgotten tooth in a drawer.
+5. Its molars resembled bundles of enamel-coated rods.
+6. The team consulted archival material including a digsite photograph to locate the find.
+No accession number, dimensions or precise discovery date verified. The rediscovery supplies a genuine archival turn, but confirm identification and provenance before scripting.
+Winchcombe — [Meteoritical Bulletin, discovery](https://www.lpi.usra.edu/meteor/metbull.php?code=74388), [research paper, Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC9668287/).
+1. On 28 February 2021 at 21:54:16 UTC a fireball crossed the UK.
+2. Dedicated cameras recorded it.
+3. The next morning a family found dark fragments on their driveway.
+4. They collected and sealed material roughly 12 hours after the fall.
+5. The first mass was about 319.5 g.
+6. Camera observations enabled trajectory reconstruction.
+7. On 6 March a 152 g stone was found on farmland.
+This is a naturally arriving meteorite, distinct from the manufactured ISS stanchion. Exact family names and pronunciation need checking. Use original trajectory graphics.
