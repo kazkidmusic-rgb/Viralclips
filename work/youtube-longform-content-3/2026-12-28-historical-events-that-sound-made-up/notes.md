@@ -1,3 +1,13 @@
+# S-606 · Historical events that sound made up
+
+**Latest version: video-v1.mp4** (2bcc231ae9e1…), 10:56. See [final-check-v1.md](final-check-v1.md). Narration: the text the owner chose as option A. Waiting for Lui's review.
+
+## Production log
+
+- Version 1: 28 and 29 December 2026, checks ready at 01:34 UTC. Two full renders, then 23 scenes and cards drawn again and spliced in. Found by Claude before the first full render: about 20 nearly still moments and two labels. Found after it: the missing rifle, the empty sign, the hand beside the telescope, invented quotation marks in 11 scenes, and cards without real photos.
+
+# Earlier notes from the research stage
+
 # S-606 · Work checkpoint
 
 Approved text 1f0877fb648d5442. [Owner approval](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8153965434). T1 in progress. Wake w-1b5098 received on PR #1.
