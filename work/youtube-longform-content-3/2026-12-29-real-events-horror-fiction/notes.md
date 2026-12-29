@@ -15,3 +15,6 @@ Five v2 drafts committed through 2c306c9. Narration revised, source notes update
 
 ## w-cb0a80 · focused revision
 Pinned narration-v3, sources-v3 and package-v3 at 2d66f2709b95124ff841942dd26f92c75d7814ef; re-fetched all three. Script has 1,318 words excluding headings, below the suggested range. Reordered Brown history, tightened endings and updated metadata. Handoff to Claude on PR #1 comment 8189302679. New suggested sources and pronunciation remain unverified. Next: Lui focused review and owner content decision. No production authorization.
+
+## w-98b6cd · source addendum
+Committed source-addendum-v1.md at d4fca16. Navy page inaccessible; prior AFB oral history remains the usable cross-check. Mercy preservation comparison unverified, omit. Mattoon pronunciation verified in Illinois guide; other names need speaker confirmation. Claude owns editorial rewrite. No production authorization.
