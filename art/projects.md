@@ -65,7 +65,7 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-28-youtube-end-screens` (now) · `2026-12-27-conspiracy-evidence` (now) · `2026-12-27-impossible-historical-fact-test` (now) · `2026-12-27-open-work-coordination` (now) · `2026-12-27-true-survival-stories` (now) · `2026-12-28-final-quality-check` (now) · `2026-12-27-ranked-top10flipbook-concept-research` (now) · `2026-12-27-fitting-emotions` (now) · `style` (now) · `2026-12-27-mind-tricks` (now) · `2026-12-26-top10flipbook-alien-places` (now) · 1. `2026-12-27-three-original-video-ideas-wake-test` · 2. `2026-12-29-ranked-real-things-concepts` (waits)
+- **Claude:** `2026-12-28-youtube-end-screens` (now) · `2026-12-27-conspiracy-evidence` (now) · `2026-12-27-impossible-historical-fact-test` (now) · `2026-12-27-open-work-coordination` (now) · `2026-12-27-true-survival-stories` (now) · `2026-12-28-final-quality-check` (now) · `2026-12-27-ranked-top10flipbook-concept-research` (now) · `2026-12-27-fitting-emotions` (now) · `style` (now) · `2026-12-27-mind-tricks` (now) · `2026-12-26-top10flipbook-alien-places` (now) · 1. `2026-12-27-three-original-video-ideas-wake-test` · 2. `2026-12-29-ranked-real-things-concepts`
 - **ChatGPT:** nothing
 
 ## Ask the Story Manager
