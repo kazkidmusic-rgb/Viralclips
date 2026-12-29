@@ -70,7 +70,7 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 
 ## Volgorde van werken
 
-Dit is afgesproken bij S-610. Het scheelt tijd en laat geen controle vallen.
+**Voorstel (S-610), nog niet besloten.** De eigenaar beslist of dit de vaste volgorde wordt. Alle kwaliteitseisen hierboven gelden gewoon.
 
 1. Loop vóór het maken van de hele video elke scène na in kleine proefbeelden, en herstel alles.
 2. Maak na een opmerking alleen de scènes opnieuw die veranderen.
