@@ -1,0 +1,10 @@
+{"card3":{"none":"number card"},
+ "dug":[{"rule":"touch","object":"spade","on":"hand","person":"digger"}],
+ "show":[{"rule":"door","opening":"opening","through":"visitor"}],
+ "bury":[{"rule":"support","object":"figure","on":"bench","person":"carver","until":2.0}],
+ "october":{"none":"the figure lies in the ground"},
+ "guide_":{"none":"a sheet in a frame"},
+ "press":[{"rule":"front","front":"paper","behind":"examples","from":1.5,"until":4.5}],
+ "saying":{"none":"papers on a plain background"},
+ "lines2":{"none":"a timeline"},
+ "outro":{"none":"end screen"}}

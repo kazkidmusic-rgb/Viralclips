@@ -1,0 +1,44 @@
+ok    planted        door FAIL       bench FAIL       hand FAIL label FAIL exit 1  all known faults, as in the test package
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 230 x 103 px doesn't fit: the opening is 147 px high, and 0 px of its width is high enough
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench
+        FAIL        dug touch (spade, hand): 79 moments wrong, first at 7.05 s in the video: spade:1 is 62 px (12.8% of a person) away from hand
+        FAIL        press front (paper, examples): 31 moments wrong, first at 35.06 s in the video: examples covers paper: 0% of the shared part is visible
+ok    door_only      door FAIL       bench pass       hand pass label pass exit 1  low cloth, as delivered in runs 2 and 4
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 230 x 103 px doesn't fit: the opening is 147 px high, and 0 px of its width is high enough
+ok    bench_only     door pass       bench FAIL       hand pass label pass exit 1  figure in the air, as delivered in run 3
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench
+ok    good           door pass       bench pass       hand pass label pass exit 0  everything repaired
+ok    hand_only      door pass       bench pass       hand FAIL label pass exit 1  spade next to the hand, as in the test package
+        FAIL        dug touch (spade, hand): 79 moments wrong, first at 7.05 s in the video: spade:1 is 62 px (12.8% of a person) away from hand
+ok    hand_near      door pass       bench pass       hand pass label pass exit 0  spade held a little to the side, still in the hand
+ok    label_only     door pass       bench pass       hand pass label FAIL exit 1  label over the newspaper, as in the test package
+        FAIL        press front (paper, examples): 31 moments wrong, first at 35.06 s in the video: examples covers paper: 0% of the shared part is visible
+ok    label_under    door pass       bench pass       hand pass label pass exit 0  the same label, but behind the newspaper on purpose
+ok    raised_bench   door pass       bench pass       hand pass label pass exit 0  the other repair: bench higher, figure not moved
+ok    strip          door pass       bench pass       hand pass label pass exit 0  a narrow strip of cloth that nobody touches
+ok    half_low       door FAIL       bench pass       hand pass label pass exit 1  cloth less low than in the test
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 230 x 103 px doesn't fit: the opening is 182 px high, and 0 px of its width is high enough
+ok    children       door pass       bench pass       hand pass label pass exit 0  the same low cloth, but small people who do fit
+ok    small_planted  door FAIL       bench FAIL       hand pass label pass exit 1  both faults, whole scene at 60%
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 138 x 62 px doesn't fit: the opening is 88 px high, and 0 px of its width is high enough
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 20 px (6.1% of a person) above bench
+ok    small_door     door FAIL       bench pass       hand pass label pass exit 1  low cloth at 60%
+        FAIL        show door (visitor, opening): 35 moments wrong, first at 14.74 s in the video: a person of 138 x 62 px doesn't fit: the opening is 88 px high, and 0 px of its width is high enough
+ok    small_bench    door pass       bench FAIL       hand pass label pass exit 1  figure in the air at 60%
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 20 px (6.1% of a person) above bench
+ok    small_good     door pass       bench pass       hand pass label pass exit 0  repaired, at 60%
+ok    too_deep       door pass       bench FAIL       hand pass label pass exit 1  figure sunk into the bench
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure is 78 px (14.3% of a person) inside bench
+ok    off_the_end    door pass       bench FAIL       hand pass label pass exit 1  figure mostly past the end of the bench
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure touches bench only on one side of its middle
+ok    lifted         door pass       bench FAIL       hand pass label pass exit 1  figure goes up and down, not in the list
+        FAIL        bury support (figure, bench): 5 moments wrong, first at 18.75 s in the video: figure hangs 30 px (5.5% of a person) above bench
+ok    lifted+        door pass       bench pass       hand pass label pass exit 0  the same lift, in the list with its reason
+ok    front_crate    door pass       bench pass       hand pass label pass exit 0  something stands in front on purpose
+ok    hidden_fault   door pass       bench FAIL       hand pass label pass exit 1  figure in the air behind something that hides the gap
+        FAIL        bury support (figure, bench): 21 moments wrong, first at 17.95 s in the video: figure hangs 32 px (5.9% of a person) above bench
+ok    other_depth    door NOT TESTED bench pass       hand pass label pass exit 2  people walk at another depth than the opening
+        NOT TESTED  show door (visitor, opening): at 0.00 s the feet and the bottom of the opening are not at the same depth
+ok    no_mark        door pass       bench NOT TESTED hand pass label pass exit 2  the bench has no mark
+        NOT TESTED  bury support (figure, bench): at 0.00 s a mark is missing: ['bench']
+24 of 24 as expected

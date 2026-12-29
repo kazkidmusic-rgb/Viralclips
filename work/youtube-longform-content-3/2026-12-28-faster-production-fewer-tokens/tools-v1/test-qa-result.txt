@@ -1,0 +1,23 @@
+ok     one by one: good video passes (119 s)
+ok     side by side: good video passes (86 s)
+ok     the same six checks ran both ways
+ok     same output: texts, margins, thumbnail
+ok     same output: pauses, overlaps, empty
+ok     same output: decode
+ok     same output: black, still, sound
+ok     same output: flashes
+ok     same output: pictures
+ok     same flash counts and text boxes
+ok     control: with the saved flash result the run still passes
+ok     one check breaks, the run fails: texts, margins, thumbnail
+ok     one check breaks, the run fails: pauses, overlaps, empty
+ok     one check breaks, the run fails: decode
+ok     one check breaks, the run fails: black, still, sound
+ok     one check breaks, the run fails: flashes
+ok     one check breaks, the run fails: pictures
+ok     a check that says fine but gives no result fails
+ok     sound 6 dB too loud: caught by "black, still, sound"
+ok     one second of black: caught by "black, still, sound"
+ok     damaged file: caught by "decode"
+ok     ten white flashes: caught by "flashes" (real check)
+all as expected

@@ -1,0 +1,44 @@
+# Logboek van alle video's
+
+Eén regel per versie, voor elke Top 10 Flipbook-video. Tijden zijn UTC. Wat niet gemeten is, heet **niet gemeten**: we vullen niets achteraf in. De vier video's hieronder zijn gemaakt vóór deze werkwijze, dus ze zijn de vergelijking en niet het bewijs.
+
+| Story | Versie | Tijd | Fouten vóór de eerste hele video | Fouten erna |
+|---|---|---|---|---|
+| S-595 | 1 tot 5 | niet gemeten | niet gemeten | niet gemeten |
+| S-595 | 6 | begin 21:10; hele video 22:15–22:38 (23 min), daarna 5 min omzetten; op Video om 23:11 | ongeveer 20 | 0 door Claude, daarna 3 door Lui |
+| S-595 | 7 | 23:22–23:33; 3 scènes opnieuw; op Video om 23:53 | n.v.t. | wacht op de eigenaar |
+| S-599 | 1 tot 4 | niet gemeten | niet gemeten | niet gemeten |
+| S-599 | 5 | 1 hele video, daarna 8 scènes opnieuw (ongeveer 2 min); totale tijd niet gemeten | ongeveer 10 | 3 door Claude, daarna 5 door Lui |
+| S-599 | 6 | 00:22–00:47, met alle controles; 6 scènes opnieuw | 3 in de proefbeelden | wacht op de eigenaar |
+| S-600 | 2 tot 5 | niet gemeten | niet gemeten | niet gemeten |
+| S-600 | 6 | hele video 22:47–23:01 (13 min), daarna 2 scènes opnieuw (1,5 min); totale tijd niet gemeten | 6 | 3 door Claude; wacht op de eigenaar |
+| S-606 | 1 | controles klaar om 01:34; 2 hele video's, daarna 23 scènes en kaarten opnieuw; begin niet gemeten | ongeveer 20 bijna stille momenten en 2 labels | 5 soorten door Claude, daarna 10 door Lui |
+| S-606 | 2 | 01:39 tot ongeveer 02:00; 10 scènes en 3 kaarten opnieuw | 5 in de proefbeelden | wacht op de eigenaar |
+
+## Tokens
+
+**Per video: niet gemeten.** Eén gesprek maakte meerdere video's tegelijk. De tellers per uur staan in [tokens-claude-builder.md](tokens-claude-builder.md). Tokens van ChatGPT kunnen we niet zien.
+
+## Vanaf de volgende video
+
+Vul dit in tijdens het werk, met `date -u` bij het begin en einde van elke stap:
+
+| Stap | Begin | Eind | Bijzonderheden |
+|---|---|---|---|
+| Klaarzetten | | | |
+| Scènelijst en proefbeelden | | | aantal fouten |
+| Herstellen | | | |
+| Eerste hele video | | | |
+| Volledige controle | | | aantal fouten |
+| Scènes opnieuw | | | welke, hoe vaak |
+| Overdracht aan Lui | | | aantal punten van Lui |
+| Herstellen na Lui | | | |
+| Laatste bestand | | | SHA-256 |
+
+Wachten op een persoon staat apart en telt niet mee. Bij tokens: nieuw, opgeslagen, teruggelezen en geschreven, elk apart.
+
+## Geleerd
+
+- Een lage deur en een zwevend voorwerp zie je niet op kleine proefbeelden. Daarom de scènelijst met uitvergrote beelden (S-610).
+- Een bewuste keuze moet in de opdracht staan. In de test maakten alle vier de gesprekken de muziek zachter, die in S-596 met opzet harder was.
+- Alleen de veranderde scènes opnieuw maken kostte bij S-599 v5 ongeveer 2 minuten en bij S-600 v6 1,5 minuut. Een hele video duurde bij S-595 v6 en S-600 v6 23 en 13 minuten.
