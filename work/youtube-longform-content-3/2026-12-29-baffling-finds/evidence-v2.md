@@ -47,15 +47,15 @@ Tasmania — [Tasmanian Museum, object history](https://www.tmag.tas.gov.au/what
 6. In 2004 a preserved sample went to US researchers for comparison with other blobs.
 7. Microscopic and molecular comparisons supported whale origins. Do not assign a species from the Chilean DNA result to Tasmania.
 Exact discovery date and mass remain unverified. Reported estimates vary. Say TAS-may-nee-uh (English place name pronunciation requires audio check). Draw original sample timeline.
-Lavoisier — [Smithsonian object record](https://www.americanhistory.si.edu/collections/object/nmah_1842305), [Ghent museum object account](https://www.gum.gent/en/collection-object/lavoisier-laplace-calorimeter), [historical study, winter experiments](https://journals.physiology.org/doi/10.1152/advan.00121.2010).
-1. In winter 1783 Lavoisier and Laplace studied animal heat.
-2. Their ice calorimeter enclosed a chamber for the animal.
-3. Surrounding ice absorbed the heat by melting.
-4. Meltwater was collected as a measure of heat.
-5. The first experiment lasted 5 h 28 min according to the historical study.
-6. A second ran overnight for 10 h 36 min.
-7. Cold conditions could raise metabolic demand, limiting interpretation.
-The specific discovery date, apparatus measurements and pronunciation remain unverified. Use original schematic. This is an experiment, not a found object, so consider replacement.
+Lavoisier portrait — [Met conservation account](https://www.metmuseum.org/perspectives/david-lavoisier-conservation), [technical study](https://www.nature.com/articles/s40494-021-00551-y).
+1. In 2019 a proposed varnish removal brought David's portrait into conservation.
+2. Conservator Dorothy Mahon noticed red paint and drying cracks.
+3. Infrared imaging revealed shapes under the surface.
+4. X-ray fluorescence mapping helped distinguish paint materials.
+5. The team reconstructed an earlier plumed hat and decorated desk.
+6. Scientific instruments belonged to a later reworking.
+7. Curators reconsidered the portrait's changing emphasis.
+The painting dates to 1788. The artist's private motives are unknown. Verify pronunciation of Lavoisier with a French speaker. Use original layer diagrams; request image rights for reproductions.
 Museum tooth — [Smithsonian museum account, opening and archive paragraphs](https://www.smithsonianmag.com/blogs/national-museum-of-natural-history/2023/08/29/summer-summary-a-mysterious-fossil-tooth-metallic-planet-and-marine-hitchhikers/).
 1. Warren Addicott found the fossil in 1965.
 2. It entered the museum collection.
@@ -104,3 +104,10 @@ Toronto — [Global News, police statement](https://globalnews.ca/news/1857955/p
 Reported length about 10 m. Names withheld. No construction details. Use a simple location map and date cards.
 ### Batch 1 corrections
 NASA's analysis describes the Naples object as Inconel, 1.6 lb (about 0.73 kg), 4 in (10.2 cm) tall and 1.6 in (4.1 cm) diameter. Dimensions and material comparison supported the identification. Homeowner cooperation is confirmed by NASA; personal reactions remain unverified.
+
+### Source refinements
+Tasmania — the museum records the initial find in 1960 and investigation in 1962. [2004 research summary](https://www.si.edu/object/physeter-macrocephalus-linnaeus-1758%3Anmnhvz_10635127) describes the preserved material as cetacean remains. Do not assign the sperm-whale DNA identification of the Chilean specimen to Tasmania. Exact date uncertain.
+Tooth — [Smithsonian collection account](https://www.si.edu/collections/snapshot/tell-tooth) identifies Desmostylus, extending the known history of the columnar teeth by more than 15 million years. The surprise is the earlier occurrence, rather than a new animal. Accession and metric dimensions unverified.
+Winchcombe — [research Results](https://pmc.ncbi.nlm.nih.gov/articles/PMC9668287/) gives 531.5 g recovered within seven days, distinct from the initial 319.5 g. Water and organics do not establish the origin of Earth's water.
+Saddle Ridge — [Smithsonian collection](https://americanhistory.si.edu/explore/exhibitions/value-money/online/new-acquisitions/saddle-ridge-hoard) reports 1,427 coins in seven cans, while PCGS reports 1,411 in eight. Preserve the discrepancy and use the explicitly attributed PCGS certified count. Avoid exact location.
+Garfield — [ABC witness reporting](https://www.abc.net.au/news/2019-03-29/garfield-phones-washing-up-in-france-mystery-finally-solved/10952798) records Morvan recalling an early-1980s storm and seeing phones with his brother. Exact year unverified. Probable source only.
