@@ -16,10 +16,10 @@ def trainat(c,t,x,smoke_=.6,op=0.,d=None):
 MASK=[cl('3A3A4A','2A2A34','23233A','C9C4BC',hk='cap',hat='2E2E3E'),cl('4A3E3A','2E2A34','23233A','C9C4BC',hk='fedora',hat='3A3034')]
 @shot(v(102)-.2)
 def rondout(c,t,T):
-    _=6;a=v(103)-.1;b=wd(103,'robbers')-.1;d=v(104)-.1;B,D=b-T+t,d-T+t;field(c,t);u=min(1,t/(B+.6));x=lerp(-2100,-150,1-(1-u)**2);__import__('fixes').path_(c);__import__('fixes').trainat(c,t,x,.9 if t<B+.6 else .4,sm((T-b-1.6)/.4))
+    _=6;a=v(103)-.1;b=wd(103,'robbers')-.1;d=v(104)-.1;B,D=b-T+t,d-T+t;field(c,t);u=min(1,t/(B+.6));x=lerp(-2100,-150,1-(1-u)**2);__import__('fixes').path_(c);T>=d and cam_(c,1.3,760,700);__import__('fixes').trainat(c,t,x,.9 if t<B+.6 else .4,sm((T-b-1.6)/.4))
     if T>b:[pp(c,'rb%d'%i,t,(2060,2230)[i],955+10*i,1.11,q,-1,w=(0,1230-90*i,B-.1,B+1.9),focus=1.,arm=((40,-20),(B+.4,.3,(98,-100)),(D,.4,(50,-40)))) for i,q in enumerate(MASK)]
-    if T>d:[sack(c,x,s_,k*min(1,max(0,(T-d-.25*i)*5))) for i,(x,s_,k) in enumerate(((420,905,.66),(560,925,.68),(290,930,.68)))]
-    label(c,'JUNE 1924',800,120,t-.1 if T<a else -1,84,bg=YE);label(c,'NEAR RONDOUT, ILLINOIS',800,120,T-a if T<b else -1,68);label(c,'ROBBERS STOP A MAIL TRAIN',800,120,T-b if T<d else -1,68,bg=YE);label(c,'ONE OF THE BIGGEST EVER',800,120,T-d,70);recon(c,t-.8)
+    if T>=d:[sack(c,x,s_,k) for i,(x,s_,k) in enumerate(((370,905,.66),(490,925,.68),(245,930,.68)))]
+    T>=d and c.resetMatrix();label(c,'JUNE 1924',800,120,t-.1 if T<a else -1,84,bg=YE);label(c,'NEAR RONDOUT, ILLINOIS',800,120,T-a if T<b else -1,68);label(c,'ROBBERS STOP A MAIL TRAIN',800,120,T-b if T<d else -1,68,bg=YE);label(c,'ONE OF THE BIGGEST EVER',800,120,T-d,70);recon(c,t-.8)
 def bureau(c,t):
     room(c,t,'A8A07E','9F9774','5E4636',850,150);rr(c,1080,230,620,420,8,pt('7A5A3E'));rr(c,1100,250,580,380,4,pt('C9A46E'));rect(c,60,440,330,16,'6E4630');[rr(c,76+i*52,362+(i%2)*8,42,78-(i%2)*8,4,pt(('8A6A4A','6E7A5A','8A4A3E')[i%3])) for i in range(6)]
 @shot(v(105)-.2)
@@ -159,9 +159,11 @@ def outhe(c,t,T):
 def station(c,t,T):
     a=wd(155,'and at a')-.1;b=wd(155,'other')-.1;d=v(156)-.1;A,B,D=a-T+t,b-T+t,d-T+t
     if T<a:nightland(c,t,300);rails(c,900);x=lerp(500,900,t/2.);__import__('fixes').night(c,x+430,x*3,t);label(c,'THE TRAIN GOES ON',800,120,t-.1,70);return
+    if T>=d:
+        court(c,t);judge(c,t);gavel(c,1240,516,T-wd(156,'guilty')-.35,1.);[pp(c,'gu%d'%i,t,210+i*230,1050+4*i,1.4,q,1,sad=1.,head=.24,lean=.06,gaze=(1,.7)) for i,q in enumerate(TH)];desk_(c,90,820,860,'8A5432',1100);label(c,'GUILTY. AND TO PRISON.',800,120,T-d,72,bg=YE);return
     u=t-A;sky(c,[(0,'101A44'),(400,'2C3F78'),(700,'46558E')]);stars(c,t,60);rect(c,-20,150,1300,750,'7A5648');rect(c,-20,120,1330,34,'4A3228');[(rr(c,110+i*520,430,190,250,6,pt('FFE3A0')),c.drawLine(205+i*520,430,205+i*520,680,ln('4A3228',8))) for i in range(2)];door(c,470,898,1.46,'4A3228','FFE3A0');rr(c,860,330,340,78,8,pt('FFF3DA'));text(c,'STATION',1030,388,58,'4A3228');rect(c,-20,896,1960,300,'8A8494');rect(c,-20,896,1960,12,'6A6478')
     [c.drawCircle(1560,390,r,pt('FFD98A',z)) for r,z in((230,.06),(150,.1),(90,.16))];rect(c,1552,420,16,480,'2A2436');c.drawCircle(1560,390,34,pt('FFF3C8'))
-    [pp(c,'mg%d'%i,u,1960-i*0+i*225,1044+(i%2)*8,1.4,q,-1,w=(0,1250,-.2,5.4),sad=1. if i%2 else 0.,head=.22 if i%2 else 0.,focus=0. if i%2 else .7) for i,q in enumerate((INS50,TH[0],C24b,TH[1],{**STR,'wear':dict(dirt=.4,wet=.3)},TH[2]))];label(c,'DOWN THE LINE: HELP',800,120,T-a if T<b else -1,70);label(c,'ALL THE MEN ARE TAKEN AWAY',800,120,T-b if T<d else -1,64,bg=YE);label(c,'GUILTY. AND TO PRISON.',800,120,T-d,72,bg=YE)
+    [pp(c,'mg%d'%i,u,1960+(0,330,520,710,1040)[i],1044+(i%2)*8,1.4,q,-1,w=(0,880,-.2,4.2),sad=1. if 0<i<4 else 0.,head=.22 if 0<i<4 else 0.,focus=0. if 0<i<4 else .7) for i,q in enumerate((INS50,*TH,C24b))];pp(c,'mgs',u,300,1044,1.4,{**STR,'wear':dict(dirt=.4,wet=.3)},1,focus=.5,arm=((50,-40),(.8,.4,(96,-110)),(2.6,.4,(60,-50))));label(c,'DOWN THE LINE: HELP',800,120,T-a if T<b else -1,70);label(c,'ALL THE MEN ARE TAKEN AWAY',800,120,T-b,64,bg=YE)
 @shot(v(157)-.2)
 def smart(c,t,T):
     b=v(158)-.1;B=b-T+t;room(c,t,'3E5A6A','465F70','4A3A36',850,160);[pp(c,'sm%d'%i,t,x,1050,1.5,q,f,joy=(0.,(B+.2,.4,1.)),smile=.6,arm=((50,-50),(.4+.3*i,.4,(84,-90)),(1.4+.3*i,.4,(56,-50)),(B,.4,(70,-110)))) for i,(x,q,f) in enumerate(((330,cl('3E5A7A','2E3A48','2B1D2E','8A5636'),1),(700,cl('7A5A5E','3A3648','6B4A34','F0BFA0'),-1)))];k=back((T-b)/.35);board(c,1360,570,760,560,k,None)

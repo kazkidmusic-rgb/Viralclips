@@ -154,14 +154,14 @@ def coffin_front(c,x,y,s,h='8E5B36',hd='C9973E'):
     G(c,x,y,s);fill(c,poly([(-300,-150),(300,-150),(276,0),(-276,0)]),h,12,.24);[c.drawLine(-290+j*6,-108+j*50,290-j*6,-108+j*50,ln(dk(h,.18),4)) for j in(0,1)];[(c.drawCircle(q,-76,11,pt(dk(hd,.2))),c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(q-34,-96,q+34,-40),0,180),ln(hd,9))) for q in(-190,0,190)];c.restore()
 @shot(v(154)-.2)
 def outhe(c,t,T):
-    mailcar(c,t);lamp(c,t);coffin(c,1600,935,.98,lid=1.);pp(c,'so',t,1235,1050,1.45,STR,-1,focus=.7,arm=((60,-60),(.5,.3,(98,-104))),smile=.3);sack(c,120,1000,1.);[pp(c,'mf%d'%i,t,330+i*225,1050,1.4,TH[i],1,fear=1.,lean=-.1,head=-.06,arm=(60,-130)) for i in range(3)];label(c,'OUT COMES INSPECTOR STREICH!',800,120,t-.1,66,bg=YE)
+    mailcar(c,t);lamp(c,t);coffin(c,1600,935,.98,lid=1.);pp(c,'so',t,1235,1050,1.45,{**STR,'wear':dict(dirt=.4,wet=.3)},-1,focus=.7,arm=((60,-60),(.5,.3,(98,-104))),smile=.3);sack(c,120,1000,1.);[pp(c,'mf%d'%i,t,330+i*225,1050,1.4,TH[i],1,fear=1.,lean=-.1,head=-.06,arm=(60,-130)) for i in range(3)];label(c,'OUT COMES INSPECTOR STREICH!',800,120,t-.1,66,bg=YE)
 @shot(v(155)-.2)
 def station(c,t,T):
     a=wd(155,'and at a')-.1;b=wd(155,'other')-.1;d=v(156)-.1;A,B,D=a-T+t,b-T+t,d-T+t
     if T<a:nightland(c,t,300);rails(c,900);x=lerp(500,900,t/2.);__import__('fixes').night(c,x+430,x*3,t);label(c,'THE TRAIN GOES ON',800,120,t-.1,70);return
     u=t-A;sky(c,[(0,'101A44'),(400,'2C3F78'),(700,'46558E')]);stars(c,t,60);rect(c,-20,150,1300,750,'7A5648');rect(c,-20,120,1330,34,'4A3228');[(rr(c,110+i*520,430,190,250,6,pt('FFE3A0')),c.drawLine(205+i*520,430,205+i*520,680,ln('4A3228',8))) for i in range(2)];door(c,470,898,1.46,'4A3228','FFE3A0');rr(c,860,330,340,78,8,pt('FFF3DA'));text(c,'STATION',1030,388,58,'4A3228');rect(c,-20,896,1960,300,'8A8494');rect(c,-20,896,1960,12,'6A6478')
     [c.drawCircle(1560,390,r,pt('FFD98A',z)) for r,z in((230,.06),(150,.1),(90,.16))];rect(c,1552,420,16,480,'2A2436');c.drawCircle(1560,390,34,pt('FFF3C8'))
-    [pp(c,'mg%d'%i,u,1960-i*0+i*225,1044+(i%2)*8,1.4,q,-1,w=(0,1250,-.2,5.4),sad=1. if i%2 else 0.,head=.22 if i%2 else 0.,focus=0. if i%2 else .7) for i,q in enumerate((INS50,TH[0],C24b,TH[1],STR,TH[2]))];label(c,'DOWN THE LINE: HELP',800,120,T-a if T<b else -1,70);label(c,'ALL THE MEN ARE TAKEN AWAY',800,120,T-b if T<d else -1,64,bg=YE);label(c,'GUILTY. AND TO PRISON.',800,120,T-d,72,bg=YE)
+    [pp(c,'mg%d'%i,u,1960-i*0+i*225,1044+(i%2)*8,1.4,q,-1,w=(0,1250,-.2,5.4),sad=1. if i%2 else 0.,head=.22 if i%2 else 0.,focus=0. if i%2 else .7) for i,q in enumerate((INS50,TH[0],C24b,TH[1],{**STR,'wear':dict(dirt=.4,wet=.3)},TH[2]))];label(c,'DOWN THE LINE: HELP',800,120,T-a if T<b else -1,70);label(c,'ALL THE MEN ARE TAKEN AWAY',800,120,T-b if T<d else -1,64,bg=YE);label(c,'GUILTY. AND TO PRISON.',800,120,T-d,72,bg=YE)
 @shot(v(157)-.2)
 def smart(c,t,T):
     b=v(158)-.1;B=b-T+t;room(c,t,'3E5A6A','465F70','4A3A36',850,160);[pp(c,'sm%d'%i,t,x,1050,1.5,q,f,joy=(0.,(B+.2,.4,1.)),smile=.6,arm=((50,-50),(.4+.3*i,.4,(84,-90)),(1.4+.3*i,.4,(56,-50)),(B,.4,(70,-110)))) for i,(x,q,f) in enumerate(((330,cl('3E5A7A','2E3A48','2B1D2E','8A5636'),1),(700,cl('7A5A5E','3A3648','6B4A34','F0BFA0'),-1)))];k=back((T-b)/.35);board(c,1360,570,760,560,k,None)

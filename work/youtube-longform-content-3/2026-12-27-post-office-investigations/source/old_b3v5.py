@@ -7,12 +7,12 @@ card(ve(72)+.95,5)
 def stlouis(c,t,T):
     b=v(74)-.1;d=v(75)-.1;B=b-T+t
     if T<b:
-        __import__('fixes').street(c,t);c.drawPaint(pt('14204A',.5));w=[(430,470),(430,560)];X=t-.6;pp(c,'ro',t,760,975,.98,CALL,1,w=(0,1500,1.2,4.6),focus=.8,arm=((40,-20),(.9,.3,(70,-60))));[sack(c,860+0*i,968,.36) for i in range(1)] if t<1.2 else None;label(c,'ST. LOUIS, 1911',800,110,t-.1,76,bg=YE);stamp(c,'ROBBED',700,640,T-wd(73,'robbed'),110)
+        __import__('fixes').street(c,t);c.drawPaint(pt('14204A',.5));w=[(430,470),(430,560)];X=t-.6;pp(c,'ro',t,760,975,.98,CALL,1,w=(0,1500,1.2,4.6),focus=.8,arm=(52,-24),hold=lambda c,h1,h2:(sack(c,float(h1[0]),float(h1[1])+66,.42),c.drawCircle(float(h1[0]),float(h1[1])-10,11,pt('23233A'))));label(c,'ST. LOUIS, 1911',800,110,t-.1,76,bg=YE);stamp(c,'ROBBED',700,640,T-wd(73,'robbed'),110)
     else:
         counterroom(c,t);k=back((T-b)/.3);G(c,1180,560,max(.01,k),-2);rr(c,-290,-380,580,780,8,pt(NV,.2));rr(c,-300,-390,580,780,8,pt('F0DDB0'));text(c,'WANTED',-10,-270,136,'5B3A2A');rect(c,-210,-230,400,420,'D9BE88');c.save();c.clipRect(skia.Rect.MakeXYWH(-210,-230,400,420));silh(c,-10,200,1.2,'5B4334',False,T<d,9.);c.drawPath(smooth([(-98,-150),(-84,-204),(-10,-222),(70,-204),(88,-150),(-10,-138)],40),pt('4A3428'));c.restore();T>d-.05 and text(c,'DANIEL CALLAHAN',-10,290,68*min(1,(T-d+.05)*5),'5B3A2A');c.restore();T>b+.5 and label(c,'ENLARGED',1180,964,9.,40);pp(c,'wi',t,470,1050,1.5,INS12,1,focus=1.,arm=((40,-20),(B+.4,.4,(98,-104))),lean=.05);label(c,'THE MAN THEY WANT',800,110,T-b,72,bg=YE)
 @shot(v(76)-.2)
 def london(c,t,T):
-    b=wd(76,'and he')-.1;d=v(77)-.1;m=Mp(-44,43,17.);atlantic(c,m);A,B=m(-90.2,38.6),m(-.1,51.5);P_=[A,m(-74,40.6),(960,380),m(-8,49.8),B];u=sm((t-.1)/2.);q=dashp(c,P_,u);q is not None and u<1 and steamship(c,*q,.32,t);city(c,m,-90.2,38.6,'ST. LOUIS',9.,70);city(c,m,-.1,51.5,'LONDON',t-1.2,-40)
+    b=wd(76,'and he')-.1;d=v(77)-.1;m=Mp(-44,43,17.);atlantic(c,m);A,B=m(-90.2,38.6),m(-.1,51.5);P_=[A,m(-74,40.6),(960,380),m(-8,49.8),B];u=sm((t-.1)/2.);q=dashp(c,P_,u);q is not None and u<1 and q[0]>m(-74,40.6)[0]+60 and steamship(c,*q,.32,t);city(c,m,-90.2,38.6,'ST. LOUIS',9.,70);city(c,m,-.1,51.5,'LONDON',t-1.2,-40)
     label(c,'CHASED TO LONDON',800,110,t-.1 if T<b else -1,76);stamp(c,'CAUGHT',800,800,T-b if T<d else -1,130);stamp(c,'...AND GONE AGAIN',800,800,T-d,110,'2F5EA8')
 WALLD='E6C9A0'
 def diner(c,t,sign=True):
@@ -50,7 +50,7 @@ def other(c,t,T):
 def finger(c,t,T):
     b=v(83)-.1;d=wd(83,"because")-.1
     if T<b:
-        c.drawPaint(pt('B5463E'));[c.drawLine(-20,180+210*i,1940,180+210*i,ln('A83E38',7)) for i in range(5)];z=lerp(1.,1.18,sm(t/3.));cam_(c,z,960,600);c.drawCircle(1290,520,150,pt('FFFFFF'));c.drawCircle(1290,520,112,pt('6B4226'));c.drawCircle(1290,520,112,ln('E3E8EE',12));hand(c,860,620,2.1,1,missing=True);q=sm((T-wd(82,'the index')+.1)/.4);q>0 and c.drawPath(ell(1000,474,92,76),ln_('FFFFFF',13,(30,22),q));c.resetMatrix();label(c,'ONE FINGER IS MISSING',800,120,t-.1,74,bg=YE);label(c,'SEEN FROM ABOVE',1560,980,t-.4,42)
+        c.drawPaint(pt('B5463E'));[c.drawLine(-20,180+210*i,1940,180+210*i,ln('A83E38',7)) for i in range(5)];z=lerp(1.,1.18,sm(t/3.));cam_(c,z,960,600);c.drawCircle(1500,520,150,pt('FFFFFF'));c.drawCircle(1500,520,112,pt('6B4226'));c.drawCircle(1500,520,112,ln('E3E8EE',12));hand(c,860,620,2.1,1,missing=True);q=sm((T-wd(82,'the index')+.1)/.4);q>0 and c.drawPath(ell(1000,474,92,76),ln_('FFFFFF',13,(30,22),q));c.resetMatrix();label(c,'ONE FINGER IS MISSING',800,120,t-.1,74,bg=YE);label(c,'SEEN FROM ABOVE',1560,980,t-.4,42)
     else:
         B=b-T+t;D=d-T+t;cam_(c,1.6,430,720,700,600);diner(c,t,False);seated(c,'fi',t,300,INS12,1,awe=(0.,(B,.3,1.),(D,.4,0.)),focus=(0.,(D,.4,1.)),head=.02,arm=((74,-60),),gaze=(1,.2));dtable(c,400,660);plate_(c,520,836,.42,False);cup(c,612,838,t);c.resetMatrix();[spk(c,1130+110*i,330+60*(i%2),44*back((T-b-.1-.1*i)/.3),YE) for i in range(3)] if T<d else None;k=back((T-d)/.35);panel(c,1440,560,480,560,k);k>.8 and (G(c,1440,540,1.),c.drawPath(smooth([(-130,-150),(0,-190),(130,-150),(120,40),(0,170),(-120,40)],60),pt('C9973E')),c.drawPath(smooth([(-104,-124),(0,-158),(104,-124),(96,30),(0,138),(-96,30)],60),pt('2F5EA8')),env(c,0,-10,.52,0,1.,'FFF3DA',False,False),c.restore());label(c,'POSTAL INSPECTOR',1440,790,T-d-.2,50,bg=YE);label(c,'HE KNOWS THAT HAND',800,120,T-b,72)
 @shot(v(84)-.2)
@@ -76,7 +76,7 @@ def fruit(c,t,shut=0.):
     """a fruit stall; oranges are 8 cm, bananas 18 cm, the counter is 90 cm high, next to people of s = 1.35"""
     sky(c,[(0,'8FCFE6'),(300,'DCEFEF')]);[(rect(c,x,120,w,760,h),[[rr(c,x+50+a*200,190+j*330,120,210,5,pt('5E6E84')) for a in range(int(w//190))] for j in range(2)]) for x,w,h in((-20,420,'B5785A'),(1520,440,'C99A72'))];rect(c,-20,878,1960,300,'B9A98E');[c.drawLine(i*220-40,1090,i*220+60,878,ln('A8987E',5)) for i in range(10)]
     rect(c,400,150,1120,730,'9A6A52');rect(c,450,400,1020,480,'3A2A34');rr(c,560,176,800,96,10,pt('FFF3DA'));text(c,'FRUIT',960,250,82,'3E7A4E');[c.drawPath(poly([(420+i*108,290),(528+i*108,290),(528+i*108+(i-4)*4,400),(420+i*108+(i-5)*4,400)]),pt('E0453A' if i%2 else 'FFF6E6')) for i in range(10)]
-    c.drawLine(470,440,1450,440,ln('6B4E36',9));[(c.drawLine(560+i*200,440,560+i*200,466,ln('C9B48A',4)),bunch(c,560+i*200,490,.42)) for i in range(5)]
+    c.drawLine(470,440,1450,440,ln('6B4E36',9));[(c.drawLine(486+i*319,440,486+i*319,466,ln('C9B48A',4)),bunch(c,486+i*319,490,.42)) for i in range(4)]
 def stall(c):
     """the counter with crates; drawn after the sellers, who stand behind it"""
     rect(c,480,700,960,250,'8A5E3C');[c.drawLine(480,740+i*50,1440,740+i*50,ln('74502F',5)) for i in range(4)];rect(c,464,684,992,22,'A8703E')
@@ -93,8 +93,8 @@ def letters_(c,t,T):
 def sellers(c,t,T):
     z_=1+.0055*min(t,9);c.translate(960*(1-z_),560*(1-z_));c.scale(z_,z_)          # a slow camera, so the picture never stands still
     a=v(92)-.1;b=v(93)-.1;B=b-T+t
-    if T<b:dots(c,'3E7A6A','488674',t);[silh(c,430+530*i,1010+30*(i%2),1.45,'22483E',False,T<a,9.) for i in(0,2)];silh(c,960,1040,1.7,'1C3C34',False,T<a,9.);label(c,'A VERY FRIENDLY NAME',800,120,t-.1 if T<a else -1,70);k=back((T-a)/.35);k>0 and (panel(c,960,620,1060,560,k),k>.8 and (bunch(c,960,520,1.9),text(c,'THE SOCIETY OF',960,740,80,NV),text(c,'THE BANANA',960,850,112,'C8344A')))
-    else:fruit(c,t);[pp(c,'fr%d'%i,t,x,960,1.35,q,f,joy=.7,arm=((44,-40),(.5+.4*i,.4,(70,-110)),(1.6+.4*i,.4,(44,-40)))) for i,(x,q,f) in enumerate(((640,FR[0],1),(960,FR[1],1),(1290,FR[2],-1)))];stall(c);label(c,'THEY LOOK LIKE FRUIT SELLERS',800,104,T-b,64,bg=YE)
+    if T<b:dots(c,'3E7A6A','488674',t);[silh(c,430+530*i,1010+30*(i%2),1.45,'22483E',False,T<a,9.) for i in(0,2)];silh(c,960,1040,1.7,'1C3C34',False,T<a,9.);label(c,'A VERY FRIENDLY NAME',800,120,t-.1 if T<a else -1,70);k=back((T-a)/.35);k>0 and (panel(c,960,620,1060,560,k),k>.3 and (bunch(c,960,520,1.9),text(c,'THE SOCIETY OF',960,740,80,NV),text(c,'THE BANANA',960,850,112,'C8344A')))
+    else:fruit(c,t);[pp(c,'fr%d'%i,t,x,925,1.35,q,f,shade=False,joy=.7,arm=((44,-40),(.5+.4*i,.4,(70,-110)),(1.6+.4*i,.4,(44,-40)))) for i,(x,q,f) in enumerate(((640,FR[0],1),(960,FR[1],1),(1290,FR[2],-1)))];stall(c);label(c,'THEY LOOK LIKE FRUIT SELLERS',800,104,T-b,64,bg=YE)
 @shot(v(94)-.2)
 def sixteen(c,t,T):
     b=v(95)-.1;d=wd(95,'arrest')-.1

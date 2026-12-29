@@ -71,7 +71,7 @@ def everybody(c,t,T):
     b=v(14)-.1;d=wd(14,'huge')-.1
     if T<b:
         room(c,t,'8E7BEA','8874E2','4A3A7E',860,150);panel(c,480,520,560,600,back(t/.35))
-        if t>.25:silh(c,480,760,1.25,'4A3A7E',False,False);G(c,480,790,1.);c.drawPath(poly([(-130,0),(130,0),(150,36),(-150,36)]),pt('7A4A2E'));c.restore();ball(c,480,792,.42,t)
+        if t>.1:silh(c,480,760,1.25,'4A3A7E',False,False);G(c,480,790,1.);c.drawPath(poly([(-130,0),(130,0),(150,36),(-150,36)]),pt('7A4A2E'));c.restore();ball(c,480,792,.42,t)
         T>wd(13,'psychic') and cross_(c,480,520,190,(T-wd(13,'psychic')-.1)/.3);printer(c,1340,900,t)
         for i in range(12):
             q=t*1.5-i

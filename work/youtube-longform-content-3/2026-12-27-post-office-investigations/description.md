@@ -60,6 +60,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v5.mp4`
+- Video: `video-v6.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v5.srt`
+- English subtitles: `video-v6.srt`

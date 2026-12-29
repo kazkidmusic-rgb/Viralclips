@@ -1,6 +1,6 @@
 # Photo credits
 
-Every photo was opened and checked for the maker and the licence before it went into the video. All of them may be used for free, also on a channel with ads. On screen it says what each photo shows. Maker and licence are on screen and in the YouTube description.
+Every photo was opened and checked for the maker and the licence before it went into the video. Each photo is used under the licence in this table. For the Denver print the Library of Congress knows of no restrictions. That is its own statement, not a guarantee for every country. On screen it says what each photo shows. Maker and licence are on screen and in the YouTube description.
 
 | Nr | Maker | Licence | Source | What it shows |
 |---|---|---|---|---|
