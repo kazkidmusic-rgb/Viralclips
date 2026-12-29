@@ -79,3 +79,14 @@ Turn: the improvised slide replaced the planned boat. Draw the slide. Release po
 7. A male named Geronimo went through repeated field tests (335–340).
 8. The team sent him and three females to the basin. The report gives 76 drops and one loss (341–344).
 Turn: the transport problem became a parachute experiment. Draw the box opening on impact. Totals attributed to reporting; original report not independently retrieved. No verified physical dimensions. Heter pronunciation unconfirmed. Draw original diagrams, do not reuse footage.
+
+## Rakus
+[Max Planck researchers' account](https://www.mpg.de/21886982/first-evidence-for-medical-wound-treatment-in-a-wild-animal), lines 116–122, 134–140.
+1. Daily observers noticed a facial wound on the male Rakus at Suaq Balimbing (121).
+2. A fight was considered a likely cause, not witnessed (121).
+3. Three days later he picked leaves from a liana (122).
+4. He chewed the leaves (122).
+5. He repeatedly put the juice on the wound for several minutes (122).
+6. He covered it with chewed plant material (122).
+7. Observers reported no infection signs over following days and closure after five days (134).
+Turn: feeding became directed application. Draw the leaf covering, labeled reconstruction. No proof the plant caused healing or that he understood its properties. No verified size measurement. Rakus pronunciation unconfirmed. Original schematic only.
