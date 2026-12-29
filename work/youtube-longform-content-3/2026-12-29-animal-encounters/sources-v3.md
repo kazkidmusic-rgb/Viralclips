@@ -102,3 +102,24 @@ Turn: feeding became directed application. Draw the leaf covering, labeled recon
 7. After 11 days the pair moved toward brackish water and skin improved (43–45).
 8. They followed the channel to the ocean at least 20 days after entering (45–49).
 Turn: several guiding attempts did not produce consistent movement; the pair eventually returned. Draw the freshwater-to-ocean route. Port reported 72 nautical miles inland, about 133 km (27). This is the paper's stated reference, not a reconciliation of other distances. No causal claim for the return. Pronunciation of names unconfirmed; original route diagram.
+
+## Elwood — proposed replacement for Jack
+[Monterey Bay Aquarium history](https://www.montereybayaquarium.org/change-impact/our-conservation-work/sea-otter-recovery-program/a-history-of-our-sea-otter-program), section Elwood, lines 487 onward.
+1. In early 1991 researchers tagged and released sea otters (488).
+2. A female escaped their net leaving a dead pup (488).
+3. She circled the boat vocalizing (489).
+4. Researchers could not reunite them (489).
+5. An orphan named Elwood had recently arrived at the aquarium and vocalized for his mother (490).
+6. Staff coordinated an introduction in the bay (491).
+7. The female inspected and accepted him (491).
+Turn: two separate calls for a mother and pup led to a foster introduction. Draw the boat and the two animals. The pup's death cause was unknown. No size measurement verified. Elwood pronunciation ordinary English, not independently checked. This is another response arc; compare against the three-rescue limit before replacing Jack. If over limit, remove another rescue or response case. No aquarium imagery cleared.
+
+## Paul Nicklen and the leopard seal
+[National Geographic interview with Nicklen](https://www.nationalgeographic.com/adventure/article/140311-paul-nicklen-leopard-seal-photographer-viral), lines 12–19.
+1. Nicklen was documenting leopard seals in Antarctica for a 2006 story (12).
+2. He entered the water with his camera (13–16).
+3. One female took his camera and head in her mouth, he recalled (16).
+4. She subsequently brought penguins (18).
+5. He describes offerings of live and dead penguins (18).
+6. The interaction continued over four days of diving (19).
+Turn: anticipated danger gave way to unexpected offerings. Draw the camera and seal at a respectful distance. Nicklen's interpretation of her motive is not established. No exact dimensions verified. Pronunciation of Nicklen unconfirmed. No NatGeo images or footage cleared.
