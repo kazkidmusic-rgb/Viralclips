@@ -123,3 +123,22 @@ Turn: two separate calls for a mother and pup led to a foster introduction. Draw
 5. He describes offerings of live and dead penguins (18).
 6. The interaction continued over four days of diving (19).
 Turn: anticipated danger gave way to unexpected offerings. Draw the camera and seal at a respectful distance. Nicklen's interpretation of her motive is not established. No exact dimensions verified. Pronunciation of Nicklen unconfirmed. No NatGeo images or footage cleared.
+
+## Elwood replaces Jack
+[Monterey Bay Aquarium history](https://www.montereybayaquarium.org/change-impact/our-conservation-work/sea-otter-recovery-program/a-history-of-our-sea-otter-program), lines 487–494.
+1. In early 1991 the field team was tagging and releasing otters (488).
+2. A female slipped out of the net, leaving a dead pup (488).
+3. She circled the boat and called (489).
+4. The team tried to reunite them without success (489).
+5. Separately, rescued pup Elwood called at the aquarium (490).
+6. Staff brought him to the bay and placed him in the water near the female (491).
+7. She inspected and accepted him (491).
+8. A volunteer saw the pair next morning; researchers tracked them for months (492).
+Turn: the calls led to a successful foster introduction. Draw the boat and the light-brown pup. Death cause unknown. Size unreported; pronunciation of Elwood not independently confirmed. Original schematic only.
+Jack's historical pages remained inaccessible as readable text. This replacement adds a fourth response case alongside raccoon, whales and Happy Feet. To respect the three-response limit, recommend treating Elwood as a distinct adoption experiment only if Lui accepts the distinction; otherwise replace with a non-rescue case before locking the slate.
+
+## Nicklen evidence limit
+[National Geographic interview](https://www.nationalgeographic.com/adventure/article/140311-paul-nicklen-leopard-seal-photographer-viral), lines 12–19, supports the camera encounter, subsequent penguin offerings and four-day duration. It does not establish a day-by-day sequence. TED transcript could not be retrieved as text. Do not invent a daily schedule or animal motivation.
+
+## Happy Feet
+NIWA release account supports June–August care only indirectly (two months before September release). Exact discovery date remains unverified here; use June only after corroboration. Release date September 4 confirmed by NIWA.
