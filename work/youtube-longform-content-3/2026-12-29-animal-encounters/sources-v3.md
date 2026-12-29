@@ -90,3 +90,15 @@ Turn: the transport problem became a parachute experiment. Draw the box opening 
 6. He covered it with chewed plant material (122).
 7. Observers reported no infection signs over following days and closure after five days (134).
 Turn: feeding became directed application. Draw the leaf covering, labeled reconstruction. No proof the plant caused healing or that he understood its properties. No verified size measurement. Rakus pronunciation unconfirmed. Original schematic only.
+
+## Delta and Dawn
+[Gulland et al. 2008, p. 183, abstract](https://cascadiaresearch.org/wp-content/uploads/2015/12/Gulland-2008.pdf), PDF lines 24–49.
+1. A mother and female calf were observed at Port of Sacramento on 16 May 2007 (24–27).
+2. Skin biopsy identified a haplotype common to the California feeding population (28–30).
+3. Both had cuts consistent with possible boat trauma (30–32).
+4. Eleven days of photographs showed skin deterioration (32–35).
+5. Responders tried sound, water and boat movement without consistent downstream response (35–42).
+6. Antibiotics were administered by dart (42–43).
+7. After 11 days the pair moved toward brackish water and skin improved (43–45).
+8. They followed the channel to the ocean at least 20 days after entering (45–49).
+Turn: several guiding attempts did not produce consistent movement; the pair eventually returned. Draw the freshwater-to-ocean route. Port reported 72 nautical miles inland, about 133 km (27). This is the paper's stated reference, not a reconciliation of other distances. No causal claim for the return. Pronunciation of names unconfirmed; original route diagram.
