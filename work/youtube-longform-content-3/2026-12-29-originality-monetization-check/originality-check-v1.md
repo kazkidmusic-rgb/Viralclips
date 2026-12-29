@@ -87,6 +87,14 @@ Bovenaan: de naam van de video, de versie van deze controle en de datum van de r
 
 Bij **aanpassen** of **fout** komt er een regel bij met wat er veranderd is en in welke versie het opnieuw is bekeken. Bij een nieuwe versie bekijken we wat veranderd is, de scènes ernaast en daarna de hele video nog eens op nieuwe fouten, zoals in S-605.
 
+## De eerste proef: de horrorvideo (S-614)
+
+De lijst is op alle drie de momenten ingevuld voor `video-v3.mp4`: [ingevulde lijst](../2026-12-29-real-events-horror-fiction/originality-v3.md). Lui heeft die lijst en precies dat bestand nagekeken: [uitkomst](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8196725320).
+
+- **Goed, binnen wat is bekeken:** het idee, het script, de scènes, de thumbnail, de opbouw van de muziek en de rechten.
+- **Niet gecontroleerd:** de hele video's van anderen, de muziek met het oor vergeleken en het eindscherm in YouTube Studio. Er is ook nog niet naar de stem geluisterd.
+- De eigenaar beslist apart over de video zelf.
+
 ### Details for developers
 
 - Order: moment 1 before the script, moment 2 before recording, moment 3 together with the S-605 final check on the same file.
