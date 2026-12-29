@@ -9,7 +9,7 @@ def owin(c):window_(c,1440,230,280,360,lambda c:(sky(c,[(0,'A9CDE0'),(400,'EFE6C
 @shot(v(33)-.2)
 def lawyer(c,t,T):
     z_=1+.0055*min(t,9);c.translate(960*(1-z_),560*(1-z_));c.scale(z_,z_)          # a slow camera, so the picture never stands still
-    a=wd(33,'from a man')-.1;b=v(34)-.1;office(c,t);reads(c,'lw',t,640,1050,1.5,LAW,curious=(0.,(a-T+t,.5,.6)),smile=.2,gaze=(1,.3));bletter(c,1330,560,t-.3,'DENVER',5,T-b-.5,w=600,h=760,s=1.06,fn=lambda c:text(c,'A. B. Potter',10,296,44*min(1,max(0,(T-b-.6)*4)),'22408A') if T>b+.6 else None);label(c,'THE SAME YEAR: 1897',800,120,t-.2 if T<a else -1,68);label(c,'“I RUN THE DENVER POST OFFICE”',800,120,T-a if T<b else -1,60);label(c,'SIGNED: A. B. POTTER',800,120,T-b,72,bg=YE)
+    a=wd(33,'from a man')-.1;b=v(34)-.1;office(c,t);reads(c,'lw',t,640,1050,1.5,LAW,curious=(0.,(a-T+t,.5,.6)),smile=.2,gaze=(1,.3));__import__('fixes').real(c,1330,560,t-.3,'DENVER, 1897',[('Dear Sir,',44),None,('I am in charge of the',44),('Denver post office.',44,None,'FFE27A','Denver post office.',a-T+t+.6)],T-b-.5,w=600,h=760,s=1.06,fn=lambda c:text(c,'A. B. Potter',10,296,44*min(1,max(0,(T-b-.6)*4)),'22408A') if T>b+.6 else None);label(c,'THE SAME YEAR: 1897',800,120,t-.2 if T<a else -1,68);label(c,'HE CLAIMS HE RUNS THE POST OFFICE',800,120,T-a if T<b else -1,60);label(c,'SIGNED: A. B. POTTER',800,120,T-b,72,bg=YE)
 @shot(v(35)-.2)
 def bothers(c,t,T):
     b=wd(35,'so he')-.1;B=b-T+t;give=B+1.35;office(c,t);owin(c);h=inhand('letter')
@@ -24,10 +24,10 @@ def stafflist(c,t,T):
     a=wd(36,'about')-.1;b=v(37)-.1;d=v(38)-.1;B=b-T+t;D=d-T+t;counterroom(c,t)
     if T<d:
         pp(c,'sc',t,330,1050,1.5,CLRK,1,focus=(.8,(B+.3,.4,0.)),head=(.12,(B+.2,.3,-.04),(B+.55,.3,.08),(B+.9,.3,-.04)),arm=((70,-60),(B+.3,.4,(80,-100))),smile=.0);desk_(c,470,900,870,'7A4A2E',1100);rr(c,560,852,130,12,3,pt('FFF8E6'));pp(c,'so',t,1050,1050,1.5,OFFI,-1,arm=((60,-50),(1.2,.4,(74,-74))),lean=.06,hold=inhand('letter'))
-        k=back((t-.3)/.35);board(c,1540,560,620,760,k,'ENLARGED')
+        k=back((t-.3)/.35);board(c,1540,560,620,760,k,'OUR OWN EXAMPLE LIST')
         if k>.8:
-            rect(c,1270,212,540,690,'FFF8E6');text(c,'DENVER STAFF',1540,284,58,'6B5C50');w=sm((T-a)/(b-a+.9))
-            for i in range(8):y=350+66*i;scrib(c,1340,y,240+(i*67)%160,9.,i+1,'4A4A6A',.85,6);c.drawCircle(1306,y,8,pt('C9B48A'));w>(i+.6)/8 and cross_(c,1756,y-2,14,(w-(i+.6)/8)*8,'C9A09A')
+            rect(c,1270,212,540,690,'FFF8E6');text(c,'IS POTTER ONE OF THEM?',1540,280,46,'6B5C50');w=sm((T-a)/(b-a+.9))
+            for i in range(8):y=350+66*i;text(c,('Postmaster','Assistant','Clerk','Clerk','Stamp seller','Mail carrier','Mail carrier','Messenger')[i],1340,y+16,46,'4A4A6A',1.,'l');c.drawCircle(1306,y,8,pt('C9B48A'));w>(i+.6)/8 and cross_(c,1756,y-2,14,(w-(i+.6)/8)*8,'C9A09A')
             0<w<1 and rect(c,1278,322+66*7*w,524,56,YE,.45)
         label(c,'DO YOU KNOW A MR. POTTER?',760,120,T-a if T<b else -1,62);label(c,'NEVER WORKED HERE',760,120,T-b,76,bg=YE)
     else:
@@ -41,7 +41,7 @@ def neworleans(c,t,T):
 @shot(v(41)-.2)
 def witness(c,t,T):
     a=wd(41,'and they')-.1;b=v(42)-.1;d=v(43)-.1;A,B,D=a-T+t,b-T+t,d-T+t;room(c,t,'B9A8C9','AF9DC0','6B4632',850,160)
-    pp(c,'wa',t,330,1050,1.5,cl('4C9A66','3A3648','7A4A32','F0BFA0',hk='bowler'),1,head=(0.,(A,.25,.12),(A+.3,.25,-.04),(A+.6,.25,.1)),arm=((40,-20),(B,.35,(96,-104))),focus=.6);pp(c,'wb',t,600,1056,1.5,cl('C9793E','33384A','2B1D2E','8A5636'),1,head=(0.,(A+.2,.25,.12),(A+.5,.25,-.04),(A+.8,.25,.1)),arm=((40,-20),(B+.1,.35,(96,-104))),focus=.6);pp(c,'jc',t,1330,1050,1.5,JCP,-1,smile=(.8,(B,.3,.1)),fear=(0.,(B,.3,.7),(D,.4,0.)),sad=(0.,(D,.4,1.)),head=(-.04,(D,.5,.26)),lean=(-.03,(B,.3,-.08),(D,.5,.08)),arm=((40,-20),(B,.3,(60,-110)),(D,.5,(36,-20))));T>b and T<d and spk(c,1330,330,60*back((T-b)/.3),YE);label(c,'TWO WITNESSES',800,120,t-.1 if T<b else -1,70);label(c,'“THAT’S HIM.”',800,120,T-b if T<d else -1,84,bg=YE);label(c,'HE CONFESSES',800,120,T-d,76)
+    pp(c,'wa',t,330,1050,1.5,cl('4C9A66','3A3648','7A4A32','F0BFA0',hk='bowler'),1,head=(0.,(A,.25,.12),(A+.3,.25,-.04),(A+.6,.25,.1)),arm=((40,-20),(B,.35,(96,-104))),focus=.6);pp(c,'wb',t,600,1056,1.5,cl('C9793E','33384A','2B1D2E','8A5636'),1,head=(0.,(A+.2,.25,.12),(A+.5,.25,-.04),(A+.8,.25,.1)),arm=((40,-20),(B+.1,.35,(96,-104))),focus=.6);pp(c,'jc',t,1330,1050,1.5,JCP,-1,smile=(.8,(B,.3,.1)),fear=(0.,(B,.3,.7),(D,.4,0.)),sad=(0.,(D,.4,1.)),head=(-.04,(D,.5,.26)),lean=(-.03,(B,.3,-.08),(D,.5,.08)),arm=((40,-20),(B,.3,(60,-110)),(D,.5,(36,-20))));T>b and T<d and spk(c,1330,330,60*back((T-b)/.3),YE);label(c,'TWO WITNESSES',800,120,t-.1 if T<b else -1,70);label(c,'BOTH SAY IT’S HIM',800,120,T-b if T<d else -1,84,bg=YE);label(c,'HE CONFESSES',800,120,T-d,76)
 @shot(v(44)-.2)
 def fakeinsp(c,t,T):
     a=v(45)-.1;b=wd(45,'to scare')-.1;d=wd(45,'and get')-.1;e=v(46)-.1;A,B,D=a-T+t,b-T+t,d-T+t;counterroom(c,t)
@@ -59,10 +59,11 @@ def car09(c,x,g,s,t,v):
     police30(c,x,g+8*s*2.05,s*2.05,t,v,fx=-1)
 @shot(v(48)-.2)
 def marbury(c,t,T):
-    a=v(49)-.1;b=wd(49,"says")-.1;d=v(50)-.1;A,B=a-T+t,b-T+t;marb(c,t);t>A-.2 and pp(c,'en',t,980,962,.98,ENN,1,w=(-240,0,A-.2,A+1.),fear=(0.,(B,.3,1.)),arm=((40,-20),(B,.4,(84,-120)),(B+1.,.4,(60,-60)),(B+1.7,.4,(90,-110)),(B+2.8,.4,(50,-40))),arm2=((30,-20),(B+.4,.4,(70,-110))));label(c,'MARBURY, MARYLAND · 2009',800,110,t-.2 if T<a else -1,66,bg=YE);label(c,'HE RUNS THE SMALL POST OFFICE',800,110,T-a if T<b else -1,62);label(c,'“I’VE BEEN ROBBED!”',1430,470,T-b if T<d else -1,62,bg=YE);label(c,'GILBERT ENNIS',800,110,T-d,72)
+    marb=__import__('fixes').marb
+    a=v(49)-.1;b=wd(49,"says")-.1;d=v(50)-.1;A,B=a-T+t,b-T+t;marb(c,t);t>A-.2 and pp(c,'en',t,980,962,.98,ENN,1,w=(-240,0,A-.2,A+1.),fear=(0.,(B,.3,1.)),arm=((40,-20),(B,.4,(84,-120)),(B+1.,.4,(60,-60)),(B+1.7,.4,(90,-110)),(B+2.8,.4,(50,-40))),arm2=((30,-20),(B+.4,.4,(70,-110))));label(c,'MARBURY, MARYLAND · 2009',800,110,t-.2 if T<a else -1,66,bg=YE);label(c,'HE RUNS THE SMALL POST OFFICE',800,110,T-a if T<b else -1,62);label(c,'HE REPORTS A ROBBERY',800,110,T-b if T<d else -1,66,bg=YE);label(c,'GILBERT ENNIS',800,110,T-d,72)
 @shot(v(51)-.2)
 def helpers(c,t,T):
-    b=wd(51,"and the sheriff")-.1;d=wd(51,'come')-.1;marb(c,t);pp(c,'eh',t,860,962,.98,ENN,1,curious=.4,relief=(0.,(1.6,.4,.6)),arm=((40,-20),(1.2,.4,(60,-140)),(2.4,.4,(44,-30))));u=1-(1-min(1,t/1.5))**2;x=lerp(2500,1500,u);car09(c,x,968,.98,t,-x);O=1.7;t>O and [pp(c,'he%d'%i,t,1330+i*170,990+14*i,1.02,q,-1,w=(0,190-110*i,O+.1+.35*i,O+1.7),focus=.5,arm=((40,-20),(O+1.8+.2*i,.4,(80,-60)))) for i,q in enumerate((OIG,SHE))];label(c,'THE POSTAL SERVICE’S INVESTIGATORS',800,110,t-.4 if T<b else -1,54);label(c,'AND THE SHERIFF’S OFFICE',800,110,T-b if T<d else -1,60);label(c,'THEY COME TO HELP HIM',800,110,T-d,66,bg=YE)
+    b=wd(51,"and the sheriff")-.1;d=wd(51,'come')-.1;O=1.75;t>O and (cam_(c,1.12,980,640,960,690));__import__('fixes').marb(c,t);pp(c,'eh',t,600,962,.98,ENN,1,curious=.4,relief=(0.,(1.9,.4,.6)),arm=((40,-20),(1.2,.4,(60,-140)),(2.6,.4,(44,-30))));u=1-(1-min(1,t/1.5))**2;x=lerp(2500,1690,u);__import__('fixes').car(c,x,968,.98,t,-x);t>O and [pp(c,'he%d'%i,t,870+i*200,970+6*i,.98,q,-1,focus=.5,arm=((40,-20),(O+.3+.2*i,.4,(80,-60)),(O+1.3+.2*i,.4,(44,-30)))) for i,q in enumerate((OIG,SHE))];c.resetMatrix();label(c,'THE POSTAL SERVICE’S INVESTIGATORS',800,110,t-.4 if T<b else -1,54);label(c,'AND THE SHERIFF’S OFFICE',800,110,T-b if T<d else -1,60);label(c,'THEY COME TO HELP HIM',800,110,T-d,66,bg=YE)
 def inside(c,t):
     room(c,t,'C9D6DE','BFCDD6','7E8791',850,140);[[(rr(c,70+i*84,290+j*84,74,74,5,pt('8FA3B5')),c.drawCircle(124+i*84,330+j*84,5,pt('E8C27A'))) for i in range(5)] for j in range(5)];rr(c,620,210,480,84,10,pt('2F5EA8'));text(c,'POST OFFICE',860,272,56,'FFFFFF');door(c,1690,852,1.35,'5E6C84','BFE0EE')
 @shot(v(52)-.2)
@@ -83,10 +84,11 @@ def himself(c,t,T):
 def nine(c,t,T):
     b=v(57)-.1;d=wd(57,'and he had')-.1;court(c,t);judge(c,t);gavel(c,1240,516,T-wd(56,'guilty')-.1,1.);pp(c,'e4',t,330,1050,1.45,ENN,1,sad=1.,head=.24,lean=.08,gaze=(1,.7));desk_(c,130,560,850,'8A5432',1100);stamp(c,'GUILTY',760,330,T-wd(56,'guilty') if T<b else -1,96)
     if T>b:
-        panel(c,1160,800,980,430,back((T-b)/.3));[cal(c,780+(i%5)*190-0+(95 if i>4 else 0),700+(i//5)*190,.52,str(i+1),'MONTH',back((T-b-.2-.1*i)/.3)) for i in range(9)] if T<d+.1 else tagp(c,1175,800,'PAY BACK: ALMOST $60,000',back((T-d-.1)/.35),YE,72)
+        panel(c,1160,800,980,430,back((T-b)/.3));[cal(c,780+(i%5)*190-0+(95 if i>4 else 0),700+(i//5)*190,.52,str(i+1),'MONTH',back((T-b-.08-.07*i)/.25)) for i in range(9)] if T<d+.1 else tagp(c,1175,800,'PAY BACK: ALMOST $60,000',back((T-d-.1)/.35),YE,72)
     label(c,'STEALING THE STAMPS HIMSELF',800,120,T-wd(56,'to stealing') if T<b else -1,64,bg=YE);label(c,'NINE MONTHS IN PRISON',800,120,T-b if T<d else -1,70);label(c,'AND THE MONEY BACK',800,120,T-d,70)
 @shot(v(58)-.2)
 def caller(c,t,T):
+    marb=__import__('fixes').marb
     b=wd(58,'and the thief')-.1;B=b-T+t;marb(c,t);[pp(c,'ca%d'%i,t,330+i*190,966+8*i,.98,q,1,focus=.7,head=(0.,(.5+.2*i,.35,-.12),(1.2+.2*i,.35,.12),(B,.3,0.)),arm=((40,-20),(.3+.2*i,.4,(60,-150)),(B+.3,.4,(98,-102)))) for i,q in enumerate((OIG,SHE))];pp(c,'cb',t,1120,962,.98,ENN,-1,smile=(-.2,),curious=(.5,(B+.6,.3,0.)),fear=(0.,(B+.6,.3,1.)),head=(0.,(B+1.2,.4,.2)),arm=((40,-20),(B+.6,.3,(60,-130))));u=sm((T-b)/.6);u>0 and c.drawPath(ell(1115,770,150,230),ln_(RD,12,(30,20),u));label(c,'LOOKING FOR A THIEF...',800,110,t-.1 if T<b else -1,68);label(c,'...AND HE’D CALLED THEM HIMSELF',800,110,T-b-.2,60,bg=YE)
 # ================================================================ 6 the will
 card(ve(58)+.95,6)
@@ -102,7 +104,7 @@ def study_(c,t,L=0.):
     room(c,t,'7A5A50','735349','4A342E',850,150);window_(c,1480,240,260,360,lambda c:(rect(c,1460,220,400,460,'2C3A66'),stars(c,t,60)),'3E2A24');rect(c,60,400,360,16,'4A342E');[rr(c,76+i*48,316+(i%3)*8,38,84-(i%3)*8,3,pt(('8A3A3E','3E5E8A','C9973E','4C6E5A')[i%4])) for i in range(7)]
 @shot(v(62)-.2)
 def whatis(c,t,T):
-    b=wd(62,'who gets')-.1;dots(c,'E8D3A4','E0C894',t);k=back(t/.3);G(c,480,570,k*1.);rect(c,-210,-290,440,600,NV,.2);rect(c,-220,-300,440,600,'FFF8E6');text(c,'WILL',0,-190,110,'4A3A34');[scrib(c,-170,-110+54*i,340-(i%3)*50,t-.1*i,i+2) for i in range(5)];c.restore()
+    b=wd(62,'who gets')-.1;dots(c,'E8D3A4','E0C894',t);k=back(t/.3);G(c,480,570,k*1.);rect(c,-210,-290,440,600,NV,.2);rect(c,-220,-300,440,600,'FFF8E6');text(c,'WILL',0,-190,110,'4A3A34');__import__('fixes').rows_(c,[('My house goes to…',46),None,None,None,None,('My money goes to…',46)],-180,-160,370,t);c.restore()
     for i,(q,s) in enumerate(((lambda c:(G(c,0,60,1.2),house(c,0,0,1.,'F3EBDC'),c.restore()),'THE HOUSE'),(lambda c:[bill(c,-10+8*j,34-22*j,.72) for j in range(4)],'THE MONEY'))):
         y=400+350*i;n=back((T-b-.35*i)/.3);arrow(c,(740,570),(960,y),NV,sm((T-b-.35*i+.2)/.3),12)
         if n>0:G(c,1140,y,n);rr(c,-140,-120,280,240,20,pt('FFFFFF'));q(c);c.restore();person_icon(c,1500,y,2.2*n,('3E8FC9','C8344A')[i]);arrow(c,(1310,y),(1410,y),NV,sm((T-b-.35*i-.25)/.3),12)
@@ -110,7 +112,7 @@ def whatis(c,t,T):
 @shot(v(63)-.2)
 def paper_(c,t,T):
     z_=1+.0055*min(t,9);c.translate(960*(1-z_),560*(1-z_));c.scale(z_,z_)          # a slow camera, so the picture never stands still
-    b=v(64)-.1;d=wd(64,'and it')-.1;e=v(65)-.1;B,E=b-T+t,e-T+t;study_(c,t);reads(c,'pn',t,600 if t>1.2 or 1 else 0,1050,1.5,NIE[2],curious=(0.,(.8,.4,1.),(E,.3,.2)),focus=(0.,(E,.3,.8)),head=(.1,(E,.4,.02)),gaze=(1,.3),lean=(.03,(E,.4,-.04)));bletter(c,1200,560,t-1.,'WILL',5,T-b-.4,w=600,h=760,s=1.06,fn=lambda c:(T>d and rect(c,-190,-30,384*sm((T-d)/.4),52,YE,.55),T>d+.3 and text(c,'Ella McClendon',0,12,46,'4A3A34')));T>e and question(c,1640,560,300,(T-e)/.3);label(c,'WEEKS LATER, A PAPER TURNS UP',800,120,t-.2 if T<b else -1,62);label(c,'“THIS IS HIS WILL”',800,120,T-b if T<d else -1,72);label(c,'SOMETHING FOR ELLA McCLENDON',800,120,T-d if T<e else -1,62);label(c,'SUSPICIOUS',800,120,T-e,84,bg=YE)
+    b=v(64)-.1;d=wd(64,'and it')-.1;e=v(65)-.1;B,E=b-T+t,e-T+t;study_(c,t);reads(c,'pn',t,600 if t>1.2 or 1 else 0,1050,1.5,NIE[2],curious=(0.,(.8,.4,1.),(E,.3,.2)),focus=(0.,(E,.3,.8)),head=(.1,(E,.4,.02)),gaze=(1,.3),lean=(.03,(E,.4,-.04)));__import__('fixes').real(c,1200,560,t-1.,'WILL',[('This is the will of',46),('George Nicholas.',46),None,('I leave something to',46),('Ella McClendon.',46,None,'FFE27A','Ella McClendon.',d-T+t-1.)],T-b-.4,w=600,h=760,s=1.06);T>e and question(c,1640,560,300,(T-e)/.3);label(c,'WEEKS LATER, A PAPER TURNS UP',800,120,t-.2 if T<b else -1,62);label(c,'IT SAYS IT’S HIS WILL',800,120,T-b if T<d else -1,72);label(c,'SOMETHING FOR ELLA McCLENDON',800,120,T-d if T<e else -1,62);label(c,'SUSPICIOUS',800,120,T-e,84,bg=YE)
 @shot(v(66)-.2)
 def suspected(c,t,T):
     b=v(67)-.1;d=wd(67,'and she')-.1;study_(c,t)
@@ -121,7 +123,7 @@ def suspected(c,t,T):
     else:
         dots(c,'2F5A6E','38667A',t);silh(c,480,960,1.7,'22384A',True,False)
         for i,(s,x) in enumerate((('MURDER',b),('FAKING THE WILL',d))):
-            n=back((T-x)/.3);n>0 and (G(c,1290,430+290*i,n),rr(c,-450,-115,900,230,26,pt('FFFFFF')),text(c,s,0,-14,84,NV),c.restore());label(c,'NEVER CONVICTED',1290,490+290*i,T-x-.7,58,bg='BDF0C8')
+            n=back((T-x)/.3);n>0 and (G(c,1290,430+290*i,n),rr(c,-450,-115,900,230,26,pt('FFFFFF')),text(c,s,0,-14,84,NV),rr(c,-230,18,460,72,36,pt('BDF0C8')),text(c,'NEVER CONVICTED',0,74,56,NV),c.restore())
         label(c,'ELLA McCLENDON',800,110,T-b,66)
 @shot(v(68)-.2)
 def checks(c,t,T):
@@ -129,11 +131,11 @@ def checks(c,t,T):
     b=v(69)-.1;d=wd(69,'and for')-.1;B=b-T+t;D=d-T+t;ELL=cl('6E4A7A','4A3454','4A3226','E9B592')
     if T<b:farm(c,t);pp(c,'el',t,1300,1040,1.35,ELL,-1,fear=(0.,(.7,.4,.5)),arm=((40,-20),(.7,.4,(60,-110))));pp(c,'e5',t,-100,1040,1.35,INS12,1,w=(0,560,-.4,1.2),focus=1.,arm=((40,-20),(1.2,.4,(98,-100))));pp(c,'e6',t,-340,1046,1.35,COP,1,w=(0,540,-.4,1.3),focus=1.);label(c,'ARRESTED, FOR SOMETHING ELSE',800,120,t-.2,64,bg=YE)
     else:
-        room(c,t,'A8B49A','A0AC92','5E4A3A',850,160);pp(c,'ec',t,470,1050,1.5,ELL,1,smile=.4,arm=((50,-40),(B+.3,.4,(88,-54)),(B+1.4,.4,(50,-40))));pp(c,'ek',t,1010,1050,1.5,CLRK,-1,arm=((50,-40),(B+1.3,.4,(88,-54)),(B+2.2,.4,(50,-40))));desk_(c,600,880,870,'7A4A2E',1100);u=sm((T-b-1.)/.4);G(c,lerp(660,760,u),858,1.5);c.scale(1,.45);rr(c,-20,-9,40,18,2,pt('D6E6EE'));c.restore();T>b+1.8 and [note(c,700+7*i,858-3*i,1.5,3*i,True) for i in range(4)];k=back((T-b-.3)/.35);board(c,1520,500,640,380,k);k>.8 and (check_(c,1520,500,1.36,-2,1.),stamp(c,'FAKE',1560,520,T-wd(69,'fake')-.2,120))
-        T>d and (c.drawPaint(pt('22305E',.72*sm((T-d)/.25))),[cal(c,330+315*i,560,1.05,str(i+1),'YEAR',back((T-d-.12*i)/.3)) for i in range(5)]);label(c,'MONEY FOR FAKE CHECKS',800,120,T-b if T<d else -1,70);label(c,'FIVE YEARS IN PRISON',800,120,T-d,76,bg=YE)
+        room(c,t,'A8B49A','A0AC92','5E4A3A',850,160);pp(c,'ec',t,470,1050,1.5,ELL,1,smile=.4,arm=((50,-40),(B+.3,.4,(88,-54)),(B+1.4,.4,(50,-40))));pp(c,'ek',t,1010,1050,1.5,CLRK,-1,arm=((50,-40),(B+1.3,.4,(88,-54)),(B+2.2,.4,(50,-40))));desk_(c,600,880,870,'7A4A2E',1100);u=sm((T-b-1.)/.4);G(c,lerp(660,760,u),858,1.5);c.scale(1,.45);rr(c,-20,-9,40,18,2,pt('D6E6EE'));c.restore();T>b+1.8 and [note(c,700+7*i,858-3*i,1.5,3*i,True) for i in range(4)];k=back((T-b-.3)/.35);board(c,1520,500,640,380,k);k>.8 and (__import__('fixes').cheque(c,1520,500,1.36),stamp(c,'FAKE',1640,570,T-wd(69,'fake')-.2,96))
+        T>d and (c.drawPaint(pt('22305E',sm((T-d)/.3))),[cal(c,330+315*i,560,1.05,str(i+1),'YEAR',back((T-d-.12*i)/.3)) for i in range(5)]);label(c,'MONEY FOR FAKE CHECKS',800,120,T-b if T<d else -1,70);label(c,'FIVE YEARS IN PRISON',800,120,T-d,76,bg=YE)
 @shot(v(70)-.2)
 def holds(c,t,T):
     a=v(71)-.1;b=wd(71,'but it')-.1;d=wd(71,'and not')-.1;court(c,t);judge(c,t);gavel(c,1240,516,T-b-.6,1.);[pp(c,'ho%d'%i,t,x,1050,1.4,q,f,curious=.5,arm=((40,-20),(b-T+t+.2,.4,(86,-60)))) for i,(x,q,f) in enumerate(((250,NIE[1],1),(830,cl('6E4A7A','4A3454','4A3226','E9B592'),-1)))];table(c,430,650,860,1050);G(c,540,846,1.4,0);c.scale(1,.4);rect(c,-24,-32,48,64,'FFF8E6');c.restore();T>d and [question(c,540,420,200,(T-d-.2)/.3),[note(c,520+8*i,560-6*i,2.2,-6+6*i) for i in range(4)]];label(c,'AND THE WILL?',800,120,t-.1 if T<a else -1,76);label(c,'A COURT LOOKED AT IT',800,120,T-a if T<b else -1,66);label(c,'DECIDED: WHO HOLDS THE PAPER',800,120,T-b if T<d else -1,62,bg='BDF0C8');label(c,'NOT DECIDED: WHO GETS THE MONEY',800,120,T-d,58,bg=YE)
 @shot(v(72)-.2)
 def unknown(c,t,T):
-    b=wd(72,'our sources')-.1;study_(c,t);bletter(c,1270,560,t-.05,'WILL',5,9.,w=600,h=760,s=1.06);question(c,1270,690,380,(t-.4)/.4);ex(c,('uk',1),t,560,g=1050,s=1.5,pose=P(curious=(1.,(b-T+t+.4,.4,.3)),head=.06,arm=((70,-140),(b-T+t,.4,(86,-80))),arm2=((40,-20),(b-T+t,.4,(70,-84))),gaze=(1,.1)));label(c,'WHERE DID IT COME FROM?',800,120,t-.1 if T<b else -1,66);label(c,'OUR SOURCES DON’T SAY',800,120,T-b,70,bg=YE)
+    b=wd(72,'our sources')-.1;study_(c,t);__import__('fixes').real(c,1270,560,t-.05,'WILL',[('This is the will of',46),('George Nicholas.',46),None,('I leave something to',46),('Ella McClendon.',46)],9.,w=600,h=760,s=1.06);question(c,1730,620,330,(t-.4)/.4);ex(c,('uk',1),t,560,g=1050,s=1.5,pose=P(curious=(1.,(b-T+t+.4,.4,.3)),head=.06,arm=((70,-140),(b-T+t,.4,(86,-80))),arm2=((40,-20),(b-T+t,.4,(70,-84))),gaze=(1,.1)));label(c,'WHERE DID IT COME FROM?',800,120,t-.1 if T<b else -1,66);label(c,'OUR SOURCES DON’T SAY',800,120,T-b,70,bg=YE)

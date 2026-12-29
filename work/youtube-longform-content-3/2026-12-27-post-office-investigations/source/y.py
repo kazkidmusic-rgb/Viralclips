@@ -140,8 +140,13 @@ def pulse(c,x,y,t,h=RD,R=70):[c.drawCircle(x,y,14+R*u,ln(h,7,(1-u)*.8)) for u in
 def judge(c,t,x=1490,y=520,k='2A2436'):
     G(c,x,y);c.save();c.clipRect(skia.Rect.MakeLTRB(-300,-400,300,-8));fill(c,smooth([(-120,40),(-110,-90),(-50,-140),(50,-140),(110,-90),(120,40)],50),k,10,.2);c.drawPath(poly([(-22,-140),(22,-140),(0,-70)]),pt('FFFFFF'));c.drawCircle(0,-190,50,pt('E9B592'));c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(-56,-250,56,-140),180,180),pt('D8D2CC'));b=max([0]+[1-abs((t%4.1)-q)/.09 for q in(1.3,3.2)]);[(c.drawPath(ell(d*17,-186,5,max(.8,6.5*(1-b))),pt('17152E'))) for d in(-1,1)];c.drawLine(-12,-164,12,-164,ln('8A5A48',4));c.restore();c.restore()
 def gavel(c,x,y,t,s=1.):
-    """t = seconds since the blow"""
-    a=-46 if t<-.35 else lerp(-46,0,sm((t+.35)/.35)**2) if t<0 else -10*abs(sin(t*9))*math.exp(-t*7);G(c,x,y,s);rr(c,-70,-16,140,18,6,pt('5B3626'));c.translate(150,-34);c.rotate(-a);c.drawLine(0,0,-150,0,ln('A8703E',16));rr(c,-188,-52,66,86,10,pt('8A4E2C'));rr(c,-194,-52,78,16,6,pt('C9973E'));rr(c,-194,18,78,16,6,pt('C9973E'));c.restore()
+    """t = seconds since the blow. The judge at (1490,520) holds it: hand on the handle, arm to the shoulder"""
+    s*=.62;x+=62;a=-46 if t<-.35 else lerp(-46,0,sm((t+.35)/.35)**2) if t<0 else -10*abs(sin(t*9))*math.exp(-t*7);up=min(1.,-a/46)
+    G(c,x,y,s);rr(c,-70,-16,140,18,6,pt('5B3626'));c.restore()
+    px=x+150*s;py=y-34*s-34*up;q=math.radians(-a);hx=px-10*s*cos(q);hy=py-10*s*sin(q);sx=x+112;sy=y-92
+    c.drawPath(tube([(sx,sy),((sx+hx)/2-16,(sy+hy)/2+16),(hx+8,hy+2)],[25,21,15]),pt('3D3550'))
+    c.save();c.translate(px,py);c.scale(s,s);c.rotate(-a);c.drawLine(14,0,-150,0,ln('A8703E',16));rr(c,-188,-52,66,86,10,pt('8A4E2C'));rr(c,-194,-52,78,16,6,pt('C9973E'));rr(c,-194,18,78,16,6,pt('C9973E'))
+    rr(c,-32,-21,44,42,17,pt('E9B592'));[c.drawLine(-20+13*i,-8,-20+13*i,17,ln('C98F6E',3)) for i in range(3)];c.restore()
 def bars(c,x,y,w,h,k=1.):
     [rect(c,x+i*w/6-8,y,16,h*k,'3A4258') for i in range(7)];k>.9 and rect(c,x-10,y+h*.5,w+20,16,'3A4258')
 # ------------------------------------------------ maps

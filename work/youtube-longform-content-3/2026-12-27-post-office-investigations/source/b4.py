@@ -16,18 +16,19 @@ def trainat(c,t,x,smoke_=.6,op=0.,d=None):
 MASK=[cl('3A3A4A','2A2A34','23233A','C9C4BC',hk='cap',hat='2E2E3E'),cl('4A3E3A','2E2A34','23233A','C9C4BC',hk='fedora',hat='3A3034')]
 @shot(v(102)-.2)
 def rondout(c,t,T):
-    a=v(103)-.1;b=wd(103,'robbers')-.1;d=v(104)-.1;B,D=b-T+t,d-T+t;field(c,t);u=min(1,t/(B+.6));x=lerp(-2100,-150,1-(1-u)**2);trainat(c,t,x,.9 if t<B+.6 else .4,sm((T-b-1.6)/.4))
-    if T>b:[pp(c,'rb%d'%i,t,(2060,2230)[i],890+10*i,.92,q,-1,w=(0,1150-90*i,B-.1,B+1.9),focus=1.,arm=((40,-20),(B+.4,.3,(98,-100)),(D,.4,(50,-40)))) for i,q in enumerate(MASK)]
-    if T>d:[sack(c,x,s_,k*min(1,max(0,(T-d-.25*i)*5))) for i,(x,s_,k) in enumerate(((470,880,.62),(590,900,.62),(360,905,.62)))]
+    _=6;a=v(103)-.1;b=wd(103,'robbers')-.1;d=v(104)-.1;B,D=b-T+t,d-T+t;field(c,t);u=min(1,t/(B+.6));x=lerp(-2100,-150,1-(1-u)**2);__import__('fixes').path_(c);__import__('fixes').trainat(c,t,x,.9 if t<B+.6 else .4,sm((T-b-1.6)/.4))
+    if T>b:[pp(c,'rb%d'%i,t,(2060,2230)[i],955+10*i,1.11,q,-1,w=(0,1230-90*i,B-.1,B+1.9),focus=1.,arm=((40,-20),(B+.4,.3,(98,-100)),(D,.4,(50,-40)))) for i,q in enumerate(MASK)]
+    if T>d:[sack(c,x,s_,k*min(1,max(0,(T-d-.25*i)*5))) for i,(x,s_,k) in enumerate(((420,905,.66),(560,925,.68),(290,930,.68)))]
     label(c,'JUNE 1924',800,120,t-.1 if T<a else -1,84,bg=YE);label(c,'NEAR RONDOUT, ILLINOIS',800,120,T-a if T<b else -1,68);label(c,'ROBBERS STOP A MAIL TRAIN',800,120,T-b if T<d else -1,68,bg=YE);label(c,'ONE OF THE BIGGEST EVER',800,120,T-d,70);recon(c,t-.8)
 def bureau(c,t):
     room(c,t,'A8A07E','9F9774','5E4636',850,150);rr(c,1080,230,620,420,8,pt('7A5A3E'));rr(c,1100,250,580,380,4,pt('C9A46E'));rect(c,60,440,330,16,'6E4630');[rr(c,76+i*52,362+(i%2)*8,42,78-(i%2)*8,4,pt(('8A6A4A','6E7A5A','8A4A3E')[i%3])) for i in range(6)]
 @shot(v(105)-.2)
 def fahy(c,t,T):
-    b=v(106)-.1;d=wd(106,'because')-.1;B=b-T+t;bureau(c,t);[(rr(c,1150+i*180,290,150,200,4,pt('FFF8E6')),scrib(c,1168+i*180,336,112,9.,i),scrib(c,1168+i*180,374,96,9.,i+4),stamp_ok(c,1225+i*180,445,T-d-.25*i,36)) for i in range(3)];pp(c,'fa',t,900,1050,1.5,FAHY,1,smile=.6,joy=(0.,(B+.4,.5,.5)),arm=((40,-20),(.6,.5,(66,-60)),(2.6,.5,(40,-20))));[pp(c,'fb%d'%i,t,x,1054,1.5,q,1,awe=(0.,(B+.2*i,.4,.6)),smile=.5,arm=((40,-20),(B+.3+.2*i,.4,(66,-130)))) for i,(x,q) in enumerate(((290,C24),(560,C24b)))];label(c,'INSPECTOR WILLIAM FAHY',800,120,T-wd(105,'William')+.6 if T<b else -1,68,bg=YE);label(c,'PEOPLE LOOK UP TO HIM',800,120,T-b if T<d else -1,68);label(c,'HE SOLVES MAIL ROBBERIES',800,120,T-d,66,bg=YE)
+    b=v(106)-.1;d=wd(106,'because')-.1;B=b-T+t;bureau(c,t);[(rr(c,1150+i*180,290,150,200,4,pt('FFF8E6')),text(c,'MAIL',1225+i*180,346,40,'4A4A6A'),text(c,'ROBBERY',1225+i*180,386,34,'4A4A6A'),stamp_ok(c,1225+i*180,445,T-d-.25*i,36)) for i in range(3)];pp(c,'fa',t,900,1050,1.5,FAHY,1,smile=.6,joy=(0.,(B+.4,.5,.5)),arm=((40,-20),(.6,.5,(66,-60)),(2.6,.5,(40,-20))));[pp(c,'fb%d'%i,t,x,1054,1.5,q,1,awe=(0.,(B+.2*i,.4,.6)),smile=.5,arm=((40,-20),(B+.3+.2*i,.4,(66,-130)))) for i,(x,q) in enumerate(((290,C24),(560,C24b)))];label(c,'INSPECTOR WILLIAM FAHY',800,120,T-wd(105,'William')+.6 if T<b else -1,68,bg=YE);label(c,'PEOPLE LOOK UP TO HIM',800,120,T-b if T<d else -1,68);label(c,'HE SOLVES MAIL ROBBERIES',800,120,T-d,66,bg=YE)
 @shot(v(107)-.2)
 def studies(c,t,T):
-    b=wd(107,'and he')-.1;d=v(108)-.1;e=v(109)-.1;B,D,E=b-T+t,d-T+t,e-T+t;field(c,t);trainat(c,t,-150,.15,1.,0.);[sack(c,x,y,k) for x,y,k in((470,880,.62),)];foots(c,[(560,1010),(880,985),(1240,1012)],14,'6E8A48',.8)
+    _=6
+    b=wd(107,'and he')-.1;d=v(108)-.1;e=v(109)-.1;B,D,E=b-T+t,d-T+t,e-T+t;field(c,t);__import__('fixes').path_(c,1000,40);__import__('fixes').trainat(c,t,-150,.15,1.);[sack(c,x,y,k) for x,y,k in((470,880,.62),)];foots(c,[(560,1010),(880,985),(1240,1012)],14,'6E8A48',.8)
     pp(c,'fc',t,-120,1036,1.35,FAHY,1,w=(0,560,-.2,B+.3),focus=(1.,(D,.4,.6)),head=(.05,(B,.5,.26)),lean=(.05,(B,.5,.2)),crouch=(0.,(B+.1,.5,.45)),arm=((40,-20),(B+.3,.4,(70,-40))));[pp(c,'fd%d'%i,t,2120+i*180,1040+4*i,1.35,q,-1,w=(0,480,D-.4,D+1.4),curious=(0.,(D,.4,1.)),head=(0.,(D+1.4+.2*i,.35,.1))) for i,q in enumerate((C24,C24b))] if T>d-.4 else None;label(c,'HE LOOKS FOR EVIDENCE',800,120,t-.2 if T<d else -1,68);label(c,'BUT HIS COLLEAGUES NOTICE SOMETHING',800,120,T-d,58,bg=YE)
 FC=[cl('8A3A4A','3E3830','3A2A22','F0BFA0',hk='fedora',hat='F0E6D0',band='2E2620')]
 @shot(v(109)-.2)
@@ -38,10 +39,10 @@ def spending(c,t,T):
     pp(c,'fs',t,560,1040,1.4,FAHY,1,w=(0,130,.6,2.),joy=(0.,(B,.4,.9),(D,.4,.2)),arm=((40,-20),(B,.35,(88,-60)),(B+1.8,.4,(60,-60)),(B+2.6,.4,(88,-60))),hold=(lambda c,h1,h2:[note(c,float(h1[0])+14+5*i,float(h1[1])-6-4*i,1.,-20+16*i) for i in range(4)]) if T<d else None);[pp(c,'ft%d'%i,t,1540+i*190,1044,1.4,q,-1,curious=1.,head=(.02,(B+.4+.3*i,.35,.1)),arm=((40,-20),(B+1.+.2*i,.4,(60,-140)))) for i,q in enumerate((C24,C24b))];label(c,'EVEN BEFORE THE ROBBERY...',800,90,t-.1 if T<b else -1,64);label(c,'...HE WAS SPENDING A LOT MORE',800,90,T-b if T<d else -1,62,bg=YE);label(c,'THAT DOESN’T PROVE ANYTHING',800,90,T-d,62)
 @shot(v(111)-.2)
 def talk(c,t,T):
-    a=wd(111,'and they')-.1;b=v(112)-.1;A,B=a-T+t,b-T+t;room(c,t,'6E7A8A','66727E','4A4650',850,160);table(c,760,1130,850,1056);[pp(c,'tk%d'%i,t,300+i*250,1050,1.5,dict(q,hk=None) if 0 else q,1,fear=(.5,(A,.4,0.)),arm=((40,-20),(A+.2*i,.4,(76,-70)),(A+1.2+.2*i,.4,(56,-40)),(B+.4,.4,(76,-80)))) for i,q in enumerate(MASK)];pp(c,'tl',t,1290,1050,1.5,INS50,-1,hold=inhand('letter'),arm=((74,-74),),curious=(0.,(B,.35,1.)),awe=(0.,(B+.4,.35,.6)));k=back((T-b-.3)/.35);board(c,1640,470,360,430,k,None);k>.8 and (c.save(),c.clipRect(skia.Rect.MakeXYWH(1474,269,332,402)),pp(c,'tm',t,1628,860,1.35,FAHY,1,smile=.3),c.restore());label(c,'SOME OF THE ROBBERS ARE CAUGHT',800,110,t-.1 if T<a else -1,60);label(c,'AND THEY TALK',800,110,T-a if T<b else -1,74);label(c,'“FAHY WAS IN ON IT”',800,110,T-b,74,bg=YE)
+    a=wd(111,'and they')-.1;b=v(112)-.1;A,B=a-T+t,b-T+t;room(c,t,'6E7A8A','66727E','4A4650',850,160);table(c,760,1130,850,1056);[pp(c,'tk%d'%i,t,300+i*250,1050,1.5,dict(q,hk=None) if 0 else q,1,fear=(.5,(A,.4,0.)),arm=((40,-20),(A+.2*i,.4,(76,-70)),(A+1.2+.2*i,.4,(56,-40)),(B+.4,.4,(76,-80)))) for i,q in enumerate(MASK)];pp(c,'tl',t,1290,1050,1.5,INS50,-1,hold=inhand('letter'),arm=((74,-74),),curious=(0.,(B,.35,1.)),awe=(0.,(B+.4,.35,.6)));k=back((T-b-.3)/.35);board(c,1640,470,360,430,k,None);k>.8 and (c.save(),c.clipRect(skia.Rect.MakeXYWH(1474,269,332,402)),pp(c,'tm',t,1628,860,1.35,FAHY,1,smile=.3),c.restore());label(c,'SOME OF THE ROBBERS ARE CAUGHT',800,110,t-.1 if T<a else -1,60);label(c,'AND THEY TALK',800,110,T-a if T<b else -1,74);label(c,'THEY SAY FAHY WAS PART OF IT',800,110,T-b,74,bg=YE)
 @shot(v(113)-.2)
 def fcourt(c,t,T):
-    a=v(114)-.1;b=v(115)-.1;d=wd(115,'and he got')-.1;D=d-T+t;court(c,t);judge(c,t);gavel(c,1240,516,T-b-.4,1.);pp(c,'fg',t,430,1050,1.45,FAHY,1,fear=(.6,(D,.4,0.)),sad=(0.,(D,.4,1.)),head=(-.02,(D+.2,.5,.26)),arm=((60,-80),(.6,.4,(88,-110)),(1.6,.4,(70,-80)),(2.8,.4,(88,-110)),(4.2,.4,(66,-80)),(D,.4,(40,-20))));desk_(c,230,680,850);label(c,'“IT’S NOT TRUE”',800,120,t-.1 if T<a else -1,76);label(c,'“THEY’RE JEALOUS. THEY SET ME UP.”',800,120,T-a if T<b else -1,56);label(c,'THE COURT DOESN’T BELIEVE HIM',800,120,T-b if T<d else -1,60);label(c,'25 YEARS',800,120,T-d,96,bg=YE)
+    a=v(114)-.1;b=v(115)-.1;d=wd(115,'and he got')-.1;D=d-T+t;court(c,t);judge(c,t);gavel(c,1240,516,T-b-.4,1.);pp(c,'fg',t,430,1050,1.45,FAHY,1,fear=(.6,(D,.4,0.)),sad=(0.,(D,.4,1.)),head=(-.02,(D+.2,.5,.26)),arm=((60,-80),(.6,.4,(88,-110)),(1.6,.4,(70,-80)),(2.8,.4,(88,-110)),(4.2,.4,(66,-80)),(D,.4,(40,-20))));desk_(c,230,680,850);label(c,'HE SAYS IT’S NOT TRUE',800,120,t-.1 if T<a else -1,76);label(c,'HE SAYS THEY’RE JEALOUS AND SET HIM UP',800,120,T-a if T<b else -1,56);label(c,'THE COURT DOESN’T BELIEVE HIM',800,120,T-b if T<d else -1,60);label(c,'25 YEARS',800,120,T-d,96,bg=YE)
 @shot(v(116)-.2)
 def irony(c,t,T):
     b=v(117)-.1;d=wd(117,'he was')-.1;B=b-T+t;dots(c,'2B3A66','33447A',t);pp(c,'fj',t,300,1050,1.5,FAHY,1,focus=(1.,(B,.4,0.)),fear=(0.,(B,.4,.8)),arm=((80,-70),(B,.4,(44,-30))),head=(0.,(B+.4,.5,.2)))
@@ -57,6 +58,7 @@ def pobox(c,t):
     room(c,t,'C9D6DE','BFCDD6','7E8791',850,140);[[(rr(c,70+i*84,290+j*84,74,74,5,pt('8FA3B5')),c.drawCircle(124+i*84,330+j*84,5,pt('E8C27A'))) for i in range(5)] for j in range(5)];rr(c,620,210,480,84,10,pt('2F5EA8'));text(c,'POST OFFICE',860,272,56,'FFFFFF');door(c,1690,852,1.35,'5E6C84','A9C4DC')
 @shot(v(118)-.2)
 def melcroft(c,t,T):
+    snowoff=__import__('fixes').snowoff
     b=v(119)-.1;d=wd(119,'and the')-.1;B,D=b-T+t,d-T+t
     if T<d:snowoff(c,t);pp(c,'pa',t,1700,960,.98,PM79,-1,w=(0,760,B-1.6,D),smile=.6);snowfall(c,t,70,a=.8);label(c,'MELCROFT, PENNSYLVANIA',800,120,t-.1 if T<wd(118,'just') else -1,66,bg=YE);label(c,'JANUARY 1979',800,120,T-wd(118,'just') if T<b else -1,80,bg=YE);label(c,'THE POSTMASTER COMES TO WORK',800,120,T-b,60,bg=YE)
     else:pobox(c,t);safe(c,1150,1000,1.36,ghost=.95);c.drawPath(ell(1150,1004,190,14),pt('6A737C'));pp(c,'pb',t,1500,1050,1.5,PM79,-1,fear=(.0,(D+.1,.3,1.)),arm=((40,-20),(D+.2,.3,(60,-150))),arm2=((40,-20),(D+.3,.3,(74,-140))),lean=(0.,(D+.1,.3,-.08)));label(c,'THE SAFE IS GONE',800,120,T-d,84,bg=YE)
@@ -67,6 +69,7 @@ def trail(c,P_,w0=8,gap=26,h='BCCDE2'):
     q=spline(np.array(P_,float),80);[c.drawPath(poly([(x,y+d*gap*(y-560)/480) for x,y in q],False),ln(h,w0)) for d in(-1,1)]
 @shot(v(122)-.2)
 def snowtrail(c,t,T):
+    snowoff=__import__('fixes').snowoff
     a=wd(122,'and the')-.1;b=v(123)-.1;d=wd(123,'and they')-.1;A,B,D=a-T+t,b-T+t,d-T+t
     if T<d:
         snowoff(c,t);trail(c,[(640,905),(700,980),(1000,1010),(1400,990),(1960,960)],9,30);A_=b+.0;[pp(c,'pc%d'%i,t,700-i*190 if 0 else 760-i*200,1000+16*i,1.02,z,1,w=(0,1300,B+.2,B+3.6),focus=.8,head=(.0,(A,.4,.24),(B+.2,.3,.08)),lean=(.02,(A,.4,.1)),arm=((40,-20),(A+.1,.4,(84,-60)),(B+.4,.4,(40,-20)))) for i,z in enumerate((IN79,IN79b))];snowfall(c,t,50,a=.7);label(c,'SNOW OUTSIDE...',800,120,t-.1 if T<a else -1,70,bg=YE);label(c,'...FULL OF CLUES',800,120,T-a if T<b else -1,72,bg=YE);label(c,'THEY FOLLOW THE TRAIL',800,120,T-b,68,bg=YE)
@@ -87,12 +90,12 @@ DIV=cl('23283A','23283A','23283A','E9B592',hk='knit',hat='23283A',band='FFCD40')
 def team(c,t,T):
     a=v(130)-.1;b=v(131)-.1;d=wd(131,'and it')-.1;A=a-T+t
     if T<b:
-        lakev(c,t);x=lerp(2700,1590,1-(1-min(1,max(0,(T-a)/1.3)))**2);T>a and van(c,x,1030,2.5,-1);[pp(c,'pe%d'%i,t,420-i*200,1036+10*i,1.35,z,1,curious=.6,head=(.12,(A,.4,0.)),arm=((40,-20),(.5,.4,(80,-60)),(A,.4,(40,-20)))) for i,z in enumerate((IN79,IN79b))];T>a+1.2 and [pp(c,'pf%d'%i,t,1270-i*10,1044+8*i,1.35,dict(DIV,skin=s_),-1,w=(0,60+210*i,A+1.25,A+2.4),focus=.7) for i,s_ in enumerate(('E9B592','8A5636'))];snowfall(c,t,30,a=.6);label(c,'SOMEBODY HAS TO GET IT',800,120,t-.1 if T<a else -1,68);label(c,'A SPECIAL UNDERWATER TEAM',800,120,T-a,66,bg=YE)
+        T>a+1.5 and cam_(c,1.1,1060,640);lakev(c,t);x=lerp(2700,1700,1-(1-min(1,max(0,(T-a)/1.3)))**2);T>a and van(c,x,1030,2.5,-1);[pp(c,'pe%d'%i,t,420-i*200,1036+10*i,1.35,z,1,curious=.6,head=(.12,(A,.4,0.)),arm=((40,-20),(.5,.4,(80,-60)),(A,.4,(40,-20)))) for i,z in enumerate((IN79,IN79b))];T>a+1.5 and [pp(c,'pf%d'%i,t,1040-i*230,1040+8*i,1.35,dict(DIV,skin=s_),-1,focus=.7,arm=((40,-20),(A+1.8+.2*i,.4,(80,-60)))) for i,s_ in enumerate(('E9B592','8A5636'))];snowfall(c,t,30,a=.6);c.resetMatrix();label(c,'SOMEBODY HAS TO GET IT',800,120,t-.1 if T<a else -1,68);label(c,'A SPECIAL UNDERWATER TEAM',800,120,T-a,66,bg=YE)
     else:
-        u=T-b;w=lerp(150,420,sm(u/2.4));under_ice(c,t,300,(860,w));c.drawPath(ell(1380,1012,150,16),pt('1A2430'));safe(c,1380,1010,.94);diver(c,lerp(820,1080,sm(u/4.4)),lerp(440,880,sm((u-.5)/3.6)),.78,t);diver(c,lerp(720,760,sm(u/4)),lerp(400,640,sm((u-1.6)/3.)),.78,t+1.3) if u>1.2 else None;label(c,'IN FREEZING WATER',800,110,u-.1 if T<d else -1,70);label(c,'IT TAKES WEEKS',800,110,T-d,80,bg=YE)
+        u=T-b;w=lerp(150,420,sm(u/2.4));under_ice(c,t,300,(860,w));c.drawPath(ell(1380,1012,150,16),pt('1A2430'));safe(c,1380,1010,.94);recon(c,u-.4);diver(c,lerp(820,1080,sm(u/4.4)),lerp(440,880,sm((u-.5)/3.6)),.78,t);diver(c,lerp(720,760,sm(u/4)),lerp(400,640,sm((u-1.6)/3.)),.78,t+1.3) if u>1.2 else None;label(c,'IN FREEZING WATER',800,110,u-.1 if T<d else -1,70);label(c,'IT TAKES WEEKS',800,110,T-d,80,bg=YE)
 @shot(v(132)-.2)
 def upit(c,t,T):
-    b=v(133)-.1;a=wd(132,'there it is')-.1;A=a-T+t;lakev(c,t);c.drawPath(ell(1100,860,210,46),pt('2A6A8A'));u=sm((T-a+.6)/1.4);yy=lerp(1190,862,u);c.save();c.clipRect(skia.Rect.MakeLTRB(0,0,1920,866));safe(c,1100,yy,1.12,3*sin(t*1.6)*u,wet=u,t=t);c.restore();[c.drawLine(q,1010 if q<1100 else 1010,1100,330,ln('7A5A3E',16)) for q in(860,1340)];c.drawLine(1100,330,1100,yy-318,ln('4A4258',8));c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(890,814,1310,906),0,180),ln('BFEFFF',9));[pp(c,'pg%d'%i,t,x,1040,1.35,z,f,joy=(0.,(A+.6,.4,1.)),arm=((50,-50),(A+.6+.1*i,.4,(62,-160)))) for i,(x,z,f) in enumerate(((330,IN79,1),(590,IN79b,1),(1640,PM79,-1)))];label(c,'AND THERE IT IS!',800,120,T-a if T<b else -1,80);label(c,'ONE POST OFFICE SAFE',800,120,T-b,74,bg=YE)
+    b=v(133)-.1;a=wd(132,'there it is')-.1;A=a-T+t;lakev(c,t);c.drawPath(ell(1100,860,210,46),pt('2A6A8A'));u=sm((T-a+.6)/1.4);yy=lerp(1190,862,u);c.save();c.clipRect(skia.Rect.MakeLTRB(0,0,1920,866));safe(c,1100,yy,1.12,3*sin(t*1.6)*u,wet=u,t=t);c.restore();[c.drawLine(q,1010 if q<1100 else 1010,1100,330,ln('7A5A3E',16)) for q in(860,1340)];c.drawLine(1100,330,1100,yy-400,ln('4A4258',9));c.drawCircle(1100,yy-400,13,ln('4A4258',8));[c.drawLine(1100,yy-392,1100+q*118,yy-312,ln('C9973E',10)) for q in(-1,1)];label(c,'OUR OWN RECONSTRUCTION',800,206,t-.4,40);c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(890,814,1310,906),0,180),ln('BFEFFF',9));[pp(c,'pg%d'%i,t,x,1040,1.35,z,f,joy=(0.,(A+.6,.4,1.)),arm=((50,-50),(A+.6+.1*i,.4,(62,-160)))) for i,(x,z,f) in enumerate(((330,IN79,1),(590,IN79b,1),(1640,PM79,-1)))];label(c,'AND THERE IT IS!',800,120,T-a if T<b else -1,80);label(c,'ONE POST OFFICE SAFE',800,120,T-b,74,bg=YE)
 # ================================================================ 1 the coffin
 card(ve(133)+.95,1)
 def car1(c,t,x=1060,lid=0.,cut=0.,inner=None,dk_=.42,a=.10,r=600,extra=True):
@@ -151,14 +154,14 @@ def coffin_front(c,x,y,s,h='8E5B36',hd='C9973E'):
     G(c,x,y,s);fill(c,poly([(-300,-150),(300,-150),(276,0),(-276,0)]),h,12,.24);[c.drawLine(-290+j*6,-108+j*50,290-j*6,-108+j*50,ln(dk(h,.18),4)) for j in(0,1)];[(c.drawCircle(q,-76,11,pt(dk(hd,.2))),c.drawPath(skia.Path().addArc(skia.Rect.MakeLTRB(q-34,-96,q+34,-40),0,180),ln(hd,9))) for q in(-190,0,190)];c.restore()
 @shot(v(154)-.2)
 def outhe(c,t,T):
-    mailcar(c,t);lamp(c,t);coffin(c,1480,960,1.02,lid=1.);c.save();c.clipRect(skia.Rect.MakeLTRB(0,0,1920,812));u=back(t/.5);c.translate(0,240*(1-min(1.04,u)));pp(c,'so',t,1450,1110,1.45,STR,-1,focus=.7,arm=((60,-60),(.5,.3,(98,-104))),smile=.3);c.restore();coffin_front(c,1480,960,1.02);sack(c,120,1000,1.);[pp(c,'mf%d'%i,t,360+i*250,1050,1.4,TH[i],1,fear=1.,lean=-.1,head=-.06,arm=(60,-130)) for i in range(3)];label(c,'OUT COMES INSPECTOR STREICH!',800,120,t-.1,66,bg=YE)
+    mailcar(c,t);lamp(c,t);coffin(c,1600,935,.98,lid=1.);pp(c,'so',t,1235,1050,1.45,{**STR,'wear':dict(dirt=.4,wet=.3)},-1,focus=.7,arm=((60,-60),(.5,.3,(98,-104))),smile=.3);sack(c,120,1000,1.);[pp(c,'mf%d'%i,t,330+i*225,1050,1.4,TH[i],1,fear=1.,lean=-.1,head=-.06,arm=(60,-130)) for i in range(3)];label(c,'OUT COMES INSPECTOR STREICH!',800,120,t-.1,66,bg=YE)
 @shot(v(155)-.2)
 def station(c,t,T):
     a=wd(155,'and at a')-.1;b=wd(155,'other')-.1;d=v(156)-.1;A,B,D=a-T+t,b-T+t,d-T+t
-    if T<a:nightland(c,t,300);rails(c,900);x=lerp(500,900,t/2.);[rcar(c,x-250-690*i,900,1.,x*3,('5E3A3E','6A4034','4E3A4E')[i%3]) for i in range(0,4)];diesel(c,x+430,900,1.,x*3,t);label(c,'THE TRAIN GOES ON',800,120,t-.1,70);return
-    u=t-A;sky(c,[(0,'101A44'),(400,'2C3F78'),(700,'46558E')]);stars(c,t,60);rect(c,-20,150,1300,750,'7A5648');rect(c,-20,120,1330,34,'4A3228');[(rr(c,110+i*520,430,190,250,6,pt('FFE3A0')),c.drawLine(205+i*520,430,205+i*520,680,ln('4A3228',8))) for i in range(2)];door(c,470,898,1.4,'4A3228','FFE3A0');rr(c,300,176,340,58,8,pt('FFF3DA'));text(c,'STATION',470,224,50,'4A3228');rect(c,-20,896,1960,300,'8A8494');rect(c,-20,896,1960,12,'6A6478')
+    if T<a:nightland(c,t,300);rails(c,900);x=lerp(500,900,t/2.);__import__('fixes').night(c,x+430,x*3,t);label(c,'THE TRAIN GOES ON',800,120,t-.1,70);return
+    u=t-A;sky(c,[(0,'101A44'),(400,'2C3F78'),(700,'46558E')]);stars(c,t,60);rect(c,-20,150,1300,750,'7A5648');rect(c,-20,120,1330,34,'4A3228');[(rr(c,110+i*520,430,190,250,6,pt('FFE3A0')),c.drawLine(205+i*520,430,205+i*520,680,ln('4A3228',8))) for i in range(2)];door(c,470,898,1.46,'4A3228','FFE3A0');rr(c,860,330,340,78,8,pt('FFF3DA'));text(c,'STATION',1030,388,58,'4A3228');rect(c,-20,896,1960,300,'8A8494');rect(c,-20,896,1960,12,'6A6478')
     [c.drawCircle(1560,390,r,pt('FFD98A',z)) for r,z in((230,.06),(150,.1),(90,.16))];rect(c,1552,420,16,480,'2A2436');c.drawCircle(1560,390,34,pt('FFF3C8'))
-    [pp(c,'mg%d'%i,u,1960-i*0+i*225,1044+(i%2)*8,1.4,q,-1,w=(0,1250,-.2,5.4),sad=1. if i%2 else 0.,head=.22 if i%2 else 0.,focus=0. if i%2 else .7) for i,q in enumerate((INS50,TH[0],C24b,TH[1],STR,TH[2]))];label(c,'DOWN THE LINE: HELP',800,120,T-a if T<b else -1,70);label(c,'ALL THE MEN ARE TAKEN AWAY',800,120,T-b if T<d else -1,64,bg=YE);label(c,'GUILTY. AND TO PRISON.',800,120,T-d,72,bg=YE)
+    [pp(c,'mg%d'%i,u,1960-i*0+i*225,1044+(i%2)*8,1.4,q,-1,w=(0,1250,-.2,5.4),sad=1. if i%2 else 0.,head=.22 if i%2 else 0.,focus=0. if i%2 else .7) for i,q in enumerate((INS50,TH[0],C24b,TH[1],{**STR,'wear':dict(dirt=.4,wet=.3)},TH[2]))];label(c,'DOWN THE LINE: HELP',800,120,T-a if T<b else -1,70);label(c,'ALL THE MEN ARE TAKEN AWAY',800,120,T-b if T<d else -1,64,bg=YE);label(c,'GUILTY. AND TO PRISON.',800,120,T-d,72,bg=YE)
 @shot(v(157)-.2)
 def smart(c,t,T):
     b=v(158)-.1;B=b-T+t;room(c,t,'3E5A6A','465F70','4A3A36',850,160);[pp(c,'sm%d'%i,t,x,1050,1.5,q,f,joy=(0.,(B+.2,.4,1.)),smile=.6,arm=((50,-50),(.4+.3*i,.4,(84,-90)),(1.4+.3*i,.4,(56,-50)),(B,.4,(70,-110)))) for i,(x,q,f) in enumerate(((330,cl('3E5A7A','2E3A48','2B1D2E','8A5636'),1),(700,cl('7A5A5E','3A3648','6B4A34','F0BFA0'),-1)))];k=back((T-b)/.35);board(c,1360,570,760,560,k,None)
@@ -180,4 +183,5 @@ def which(c,t,T):
     if T<b:dots(c,'2F7F8A','388A95',t);grid(c,9.,(int(t*3.2)%10,));label(c,'WHICH ONE WOULD YOU HAVE SOLVED?',800,110,t-.05,60,bg=YE)
     else:mailcar(c,t);lamp(c,t);dim(c,.3,1160,680,760);u=sm((T-b-.8)/1.);coffin(c,1320,1000,1.1,lid=.75*u);ex(c,('wc',1),T-b,640,g=1050,s=1.5,pose=P(curious=(1.,(1.9,.4,0.)),fear=(0.,(1.9,.4,.7)),head=(.04,(1.9,.4,.06)),lean=(.02,(1.,.5,.14),(2.,.4,-.06)),arm=((50,-40),(.9,.5,(80,-80)),(2.,.4,(60,-140))),gaze=(1,.4)));label(c,'WOULD YOU CLIMB IN?',800,120,T-wd(164,'would'),80,bg=YE)
 @shot(ending.start(ve(164)+.9+.2+ending.JOIN))
-def outro(c,t,T):ending.draw(c,t)
+def outro(c,t,T):
+    _=8;ending.draw(c,t)

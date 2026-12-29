@@ -5,12 +5,12 @@ Image.MAX_IMAGE_PIXELS=None
 W='https://commons.wikimedia.org/wiki/File:'
 A={10:('THE PSYCHIC WHO WROTE TO EVERYBODY','Example photo: blank envelopes','Martin Vorel','public domain','Stack_of_Envelopes_by_Martin_Vorel.jpeg'),
 9:('THE BARGAIN','Our own drawing, not a real stamp','Top10Flipbook','own drawing',''),
-8:('A VERY IMPORTANT LETTER','Denver, around 1898','W. H. Jackson, Library of Congress','no known restrictions','Denver_Colorado_1898_LOC_09570u.jpg'),
-7:('THE ROBBERY IN MARBURY','Another Maryland post office','Nyttend','public domain','Snow_Hill_post_office_21863.jpg'),
+8:('A VERY IMPORTANT LETTER','Denver, around 1898','W. H. Jackson / Detroit Publishing Co., Library of Congress','no known restrictions','Denver_Colorado_1898_LOC_09570u.jpg'),
+7:('THE REPORTED ROBBERY','Another Maryland post office','Nyttend','public domain','Snow_Hill_post_office_21863.jpg'),
 6:('THE WOMAN IN THE WILL','A Virginia farmhouse, not the real one','Nyttend','public domain','Echols_Farmhouse_from_the_road.jpg'),
 5:('THE DINER ENCOUNTER','The station in St. Louis, not the diner','w_lemay','CC BY-SA 2.0','Grand_Hall,_St._Louis_Union_Station,_Market_Street,_St._Louis,_MO.jpg'),
 4:('THE FRUIT SELLERS','Example photo: bananas, not from this case','Wilfredo Rodríguez','CC0','Bunch_of_bananas_on_sale.jpg'),
-3:('THE BEST MAN FOR THE JOB','A train at Rondout, Illinois, in 1983','Tim_kd5urs','CC BY-SA 2.0','Empire_Builder_at_Rondout_station,_July_1983.jpg'),
+3:('THE INSPECTOR ON THE CASE','A train at Rondout, Illinois, in 1983','Tim_kd5urs','CC BY-SA 2.0','Empire_Builder_at_Rondout_station,_July_1983.jpg'),
 2:('SOMETHING HEAVY','A mailbox in California, not from this case','Fluffy89502','CC BY-SA 4.0','Old_USPS_Collection_Box.jpg'),
 1:('THE COFFIN','An old mail car, not the one in this case','BenFranske','CC BY-SA 3.0','Interior_of_Great_Northern_Railway_Post_Office_Car_42.jpg')}
 PH={2:'10a',10:'10b',7:'7b',3:'3a',1:'1b'}

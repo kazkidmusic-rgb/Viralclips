@@ -1,0 +1,20 @@
+"""The fixed logo ending: the logo pops up, moves to the top, a round place for the subscribe button and two empty video frames follow.
+The logo moves up at JOIN seconds. In a video:  start(x) = when the ending begins, if the voice says "join ..." at x seconds."""
+from land import *
+import land
+JOIN=81/24;LEN=280/24
+start=lambda x:round((x-.2-JOIN)*24)/24
+def draw(c,t):
+    u=t-JOIN;c.drawPaint(pt(NV));[c.drawPath(ell(960,540,w*(1+.02*sin(t*2)),w*.62),pt('22306E',a)) for w,a in((1250,.35),(950,.4),(650,.45))]
+    [(c.save(),c.translate((i*271+40*sin(t*.5+i))%2000-40,(i*197+t*(34+9*(i%4)))%1240-80),c.rotate(20*sin(t*.8+i)+i*30),fill_(c,i),c.restore()) for i in range(16)]
+    k=back(t/.5);e=sm(u/.8);c.save();c.translate(lerp(960,BX[0],e),lerp(500,LY,e));c.scale(k*lerp(1.7,.98,e),k*lerp(1.7,.98,e));land.logo(c,-20,-10,1,t);c.restore();s=back((u-.3)/.35)
+    if s>0:
+        c.save();c.translate(1005,CIY);c.scale(s,s);box(c,-205,-52,410,104,52,pt('E0453A'));text(c,'SUBSCRIBE',0,25,70,'FFFFFF');g=8*sin(t*4);c.drawPath(poly([(222+g,-26),(258+g,0),(222+g,26)]),pt('E0453A'));c.restore()
+        c.save();c.translate(CIX,CIY);c.scale(s,s);c.drawCircle(0,0,CR,pt('22306E'));c.drawCircle(0,0,CR-4.5,ln('E0453A',9));c.restore()
+    for i in(0,1):
+        q=back((u-.8-.2*i)/.4)
+        if q>0:x=BX[i];c.save();c.translate(x,BY);c.scale(q,q);box(c,-300,-169,600,338,22,pt('22306E'));box(c,-300,-169,600,338,22,ln((YE,CY)[i],9));c.drawPath(poly([(-34,-48),(56,0),(-34,48)]),pt('FFFFFF',.9));c.restore()
+# places for YouTube's own buttons, measured in a photo of YouTube Studio: everything lies inside x 48..1880, y 140..931 at 1920x1080
+AREA=(48,140,1880,931);BX=(480,1440);BY=748;CIX,CIY,CR=1440,388,150;LY=350
+def box(c,x,y,w,h,r,p):c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x,y,w,h),r,r),p)
+def fill_(c,i):box(c,-26,-34,52,68,7,pt((YE,CY,'FFFFFF')[i%3],.34))

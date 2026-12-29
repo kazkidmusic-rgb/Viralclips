@@ -23,7 +23,7 @@ def make(R,D,N):
         i=int(t*SR);j=max(0,-i);i=max(0,i)
         if i<N:x=x[j:j+N-i];M[i:i+len(x),0]+=x*g*math.sqrt((1-p)/2)*1.41;M[i:i+len(x),1]+=x*g*math.sqrt((1+p)/2)*1.41
     def band(a,b,k,bpm,full,v=0):
-        q=60/bpm;n=int((b-a)/q)
+        q=60/bpm;n=int((b-a)/q+.85)
         for i in range(n):
             bar=i//4;z=i%4;t=a+i*q;L,C=CH[(bar+v)%8];put(t,bass(L[z]+k),.34 if full or z%2==0 else .20,-.08)
             put(t,brush(.34 if z%2==0 else .2,6 if z%2==0 else 11),.030 if full else .018,.25)
@@ -43,6 +43,6 @@ def make(R,D,N):
     from base import v,ve
     # moments where the band makes room: the coffin, the diner, the door that opens, the hours in the dark
     for a,b,lo,hi in((v(3)-.4,v(4)-.2,.3,.8),(v(84)+.9,v(85)-.1,.35,1.1),(v(125)-.1,v(127)-.1,.45,1.),(v(146)-.3,v(151)-.2,.42,.6),(v(153)-.2,v(154)-.25,.2,1.15)):
-        arc[:]=[p for p in arc if not a-.5<p[0]<b+.1];arc.extend([(a-.45,.8),(a,lo),(b-.05,lo),(b+.05,hi)])
+        arc[:]=[p for p in arc if not a-.95<p[0]<b+.95];lo=max(lo,.5);arc.extend([(a-.9,.8),(a+.2,lo),(b-.5,lo),(b+.9,hi)])
     ir=rng.normal(size=(int(1.3*SR),2))*np.exp(-np.arange(int(1.3*SR))/SR*4.4)[:,None];ir/=np.sqrt((ir**2).sum(0));M=M+.30*np.stack([flt(oaconvolve(M[:,c],ir[:,c])[:N],'hp',220) for c in(0,1)],1)
     arc.sort();M*=np.interp(tt,[p[0] for p in arc],[p[1] for p in arc])[:,None];r=np.sqrt((M**2).mean());return (np.tanh(M/r*.42)/.42).astype(np.float32)

@@ -6,7 +6,7 @@ def carstuff(c,a=1):
 @shot(0.)
 def nighttrain(c,t,T):
     b=v(1)-.1;V=430;nightland(c,t,170);[c.drawPath(ell((i*520-t*60)%2500-300,870,300,60),pt('0A1130')) for i in range(6)];rails(c,900)
-    x=lerp(-700,1250,sm(min(1,t/5.4)))+10*t;[rcar(c,x-250-690*i,900,1.,x,('5E3A3E','6A4034','4E3A4E')[i%3]) for i in range(1,5)];diesel(c,x+430,900,1.,x,t);c.drawPaint(pt('0B0F2C',.12));label(c,'JULY 1950',800,130,t-.5,84,bg=YE);recon(c,t-1.2);label(c,'A MAIL TRAIN IN THE MIDWEST',800,250,T-b-.3,54)
+    x=lerp(-700,1250,sm(min(1,t/5.4)))+10*t;__import__('fixes').night(c,x+430,x,t);c.drawPaint(pt('0B0F2C',.12));label(c,'JULY 1950',800,130,t-.5,84,bg=YE);recon(c,t-1.2);label(c,'A MAIL TRAIN IN THE MIDWEST',800,250,T-b-.3,54)
 @shot(v(2)-.2)
 def mailroom(c,t,T):
     b=wd(2,"there's a")-.1;z=lerp(1.,1.45,sm((T-b)/1.8));cam_(c,z,lerp(960,1000,sm((T-b)/1.8)),lerp(540,700,sm((T-b)/1.8)));mailcar(c,t);carstuff(c);sack(c,240,950,1.1);sack(c,440,985,1.,'C9B48A');coffin(c,1060,985,1.);px,py=lamp(c,t);dim(c,.45,px+60,740,600)
@@ -37,7 +37,7 @@ def street(c,t):
 PIS=[(INS12,'1912'),(INS50,'1950'),(cl('3E5A7A','2E3A48','2B1D2E','8A5636'),'TODAY')]
 @shot(v(8)-.2)
 def detectives(c,t,T):
-    b=v(9)-.1;d=wd(9,'or uses')-.1;e=wd(9,'they go')-.1;B,E=b-T+t,e-T+t;street(c,t)
+    b=v(9)-.1;d=wd(9,'or uses')-.1;e=wd(9,'they go')-.1;B,E=b-T+t,e-T+t;__import__('fixes').street(c,t)
     [pp(c,'in%d'%i,t,-330-i*210,960+6*i,.98,q,1,w=(0,1240,.1+.12*i,3.0+.12*i) if T<b else (0,0,0,1),focus=.4,smile=.5,arm=((40,-20),(3.+.2*i,.4,(56,-60)))) for i,(q,_) in enumerate(PIS)] if T<b else None
     if T<b:label(c,'POSTAL INSPECTORS',800,110,T-wd(8,'called postal'),80,bg=YE);label(c,'DETECTIVES OF THE POST OFFICE',800,215,T-wd(8,'called postal')-.5,48)
     else:
@@ -57,8 +57,8 @@ def opens(c,t,T):
     a=v(11)-.1;b=v(12)-.1;d=wd(12,'and the')-.1;A,B=a-T+t,b-T+t;kitchen(c,t);reads(c,'op',t,640,1050,1.5,MOM,curious=(1.,(B,.5,0.)),smile=(.3,(A,.5,1.)),joy=(0.,(B+.2,.5,.9)),head=(.1,(B,.5,.02)),gaze=(1,.3))
     def fn(c):
         k=back((T-a)/.35);k>0 and (G(c,0,-262+36,k),c.restore())
-    bletter(c,1330,570,t-.3,'JUST FOR YOU',5,t-1.8,w=600,h=760,s=1.06)
-    label(c,'A LETTER FROM A PSYCHIC',800,120,t-.4 if T<a else -1,68);label(c,'“JUST FOR YOU”',800,120,T-a if T<b else -1,74);label(c,'GOOD THINGS ARE COMING...',800,120,T-b if T<d else -1,66);label(c,'...AND THE HELP IS FREE',800,120,T-d,70,bg=YE)
+    __import__('fixes').real(c,1330,570,t-.3,'JUST FOR YOU',[('I thought of you today.',44),('Good things are coming!',44),None,('Let me help you.',44),('My help is free.',44,None,'FFE27A','My help is free.',d-T+t)],t-1.8,w=600,h=760,s=1.06)
+    label(c,'A LETTER FROM A PSYCHIC',800,120,t-.4 if T<a else -1,68);label(c,'IT SOUNDS WRITTEN JUST FOR YOU',800,120,T-a if T<b else -1,74);label(c,'GOOD THINGS ARE COMING...',800,120,T-b if T<d else -1,66);label(c,'...AND THE HELP IS FREE',800,120,T-d,70,bg=YE)
 def house(c,x,y,s,h,k=1.):
     if k<=0:return
     G(c,x,y,s*k);rect(c,-60,-80,120,80,h);c.drawPath(poly([(-76,-76),(0,-142),(76,-76)]),pt(dk(h,.35)));rr(c,-16,-46,32,46,4,pt('5B3A2A'));[rr(c,q,-64,24,24,3,pt('FFF3C8')) for q in(-48,24)];c.restore()
@@ -71,7 +71,7 @@ def everybody(c,t,T):
     b=v(14)-.1;d=wd(14,'huge')-.1
     if T<b:
         room(c,t,'8E7BEA','8874E2','4A3A7E',860,150);panel(c,480,520,560,600,back(t/.35))
-        if t>.25:silh(c,480,760,1.25,'4A3A7E',False,False);G(c,480,790,1.);c.drawPath(poly([(-130,0),(130,0),(150,36),(-150,36)]),pt('7A4A2E'));c.restore();ball(c,480,792,.42,t)
+        if t>.1:silh(c,480,760,1.25,'4A3A7E',False,False);G(c,480,790,1.);c.drawPath(poly([(-130,0),(130,0),(150,36),(-150,36)]),pt('7A4A2E'));c.restore();ball(c,480,792,.42,t)
         T>wd(13,'psychic') and cross_(c,480,520,190,(T-wd(13,'psychic')-.1)/.3);printer(c,1340,900,t)
         for i in range(12):
             q=t*1.5-i
@@ -87,7 +87,7 @@ def everybody(c,t,T):
 def demand(c,t,T):
     b=wd(15,'and they')-.1;d=wd(15,'that was')-.1;B=b-T+t;kitchen(c,t);table(c,1010,1880,860,1050);[(G(c,1560+(i%2)*18,846-15*i,min(1,max(0,(t-.2-.18*i)*6)),(-3,4,-2,5,-4,2)[i]),rect(c,-46,-5,92,11,('FFF8E6','F3E7CC')[i%2]),rect(c,-46,4,92,2,'B9AE98'),c.restore()) for i in range(6)]
     reads(c,'dm',t,640,1050,1.5,MOM,curious=(.5,(B,.4,0.)),fear=(0.,(B,.4,.5)),sad=(0.,(B+1.4,.6,1.)),head=(.08,(B+1.4,.6,.2)),arm2=((40,-20),(B+.5,.4,(70,-150))),gaze=(1,.3))
-    bletter(c,1240,520,T-b,'NOW PAY',4,None,w=440,h=560,s=.78,fn=lambda c:(rr(c,-150,70,300,150,16,pt('FFE0DC')),text(c,'$ $ $',0,176,96,RD)))
+    __import__('fixes').real(c,1240,520,T-b,'NOW PAY',[('My help has a price',44),('after all. Send me',44),('money today.',44)],None,w=440,h=560,s=.78,fn=lambda c:(rr(c,-150,70,300,150,16,pt('FFE0DC')),text(c,'$ $ $',0,176,96,RD)))
     label(c,'MORE LETTERS',800,120,t-.2 if T<b else -1,74);label(c,'NOW THEY WANT MONEY',800,120,T-b-.1 if T<d else -1,70,bg=YE);label(c,'FOR HELP THAT WAS “FREE”',800,120,T-d,68)
 @shot(v(16)-.2)
 def money(c,t,T):
