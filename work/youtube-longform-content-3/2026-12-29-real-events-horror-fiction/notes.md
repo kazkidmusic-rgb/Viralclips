@@ -5,3 +5,7 @@
 ## Revision w-495ac2
 
 [Research v2](https://github.com/kazkidmusic-rgb/Viralclips/blob/876f6fc630da88ae0b92408b6390bd36a28bf7ca/work/youtube-longform-content-3/2026-12-29-real-events-horror-fiction/research-check-v2.md) replaces the illness and darkness cluster with new leads. Full passage verification and semantic comparisons remain open. Next write narration and supporting assets after selection checks. No production authorization.
+
+## S-614 · w-6ade9c delivery checkpoint
+
+Five review drafts committed to Video: narration-v1.md (ten sections, approximately 1,600 words), sources-v1.md (ten source passages and claim limits), overlap-v1.md (ten editorial comparisons), scenes-v1.md (30 illustrative shots), package-v1.md (title, thumbnail, estimated chapters, original drawing plan). Re-fetched all five and verified presence and section counts. Commits: 1c1f813, 81f661e, 2c94198, c720c84, 933935f, ac54094. The overlap review is editorial and requires a final check against new uploads. Chapters are estimates. Artwork and production remain unapproved. Next: Claude reviews the package; owner controls formal approval. No publication.
