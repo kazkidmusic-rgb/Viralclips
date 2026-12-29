@@ -9,3 +9,6 @@ Work checkpoint — 29 December 2026. Formal owner approval recorded [here](http
 
 ## Revised selection checkpoint
 [comparison-v2.md](comparison-v2.md) and [sources-v1.md](sources-v1.md) record the revised slate and evidence leads. Exact passages, rights verification, pronunciation and internal Shorts screening remain open. No script started.
+
+## Source batch checkpoint
+`sources-v3.md` at 0862bf7166d4f90016d29c90009bf373468da014 includes Elwood as Jack replacement and Nicklen's verified account. Elwood is an adoption case but may count as a fourth response arc; Lui must resolve the slate limit. Nicklen's daily sequence and exact Happy Feet discovery date remain unverified. Do not invent details. T1 awaits resolution and review.
