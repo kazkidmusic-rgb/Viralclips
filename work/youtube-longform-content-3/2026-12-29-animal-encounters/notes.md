@@ -15,3 +15,6 @@ Work checkpoint — 29 December 2026. Formal owner approval recorded [here](http
 
 ## Selection update
 Hvaldimir replaces Jack and Elwood in the selected ten. See [sources-v4.md](sources-v4.md). Keep whale and penguin chapters separated. AP reports the harness inscription; its purpose and origin remain unproven. Elwood remains a reserve. Final rights and unsupported details must be reviewed before production.
+
+## Script checkpoint
+Current set for review: narration-v3.md, package-v3.md, scenes-v2.md, sources-v4.md with sources-addendum-v1.md, comparison-v2.md with comparison-v3.md. Earlier open points about Shorts screening, Happy Feet dates and Elwood are closed. Open: pronunciation, moment 3 of S-615, and the owner's decision. Nothing is drawn or recorded.
