@@ -22,14 +22,25 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 - Volg elke wandelaar van begin tot eind. Niemand loopt over of door een tent, auto, tafel of ander voorwerp heen. (Eigenaar, S-596.)
 - Niets loopt door elkaar: geen handen door voorwerpen, geen tekst over gezichten, handen of voeten.
 - Wat iemand vasthoudt, blijft in de hand. Wat op de grond hoort, raakt de grond.
+- **Gereedschap zit echt in de hand** en raakt wat het moet raken: een pen het papier, een zaag het hout, een hamer het blok. De hand zit aan dezelfde kant als het gereedschap. (Eigenaar, S-595.)
+- **Onderdelen zitten vast:** een dak aan de muren, wielen aan de auto, een touw aan iets stevigs. (Eigenaar, S-595.)
+- **Wat buiten is, blijft achter het raam.** Een struik of wolk loopt niet over het kozijn.
+- Tekst en voorwerpen passen binnen hun kaart of kader.
 - Lichamen kloppen, en niets springt.
 - Het beeld is nergens zomaar leeg of stil.
 - Tekst is goed te lezen op een telefoon en blijft weg van het logo.
+
+### Acties hebben gevolgen
+
+- Valt iemand, of is iemand lang buiten, dan zie je dat: scheuren, vlekken, sneeuw, natte kleren of zweet. (Eigenaar, S-595.)
+- Dat blijft zichtbaar tot het verhaal van die persoon voorbij is.
+- Geen bloederige beelden, en niets wat de feiten tegenspreekt.
 
 ## 3. Muziek
 
 - De muziek past bij het onderwerp en klinkt anders dan bij de andere video's. Alleen het logogeluid en de vaste effecten zijn overal gelijk.
 - Ze kost niets extra. In de lijst staat waar ze vandaan komt en dat we haar mogen gebruiken.
+- **Geen plotselinge sprong in het volume,** ook niet als de muziek zachter wordt of een nieuwe scène begint. Meet de hele mix en kijk naar elke wisseling. (Eigenaar, S-595.)
 
 ## 4. Stem, ondertitels en beeld
 
@@ -53,8 +64,18 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 ## 7. Eindscherm
 
 - Elke nieuwe video krijgt het vaste eindscherm van S-608 (`2026-12-28-youtube-end-screens`): twee videoplekken onderaan, de abonneerknop rechtsboven.
+- De overgang naar het eindscherm is rustig: een zachte wissel van 0,8 seconde.
 - De drie plekken staan minstens 5 seconden volledig in beeld.
 - In het bericht staat dat de eigenaar de knoppen zelf in YouTube Studio op de plekken zet.
+
+## Volgorde van werken
+
+Dit is afgesproken bij S-610. Het scheelt tijd en laat geen controle vallen.
+
+1. Loop vóór het maken van de hele video elke scène na in kleine proefbeelden, en herstel alles.
+2. Maak na een opmerking alleen de scènes opnieuw die veranderen.
+3. Geef per versie één volledige lijst met verbeteringen.
+4. Schrijf per versie één regel in `notes.md`: de tijd, het aantal versies, en hoeveel fouten er vóór en na het maken zijn gevonden.
 
 ## De ingevulde lijst
 
