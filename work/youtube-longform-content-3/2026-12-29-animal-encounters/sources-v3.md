@@ -67,3 +67,15 @@ Turn: the improvised slide replaced the planned boat. Draw the slide. Release po
 
 ## Crow mask correction
 [Study methods](https://pmc.ncbi.nlm.nih.gov/articles/PMC3234554/) lines 98–106: full-face human mask used during capture; neutral masks were masks not used in trapping or bare faces. At four additional sites each mask served as dangerous at one site and neutral elsewhere. Do not invent facial features. Draw generic full-face masks labeled schematic. Route 2–3.8 km, surveyed over 1–2 hours (104). Mask appearance specifics remain unverified without supplementary material.
+
+## Idaho beavers
+[Boise State Public Radio](https://www.boisestatepublicradio.org/environment/2015-01-14/parachuting-beavers-into-idahos-wilderness-yes-it-really-happened), lines 296–310, 330–344. Historical account quoting Heter's report and agency spokesman.
+1. In 1948 development near McCall brought residents into beaver habitat (296–300).
+2. Elmo Heter identified the roadless Chamberlain Basin as a destination (302–305).
+3. Transport by pack animals posed problems (307–308).
+4. Surplus wartime parachutes suggested an aerial approach (310).
+5. Willow boxes risked being chewed open too early (332–333).
+6. Heter designed an impact-opening wooden box and tested dummy weights (335).
+7. A male named Geronimo went through repeated field tests (335–340).
+8. The team sent him and three females to the basin. The report gives 76 drops and one loss (341–344).
+Turn: the transport problem became a parachute experiment. Draw the box opening on impact. Totals attributed to reporting; original report not independently retrieved. No verified physical dimensions. Heter pronunciation unconfirmed. Draw original diagrams, do not reuse footage.
