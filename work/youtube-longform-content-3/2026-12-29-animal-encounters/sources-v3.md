@@ -28,3 +28,27 @@ Turn: a face acquired a reputation beyond directly caught birds. Draw two neutra
 
 ## Remaining
 Other eight cases require direct passages and source verification. Jack remains conditional. Sources-v2 lists access limits. No script authorization.
+
+## Batch: Inky and Nils Olav
+
+### Inky
+[ABC, 13 April 2016](https://www.abc.net.au/news/2016-04-13/great-escape-artist-octopus-inky-squeezes-out-of-nz-aquarium/7324668), lines 147–157.
+1. Inky was rescued from a crayfish pot (149).
+2. He was given to the Napier aquarium two years earlier (149).
+3. Staff later found a wet trail toward a drain, according to manager Rob Yarrell (152).
+4. The enclosure had a small gap, according to the manager (152).
+5. Reports inferred a route across the floor (149).
+6. The drain pipe was reported as 150 mm across, about 6 inches (149).
+7. The aquarium planned closer attention to its remaining octopus (155).
+Turn: the trail suggested an exit from the enclosure. Draw the observed trail and mark the pipe route as inferred. Exact date and subsequent survival unknown. Yarrell pronunciation unconfirmed. Original schematic only.
+
+### Nils Olav
+[Edinburgh Zoo](https://www.edinburghzoo.org.uk/news/major-general-sir-nils-olav-baron-bouvet-islands), lines 134–158.
+1. In 1961 the Norwegian King's Guard visited Edinburgh for a drill display (135).
+2. Major Nils Egelien noticed the king penguins' walking style (135).
+3. In 1972 he arranged a regimental mascot adoption (135).
+4. The name combined Nils Egelien and commander Olav Sigerud (136).
+5. The mascot subsequently received honorary promotions (141).
+6. The zoo reports a major-general promotion in 2023 (132, 150, 159).
+7. Guardsmen last visited in August 2023 according to the account (151).
+Turn: a resemblance noticed on a visit became a ceremonial tradition. Draw penguin and parade boots at the enclosure. Individual succession needs confirmation; do not imply one bird lived since 1972. Names' pronunciation unconfirmed. Zoo photographs not licensed by this research.
