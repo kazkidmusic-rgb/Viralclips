@@ -9,7 +9,7 @@ Eén regel per versie, voor elke Top 10 Flipbook-video. Tijden zijn UTC. Wat nie
 | S-595 | 7 | 23:22–23:33; 3 scènes opnieuw; op Video om 23:53 | n.v.t. | 0; goedgekeurd door de eigenaar op 29 december |
 | S-599 | 1 tot 4 | niet gemeten | niet gemeten | niet gemeten |
 | S-599 | 5 | 1 hele video, daarna 8 scènes opnieuw (ongeveer 2 min); totale tijd niet gemeten | ongeveer 10 | 3 door Claude, daarna 5 door Lui |
-| S-599 | 6 | 00:22–00:47, met alle controles; 6 scènes opnieuw | 3 in de proefbeelden | wacht op de eigenaar |
+| S-599 | 6 | 00:22–00:47, met alle controles; 6 scènes opnieuw | 3 in de proefbeelden | 0; goedgekeurd door de eigenaar op 29 december |
 | S-600 | 2 tot 5 | niet gemeten | niet gemeten | niet gemeten |
 | S-600 | 6 | hele video 22:47–23:01 (13 min), daarna 2 scènes opnieuw (1,5 min); totale tijd niet gemeten | 6 | 3 door Claude; wacht op de eigenaar |
 | S-606 | 1 | controles klaar om 01:34; 2 hele video's, daarna 23 scènes en kaarten opnieuw; begin niet gemeten | ongeveer 20 bijna stille momenten en 2 labels | 5 soorten door Claude, daarna 10 door Lui |
