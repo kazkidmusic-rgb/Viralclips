@@ -24,7 +24,7 @@ F=collections.defaultdict(list)
 for f in B.split(','):
     for k,s,n,x,y,w,h in json.load(open(f)):F[n].append((s,x,y,w,h))
 if not F:sys.exit('NO TEXT BOXES: nothing was checked')
-fr=sorted(F);st=12 if len(fr)>1 else 0;print(f'{len(fr)} moments with text checked, one every {st} frames or closer, from {tc(fr[0]/FPS)} to {tc(fr[-1]/FPS)}')
+fr=sorted(F);st=12 if len(fr)>1 else 0;print(f'{len(fr)} moments with text checked, one every {st} frames or closer, from {tc(fr[0]/FPS+OFF)} to {tc(fr[-1]/FPS+OFF)}')
 op={};out=[]
 for n in fr:
     now=set();R=F[n]
@@ -36,7 +36,7 @@ for n in fr:
         if k not in now or n-op[k][1]>st:out.append((*op.pop(k),k))
     for k in now:op.setdefault(k,[n,n])[1]=n
 out+=[(*v,k) for k,v in op.items()]
-for p,q,(a,b) in sorted(out):print(f"{tc(p/FPS)}-{tc(q/FPS)}  {a}  /  {b}")
+for p,q,(a,b) in sorted(out):print(f"{tc(p/FPS+OFF)}-{tc(q/FPS+OFF)}  {a}  /  {b}")
 out or print('none among the moments checked')
 print('\n## Nearly empty picture for longer than 1 s (rough screen, 4 pictures a second)')
 W,H=32,18;p=subprocess.run(['ffmpeg','-v','error','-i',V,'-vf',f'fps=4,scale={W}:{H}:flags=area,format=gray','-f','rawvideo','-'],capture_output=True).stdout

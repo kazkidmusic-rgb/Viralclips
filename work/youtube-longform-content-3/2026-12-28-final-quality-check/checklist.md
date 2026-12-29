@@ -70,12 +70,12 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 
 ## Volgorde van werken
 
-**Voorstel (S-610), nog niet besloten.** De eigenaar beslist of dit de vaste volgorde wordt. Alle kwaliteitseisen hierboven gelden gewoon.
+**Goedgekeurd door de eigenaar op 29 december 2026 (S-610).** De [hele werkwijze](../2026-12-28-faster-production-fewer-tokens/way-v1/README.md) geldt vanaf de volgende nieuwe video, met de [lijst per scène](../2026-12-28-faster-production-fewer-tokens/way-v1/scene-list.md). Alle kwaliteitseisen hierboven blijven gelden.
 
 1. Loop vóór het maken van de hele video elke scène na in kleine proefbeelden, en herstel alles.
 2. Maak na een opmerking alleen de scènes opnieuw die veranderen.
 3. Geef per versie één volledige lijst met verbeteringen.
-4. Schrijf per versie één regel in `notes.md`: de tijd, het aantal versies, en hoeveel fouten er vóór en na het maken zijn gevonden.
+4. Schrijf per versie één regel in het [logboek](../2026-12-28-faster-production-fewer-tokens/production-log.md): de tijd, het aantal versies, en hoeveel fouten er vóór en na het maken zijn gevonden.
 
 ## De ingevulde lijst
 
