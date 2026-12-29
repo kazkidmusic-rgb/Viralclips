@@ -15,10 +15,15 @@ Eén regel per versie, voor elke Top 10 Flipbook-video. Tijden zijn UTC. Wat nie
 | S-606 | 1 | controles klaar om 01:34; 2 hele video's, daarna 23 scènes en kaarten opnieuw; begin niet gemeten | ongeveer 20 bijna stille momenten en 2 labels | 5 soorten door Claude, daarna 10 door Lui |
 | S-606 | 2 | 01:39 tot ongeveer 02:00; 10 scènes en 3 kaarten opnieuw | 5 in de proefbeelden | 3 door de eigenaar (afgekeurd) |
 | S-606 | 3 | 11:10 tot ongeveer 12:15, met andere taken ertussen; 47 scènes opnieuw (11 min) en daarna 3 kleine reparaties | 3 in de proefbeelden | 5 door Claude, 0 door Lui; goedgekeurd door de eigenaar op 29 december |
+| S-614 | 1 | 15:14–17:35 (2 uur en 20 min); eerste hele video 16:11–16:26 (15 min); daarna 13 en 20 scènes opnieuw | aantal niet geteld, hersteld in de proefbeelden | 5 soorten en 21 bijna stille momenten door Claude, daarna 14 scènes door Lui en 1 door Claude (de klimmer) |
+| S-614 | 2 | 17:46–18:38 (52 min); 15 scènes en 10 kaarten opnieuw | n.v.t. | 1 door Lui |
+| S-614 | 3 | 18:45–19:03 (18 min); 2 scènes opnieuw | n.v.t. | 0 door Lui; ligt bij de eigenaar |
 
 ## Tokens
 
-**Per video: niet gemeten.** Eén gesprek maakte meerdere video's tegelijk. De tellers per uur staan in [tokens-claude-builder.md](tokens-claude-builder.md). Tokens van ChatGPT kunnen we niet zien.
+**S-614, de eerste video die apart gemeten is** (Claude, versie 1 tot en met 3, 130 antwoorden): nieuw 283, opgeslagen 1.163.705, teruggelezen 33.052.645, geschreven 219.251. Dit komt uit het logboek van het gesprek.
+
+**De video's daarvoor: niet gemeten.** Eén gesprek maakte meerdere video's tegelijk. De tellers per uur staan in [tokens-claude-builder.md](tokens-claude-builder.md). Tokens van ChatGPT kunnen we niet zien.
 
 ## Vanaf de volgende video
 
@@ -44,10 +49,13 @@ Wachten op een persoon staat apart en telt niet mee.
 
 **Tokens van Claude, per video:** elk antwoord telt één keer, apart voor nieuw, opgeslagen, teruggelezen en geschreven. Werkt een gesprek tegelijk aan iets anders, schrijf dat erbij. Kan het niet gesplitst worden, dan staat er "niet gemeten".
 
-Eén volgende video laat zien of het werkt. Hij bewijst niet dat de werkwijze de oorzaak is van tijdwinst.
+S-614 was de eerste video met deze werkwijze. Totaal ongeveer 3 uur en 30 minuten werk, plus 17 minuten wachten op Lui. **De werkwijze is daarmee niet bewezen:** de metingen van greep en steun (`scene_check.py`) waren vóór de eerste hele video vergeten. Eén volgende video laat zien of het dan wel werkt. Hij bewijst niet dat de werkwijze de oorzaak is van tijdwinst.
 
 ## Geleerd
 
 - Een lage deur en een zwevend voorwerp zie je niet op kleine proefbeelden. Daarom de scènelijst met uitvergrote beelden (S-610).
 - Een bewuste keuze moet in de opdracht staan. In de test maakten alle vier de gesprekken de muziek zachter, die in S-596 met opzet harder was.
 - Alleen de veranderde scènes opnieuw maken kostte bij S-599 v5 ongeveer 2 minuten en bij S-600 v6 1,5 minuut. Een hele video duurde bij S-595 v6 en S-600 v6 23 en 13 minuten.
+- S-614: zet de merktekens voor `scene_check.py` meteen in de tekencode en maak `scenes.json` tegelijk met de tekeningen. Geen hele video voordat dat script slaagt.
+- S-614: test beweging in proefbeelden vlak na elkaar. De klimmer hing in versie 1 stil, en op losse beelden viel dat niet op.
+- S-614: nummer en foto staan nu al op de kaart als de bladzijde omslaat. Dat bracht de drukste bladwissels van 3 naar hooguit 2 flitsen per seconde.
