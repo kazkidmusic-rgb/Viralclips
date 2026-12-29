@@ -19,8 +19,10 @@ def filming(c,t,T):
 @shot(v(1)-.2)
 def stop1(c,t,T):
     b=wd(1,'and the filming')-.1;B=b-T+t;on=T<b;funhouse(c,t);figure(c,sw=0.);lampst(c,300,1010,1.12,1.)
-    pp(c,'mv',t,1420,960,1.06,CREW[2],-1,w=(0,190,.1,1.7),focus=.4,arm=((40,-20),(1.8,.5,(96,-120)),(B,.4,(84,-90))),awe=(0.,(B+.1,.4,.9)),lean=(0.,(1.8,.5,.06),(B,.4,-.04)))
-    tripod(c,820,1020,1.3,1,1. if on else 0.);pp(c,'op2',t,640,1030,1.3,CREW[0],1,focus=(.7,(B,.4,0.)),awe=(0.,(B+.25,.4,.8)),lean=(.10,(B,.5,-.02)),arm=((92,-96),(B+.2,.5,(50,-60))))
+    # the same shot goes on: everybody is where they were, and one of them walks to the figure
+    pp(c,'mv',t,1660,985,1.18,CREW[2],-1,w=(0,559,.1,2.4),focus=.4,arm=((60,-60),(2.4,.5,(96,-120)),(B,.4,(84,-90))),awe=(0.,(B+.1,.4,.9)),lean=(0.,(2.4,.5,.06),(B,.4,-.04)))
+    tripod(c,1210,1020,1.3,-1,1. if on else 0.);pp(c,'op2',t,1390,1030,1.3,CREW[0],-1,focus=(.7,(B,.4,0.)),awe=(0.,(B+.25,.4,.8)),lean=(.10,(B,.5,-.02)),arm=((92,-96),(B+.2,.5,(50,-60))),head=(.06,))
+    with part(c,'sound') as q:pp(q,'so2',t,520,1010,1.24,CREW[1],1,hold=boomup,arm=((62,-196),(.2,.9,(52,-199))),arm2=((-34,-204),(.2,.9,(-36,-172))),focus=(.4,(B,.4,0.)),awe=(0.,(B+.35,.4,.7)),gaze=(1,-.6))
     T_(c,'ONE FIGURE IS IN THE WAY',t-.2 if on else -1,70);T_(c,'THE FILMING STOPS',T-b,84,bg=YE);rl(c)
 @shot(v(2)-.2)
 def number1(c,t,T):
@@ -200,9 +202,11 @@ def noon7(c,t,T):
     lk=sm((t-1.4)/.4);pp(c,'ca',t,400,1010,1.36,COL[1],1,shade=False,focus=.5,smile=.3,arm=((70,-70),(.5,.5,(104,-96)),(1.9,.6,(60,-50))),hold=hk(lambda c:(c.drawLine(0,0,34,-22,ln('C9A878',5)),(1.0<t<1.95) and c.drawCircle(37,-26,7,pt('FFD24B'))),1));table(c,150,760,800,1030,'6E4A2E');candle(c,590,788,1.3,t,lk)
     rect(c,1230,792,540,18,'D9A868');pp(c,'pl',t,1700,1010,1.36,COL[2],-1,shade=False,focus=.7,lean=(.18),arm=tuple([(96,-34)]+[(q*.6,.55,(70 if i%2 else 104,-34)) for i,q in enumerate(range(1,14))]),hold=hk(lambda c:(rr(c,-62,-2,84,24,5,pt('8A5A34')),rr(c,-20,-16,18,18,5,pt('6E4426'))),-1));[c.drawPath(poly(spline([(1290+i*46,790),(1300+i*46,772),(1316+i*46,776),(1308+i*46,788)],8),False),ln('F0CE98',5)) for i in range(min(6,int(t*1.6)))];table(c,1160,1840,820,1030,'6E4A2E')
     T_(c,'NOON, AND CANDLES ARE BURNING',t-.2,70,bg=YE);rl(c)
+def coop7(c,X0=1240):
+    rect(c,X0,520,420,400,'5E4426');[c.drawLine(X0,540+34*i,X0+420,540+34*i,ln('4A351C',4)) for i in range(12)];c.drawPath(poly([(X0-40,530),(X0+210,400),(X0+460,530)]),pt('38290F'));rr(c,X0+30,700,150,170,6,pt('1E160A'));rect(c,X0+20,866,170,12,'7A5A34');c.drawPath(poly([(X0+34,872),(X0-330,1006),(X0-318,1026),(X0+48,892)]),pt('8A683E'));[c.drawLine(X0+20-q*52,882+q*19.2,X0+30-q*52,896+q*19.2,ln('5E4426',6)) for q in range(1,7)]
 @shot(v(31)-.2)
 def hens7(c,t,T):
-    b=wd(31,'and night')-.1;green7(c,t+3,.85);X0=1240;rect(c,X0,520,420,400,'5E4426');[c.drawLine(X0,540+34*i,X0+420,540+34*i,ln('4A351C',4)) for i in range(12)];c.drawPath(poly([(X0-40,530),(X0+210,400),(X0+460,530)]),pt('38290F'));rr(c,X0+30,700,150,170,6,pt('1E160A'));rect(c,X0+20,866,170,12,'7A5A34');c.drawPath(poly([(X0+34,872),(X0-330,1006),(X0-318,1026),(X0+48,892)]),pt('8A683E'));[c.drawLine(X0+20-q*52,882+q*19.2,X0+30-q*52,896+q*19.2,ln('5E4426',6)) for q in range(1,7)]
+    b=wd(31,'and night')-.1;green7(c,t+3,.85);X0=1240;coop7(c,X0)
     for i in range(4):
         u=(t*.33-.24*i+.45);u=max(-.6,u);x=lerp(X0-330,X0+86,u) if u>0 else X0-330+u*600;y=lerp(1010,872,min(1,u)) if u>0 else 1010+4*i
         if u<.93:hen(c,x,y,1.25,t+i*.3,1,('B8643E','E9DCC4','8A5A3E','C98A4E')[i],1.)
@@ -211,10 +215,12 @@ def hens7(c,t,T):
     pp(c,'he',t,470,1010,1.26,COL[2],1,curious=.8,awe=(0.,(1.4,.5,.6)),head=(0.,(1.6,.6,-.08)),arm=((40,-20),(1.,.5,(80,-70))));T_(c,'THE CHICKENS GO TO BED',t-.2 if T<b else -1,76);T_(c,'NIGHT BIRDS START TO SING',T-b,72,bg=YE);rl(c)
 @shot(v(32)-.2)
 def why7(c,t,T):
-    b=v(33)-.1;d=wd(33,'that it was')-.1;B=b-T+t;green7(c,t+6,.8);bk=lambda c:(rr(c,-8,-34,58,46,4,pt('4A2A22')),rect(c,-2,-30,46,38,'F0E4C8'),rect(c,20,-32,5,42,'C9973E'))
-    [rect(c,x,820,18,190,'4A351C') for x in(860,1040)];[rect(c,800,850+62*i,320,16,'5E4426') for i in(0,1)]
-    pp(c,'w7',t,560,1010,1.36,COL[3],1,sad=.2,fear=.2,hold=hk(bk,1),arm=((76,-70),(.6,.5,(90,-86))),gaze=((1,-.6),(B,.5,(1,0))));pp(c,'w8',t,1370,1010,1.36,COL[2],-1,curious=(.2,(B,.4,.8)),head=(0.,(B+.3,.5,-.12)),gaze=((1,0),(B,.5,(1,-1))),arm=((40,-20),(B+.5,.5,(80,-140)),(B+2.6,.5,(108,-120))))
-    T<b and label(c,'A SIGN FROM THE BIBLE?',600,250 if 0 else 330,T-wd(32,'a sign'),60);label(c,'SMOKE FROM FAR AWAY?',1330,330,T-d,60,bg=YE);T_(c,'WHAT IS HAPPENING?',t-.2 if T<v(34)-.1 else -1,74);T_(c,'AN IDEA IS NOT PROOF',T-v(34)+.1,78,bg=YE);rl(c)
+    b=v(33)-.1;d=wd(33,'that it was')-.1;B=b-T+t;green7(c,t+7.17,.85);bk=lambda c:(rr(c,-8,-34,58,46,4,pt('4A2A22')),rect(c,-2,-30,46,38,'F0E4C8'),rect(c,20,-32,5,42,'C9973E'))
+    # the same green, the same man, the same coop as before; the one with the book comes walking
+    coop7(c);owl(c,1540,452,1.15,t+4.17,0)
+    pp(c,'w8',t,470,1010,1.26,COL[2],1,curious=(.8,(B,.4,.9)),awe=(.6,(.6,.5,.1)),head=(-.08,(.8,.5,0.),(B+.3,.5,-.12)),gaze=((1,0),(B,.5,(1,-1))),arm=((80,-70),(.8,.5,(40,-20)),(B+.5,.5,(80,-140)),(B+2.6,.5,(108,-120))))
+    pp(c,'w7',t,2040,1016,1.36,COL[3],-1,w=(0,560,0.,2.3),sad=.2,fear=.2,hold=hk(bk,-1),arm=((76,-70),(2.3,.5,(90,-86))),gaze=((1,-.6),(B,.5,(1,0))))
+    T<b and label(c,'A SIGN FROM THE BIBLE?',1230,300,T-wd(32,'a sign'),60);label(c,'SMOKE FROM FAR AWAY?',560,300,T-d,60,bg=YE);T_(c,'WHAT IS HAPPENING?',t-.2 if T<v(34)-.1 else -1,74);T_(c,'AN IDEA IS NOT PROOF',T-v(34)+.1,78,bg=YE);rl(c)
 @shot(v(35)-.2)
 def scar7(c,t,T):
     a=wd(35,'scars');r_=ve(35)-.9;b=v(36)-.35;d=v(37)-.1;c.drawPaint(pt('4E6A6E'));[rect(c,-20,i*170,1960,7,'466064') for i in range(8)];rr(c,212,202,790,808,30,pt(NV,.28));rr(c,200,190,790,808,30,pt('F4EBD6'))

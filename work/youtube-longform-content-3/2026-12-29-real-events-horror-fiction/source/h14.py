@@ -62,6 +62,9 @@ def figure(c,x=1010,y=318,s=.52,a=1.,sw=0.):
 def tripod(c,x,g,s,f=1,rec=1.):
     """film camera on a tripod, lens at 1.5 m"""
     G(c,x,g,s);c.scale(f,1);[c.drawPath(tube([(0,-270),(q,0)],[7,5],4),pt('8A6A4A')) for q in(-92,96,14)];rr(c,-26,-286,52,22,5,pt('3A3E52'));fill(c,rectp(-86,-372,150,88),'3E4460',8,.25);rect(c,64,-352,44,44,'23283E');c.drawCircle(108,-330,26,pt('23283E'));c.drawPath(ell(113,-330,10,20),pt('7FB4D0'));[(c.drawCircle(q,-404,40,pt('2E3450')),c.drawCircle(q,-404,13,pt('8E99B8'))) for q in(-52,24)];c.drawCircle(-70,-356,8,pt('FF5B4D' if rec>.5 else '5A3A44'));rec>.5 and glow(c,-70,-356,26,'FF5B4D',.5);c.restore()
+def flip(c,fn):
+    """the same place seen from the other side"""
+    c.save();c.translate(1920,0);c.scale(-1,1);fn();c.restore()
 def boom(c,h1,h2):
     a,b=np.array(h1,float),np.array(h2,float);u=nz(a-b) if np.linalg.norm(a-b)>4 else np.array([.9,-.4]);p,q=b-u*50,a+u*190;c.drawPath(tube([p,q],[4,3],4),pt('AEB4C6'));c.save();c.translate(*map(float,q));c.rotate(math.degrees(math.atan2(u[1],u[0]))+28);rr(c,-8,-13,74,26,13,pt('5A6078'));c.restore()
 def torch(c,h1,h2):a=np.array(h1,float);rr(c,a[0]-4,a[1]-9,50,17,6,pt('8E99A8'));rr(c,a[0]+42,a[1]-12,13,23,4,pt('C9D2DA'))

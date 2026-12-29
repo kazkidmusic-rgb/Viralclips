@@ -10,7 +10,12 @@ def rail6(c,x0,x1,y,s):
     H_=1.2*M*s;[rect(c,x,y-H_,16*s,H_+8,'8A6A44') for x in range(int(x0),int(x1)+1,int(230*s))];[rect(c,x0,y-H_*q,x1-x0,13*s,'A07E54') for q in(.88,.55,.22)]
 def kettle(c,x,g,s,t,stir=0.):
     """an iron kettle on three legs over a low fire, rim at .8 m"""
-    fire(c,x-20*s,g-2,.34*s,t);fire(c,x+34*s,g-2,.28*s,t+1);G(c,x,g,s);[c.drawPath(tube([(q,-70),(q*1.25,0)],[8,6],4),pt('2A2C38')) for q in(-70,70)];fill(c,smooth([(-104,-172),(-112,-110),(-70,-56),(0,-44),(70,-56),(112,-110),(104,-172)],60),'3A3E4E',12,.25);c.drawPath(ell(0,-172,110,20),pt('23252F'));c.drawPath(ell(0,-170,96,14),pt('E9DFB8'));[c.drawPath(ell(52*cos(t*1.8+i*2.1),-170+8*sin(t*1.8+i*2.1),12,4),pt('FFF8E0')) for i in range(3)];c.restore()
+    fire(c,x-20*s,g-2,.34*s,t);fire(c,x+34*s,g-2,.28*s,t+1);G(c,x,g,s);[c.drawPath(tube([(q,-70),(q*1.25,0)],[8,6],4),pt('2A2C38')) for q in(-70,70)];fill(c,smooth([(-104,-172),(-112,-110),(-70,-56),(0,-44),(70,-56),(112,-110),(104,-172)],60),'3A3E4E',12,.25);c.drawPath(ell(0,-172,110,20),pt('23252F'));c.drawPath(ell(0,-170,96,14),pt('E9DFB8'));[c.drawPath(ell(52*cos(t*1.8+i*2.1),-170+8*sin(t*1.8+i*2.1),12,4),pt('FFF8E0')) for i in range(3)]
+    with part(c,'liquid') as q:q is not c and q.drawPath(ell(0,-170,96,14),pt('FFFFFF'))
+    c.restore()
+def kettlef(c,x,g,s):
+    """the front rim again, over everything that goes into the kettle"""
+    G(c,x,g,s);c.save();c.clipRect(skia.Rect.MakeLTRB(-130,-172,130,-130));c.drawPath(ell(0,-171,103,17),ln('3A3E4E',9));c.restore();c.restore()
 def chunk(c,x,y,s,r=0.,i=0):
     """a piece of about five centimetres; brownish, no blood"""
     G(c,x,y,s,r);c.drawPath(smooth([(-11,-3),(-5,-9),(6,-8),(12,-1),(7,7),(-6,7)],24),pt(('A8665A','96584E','B87668')[i%3]));c.drawPath(poly(spline([(-6,-2),(0,-4),(6,-2)],6),False),ln('D9A498',2.4));c.restore()
@@ -28,10 +33,15 @@ def press6(c,t,T):
 @shot(v(41)-.2)
 def soap6(c,t,T):
     b=v(42)-.1;B=b-T+t;farm6(c,t);kettle(c,1080,1000,1.3,t);fall6(c,T,b+.05)
-    st=lambda c,h1,h2:c.drawPath(tube([(h1[0]-34,h1[1]-62),(h1[0]+44,h1[1]+94)],[5,5],4),pt('A8703E'))
-    if T<b+.9:arm=tuple([(84,-62)]+[(q*.5,.48,((98,-66) if i%2 else (76,-60))) for i,q in enumerate(range(1,20)) if q*.5<B-.3])
-    A_=[(84,-62)]+[(q*.5,.48,((98,-66) if q%2 else (76,-60))) for q in range(1,30) if q*.5<B-.2]+[(B+.9,.4,(70,-90))]
-    pp(c,'cr6',t,900,1022,1.36,KEN[0],1,smile=(.6,(B+.4,.3,0.)),focus=.2,awe=(0.,(B+.5,.4,1.)),head=(0.,(B+.5,.4,-.16)),gaze=((1,.4),(B+.4,.3,(1,-1))),lean=(.08,(B+.6,.4,-.04)),arm=tuple(A_),hold=st)
+    # the stick goes from the hand, over the back rim, to a point ON the liquid; what is below the surface is hidden
+    M0=c.getTotalMatrix();ts=min(t,B+.6);w_=ts*2*pi/1.;EX,EY=1080+46*sin(w_),779+8*cos(w_)
+    def st(c,h1,h2):
+        I=skia.Matrix();c.getTotalMatrix().invert(I);m=skia.Matrix.Concat(I,M0);p=m.mapPoints([skia.Point(EX,EY)])[0];e=np.array([p.x(),p.y()]);h=np.array(h1,float)+np.array([4.,2.]);u=nz(e-h)
+        spot(c,'end',e,5)
+        with part(c,'stick') as q:q.drawPath(tube([h-u*52,e],[5,5],4),pt('A8703E'))
+        c.drawPath(ell(e[0],e[1]+1,13,4),pt('FFF8E0'));T<B+t-t and None
+    A_=[(87,-74)]+[(q*.125,.125,(87+13*sin(q*.125*2*pi),-74-3*cos(q*.125*2*pi))) for q in range(1,90) if q*.125<=B+.6]+[(B+.9,.4,(74,-92))]
+    pp(c,'cr6',t,900,1022,1.36,KEN[0],1,smile=(.6,(B+.4,.3,0.)),focus=.2,awe=(0.,(B+.5,.4,1.)),head=(0.,(B+.5,.4,-.16)),gaze=((1,.4),(B+.4,.3,(1,-1))),lean=(.08,(B+.6,.4,-.04)),arm=tuple(A_),hold=st);kettlef(c,1080,1000,1.3)
     T_(c,'MRS. CROUCH IS MAKING SOAP',t-.2 if T<b else -1,70);T_(c,'SOMETHING FALLS FROM THE SKY',T-b,72,bg=YE);rl(c)
 @shot(ve(42)-.04)
 def meat6(c,t,T):
@@ -42,7 +52,7 @@ def meat6(c,t,T):
     label(c,'SOME REPORTED PIECES: ABOUT 5 CM ACROSS',960,868,9.,58);label(c,'ENLARGED DRAWING',960,980,9.,42);T_(c,'IT LOOKED LIKE MEAT',t-.05,84,bg=YE)
 @shot(v(44)-.2)
 def taste6(c,t,T):
-    b=wd(44,'and thought')-.1;B=b-T+t;farm6(c,t+12);[chunk(c,x,g,.95,i*50,i) for i,(x,g,a) in enumerate(CH) if x not in(860,1000,1160)]
+    b=wd(44,'and thought')-.1;B=b-T+t;flip(c,lambda:farm6(c,t+12));[chunk(c,x,g,.95,i*50,i) for i,(x,g,a) in enumerate(CH) if x not in(860,1000,1160)]
     pp(c,'t1',t,700,1010,1.42,KEN[1],1,curious=.5,focus=(0.,(1.6,.4,.7)),head=(0.,(.9,.3,-.05),(1.6,.3,.04),(2.,.3,-.03),(2.4,.3,.04),(2.8,.3,-.03),(3.2,.3,.03)),arm=((60,-50),(.4,.45,(46,-146)),(1.4,.4,(60,-60)),(B+.4,.5,(96,-110))),hold=lambda c,h1,h2:chunk(c,h1[0]+4,h1[1]-8,1.,0,0) if t<1.1 else None);pp(c,'t2',t,1240,1010,1.4,KEN[2],-1,curious=.9,awe=(0.,(1.,.5,.4),(B,.4,0.)),lean=(.02,(.6,.5,.10)),arm=((50,-40),(B+.8,.4,(80,-110))))
     T_(c,'TWO MEN REPORTEDLY TASTED IT',t-.2 if T<b else -1,70);label(c,'MUTTON?',700,330,T-wd(44,'mutton')+.1,72);label(c,'VENISON?',1240,330,T-wd(44,'venison')+.1,72,bg=YE);rl(c)
 @shot(v(45)-.2)
@@ -105,7 +115,7 @@ def labo5(c,t,T):
 def mic5(c,x,g,s):G(c,x,g,s);rect(c,-50,-12,100,12,'3A4058');c.drawPath(tube([(24,-10),(46,-70),(8,-128)],[10,10,9],14),pt('E9EEF2'));c.save();c.translate(-6,-96);c.rotate(-24);rr(c,-14,-66,28,112,6,pt('E9EEF2'));rr(c,-10,-96,20,34,5,pt('3A4058'));c.restore();rect(c,-40,-34,66,7,'3A4058');c.restore()
 @shot(v(53)-.2)
 def grow5(c,t,T):
-    b=wd(53,'and waited')-.1;e=v(54)-.1;f=v(55)-.1;B=e-T+t;lab5(c,t+4);k=sum(sm((T-e-.55*i)/.45) for i in range(3))/3;pp(c,'re6',t,420,1010,1.42,IND[2],1,shade=False,focus=.5,smile=(.2,(B+.3,.4,.8)),joy=(0.,(B+.6,.4,.6)),lean=(.10,(B,.5,.16)),gaze=(1,.5),arm=((104,-84),(1.7,.5,(50,-50)),(B+.5,.5,(80,-100))),hold=lambda c,h1,h2:(c.drawPath(tube([(h1[0]-6,h1[1]-34),(h1[0]+22,h1[1]+26)],[7,3],4),pt('C98A8A')),) if t<1.8 else None);table(c,350,1660,830,1040,'7E8A98');petri(c,800,811,24,k);lens(c,1230,540,265,lambda c:(rect(c,940,250,600,600,'B8C6CC'),petri(c,1230,550,232,k)),back((t-.7)/.35));label(c,'THE DISH, ENLARGED',1230,850,t-1.1,46)
+    b=wd(53,'and waited')-.1;e=v(54)-.1;f=v(55)-.1;B=e-T+t;lab5(c,t+5.8);k=sum(sm((T-e-.55*i)/.45) for i in range(3))/3;pp(c,'re6',t,600,1010,1.42,IND[2],1,shade=False,focus=.5,smile=(.2,(B+.3,.4,.8)),joy=(0.,(B+.6,.4,.6)),lean=(.10,(B,.5,.16)),gaze=(1,.5),arm=((104,-84),(1.7,.5,(50,-50)),(B+.5,.5,(80,-100))),hold=lambda c,h1,h2:(c.drawPath(tube([(h1[0]-6,h1[1]-34),(h1[0]+22,h1[1]+26)],[7,3],4),pt('C98A8A')),) if t<1.8 else None);table(c,540,1500,830,1040,'7E8A98');mic5(c,860,818,.9);petri(c,755,811,24,k);lens(c,1260,540,265,lambda c:(rect(c,970,250,600,600,'B8C6CC'),petri(c,1260,550,232,k)),back((t-.7)/.35));label(c,'THE DISH, ENLARGED',1260,850,t-1.1,46)
     T_(c,'A DISH MADE FOR GROWING THINGS',t-.2 if T<b else -1,66);T_(c,'WAITING…',T-b if T<e else -1,80);T_(c,'THE PARTICLES START TO GROW',T-e if T<f else -1,70,bg=YE);T_(c,'THEY ARE LIVING MICROORGANISMS',T-f,68,bg=YE);rl(c)
 @shot(v(56)-.2)
 def alga5(c,t,T):

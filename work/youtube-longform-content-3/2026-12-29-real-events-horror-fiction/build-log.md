@@ -58,3 +58,16 @@
 No person has listened to these names in our voice yet.
 
 The label in the museum drawer read "Beychimo", according to a search result from the University of Alaska Museum. Lui opened the museum's page and confirmed it.
+
+## Version 4, after the owner declined version 3
+
+| Step | Start | End | Notes |
+|---|---|---|---|
+| Waiting for the owner and Lui | 19:08 | 20:13 | counted apart; S-616 went on in the meantime |
+| Drawings, new pose, new rules, new music | 20:13 | 20:25 | 15 scenes |
+| Changed scenes and sound made | 20:25 | 20:30 | |
+| First check stopped, two scenes made again | 20:33 | 20:49 | two men had the clothes of somebody in the scene before |
+| Full check of the final file | 20:49 | 21:05 | S-616 was worked on at the same time |
+| Looking, lists, package | 21:05 | 21:20 | |
+
+**What went wrong:** the four points of the owner were all visible in version 3, and the checklist didn't ask for them. New since version 4: rules for a tool in a pot and for legs of seated people, and a script that lists everybody who changes place between scenes.

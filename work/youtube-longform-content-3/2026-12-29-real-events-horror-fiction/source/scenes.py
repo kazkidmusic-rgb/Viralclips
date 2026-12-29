@@ -8,4 +8,7 @@ a=rel('aboard3',wd(74,'and took')-.1);N['aboard3']=[dict(rule='touch',object='ru
 f=rel('five1',wd(98,'and people')-.1);N['five1']=[dict(rule='touch',object='coin',on='hand',person='man',**{'from':f+x,'until':f+y}) for x,y in((.1,1.0),(2.4,3.3))]
 w=rel('two1',wd(99,'but they')-.1);N['two1']=[dict(rule='support',object='wagon',on='ground',person='man',**{'from':w+.1,'until':'end'})]
 N['filming']=[dict(rule='touch',object='boom',on='hand',person='sound',**{'from':.1,'until':'end'})]
+N['stop1']=[dict(rule='touch',object='boom',on='hand',person='sound',**{'from':.1,'until':'end'})]
+N['soap6']=[dict(rule='into',object='stick',on='liquid',**{'from':0,'until':'end'})]
+for n in('fam2','spring2'):N[n]=[dict(rule='seated',object='seated',on='floor',**{'from':0,'until':'end'})]
 json.dump(N,open('scenes.json','w'),indent=1)

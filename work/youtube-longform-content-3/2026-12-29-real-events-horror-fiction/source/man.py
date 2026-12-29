@@ -22,13 +22,15 @@ class Man:
     def wx(s,l):return s.x0+s.flip*s.s*l
     def gy(s,l):return s.g(s.wx(l))/s.s
     def fr(s,t):
-        P=dict(lean=.05,head=0.,arm=None,arm2=None,crouch=0.,hat=0.,blink=0.,gaze=(1,0),jump=0.);P.update(s.pose(t));X=s.d(t);v=(s.d(t+.02)-s.d(t-.02))/.04;m=min(1,abs(v)/160);ft=[]
+        P=dict(lean=.05,head=0.,arm=None,arm2=None,crouch=0.,hat=0.,sit=0.,blink=0.,gaze=(1,0),jump=0.);P.update(s.pose(t));X=s.d(t);v=(s.d(t+.02)-s.d(t-.02))/.04;m=min(1,abs(v)/160);ft=[]
         for k in(0,1):
             x,l,a=foot(X,k)
             if s.still:x=X+(x-X)*.42;l=a=0.          # someone who stands still stands, instead of stopping in the middle of a step
             ft.append((np.array([x-X,s.gy(x)-l-P['jump']-15]),a))
         base=(s.gy(X-45)+s.gy(X+45))/2;low=max(q[0][1] for q in ft);y=min(base-15,low)-HH-P['jump']+P['crouch']*78+4*sin(4*pi*X/LC+.6)*m+1.2*sin(t*2.1)
-        slope=(s.gy(X+60)-s.gy(X-60))/120;le=P['lean']+.07*m-.25*slope;hip=np.array([-P['crouch']*26,y]);R=rot(le);nk=hip+R@np.array([2,-112.]);return dict(P=P,X=X,m=m,ft=ft,hip=hip,le=le,R=R,nk=nk,ha=P['head']+.02*sin(t*1.6),t=t)
+        slope=(s.gy(X+60)-s.gy(X-60))/120;le=P['lean']+.07*m-.25*slope;hip=np.array([-P['crouch']*26,y])
+        if P['sit']:hip=np.array([-88.,s.gy(X)-106.]);ft=[(np.array([(8.,-8.)[k],s.gy(X)-15.]),0.) for k in(0,1)]          # on a chair: thighs level, shins upright, both feet on the floor
+        R=rot(le);nk=hip+R@np.array([2,-112.]);return dict(P=P,X=X,m=m,ft=ft,hip=hip,le=le,R=R,nk=nk,ha=P['head']+.02*sin(t*1.6),t=t)
     def roots(s,f):
         R=rot(f['ha']+f['le']*.35);r=f['nk']+(R@np.stack([-27-abs(s.off)*2,-46+s.off*6],0)).T;d=(R@np.stack([-np.ones(s.n),.25+s.off*.3],0)).T;r=r+np.array([f['X'],0]);return r,d
     def step(s,dt):
@@ -86,7 +88,8 @@ def draw(c,f,d,bare=False,hold=None):
         if zg('tear')>0:rip(c,B(12,-38),f['R']@np.array([.5,1.]),14,8,dk(K['jac'],.55),zg('tear'))
         if zg('patch')>0:P_=[tuple(B(*q)) for q in((2,-36),(20,-34),(19,-14),(3,-16))];c.drawPath(poly(P_),pt(lt(K['jac'],.28)));c.drawPath(poly(P_),ln('E9DFC6',1.6,.7))
         if zg('snow')>0:c.drawPath(tube([B(-14,-114),B(2,-116),B(16,-112)],[6,8*zg('snow'),5],12),pt(SNO))
-    if K.get('skirt'):q_=[f['ft'][k][0][0] if hasattr(f['ft'][k][0],'__len__') else f['ft'][k][0] for k in(0,1)];l_,r_=min(min(q_)-34,hip[0]-54),max(max(q_)+44,hip[0]+58);fill(c,smooth([tuple(hip+np.array(q)) for q in((-25,-14),(25,-14),(46,50))]+[(r_,hip[1]+150),(lerp(l_,r_,.6),hip[1]+158),(lerp(l_,r_,.4),hip[1]+158),(l_,hip[1]+150)]+[tuple(hip+np.array((-44,50)))],80),K['skirt'],9,.24,light=L)
+    if K.get('skirt') and P['sit']:fill(c,smooth([tuple(hip+np.array(q)) for q in((-26,-16),(20,-24),(72,-22),(104,-8),(112,44),(106,76),(66,78),(62,34),(20,26),(-26,24))],80),K['skirt'],9,.24,light=L)
+    elif K.get('skirt'):q_=[f['ft'][k][0][0] if hasattr(f['ft'][k][0],'__len__') else f['ft'][k][0] for k in(0,1)];l_,r_=min(min(q_)-34,hip[0]-54),max(max(q_)+44,hip[0]+58);fill(c,smooth([tuple(hip+np.array(q)) for q in((-25,-14),(25,-14),(46,50))]+[(r_,hip[1]+150),(lerp(l_,r_,.6),hip[1]+158),(lerp(l_,r_,.4),hip[1]+158),(l_,hip[1]+150)]+[tuple(hip+np.array((-44,50)))],80),K['skirt'],9,.24,light=L)
     tor=smooth([tuple(B(*q)) for q in(((-20,-116),(17,-115),(33,-88),(32,-50),(29,-10),(28,14),(-25,14),(-26,-20),(-29,-60),(-29,-98)) if K['man'] else ((-14,-114),(12,-112),(25,-84),(26,-50),(23,-10),(26,14),(-24,14),(-22,-20),(-24,-60),(-22,-96)))],90)
     c.drawPath(tube([B(0,-104),f['nk']+np.array([6,-8])],[13,12],8),pt(dk(K['skin'],.15)));fill(c,tor,K['jac'],9,.22,light=L,extra=lambda c:[c.drawPath(poly([tuple(B(*q)) for q in((-40,-2),(40,-2))],False),ln(K['jac2'],5)),c.drawPath(poly([tuple(B(*q)) for q in((21,-120),(23,30))],False),ln(K['jac2'],4))]+([torw(c)] if Z else []))
     if not K.get('nopack'):c.drawPath(poly(spline([B(-13,-112),B(6,-106),B(8,-80),B(-12,-40)],20),False),ln(dk(K['pack'],.35),8))

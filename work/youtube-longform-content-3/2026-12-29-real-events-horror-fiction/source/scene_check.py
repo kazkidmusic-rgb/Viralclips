@@ -68,6 +68,25 @@ def touch(k,r,ts):
             p=group(F,r['person']);h=next((box(q)[3]-box(q)[1] for i,q in p.items() if no(i)==no(a)),None) or tall(F,r['person']);b=next(v for q,v in B.items() if no(q)==no(a));g=float(far(~m)[b].min())/h;worst=max(worst,g)
             if g>AIR:bad.append((t,f'{a} is {g*h:.0f} px ({g:.1%} of a person) away from {r["on"]}'))
     return bad,f'largest distance {worst:.1%} of a person'
+def into(k,r,ts):
+    """a tool that goes INTO a pot: its lowest point lies on the liquid, inside the rim, and never comes out through the wall"""
+    from scipy.ndimage import binary_dilation as grow
+    bad=[];d=0
+    for t in ts:
+        F=full(k,t);marks(k,t,F,r['object'],r['on']);B=grow(np.logical_or.reduce(list(group(F,r['on']).values())),iterations=5)
+        for n,m in group(F,r['object']).items():
+            y=np.where(m.any(1))[0][-1];e=np.zeros_like(m);e[y-3:y+1]=m[y-3:y+1];o=int((e&~B).sum());d=max(d,o)
+            if o:bad.append((t,f'the low end of {n} is not inside {r["on"]} ({o} px outside)'))
+    return bad,'the low end is always inside the rim'
+def seated(k,r,ts):
+    """somebody on a chair is a whole person: the legs are there and reach the floor"""
+    bad=[];n_=0
+    for t in ts:
+        F=full(k,t);marks(k,t,F,r['object'],r['on']);y0=box(np.logical_or.reduce(list(group(F,r['on']).values())))[1]
+        for n,m in group(F,r['object']).items():
+            b=box(m);h=b[3]-b[1];n_+=1;leg=m[int(y0-.18*h):int(y0-.04*h)].any(1)
+            if abs(b[3]-y0)>.06*h or not leg.all():bad.append((t,f'{n}: the legs stop {y0-b[3]} px above the floor'))
+    return bad,f'legs down to the floor, {n_} times measured'
 def front(k,r,ts):
     """what stands in front is not covered by what is behind it"""
     bad=[];o=0
@@ -77,7 +96,7 @@ def front(k,r,ts):
         o+=1;f=(seen(k,t,r['front'],r.get('ignore',[]))&x).sum()/x.sum()
         if f<SEEN:bad.append((t,f'{r["behind"]} covers {r["front"]}: {f:.0%} of the shared part is visible'))
     return bad,f'they share a place at {o} moments'
-NEED=dict(support=('object','on','person'),door=('opening','through'),touch=('object','on','person'),front=('front','behind'))
+NEED=dict(seated=('object','on'),into=('object','on'),support=('object','on','person'),door=('opening','through'),touch=('object','on','person'),front=('front','behind'))
 num=lambda x:isinstance(x,(int,float)) and not isinstance(x,bool) and math.isfinite(x)
 word=lambda x:isinstance(x,str) and len(x.strip())>=8
 def plan(r,D,step):

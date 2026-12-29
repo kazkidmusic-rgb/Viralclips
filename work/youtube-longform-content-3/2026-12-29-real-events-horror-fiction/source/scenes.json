@@ -9,10 +9,16 @@
    "until": "end"
   }
  ],
- "stop1": {
-  "none": "no measured support or grip in this scene; checked by eye only",
-  "looked": "Claude looked at enlarged stills and the overview of the export"
- },
+ "stop1": [
+  {
+   "rule": "touch",
+   "object": "boom",
+   "on": "hand",
+   "person": "sound",
+   "from": 0.1,
+   "until": "end"
+  }
+ ],
  "number1": {
   "none": "no measured support or grip in this scene; checked by eye only",
   "looked": "Claude looked at enlarged stills and the overview of the export"
@@ -149,10 +155,15 @@
   "none": "no measured support or grip in this scene; checked by eye only",
   "looked": "Claude looked at enlarged stills and the overview of the export"
  },
- "soap6": {
-  "none": "no measured support or grip in this scene; checked by eye only",
-  "looked": "Claude looked at enlarged stills and the overview of the export"
- },
+ "soap6": [
+  {
+   "rule": "into",
+   "object": "stick",
+   "on": "liquid",
+   "from": 0,
+   "until": "end"
+  }
+ ],
  "meat6": {
   "none": "no measured support or grip in this scene; checked by eye only",
   "looked": "Claude looked at enlarged stills and the overview of the export"
@@ -285,10 +296,15 @@
   "none": "no measured support or grip in this scene; checked by eye only",
   "looked": "Claude looked at enlarged stills and the overview of the export"
  },
- "fam2": {
-  "none": "no measured support or grip in this scene; checked by eye only",
-  "looked": "Claude looked at enlarged stills and the overview of the export"
- },
+ "fam2": [
+  {
+   "rule": "seated",
+   "object": "seated",
+   "on": "floor",
+   "from": 0,
+   "until": "end"
+  }
+ ],
  "train2": {
   "none": "no measured support or grip in this scene; checked by eye only",
   "looked": "Claude looked at enlarged stills and the overview of the export"
@@ -309,10 +325,15 @@
   "none": "no measured support or grip in this scene; checked by eye only",
   "looked": "Claude looked at enlarged stills and the overview of the export"
  },
- "spring2": {
-  "none": "no measured support or grip in this scene; checked by eye only",
-  "looked": "Claude looked at enlarged stills and the overview of the export"
- },
+ "spring2": [
+  {
+   "rule": "seated",
+   "object": "seated",
+   "on": "floor",
+   "from": 0,
+   "until": "end"
+  }
+ ],
  "card1": {
   "none": "no measured support or grip in this scene; checked by eye only",
   "looked": "Claude looked at enlarged stills and the overview of the export"
