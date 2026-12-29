@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "folder": "2026-12-29-real-events-horror-fiction",
+ "key": "e5f499cda94d9aff",
+ "approved": {
+  "key": "e5f499cda94d9aff",
+  "yes": "8185924549",
+  "at": "2026-12-29T12:45:48Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "# 10 Real Events That Feel Like Horror Fiction\n\n**Project:** Youtube longform content  \n**Feature:** Top10Flipbook content research\n\n**Story:** As a Top10Flipbook viewer, I want ten documented eerie events told through their evidence and reveals so I can experience suspense while understanding what actually happened.\n\n**Acceptance criteria**\n- Ten distinct real incidents with credible direct records, concrete scenes, source-to-claim crosswalk and clearly labeled uncertainty. Screen actual earlier longform and Shorts scripts for semantic repeats and record exclusions and replacements.\n- Replace weak NYC odor, Utah and Anchorage leads. Avoid repetitive illness cases, graphic reconstruction, invented dialogue or emotions. Distinguish testimony, theories and established facts.\n- Deliver a natural English 10–12-minute narration, metric units with original units in source notes, storyboard, description and chapters, distinct title and thumbnail concept.\n- Include commercial photo permissions and credits per image or label original art explicitly. Check facts and narrative alignment before independent Lui review.\n- Content and production require separate formal owner decisions. No video production or publication under this draft.\n\n**Size:** L\n\n**Tasks**\n- T1 · Work — research and overlap-screen ten incidents, document sources and exclusions.\n- T2 · Work — write narration and supporting content after formal story approval.\n- T3 · Lui — independently review content for the owner's decision.\n\n**Status:** Draft awaiting formal approval. [Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185635927). No other selected subjects drafted yet.",
+ "parts": {
+  "title": "Acceptance criteria",
+  "story": "As a Top10Flipbook viewer, I want ten documented eerie events told through their evidence and reveals so I can experience suspense while understanding what actually happened.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "# 10 Real Events That Feel Like Horror Fiction",
+   "**Project:** Youtube longform content",
+   "**Feature:** Top10Flipbook content research",
+   "- Ten distinct real incidents with credible direct records, concrete scenes, source-to-claim crosswalk and clearly labeled uncertainty. Screen actual earlier longform and Shorts scripts for semantic repeats and record exclusions and replacements.",
+   "- Replace weak NYC odor, Utah and Anchorage leads. Avoid repetitive illness cases, graphic reconstruction, invented dialogue or emotions. Distinguish testimony, theories and established facts.",
+   "- Deliver a natural English 10–12-minute narration, metric units with original units in source notes, storyboard, description and chapters, distinct title and thumbnail concept.",
+   "- Include commercial photo permissions and credits per image or label original art explicitly. Check facts and narrative alignment before independent Lui review.",
+   "- Content and production require separate formal owner decisions. No video production or publication under this draft.",
+   "**Size:** L",
+   "**Tasks**",
+   "- T1 · Work — research and overlap-screen ten incidents, document sources and exclusions.",
+   "- T2 · Work — write narration and supporting content after formal story approval.",
+   "- T3 · Lui — independently review content for the owner's decision.",
+   "**Status:** Draft awaiting formal approval. [Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185635927). No other selected subjects drafted yet."
+  ]
+ }
+}
