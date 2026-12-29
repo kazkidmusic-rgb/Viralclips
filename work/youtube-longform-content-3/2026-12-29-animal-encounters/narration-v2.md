@@ -1,7 +1,7 @@
-# S-616 · Narration v1 (draft)
+# S-616 · Narration v2
 
-One line is one sentence. Facts come from sources-v3.md and Lui's review of 29 December (comment 8193751105).
-Number 3 waits for Work's evidence. Nothing here is approved for recording.
+One line is one sentence. Facts come from sources-v4.md and Lui's review of 29 December (comment 8193751105).
+Nothing here is approved for recording.
 
 ## Opening
 
@@ -18,8 +18,7 @@ But there was no road to it, and carrying beavers there on pack animals was a pr
 Then he thought of the parachutes that were left over from the war.
 A box made of willow wouldn't do, because a beaver could chew its way out too early.
 So he designed a wooden box that opened when it hit the ground.
-First he tested it with weights.
-Then he tested it with a beaver, again and again, and that beaver got a name, Geronimo.
+He tested it with weights, and then, again and again, with a beaver named Geronimo.
 When the real flights began, Geronimo went along to his new home, together with three females.
 Public radio in Idaho later reported that seventy-six beavers were dropped, and that all but one survived.
 
@@ -54,7 +53,7 @@ He was wearing a tracker, but the signal stopped, so nobody knows if he ever mad
 In June 2022, researchers on the island of Sumatra were following a wild orangutan named Rakus.
 One day, they saw a wound on his face.
 Three days later, he picked the leaves of a climbing plant, and started to chew them.
-Then he did something they hadn't expected.
+But he didn't just eat them.
 He put the juice on the wound, and he kept doing that for several minutes.
 After that, he covered the wound with the chewed leaves.
 Five days later, it had closed.
@@ -66,7 +65,7 @@ But they published it as the first evidence of a wild animal treating a wound th
 In May 2007, two humpback whales swam into San Francisco Bay, and kept going.
 They were a mother and her daughter, and people called them Delta and Dawn.
 Within a week, they were at the Port of Sacramento, about a hundred and thirty-three kilometers from the Golden Gate Bridge.
-That's fresh water, and as the days went by, their skin was getting worse.
+That's fresh water, and day by day, their skin was getting worse.
 Rescuers played sounds under water, and that didn't reliably move them.
 They tried water and boats, and they gave the whales antibiotics with a dart.
 Then, after eleven days, the two of them started moving back toward salt water, and their skin began to improve.
@@ -77,7 +76,6 @@ Everybody had tried to show them the way, and nobody can say for sure why they f
 
 In 1961, the Norwegian King's Guard came to Edinburgh to perform, and one of the officers visited the zoo.
 His name was Nils, and he couldn't help noticing how the king penguins walked.
-He didn't forget it.
 In 1972, he arranged for the guard to adopt a penguin as its mascot.
 The penguin was named Nils Olav, and that was the start of a remarkable career.
 Over the years, the mascot was promoted, and promoted again.
@@ -93,13 +91,22 @@ Then they put the mask on again, and went for a walk.
 The crows they'd caught started scolding right away, and they could tell that mask from other ones.
 But some of the noise came from crows that had never been caught at all.
 Young crows had learned it from their parents, and later they scolded the mask on their own.
-In one of those places, the researchers kept coming back for five years.
-By then, the scolding had doubled, and it had spread more than a kilometer from where it started.
+In one of those places, after five years, the scolding had doubled, and it had spread more than a kilometer from where it started.
 The mask had a bad name, even with birds it had never done anything to.
 
 ## 3. Hvaldimir
 
-[Waits for Work's evidence. About 130 words. Planned line: a tame white whale comes up to a fishing boat in Norway wearing a harness. What it says on the harness, who took it off, what was never proven, and a calm, honest ending.]
+In April 2019, fishermen off the coast of Norway had a visitor.
+It was a beluga, a white whale more than four meters long, and it wasn't afraid of them.
+Then they saw that it was wearing something.
+There was a harness around its body, and it looked as if a camera could be attached to it.
+On the buckle, there were three words, Equipment St. Petersburg.
+So where had it come from, and who had put that on?
+Newspapers started calling it a spy whale, but that has never been proven.
+In Norway, people gave it a name, Hvaldimir, from their word for whale, and Vladimir.
+For years, he kept turning up in towns along the coast, and he even reacted to hand signals.
+In 2024, he was found dead, and the police said an infection was the likely cause.
+The harness had told people where to look, but it never told them what he was for.
 
 ## 2. The Leopard Seal
 
@@ -111,7 +118,7 @@ The first ones were alive.
 Later on, she brought him dead ones.
 This went on over four days of diving.
 To him, it felt as if she was feeding him.
-Nobody can know what she really wanted, but he'd gone there to photograph a dangerous animal, and he came back with a story about being offered lunch.
+Nobody can know what she really wanted, but it sounds a lot like being offered lunch.
 
 ## 1. The Raccoon
 
@@ -144,10 +151,13 @@ These lines go a little further than the ledger, so each needs a yes, a source o
 | 10 | "a beaver could chew its way out too early" | The ledger says willow boxes risked this. Is that Heter's own reason? |
 | 9 | "concluded that Inky had let himself out" | Is that a fair summary of the manager's words? |
 | 8 | "Emperor penguins live in Antarctica" | General fact. It needs one source. |
+| 7 | "he didn't just eat them" | The ledger calls the turn "feeding became directed application". Did he eat from the plant too? |
 | 7 | "the first evidence of a wild animal treating a wound this way" | Follows the title of the Max Planck page. Is the wording exact enough? |
 | 6 | "a mother and her daughter" | The study says mother and female calf. |
 | 5 | "the name and the ranks pass from one bird to the next" | The succession is known, its dates aren't, so none are given. |
+| 3 | "the police said an infection was the likely cause" | New: not in the ledger. [CBS](https://www.cbsnews.com/news/russia-spy-whale-hvaldimir-cause-of-death) and [The Moscow Times](https://www.themoscowtimes.com/2024/10/04/russian-spy-whale-likely-died-of-infection-norwegian-police-a86581/pdf), seen as a search summary only. |
+| 3 | "from their word for whale, and Vladimir" | Same: search summary only. |
 | 2 | "it felt as if she was feeding him" | His view, not a fact. Is it in the interview? |
 | 1 | "to give it a way down" | Was that the purpose of the plank? |
 
-**Say aloud and check:** McCall, Heter, Napier, Rakus, Nils Olav, Nicklen. Left out on purpose, because they aren't confirmed: Suaq Balimbing, Egelien, Argilla, Yarrell, Benicia, Peka Peka.
+**Say aloud and check:** McCall, Heter, Napier, Rakus, Nils Olav, Hvaldimir, Nicklen. Left out on purpose, because they aren't confirmed: Suaq Balimbing, Egelien, Argilla, Yarrell, Benicia, Peka Peka.
