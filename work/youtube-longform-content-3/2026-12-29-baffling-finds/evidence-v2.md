@@ -31,3 +31,8 @@ The released hardware weighed about 2,630 kg in total. Individual object dimensi
 5. In 2019 he directed volunteers to a tidal cave.
 6. They found container remains and reported 23 complete handsets.
 The ship, exact storm year and number of containers remain unverified. Cave reported about 30 m deep. Use generic phone silhouettes without character artwork.
+
+## Batch 2
+Pigeon — [GCHQ, discovery and codebook paragraphs](https://www.gchq.gov.uk/information/pigeon-takes-secret-message-grave). David Martin found the skeleton in his Surrey chimney; a red canister held a message. GCHQ examined 27 five-letter groups. The pattern fits codebook encryption; without original materials the message remains unread. Find reported 2012, GCHQ account updated subsequently. No verified spoken names.
+Saddle Ridge — [PCGS, authentication announcement](https://www.pcgs.com/news/pcgs-certifies-10-million-gold-coins). In February 2013 a couple walking their California property found buried containers. Eight canisters held coins dated 1847–1894. David McCarthy inventoried them; PCGS certified 1,411 in 2014. Original owner unknown.
+Toronto — [Police statement reported by Global News](https://globalnews.ca/news/1857955/police-identify-builders-of-mysterious-toronto-tunnel/). A conservation officer found the chamber in January 2015. Police publicized it in February. Information received February 27 led to two men. Police verified their personal explanation and closed the case without criminal intent. No public threat. Avoid construction details. Five distinct steps are not yet established.
