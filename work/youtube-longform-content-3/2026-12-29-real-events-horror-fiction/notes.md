@@ -9,3 +9,6 @@
 ## S-614 · w-6ade9c delivery checkpoint
 
 Five review drafts committed to Video: narration-v1.md (ten sections, approximately 1,600 words), sources-v1.md (ten source passages and claim limits), overlap-v1.md (ten editorial comparisons), scenes-v1.md (30 illustrative shots), package-v1.md (title, thumbnail, estimated chapters, original drawing plan). Re-fetched all five and verified presence and section counts. Commits: 1c1f813, 81f661e, 2c94198, c720c84, 933935f, ac54094. The overlap review is editorial and requires a final check against new uploads. Chapters are estimates. Artwork and production remain unapproved. Next: Claude reviews the package; owner controls formal approval. No publication.
+
+## w-dd6216 · T3 revision
+Five v2 drafts committed through 2c306c9. Narration revised, source notes updated, overlap and scene/packaging notes supplemented. Remaining gaps include detailed scene dimensions and independent verification of newly suggested sources. Owner content decision required before production.
