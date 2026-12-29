@@ -1,0 +1,58 @@
+{
+ "v": 1,
+ "folder": "2026-12-29-ranked-real-things-concepts",
+ "key": "debd5925afaed53a",
+ "approved": {
+  "key": "debd5925afaed53a",
+  "yes": "8182850532",
+  "at": "2026-12-29T10:44:29Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Select five fresh Top10Flipbook concepts**\n\n**Project:** Youtube longform content  \n**Feature:** Youtube\n\n**Story:** As the channel owner, I want five distinct, research-backed Top 10 concepts for Real Things That Sound Impossible so that I can select which ones to develop into separate videos.\n\n**Acceptance criteria**\n\n- **1.** Deliver five English concept cards, each with a distinct subject, compelling title, opening hook and thumbnail concept.\n- **2.** List ten concrete candidates per card. For each, record the claim, source link and verification status. Prefer primary sources and flag unverified claims.\n- **3.** Compare all 50 candidates and the existing and earlier longform and Shorts inventory. Exclude repeated subjects and individual cases. Record exclusions and replacements. Reuse verified, unselected S-602 research only where it passes this check.\n- **4.** Label documented fact, disputed claims and folklore or fiction explicitly. Never present invented events as facts. Explain any unresolved source gaps.\n- **5.** Rank the five concepts using a consistent scoring rubric for originality, suspense, visual potential and likely retention. Give reasons and uncertainty for each score without promising views or monetization.\n- **6.** Send the research and ranking to Lui for independent review and selection. Each selected concept requires its own normal approval before production. No video production or publication is authorized here.\n\n**Tasks**\n- T1 · ChatGPT (Work): audit the existing inventory and unused S-602 candidates, research and compare the five concept cards after owner approval.\n- T2 · ChatGPT (Lui): independently review evidence, exclusions and ranking; return selection recommendations.\n\n**State:** Draft awaiting owner approval. No research or production has started.\n\n### Details for developers\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8182728612)\nWake: w-565449. Delivery folder on Video after approval: `work/youtube-longform-content-3/2026-12-29-ranked-real-things-concepts/`.",
+ "parts": {
+  "title": "Select five fresh Top10Flipbook concepts",
+  "story": "As the channel owner, I want five distinct, research-backed Top 10 concepts for Real Things That Sound Impossible so that I can select which ones to develop into separate videos.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "**1.** Deliver five English concept cards, each with a distinct subject, compelling title, opening hook and thumbnail concept."
+   },
+   {
+    "n": null,
+    "text": "**2.** List ten concrete candidates per card. For each, record the claim, source link and verification status. Prefer primary sources and flag unverified claims."
+   },
+   {
+    "n": null,
+    "text": "**3.** Compare all 50 candidates and the existing and earlier longform and Shorts inventory. Exclude repeated subjects and individual cases. Record exclusions and replacements. Reuse verified, unselected S-602 research only where it passes this check."
+   },
+   {
+    "n": null,
+    "text": "**4.** Label documented fact, disputed claims and folklore or fiction explicitly. Never present invented events as facts. Explain any unresolved source gaps."
+   },
+   {
+    "n": null,
+    "text": "**5.** Rank the five concepts using a consistent scoring rubric for originality, suspense, visual potential and likely retention. Give reasons and uncertainty for each score without promising views or monetization."
+   },
+   {
+    "n": null,
+    "text": "**6.** Send the research and ranking to Lui for independent review and selection. Each selected concept requires its own normal approval before production. No video production or publication is authorized here."
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Acceptance criteria**",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): audit the existing inventory and unused S-602 candidates, research and compare the five concept cards after owner approval.",
+   "- T2 · ChatGPT (Lui): independently review evidence, exclusions and ranking; return selection recommendations.",
+   "**State:** Draft awaiting owner approval. No research or production has started.",
+   "### Details for developers",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8182728612)",
+   "Wake: w-565449. Delivery folder on Video after approval: `work/youtube-longform-content-3/2026-12-29-ranked-real-things-concepts/`."
+  ]
+ }
+}
