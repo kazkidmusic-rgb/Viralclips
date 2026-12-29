@@ -18,3 +18,7 @@ Hvaldimir replaces Jack and Elwood in the selected ten. See [sources-v4.md](sour
 
 ## Script checkpoint
 Current set for review: narration-v3.md, package-v3.md, scenes-v2.md, sources-v4.md with sources-addendum-v1.md, comparison-v2.md with comparison-v3.md. Earlier open points about Shorts screening, Happy Feet dates and Elwood are closed. Open: pronunciation, moment 3 of S-615, and the owner's decision. Nothing is drawn or recorded.
+
+## Work pronunciation checkpoint
+
+[pronunciation-v1.md](pronunciation-v1.md) adds seven reading aids, evidence links, uncertainty and shorter fallback references for exact narration-v3. Audio was not played. Confirm spoken forms before recording or seek approval for shorter references. Script unchanged.
