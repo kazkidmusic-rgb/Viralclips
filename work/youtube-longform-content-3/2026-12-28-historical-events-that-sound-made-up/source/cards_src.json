@@ -28,17 +28,6 @@
   "crop": {},
   "kind": "REAL PHOTO"
  },
- "7": {
-  "file": "phsrc/7.img",
-  "place": "Example: a later patent model, from 1872",
-  "maker": "Missouri Historical Society",
-  "licence": "public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Patent_Model_Steam-Boiler_Furnace_Patented_By_Michael_A._Foster_-_DPLA_-_36129af1e22ff96a1c4ce6f689592ce1_(page_2).jpg",
-  "crop": {
-   "cy": 0.42
-  },
-  "kind": "REAL PHOTO"
- },
  "6": {
   "file": "phsrc/6.img",
   "place": "Mount Tambora, Indonesia, in 2011",
@@ -71,8 +60,8 @@
  "3": {
   "file": "phsrc/3.img",
   "place": "Boston, January 1919",
-  "maker": "Boston Public Library",
-  "licence": "public domain",
+  "maker": "Globe Newspaper Co., Boston Public Library",
+  "licence": "no known restrictions",
   "source": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
   "crop": {
    "cy": 0.45
@@ -87,14 +76,5 @@
   "source": "https://commons.wikimedia.org/wiki/File:San_Juan_Island_NHP_Eng_Camp.JPG",
   "crop": {},
   "kind": "REAL PHOTO"
- },
- "1": {
-  "file": "phsrc/1.img",
-  "place": "Carrington’s own drawing of the sun, 1859",
-  "maker": "Richard Carrington",
-  "licence": "public domain",
-  "source": "https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg",
-  "crop": {},
-  "kind": "OLD DRAWING"
  }
 }

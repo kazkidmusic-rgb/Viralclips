@@ -19,10 +19,10 @@ def tankup(c,t,T):
     label(c,'BOSTON · JANUARY 15, 1919',800,110,t-.2 if u<0 else -1,68);label(c,'THE TANK BREAKS',800,110,u,76,bg=YE);label(c,'OUR OWN RECONSTRUCTION',1600,1010,u-.3,38)
 @shot(v(68)-.2)
 def howbig(c,t,T):
-    b=wd(68,'and held')-.1;city19(c,t+7);gulls(c,t,4,150);rect(c,-20,900,1960,300,'8A8580');[pp(c,'sm%d'%i,t,590+i*64,936,.2,q,1 if i else -1,shade=False) for i,q in enumerate((WRK,W2))];y0=900;k=sm((T-wd(68,'fifty'))/.9);X=500-20
+    b=wd(68,'and held')-.1;dots(c,'35506E','3D5A7A',t);rect(c,-20,900,1960,300,'2A405A');tank(c,1150,900,.2);label(c,'DIAGRAM: BEFORE THE RUPTURE',800,110,9,64);[pp(c,'sm%d'%i,t,470+i*64,904,.2,q,1 if i else -1,shade=False) for i,q in enumerate((WRK,W2))];y0=900;k=sm((T-wd(68,'fifty'))/.9);X=500-20
     if k>0:c.drawLine(740,y0,740,y0-660*k,ln(RD,10));[c.drawLine(715,z,765,z,ln(RD,10)) for z in(y0,y0-660*k)];label(c,'50 FEET',480,430,T-wd(68,'fifty')-.5,84,bg=YE)
     label(c,'2.3 MILLION GALLONS',1150,560,T-b,74);label(c,'OF MOLASSES',1150,670,T-wd(68,'of molasses')+.1,74,bg=YE)
-    label(c,'PEOPLE',622,1010,t-.7,42)
+    label(c,'PEOPLE',502,965,t-.7,42)
 @shot(v(69)-.2)
 def rush(c,t,T):
     b=v(70)-.1;k=sm((t-.2)/3.6);city19(c,t,.3,False);rect(c,-20,900,1960,300,'8A8580');g=np.random.default_rng(3);[G(c,1150+a,900-0,1.,r) or (c.drawPath(poly([(-60,0),(60,-6),(66,-90),(-50,-84)]),pt('6E7686')),c.restore()) for a,r in((-330,-14),(-90,8),(150,-6),(360,16))]
@@ -47,7 +47,7 @@ def helpers(c,t,T):
 @shot(v(73)-.2)
 def sticky(c,t,T):
     b=wd(74,'used water')-.2;B=b-T+t;k=sm((T-b)/3.);wreck(c,t,1-.75*k)
-    if T<b:[pp(c,'wk%d'%i,t,x,1010,1.36,{**q,'mud':MOL,'wear':dict(dirt=lambda t:clamp01(.55+.09*t))},f,focus=.7,sad=.3,lean=((.05,(.6+i*.3,.5,.22),(1.5+i*.3,.5,.05),(2.6+i*.3,.5,.22))),arm=((90,-30),(1.5+i*.3,.5,(80,-90)),(2.6+i*.3,.5,(96,-20))),hold=shovel) for i,(x,q,f) in enumerate(((560,WRK,1),(1300,cl('5A6A7A','33383E','4A3226','E9B592',hk='cap',hat='3A3E4A'),-1)))];label(c,'THE SYRUP MAKES CLEARING HARD',800,110,t-.2,62)
+    if T<b:[pp(c,'wk%d'%i,t,x,1010,1.36,{**q,'mud':MOL,'wear':dict(dirt=lambda t:clamp01(.55+.09*t))},f,focus=.7,sad=.3,lean=((.05,(.6+i*.3,.5,.22),(1.5+i*.3,.5,.05),(2.6+i*.3,.5,.22))),arm=((90,-26),(1.5+i*.3,.5,(72,-44)),(2.6+i*.3,.5,(94,-22))),hold=shovel) for i,(x,q,f) in enumerate(((560,WRK,1),(1300,cl('5A6A7A','33383E','4A3226','E9B592',hk='cap',hat='3A3E4A'),-1)))];[c.drawPath(poly([(x0+dx-w,y+q),(x0+dx+w,y-q),(x0+dx+w+4,y+15-q),(x0+dx-w+4,y+15+q)]),pt(h)) for x0 in(850,1010) for dx,y,w,q,h in((0,930,66,8,'9A6A42'),(14,908,50,-14,'7F5434'),(-6,890,38,10,'B07C4E'))];label(c,'THE SYRUP MAKES CLEARING HARD',800,110,t-.2,62)
     else:
         u=T-b;pp(c,'ho',u,420,1010,1.4,{**WRK,'mud':MOL,'wear':dict(dirt=.95)},1,focus=.8,hold=hose,arm=((96,-60),));label(c,'WATER FROM THE HARBOR HELPS',800,110,u,64,bg=YE)
 def shovel(c,h1,h2):a=np.array(h1,float);c.drawPath(tube([(a[0]-54,a[1]-60),(a[0]+60,a[1]+70)],[5,5],4),pt('A8703E'));c.drawPath(poly([(a[0]+48,a[1]+76),(a[0]+76,a[1]+52),(a[0]+104,a[1]+104),(a[0]+84,a[1]+120)]),pt('8E99A8'))
@@ -107,7 +107,7 @@ def warship(c,x,y,s,t,k='uk'):
 def soldiers(c,t,key,n,x0,dx,g,s,f,cols,**p):[pp(c,f'{key}{i}',t,x0+i*dx,g+(i%2)*10,s,cols[i%len(cols)],f,focus=.6,**p) for i in range(n)]
 @shot(v(86)-.2)
 def pickett(c,t,T):
-    b=wd(86,'and British')-.1;B=b-T+t;bay(c,t);k=sm((T-b)/2.2);k>0 and [warship(c,lerp(2300+i*500,1080+i*480,k),660+i*24,.72,t) for i in range(2)];soldiers(c,t,'us',5,-900,170,1000,1.02,1,(USA,USB),w=(0,1050/1.02,.1,3.8));flag(c,1150,540,1.9,t);label(c,'CAPTAIN PICKETT LANDS',800,110,t-.2 if T<wd(86,'with sixty') else -1,68);label(c,'WITH 64 SOLDIERS',800,110,T-wd(86,'with sixty') if T<b else -1,74,bg=YE);label(c,'BRITISH WARSHIPS COME CLOSE',800,110,T-b,64)
+    b=wd(86,'and British')-.1;B=b-T+t;bay(c,t);k=sm((T-b)/2.2);k>0 and [warship(c,lerp(2200+i*400,(1430,1760)[i],k),(590,628)[i],(.34,.42)[i],t) for i in range(2)];soldiers(c,t,'us',5,-900,170,1000,1.02,1,(USA,USB),w=(0,1050/1.02,.1,3.8));flag(c,1020,560,1.5,t);label(c,'CAPTAIN PICKETT LANDS',800,110,t-.2 if T<wd(86,'with sixty') else -1,68);label(c,'WITH 64 SOLDIERS',800,110,T-wd(86,'with sixty') if T<b else -1,74,bg=YE);label(c,'BRITISH WARSHIPS COME CLOSE',800,110,T-b,64)
 @shot(v(87)-.2)
 def baynes(c,t,T):
     sky(c,[(0,'8FCFE6'),(420,'E6F1EC')]);clouds(c,t,8,130,n=3);rect(c,-20,560,1960,130,'4F96B8');wavy(c,580,'6E9E6A',18,.004,.6);rect(c,-20,680,1960,16,'E8C27A');[rect(c,i*150,690,16,110,'F4EFE0') for i in range(14)];rect(c,-20,796,1960,400,'A8784E');[c.drawLine(-20,840+i*52,1940,840+i*52,ln('8A5E3C',6)) for i in range(5)];rect(c,250,-20,40,830,'7A5A3E');B=wd(87,'refused')-T+t
@@ -137,12 +137,12 @@ def boston(c,t,T):
     b=wd(93,'found the')-.1;B=b-T+t;toff(c,t);pp(c,'t1',t,560,1010,1.46,TEL[0],1,shade=False,focus=.5,curious=(0.,(B+.4,.4,1.)),awe=(0.,(B+2.,.4,.5)),head=(0.,(1.2,.4,.09),(2.6,.4,-.04),(4.,.4,.08),(5.2,.4,0.)),arm=((116,-50),(.8,.2,(110,-62)),(1.2,.2,(116,-50)),(1.8,.2,(108,-66)),(2.2,.2,(116,-50)),(3.,.2,(108,-66)),(3.4,.2,(116,-50)),(B+.4,.3,(80,-90)),(B+1.6,.3,(116,-50)),(B+3.2,.3,(70,-140))));table(c,640,1300,800,1010);tele(c,860,788,1.,t,1.,sm((T-b)/.4));k=sm((T-b)/.5);c.drawPath(poly([(1000+q*12,772+(13*sin(q*1.1+t*9)*k*sin(pi*q/23))) for q in range(24)]+[(1300,740),(1340,640),(1360,300),(1366,-10)],False),ln('8E99A8',5))
     label(c,'BOSTON · SEPTEMBER 2, 1859',800,110,t-.2 if T<b else -1,64);label(c,'THE LINE WON’T BEHAVE',800,110,T-b,72,bg=YE);recon(c,t-.8,1560,1010)
 def scope(c):
-    """the telescope throws the picture of the sun on a card at its low end, so nobody looks into it"""
-    [c.drawLine(930,680,930+q,1010,ln('5B3A2A',13)) for q in(-90,0,90)];G(c,930,650,1.,-31);c.drawLine(-190,30,-290,30,ln('5B3A2A',7));rr(c,-160,-26,330,52,10,pt('C9973E'));rr(c,160,-34,60,68,8,pt('A8782E'));rr(c,-200,-16,44,32,6,pt('5B3A2A'));rr(c,-300,-74,14,148,4,pt('FFF6E0'));c.drawPath(ell(-286,0,5,34),pt('FFD23F'));c.restore()
+    """the telescope throws the picture of the sun on a coated glass plate on a stand at its low end, so nobody looks into it"""
+    [c.drawLine(930,680,930+q,1010,ln('5B3A2A',13)) for q in(-90,0,90)];G(c,930,650,1.,-31);c.drawLine(-190,30,-290,30,ln('5B3A2A',7));rr(c,-160,-26,330,52,10,pt('C9973E'));rr(c,160,-34,60,68,8,pt('A8782E'));rr(c,-200,-16,44,32,6,pt('5B3A2A'));rr(c,-300,-74,14,148,4,pt('BFE0E6'));c.drawPath(ell(-286,0,5,34),pt('FFD23F'));c.restore();c.drawLine(708,866,708,1006,ln('5B3A2A',11));c.drawLine(664,1008,752,1008,ln('5B3A2A',11))
 @shot(v(94)-.2)
 def carr(c,t,T):
     b=wd(94,'after astronomer')-.1;d=wd(94,'who observed')-.1
-    if T<d:room(c,t,'3A3A5E','424268','3A2E30',850,170);window_(c,1130,200,420,460,lambda c:(rect(c,1100,180,480,500,'8FCFE6'),c.drawCircle(1370,380,64,pt('FFD23F'))));pp(c,'ca',t,526,1010,1.46,AST,1,curious=.8,arm=(56,-42),lean=.1,head=.16,gaze=(1,.5));scope(c);label(c,'THE CARRINGTON STORM',800,110,t-.2 if T<b else -1,72,bg=YE);label(c,'NAMED AFTER RICHARD CARRINGTON',800,110,T-b,62)
+    if T<d:room(c,t,'3A3A5E','424268','3A2E30',850,170);window_(c,1130,200,420,460,lambda c:(rect(c,1100,180,480,500,'8FCFE6'),c.drawCircle(1370,380,64,pt('FFD23F'))));pp(c,'ca',t,526,1010,1.46,AST,1,curious=.8,arm=(56,-42),lean=.1,head=.16,gaze=(1,.5));scope(c);label(c,'SIMPLIFIED RECONSTRUCTION',1600,1010,9,38);label(c,'THE CARRINGTON STORM',800,110,t-.2 if T<b else -1,72,bg=YE);label(c,'NAMED AFTER RICHARD CARRINGTON',800,110,T-b,62)
     else:u=T-d;c.drawPaint(pt('17103A'));stars(c,u,80);sunb(c,820,600,320+7*sin(u*2.6),t,sm((u-.3)/.9)*(1+.1*sin(u*2.1)));[c.drawCircle(1080+((u*230+i*83)%620),430-((u*230+i*83)%620)*.62+30*sin(i*2.4),6+i%3*2,pt('FFB04A',.8*(1-((u*230+i*83)%620)/620))) for i in range(9) if u>1.1];label(c,'AN ERUPTION ON THE SUN',800,110,u,70,bg=YE)
 @shot(v(95)-.2)
 def induced(c,t,T):

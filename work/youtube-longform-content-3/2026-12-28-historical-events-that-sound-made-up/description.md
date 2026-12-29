@@ -28,16 +28,16 @@ CHAPTERS
 People and scenes are our own drawings of what the sources describe. Papers and quotes in the drawings are in our own words. The voice is computer-made.
 
 PICTURES ON THE NUMBER CARDS (only cropped and resized)
-#10 Unknown, Library and Archives Canada, CC BY 2.0: https://commons.wikimedia.org/wiki/File:%E2%80%9CMammoth_Cheese,%E2%80%9D_a_very_large_wheel_of_cheese_made_in_Ingersoll,_Ontario_(39311929014).jpg
+#10 Unknown, Library and Archives Canada, CC BY 2.0: https://commons.wikimedia.org/wiki/File:%E2%80%9CMammoth_Cheese,%E2%80%9D_a_very_large_wheel_of_cheese_made_in_Ingersoll,_Ontario_(39311929014).jpg (James A. Crawford fonds, C-008564)
 #9 Luke Clennell, public domain: https://commons.wikimedia.org/wiki/File:Frost_Fair_of_1814_by_Luke_Clenell.jpg
 #8 John Manger, CSIRO, CC BY 3.0: https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10326_Emus.jpg
-#7 Missouri Historical Society, public domain: https://commons.wikimedia.org/wiki/File:Patent_Model_Steam-Boiler_Furnace_Patented_By_Michael_A._Foster_-_DPLA_-_36129af1e22ff96a1c4ce6f689592ce1_(page_2).jpg
+#7 Top10Flipbook, own drawing
 #6 Jialiang Gao, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:Caldera_Mt_Tambora_Sumbawa_Indonesia.jpg
 #5 NASA, public domain: https://commons.wikimedia.org/wiki/File:Skylab_(SL-4).jpg
 #4 Unknown, public domain: https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg
-#3 Boston Public Library, public domain: https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg
+#3 Globe Newspaper Co., Boston Public Library, no known restrictions: https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg and https://www.flickr.com/photos/boston_public_library/4901555337/
 #2 Chris Light, CC BY-SA 3.0: https://commons.wikimedia.org/wiki/File:San_Juan_Island_NHP_Eng_Camp.JPG
-#1 Richard Carrington, public domain: https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg
+#1 Top10Flipbook, own drawing
 Cropped photos keep their own licence. Licences: https://creativecommons.org/licenses/by/2.0/ , https://creativecommons.org/licenses/by/3.0/ , https://creativecommons.org/licenses/by-sa/3.0/
 
 SOURCES
@@ -64,6 +64,6 @@ SOURCES
 
 ## Files
 
-- Video: `video-v1.mp4`
-- Thumbnail: `thumbnail-v1.jpg`
-- English subtitles: `video-v1.srt`
+- Video: `video-v2.mp4`
+- Thumbnail: `thumbnail-v2.jpg`
+- English subtitles: `video-v2.srt`

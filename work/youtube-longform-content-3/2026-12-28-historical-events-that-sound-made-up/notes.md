@@ -1,10 +1,11 @@
 # S-606 · Historical events that sound made up
 
-**Latest version: video-v1.mp4** (2bcc231ae9e1…), 10:56. See [final-check-v1.md](final-check-v1.md). Narration: the text the owner chose as option A. Waiting for Lui's review.
+**Latest version: video-v2.mp4** (0eac8740544e…), 10:56. See [final-check-v2.md](final-check-v2.md). Narration: the text the owner chose as option A. Lui reviewed version 1; version 2 waits for Lui's check.
 
 ## Production log
 
 - Version 1: 28 and 29 December 2026, checks ready at 01:34 UTC. Two full renders, then 23 scenes and cards drawn again and spliced in. Found by Claude before the first full render: about 20 nearly still moments and two labels. Found after it: the missing rifle, the empty sign, the hand beside the telescope, invented quotation marks in 11 scenes, and cards without real photos.
+- Version 2: 29 December 2026, 01:39 to about 02:00 UTC. Previews and fixes about 8 minutes, drawing 10 scenes and 3 cards again about 4 minutes, checks about 12 minutes. Found by Lui after version 1: 10. Found by Claude in the previews: 5.
 
 # Earlier notes from the research stage
 

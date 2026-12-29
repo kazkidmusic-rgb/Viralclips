@@ -81,7 +81,7 @@ def tambora(c,t,T):
 def haze(c,t,T):
     b=wd(46,'reduced')-.1;d=wd(46,'contributed')-.1;k=sm((T-b)/1.4);c.drawPaint(pt(mixc('2B3E86','3A4470',k)));stars(c,t,50);R=1500;c.drawCircle(960,2230,R+260,pt('5C7AB8',.25));c.drawCircle(960,2230,R+120,pt('8FB4DC',.3));c.drawCircle(960,2230,R,pt('4F96C8'));c.save();c.clipPath(ell(960,2230,R),skia.ClipOp.kIntersect,True);[c.drawPath(ell(x,y,w,h),pt('7FB46A')) for x,y,w,h in((420,900,260,70),(1240,860,330,60),(860,1010,200,50))];c.restore()
     c.drawCircle(300,250,110,pt('FFD23F'));glow(c,300,250,280,'FFD23F',.4);[arrow(c,(430+i*40,300-i*20+20),(760+i*240,560+(-20,10,-10)[i]),YE,1,16) for i in range(3)];[arrow(c,(790+i*240,640),(810+i*250,760),YE,1,(16,16,16)[i]*(1-.6*k)) for i in range(3)]
-    e=sm((t-.2)/1.4);P9=[(960+(i-13)*78*e,612+abs((i-13)*e)**2*1.3+7*sin(t+i)) for i in range(27)];[c.drawPath(poly(spline(P9,90),False),ln('B9A694',z,.4*sm(t/.5))) for z in(62,34)] if e>.02 else None;label(c,'A HAZE HIGH IN THE AIR',1580,440,t-1.,52);label(c,'VOLCANIC MATERIAL SPREADS',800,110,t-.2 if T<b else -1,64);label(c,'LESS SUNLIGHT GETS THROUGH',800,110,T-b if T<d else -1,66);label(c,'IT HELPED COOL THE GROUND',800,110,T-d,66,bg=YE);label(c,'NOT TO SCALE',1720,1020,t-.6,38)
+    e=sm((t-.2)/1.4);P9=[(960+(i-13)*78*e,612+abs((i-13)*e)**2*1.3+7*sin(t+i)) for i in range(27)];[c.drawPath(poly(spline(P9,90),False),ln('B9A694',z,.4*sm(t/.5))) for z in(62,34)] if e>.02 else None;label(c,'A HAZE HIGH IN THE AIR',1580,440,t-1.,52);label(c,'VOLCANIC MATERIAL SPREADS',800,110,t-.2 if T<b else -1,64);label(c,'LESS SUNLIGHT GETS THROUGH',800,110,T-b if T<d else -1,66);label(c,'IT HELPED COOL THE GROUND',800,110,T-d,66,bg=YE);label(c,'SCHEMATIC · NOT TO SCALE',1640,1010,9,38)
 @shot(v(47)-.2)
 def varied(c,t,T):
     b=v(48)-.1;d=wd(48,'known as')-.1
@@ -99,13 +99,14 @@ def back79(c,t,T):
     b=v(50)-.1;d=v(51)-.1;space(c,t,60+t*1.2,-20);u=t/9.
     if T<b:skylab(c,700+330*u,420+90*u,1.25,-12+4*sin(t*.6));label(c,'JULY 11, 1979',800,110,t-.2 if T<wd(49,'space station') else -1,76);label(c,'SKYLAB COMES DOWN',800,110,T-wd(49,'space station'),76,bg=YE)
     else:skylab(c,760+20*(T-b),440,1.25,-8);label(c,'THE PLAN: STAY UP FOR YEARS',800,110,T-b,66)
+    label(c,'SCHEMATIC · NOT TO SCALE',1640,1010,9,38)
 @shot(v(51)-.2)
 def drag(c,t,T):
     b=wd(51,'and the planned')-.1;B=b-T+t
     if T<b:
-        c.drawPaint(pt('101A44'));stars(c,t,90);sunb(c,190,300,150,t);k=sm((t-1.)/2.);c.drawCircle(1200,700,250+70+60*k,pt('6BC0E0',.22));c.drawCircle(1200,700,250+34+30*k,pt('8FD6EE',.3));globe(c,1200,700,250,60,-10);r=lerp(410,352,k);a=t*.55-1.9;c.drawCircle(1200,700,410,ln_('FFFFFF',5,(16,16),.5));skylab(c,1200+r*cos(a),700+r*sin(a),.3,math.degrees(a)+90);[arrow(c,(360,300+i*70),(640+i*20,420+i*70),YE,sm((t-.4)/.6),14) for i in range(3)];label(c,'THE SUN GETS MORE ACTIVE',800,110,t-.2 if t<3.2 else -1,64);label(c,'THIN AIR SWELLS AND SLOWS SKYLAB',800,110,t-3.3 if t>3.3 else -1,58,bg=YE);label(c,'NOT TO SCALE',1720,1020,t-.6,38)
+        c.drawPaint(pt('101A44'));stars(c,t,90);sunb(c,190,300,150,t);k=sm((t-1.)/2.);c.drawCircle(1200,700,250+70+60*k,pt('6BC0E0',.22));c.drawCircle(1200,700,250+34+30*k,pt('8FD6EE',.3));globe(c,1200,700,250,60,-10);r=lerp(410,352,k);a=t*.55-1.9;c.drawCircle(1200,700,410,ln_('FFFFFF',5,(16,16),.5));skylab(c,1200+r*cos(a),700+r*sin(a),.3,math.degrees(a)+90);[arrow(c,(360,300+i*70),(640+i*20,420+i*70),YE,sm((t-.4)/.6),14) for i in range(3)];label(c,'THE SUN GETS MORE ACTIVE',800,110,t-.2 if t<3.2 else -1,64);label(c,'THIN AIR SWELLS AND SLOWS SKYLAB',800,110,t-3.3 if t>3.3 else -1,58,bg=YE);label(c,'SCHEMATIC · NOT TO SCALE',1640,1010,9,38)
     else:
-        u=T-b;space(c,t,70,-20);skylab(c,1200,430+16*u,1.,-10);x=430;y=560;shuttle(c,x,y,1.);s_=sm((u-.6)/.6);s_>0 and c.drawPath(poly(spline([(640,520),(800,470),(960,440)],20),False),ln_('FFFFFF',8,(22,18),s_));cross_(c,800,470,46,(T-wd(51,'did not arrive'))/.4) if T>wd(51,'did not arrive') else None;label(c,'THE PLAN: A SHUTTLE PUSHES IT UP',800,110,u if T<wd(51,'did not arrive') else -1,58);label(c,'IT CAME TOO LATE',800,110,T-wd(51,'did not arrive'),76,bg=YE)
+        u=T-b;space(c,t,70,-20);skylab(c,1200,430+16*u,1.,-10);x=430;y=560;shuttle(c,x,y,1.);s_=sm((u-.6)/.6);s_>0 and c.drawPath(poly(spline([(640,520),(800,470),(960,440)],20),False),ln_('FFFFFF',8,(22,18),s_));cross_(c,800,470,46,(T-wd(51,'did not arrive'))/.4) if T>wd(51,'did not arrive') else None;label(c,'THE PLAN: A SHUTTLE PUSHES IT UP',800,110,u if T<wd(51,'did not arrive') else -1,58);label(c,'IT CAME TOO LATE',800,110,T-wd(51,'did not arrive'),76,bg=YE);label(c,'SCHEMATIC · NOT TO SCALE',1640,1010,9,38)
 def shuttle(c,x,y,s):
     G(c,x,y,s,-8);c.drawPath(poly([(-190,-34),(-150,-130),(-110,-130),(-80,-34)]),pt('E3E8EE'));fill(c,smooth([(-190,-40),(90,-44),(180,-10),(196,14),(150,34),(-190,36)],50),'F4F6F8',9,.2);c.drawPath(poly([(-180,36),(60,30),(-120,86),(-190,80)]),pt('2A3050'));rr(c,96,-30,40,18,5,pt('2A3050'));rect(c,-150,-40,200,10,'C9CDD8');c.restore()
 def control(c,t):
@@ -115,7 +116,7 @@ def console(c,x,g,s):G(c,x,g,s);fill(c,poly([(-190,-190),(190,-190),(220,0),(-22
 def command(c,t,T):
     b=wd(52,'sending it')-.1;B=b-T+t
     if T<b:control(c,t);[pp(c,'ct%d'%i,t,360+i*560,1062,1.36,q,(1,1,-1)[i],shade=False,focus=.9,arm=((60,-50),(1.4+.3*i,.3,(90,-40)),(2.+.3*i,.3,(70,-60)))) for i,q in enumerate(CTL)];[console(c,(470,980,1430)[i],1072,1.) for i in range(3)];label(c,'ONE LAST COMMAND',800,110,t-.2,74)
-    else:u=T-b;space(c,t,75,-22);skylab(c,860+10*u,460+8*u,1.3,-10+26*u);label(c,'A SLOW TUMBLE',800,110,u,78,bg=YE)
+    else:u=T-b;space(c,t,75,-22);skylab(c,860+10*u,460+8*u,1.3,-10+26*u);label(c,'A SLOW TUMBLE',800,110,u,78,bg=YE);label(c,'SCHEMATIC · NOT TO SCALE',1640,1010,9,38)
 @shot(v(53)-.2)
 def aim(c,t,T):
     b=v(54)-.1;m=Mp(105,-24,20.,960,590);c.drawPaint(pt('3E8FB8'));wv(c,t);[m.land(c,spline(L,150,True),'E9D6A4',6) for L in s1.LAND[:1]+s1.LAND[3:4]];m.land(c,AU_,'E9D6A4',6);x,y=m(88,-30);k=sm(t/.6);z=1+.045*sin(t*3.2);k=k*z;c.drawPath(ell(x,y,210*k,130*k),pt('FFCD40',.35));c.drawPath(ell(x,y,210*k+.1,130*k+.1),ln_('FFFFFF',8,(22,16),k));label(c,'THE HOPE: HERE',int(x),int(y+10),t-.5,54,bg=YE);label(c,'AUSTRALIA',*[int(q) for q in m(134,-25)],t-.3,50);label(c,'INDIAN OCEAN',800,110,t-.2 if T<b else -1,72);label(c,'NOBODY AIMED IT AT AUSTRALIA',800,110,T-b,62)
@@ -138,26 +139,28 @@ def years(c,t,T):
     b=wd(57,'six years')-.1;c.drawPaint(pt('1E2A5E'));stars(c,t,60);y=600;k=sm((t-.3)/1.8);c.drawLine(280,y,280+1360*k,y,ln('FFFFFF',14));[(c.drawCircle(280+i*226.7,y,(26 if i in(0,6) else 14)*back((k*6-i+.3)/.3),pt(YE if i in(0,6) else 'FFFFFF')),k*6>i-.2 and text(c,str(1973+i),280+i*226.7,y+90,56 if i in(0,6) else 40,'FFFFFF')) for i in range(7)];skylab(c,lerp(330,1580,k),lerp(400,440,k),.8,lerp(-10,40,k));label(c,'LAUNCHED: MAY 1973',800,110,t-.2 if T<b else -1,72);label(c,'DOWN AGAIN: SIX YEARS LATER',800,110,T-b,66,bg=YE)
 def cheque(c,x,y,k):
     if k<=0:return
-    G(c,x,y,k,-2);rr(c,-210,-104,440,220,10,pt(NV,.2));rr(c,-220,-112,440,220,10,pt('D6E6EE'));text(c,'CHEQUE',-196,-58,44,'46507A',al='l');text(c,'To: Esperance',-196,6,50,NV,al='l');text(c,'For: the fine',-196,66,44,'46507A',al='l');rr(c,56,-92,146,64,6,pt('FFFFFF'));text(c,'$400',129,-42,54,'3A5A3E');c.restore()
+    G(c,x,y,k,-2);rr(c,-210,-104,440,220,10,pt(NV,.2));rr(c,-220,-112,440,220,10,pt('D6E6EE'));text(c,'CHEQUE',-196,-58,44,'46507A',al='l');text(c,'To: Esperance',-196,6,50,NV,al='l');text(c,'For: the fine',-196,66,44,'46507A',al='l');rr(c,56,-92,146,64,6,pt('FFFFFF'));text(c,'A$400',129,-44,48,'3A5A3E');c.restore()
 def esper(c,t):sky(c,[(0,'6FC0E8'),(420,'DDF1F4')]);clouds(c,t,9,120,n=3);rect(c,-20,560,1960,100,'3FA0C4');wavy(c,620,'E9D3A0',10,.004,.6);rect(c,-20,700,1960,460,'D9BC8A')
 def piece(c,x,y,s,r=0.):G(c,x,y,s,r);fill(c,poly([(-90,-10),(-60,-64),(10,-54),(60,-78),(96,-22),(70,8),(-60,14)]),'8E99A8',9,.26);c.drawLine(-50,-30,60,-40,ln('5A6472',6));c.drawPath(ell(20,-22,18,14),pt('3A4250'));c.restore()
 @shot(v(58)-.2)
 def fine(c,t,T):
     b=wd(58,'four-hundred')-.1 if 'four-hundred' in J[58]['text'] else v(58)+3.8;esper(c,t);piece(c,1010,1010,1.);piece(c,1230,1030,.6,14);pp(c,'es',t,-160,1010,1.36,ESP,1,w=(0,625,.1,2.8),curious=(.5,(b-T+t,.4,0.)),focus=(0.,(b-T+t,.4,.6)),hold=inhand('letter') if T>b-.4 else None,arm=((50,-40),(b-T+t-.5,.4,(88,-90))))
-    k=back((T-b)/.35);k>0 and pcard(c,1440,540,.98,T-b,[('To: NASA',62),None,('For: littering',62),None,('$400',150,'A8432E')],k,2,head='FINE');k>0 and label(c,'OUR OWN DRAWING',1440,910,T-b-.4,38);label(c,'ESPERANCE, AUSTRALIA',800,110,t-.2 if T<b else -1,68);label(c,'A LOCAL LITTERING FINE',800,110,T-b,68,bg=YE)
+    k=back((T-b)/.35);k>0 and pcard(c,1440,540,.98,T-b,[('To: NASA',62),None,('For: littering',62),None,('A$400',150,'A8432E')],k,2,head='FINE');k>0 and label(c,'OUR OWN DRAWING',1440,910,T-b-.4,38);label(c,'ESPERANCE, AUSTRALIA',800,110,t-.2 if T<b else -1,68);label(c,'A LOCAL LITTERING FINE',800,110,T-b,68,bg=YE)
 @shot(v(59)-.2)
 def radio_(c,t,T):
     b=wd(59,'and a cheque')-.1 if 'and a cheque' in J[59]['text'] else v(59)+4.3;d=wd(59,'thirty years')-.1
     if T<b:
         room(c,t,'4A3E6E','544878','3A2E4A',850,140);rr(c,1180,240,420,150,18,pt('E0453A' if t%2<1.99 else 'E0453A'));text(c,'ON AIR',1390,345,104,'FFFFFF');pp(c,'dj',t,560,1010,1.5,DJ,1,shade=False,joy=(.6,(1.,.4,.9)),arm=((80,-70),(.8,.4,(100,-140)),(2.,.4,(80,-70)),(3.,.4,(104,-130))));desk_(c,700,1720,850,'6A5488',1100);c.drawPath(tube([(900,842),(860,760),(790,700)],[7,7,7],14),pt('8E99A8'));c.drawPath(ell(770,684,30,42),pt('23283A'));[bill(c,1080+i*120,800-16*(i%2),.6*back((t-1.4-.35*i)/.35),(-6,4,-3,5)[i]) for i in range(4)];label(c,'A RADIO SHOW RAISES THE MONEY',800,110,t-.2,62)
+    elif T>=d:
+        c.save();cam_(c,1.45,900,715);esper(c,t);pp(c,'e3',t,760,1010,1.36,ESP,1,joy=1.,arm=((74,-74),(d-T+t+.5,.4,(80,-96)),(d-T+t+1.6,.4,(74,-74))),hold=lambda c,h1,h2:cheque(c,float(h1[0])+34,float(h1[1])-14,.21));c.restore();label(c,'30 YEARS LATER',800,110,T-d,84,bg=YE);cheque(c,1440,560,1.15);label(c,'ENLARGED · OUR OWN DRAWING',1440,735,9,38)
     else:
-        u=T-b;esper(c,t);pp(c,'e2',u,560,1010,1.36,ESP,1,joy=(0.,(.6,.4,1.)),arm=((50,-40),(.5,.4,(100,-64))));pp(c,'d2',u,1280,1010,1.36,DJ,-1,joy=.8,arm=(62,-60));cheque(c,1124,694,.21);k_=back((u-.5)/.35);cheque(c,850,350,.95*k_);label(c,'ENLARGED · OUR OWN DRAWING',850,494,u-.8,38);label(c,'2009: THE CHEQUE ARRIVES',800,110,u if T<d else -1,70,bg=YE);label(c,'30 YEARS LATER',800,110,T-d,84,bg=YE)
+        u=T-b;esper(c,t);pp(c,'e2',u,560,1010,1.36,ESP,1,joy=(0.,(.6,.4,1.)),arm=((50,-40),(.5,.4,(100,-64))));pp(c,'d2',u,1280,1010,1.36,DJ,-1,joy=.8,arm=(62,-60));cheque(c,1124,694,.21);k_=back((u-.5)/.35);cheque(c,850,350,.95*k_);label(c,'ENLARGED · OUR OWN DRAWING',850,494,u-.8,38);label(c,'2009: THE CHEQUE ARRIVES',800,110,u if T<d else -1,70,bg=YE)
 # ================================================================ 4 mona lisa
 card(ve(59)+.95,4)
 from b1 import mus
 @shot(v(60)-.2)
 def taken(c,t,T):
-    b=wd(60,'was taken')-.1;u=sm((T-b)/.5);mus(c,t);u<1 and (c.saveLayerAlpha(None,int(255*(1-u))),portrait(c,920,470,1.5),c.restore());u>0 and ghost(c,920,470,1.5,u);pp(c,'gd',t,1980,1040,1.5,POL,-1,w=(0,420,b-T+t-.2,b-T+t+1.6),awe=(0.,(b-T+t+1.,.4,1.)),arm=((40,-20),(b-T+t+2.,.4,(80,-150))));label(c,'PARIS · AUGUST 21, 1911',800,110,t-.2 if T<b else -1,68);label(c,'THE MONA LISA IS GONE',800,110,T-b,74,bg=YE);label(c,'THE PAINTING: OUR OWN SIMPLE SKETCH',800,1010,t-.6 if u<=0 else -1,40)
+    b=wd(60,'was taken')-.1;u=1 if T>=b else 0;c.save();u and cam_(c,1.3,770,560);mus(c,t);ghost(c,920,470,1.5,1.) if u else portrait(c,920,470,1.5);u and pp(c,'gd',t,1330,1040,1.5,POL,-1,awe=1.,arm=((60,-110),(b-T+t+1.2,.4,(80,-150)),(b-T+t+3.,.4,(60,-110))));c.restore();label(c,'PARIS · AUGUST 21, 1911',800,110,t-.2 if T<b else -1,68);label(c,'THE MONA LISA IS GONE',800,110,T-b,74,bg=YE);label(c,'THE PAINTING: OUR OWN SIMPLE SKETCH',800,1010,t-.6 if u<=0 else -1,40)
 @shot(v(61)-.2)
 def peru(c,t,T):
     b=wd(61,'took the')-.1;d=v(62)-.1;room(c,t,'6E6A5E','78746A','4A3E36',850,170);window_(c,170,240,260,310,lambda c:rect(c,150,220,300,350,'9CB4CC'));table(c,960,1560,800,1010);[c.drawRect(skia.Rect.MakeXYWH(1020+i*26,560+i*10,300,226-i*10),ln('BFE0EE',9)) for i in range(2)] if T<b else (portrait(c,1260,686,.9) if T<d else None);pp(c,'pg',t,700,1010,1.5,PER,1,focus=.5,arm=((60,-50),(.8,.4,(112,-60)),(2.2,.4,(90,-90)),(b-T+t+.3,.4,(112,-80))))

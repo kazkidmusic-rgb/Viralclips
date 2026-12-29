@@ -13,6 +13,6 @@ def main():
     PIG(c,880,985,3.0);c.restore()
     def T(s,x,y,wd_,k):
         z=100*wd_/font(100).measureText(s);f=font(z);c.drawString(s,x,y,f,ln('0A1130',z*.17));c.drawString(s,x,y,f,pt(k));print(s,round(z))
-    T('A WAR OVER THIS?',44,168,960,YE);land.logo(c,1150,92,.34);sf.makeImageSnapshot().save('t.png',skia.kPNG)
+    T('ALMOST A WAR?',44,168,960,YE);land.logo(c,1150,92,.34);sf.makeImageSnapshot().save('t.png',skia.kPNG)
 main();from PIL import Image
-im=Image.open('t.png').convert('RGB');im.save('thumbnail-v1.jpg',quality=95,subsampling=0);Z=Image.new('RGB',(1280,920),'white');Z.paste(im,(0,0));Z.paste(im.resize((320,180),1),(0,730));Z.paste(im.resize((168,94),1),(340,730));Z.save('t.png')
+im=Image.open('t.png').convert('RGB');im.save('thumbnail-v2.jpg',quality=95,subsampling=0);Z=Image.new('RGB',(1280,920),'white');Z.paste(im,(0,0));Z.paste(im.resize((320,180),1),(0,730));Z.paste(im.resize((168,94),1),(340,730));Z.save('t.png')
