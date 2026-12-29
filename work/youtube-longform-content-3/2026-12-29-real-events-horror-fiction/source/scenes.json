@@ -1,0 +1,380 @@
+{
+ "filming": [
+  {
+   "rule": "touch",
+   "object": "boom",
+   "on": "hand",
+   "person": "sound",
+   "from": 0.1,
+   "until": "end"
+  }
+ ],
+ "stop1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "number1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "tenreal": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card10": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "pits": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "spread": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "deps": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "mayor": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "carlots": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "uw": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "looking": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "ridge9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "trains9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "flood9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "sci9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "moves9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "map9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "made9": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card8": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "alarm8": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "drill8": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "dark8": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "beams8": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "hall8": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "navy8": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card7": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "fade7": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "noon7": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "hens7": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "why7": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "scar7": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "ont7": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card6": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "press6": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "soap6": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "meat6": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "taste6": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "issue6": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "sample6": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card5": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "tap5": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "rain5": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "area5": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "labo5": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "grow5": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "alga5": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card4": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "smell4": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "weak4": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "curtain4": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "watch4": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "chief4": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "nobody4": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card3": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "stuck3": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "hut3a": [
+  {
+   "rule": "touch",
+   "object": "plank",
+   "on": "hand",
+   "person": "man",
+   "from": 0,
+   "until": 3.1500000000000004
+  }
+ ],
+ "storm3": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "gone3": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "hunt3": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "aboard3": [
+  {
+   "rule": "touch",
+   "object": "rung",
+   "on": "hand",
+   "person": "man",
+   "from": 0.3,
+   "until": 3.29
+  },
+  {
+   "rule": "support",
+   "object": "crate",
+   "on": "ice",
+   "person": "man2",
+   "from": 6.1899999999999995,
+   "until": "end"
+  }
+ ],
+ "years3": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "drawer3": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "fam2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "train2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "letter2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "tb2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "neigh2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "gate2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "spring2": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "card1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "back1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "faces1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "who1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "name1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "five1": [
+  {
+   "rule": "touch",
+   "object": "coin",
+   "on": "hand",
+   "person": "man",
+   "from": 6.109999999999999,
+   "until": 7.01
+  },
+  {
+   "rule": "touch",
+   "object": "coin",
+   "on": "hand",
+   "person": "man",
+   "from": 8.41,
+   "until": 9.309999999999999
+  }
+ ],
+ "two1": [
+  {
+   "rule": "support",
+   "object": "wagon",
+   "on": "ground",
+   "person": "man",
+   "from": 3.5700000000000003,
+   "until": "end"
+  }
+ ],
+ "tour1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "bury1": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "shelf10": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ },
+ "outro": {
+  "none": "no measured support or grip in this scene; checked by eye only",
+  "looked": "Claude looked at enlarged stills and the overview of the export"
+ }
+}

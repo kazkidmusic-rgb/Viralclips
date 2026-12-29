@@ -61,11 +61,11 @@ Artwork, animation and sound: Top 10 Flipbook
 
 ## Files
 
-- Video: `video-v1.mp4`
+- Video: `video-v2.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- Subtitles: `video-v1.srt` (English)
+- Subtitles: `video-v2.srt` (English)
 
 ## In Studio
 
 - The owner adds the end screen: two videos at the smallest size, bottom left and right, and the subscribe button top right. The fit was not checked in Studio yet.
-- AI question: our advice is in `originality-v1.md`. The owner chooses.
+- AI question: our advice is in `originality-v2.md`. The owner chooses.

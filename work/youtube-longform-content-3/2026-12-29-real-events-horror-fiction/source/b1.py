@@ -1,11 +1,20 @@
 from h14 import *
+from parts import part,spot
 # ================================================================ opening
+def boomup(c,h1,h2):
+    """the pole lies above the head, in both hands"""
+    a,b=np.array(h1,float),np.array(h2,float);u=nz(a-b);p,q=b-u*46,a+u*205
+    spot(c,'hand:0',a);spot(c,'hand:1',b)
+    for n in(0,1):
+        with part(c,'boom:%d'%n) as k:
+            if n==0 or k is not c:k.drawPath(tube([p,q],[4,3],4),pt('AEB4C6'))
+    c.save();c.translate(*map(float,q));c.rotate(math.degrees(math.atan2(u[1],u[0]))+24);rr(c,-8,-13,74,26,13,pt('5A6078'));c.restore()
 @shot(0.)
 def filming(c,t,T):
     b=wd(0,'was filming');B=b-T+t;funhouse(c,t);figure(c);lampst(c,300,1010,1.12,1.)
     pp(c,'gi',t,1660,985,1.18,CREW[2],-1,arm=((50,-40),(B,.5,(112,-120)),(B+2.2,.5,(60,-60))),focus=.4)
     tripod(c,1210,1020,1.3,-1);pp(c,'op',t,1390,1030,1.3,CREW[0],-1,focus=.7,lean=.10,arm=((92,-96),),head=(.04,(2.,.6,0.),(4.,.6,.06)))
-    pp(c,'so',t,520,1010,1.24,CREW[1],1,hold=boom,arm=((58,-150),),arm2=(20,-132),focus=.4,gaze=(1,-.6))
+    with part(c,'sound') as q:pp(q,'so',t,520,1010,1.24,CREW[1],1,hold=boomup,arm=((62,-196),),arm2=(-34,-204),focus=.4,gaze=(1,-.6))
     T_(c,'LONG BEACH, CALIFORNIA · DECEMBER 1976',t-.2 if T<b else -1,60);T_(c,'A CREW IS FILMING IN A FUNHOUSE',T-b,64,bg=YE);rl(c)
 @shot(v(1)-.2)
 def stop1(c,t,T):
@@ -19,18 +28,20 @@ def number1(c,t,T):
 # the ten things of this video on two boards: the opening shows them, the ending shows them again
 OBJ=[o10,o9,o8,o7,o6,o5,o4,o3,o2,o1]
 def tenshelf(c,t,on=None,nm='',k0=0.):
+    """ten flat picture cards: symbols, not things on a shelf"""
     c.drawPaint(pt('26305E'));[rect(c,i*160,-10,80,1100,'2A3568') for i in range(12)]
-    for r in range(2):
-        y=520+400*r;rect(c,130,y,1660,30,'8A5E40');rect(c,130,y+30,1660,12,'5E3E2C');[rect(c,x,y+42,26,60,'5E3E2C') for x in(230,1660)]
-        for i in range(5):
-            n=r*5+i;x=300+330*i;q=back((t-k0-.09*n)/.35)
-            if q<=0:continue
-            e=1.12 if n==on else 1.;n==on and glow(c,x,y-90,230,'FFE08A',.35);G(c,x,y-16*max(0.,sin(t*2.4-n*.7))**4,1.5*q*e,2.6*sin(t*1.9+n) if n not in(1,3) else 0.);OBJ[n](c,nm) if n==9 else OBJ[n](c);c.restore();c.drawCircle(x-138,y-206,33,pt(YE if n==on else 'FFFFFF'));text(c,str(10-n),x-138,y-194,36,NV)
+    for n in range(10):
+        r,i=divmod(n,5);x=300+330*i;y=528+400*r;w=0. if on is None else max(0.,1-abs(on-n)) if isinstance(on,float) else float(n==on);g=.5+.5*sin(t*1.1-n*.7)
+        rr(c,x-143,y-262,302,330,26,pt(NV,.35));rr(c,x-151,y-270,302,330,26,pt(mixc(mixc('3A4A86','42549A',g),'5E74C0',w)));c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x-151,y-270,302,330),26,26),ln(mixc('6E80C4',YE,w),5+4*w))
+        G(c,x,y+4,1.38);OBJ[n](c,nm) if n==9 else OBJ[n](c);c.restore();c.drawCircle(x-138,y-250,33,pt(mixc('FFFFFF',YE,w)));text(c,str(10-n),x-138,y-238,36,NV)
+def tenmark(c,n,w):
+    r,i=divmod(n,5);x=300+330*i;y=528+400*r;w>0 and (c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(x-151,y-270,302,330),26,26),ln(YE,12,w)),c.drawCircle(x-138,y-250,33,pt(YE,w)),text(c,str(10-n),x-138,y-238,36,NV))
 @shot(v(3)-.2)
 def tenreal(c,t,T):
     b=wd(3,'and the first')-.1;d=wd(3,'tiny marks')-.1
-    if T<d:tenshelf(c,t,0 if T>b else None);T_(c,'TEN REAL EVENTS',t-.3 if T<b else -1,84);T_(c,'NUMBER 10 COMES FIRST',T-b,76,bg=YE)
-    else:u=T-d;wet54(c,u);screen_(c,960,650,1240,560,u,4,9,.2+u*2.4,'B8433E');T_(c,'TINY MARKS ON THE GLASS',u,76,bg=YE)
+    if T<d:tenshelf(c,t);T>b and None;tenmark(c,0,sm((T-b)/.5));T_(c,'TEN REAL EVENTS',t-.3 if T<b else -1,84);T_(c,'NUMBER 10 COMES FIRST',T-b,76,bg=YE)
+    else:
+        u=T-d;c.drawPaint(pt('39527A'));[rect(c,-20,i*150,1960,6,'334A70') for i in range(8)];rr(c,226,220,1492,800,34,pt(NV,.3));rr(c,214,206,1492,800,34,pt('F4EBD6'));screen_(c,960,590,1180,530,u,4,9,.2+u*2.4,'B8433E');c.save();c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(376,331,1168,518),66,66),True);x=300+u*330;c.drawPath(poly([(x,320),(x+130,320),(x-70,860),(x-200,860)]),pt('FFFFFF',.26));c.restore();label(c,'ENLARGED DRAWING',960,1004,9.,44);T_(c,'TINY MARKS ON THE GLASS',u,76,bg=YE)
 # ================================================================ 10 Puget Sound
 card(ve(3)+.95,10)
 @shot(v(4)-.2)
@@ -38,7 +49,7 @@ def pits(c,t,T):
     b=wd(4,'noticed small')-.1;B=b-T+t;wet54(c,t);drizzle(c,t);car54(c,900,985,1.12,'B8433E',1)
     pp(c,'wi',t,1200,1016,1.22,W54,-1,smile=.3,curious=(0.,(B,.4,1.)),lean=(.12,(B,.5,.22)),arm=((92,-86),(.6,.4,(80,-112)),(1.2,.4,(96,-82)),(1.8,.4,(80,-110)),(2.4,.4,(96,-84)),(3.,.4,(80,-110)),(B,.4,(60,-60))),hold=hk(lambda c:c.drawPath(smooth([(-16,-10),(12,-16),(18,8),(-10,14)],20),pt('F4EBD6')),-1))
     u=T-b;k=back((u-.35)/.4)
-    if k>0:lens(c,1560,500,250,lambda c:screen_(c,1560,520,900,620,u,4,10,max(0,u-.6)*2.2,'B8433E',False),k);label(c,'A FEW MILLIMETERS WIDE',1560,800,u-1.2,46)
+    if k>0:lens(c,1560,500,250,lambda c:screen_(c,1560,520,900,620,u,4,10,max(0,u-.6)*2.2,'B8433E',False),k);label(c,'TINY PITS · ENLARGED VIEW',1530,790,9.,42)
     T_(c,'BELLINGHAM, WASHINGTON · SPRING 1954',t-.2 if T<b else -1,60,x=790);T_(c,'SMALL PITS IN THE WINDSHIELD',T-b,68,bg=YE);rl(c)
 @shot(v(5)-.2)
 def spread(c,t,T):
@@ -69,7 +80,7 @@ def uw(c,t,T):
     b=wd(10,'examined')-.1;d=wd(10,'and found')-.1;B=b-T+t;lab54(c,t);u=T-d
     pp(c,'bo',t,560,1010,1.36,UW[0],1,shade=False,focus=.7,lean=(.04,(B,.5,.16)),arm=((70,-60),(B-.2,.5,(100,-88))),gaze=(1,.5));pp(c,'ku',t,1290,1010,1.36,UW[1],-1,shade=False,curious=.7,lean=(.02,(B+.3,.5,.12)),arm=((60,-50),(B+.4,.4,(96,-60)),(B+2.,.5,(76,-90))),gaze=(1,.5));table(c,610,1240,840,1070);G(c,930,826,1.);rr(c,-150,-14,300,16,5,pt('BFE0EA'));rect(c,-150,-14,300,5,'FFFFFF');c.restore();G(c,1010,826,1.);c.drawLine(120,0,120,-190,ln('4A5468',9));c.drawLine(120,-190,20,-210,ln('4A5468',9));c.drawPath(poly([(-14,-220),(44,-220),(62,-176),(-32,-176)]),pt('4E8A6E'));c.drawPath(poly([(-32,-176),(62,-176),(110,-14),(-80,-14)]),pt('FFF3C8',.32));c.restore()
     if u>0:
-        k=back(u/.35);lens(c,930,440,255,lambda c:(grad_(c,600,150,700,660,'D6E6EC','A3C0CE'),[pit(c,x,y,r,back((u-.25-.2*i)/.4)) for i,(x,y,r) in enumerate(((820,380,16),(1010,320,11),(960,520,20),(1080,460,9),(770,520,8)))]),k)
+        k=sm(u/.4);G(c,925,320,1.,0);c.saveLayerAlpha(None,int(255*k));rr(c,-352,-132,720,272,22,pt(NV,.25));rr(c,-360,-140,720,272,22,pt('FFFFFF'));c.save();c.clipRect(skia.Rect.MakeXYWH(-344,-124,688,240));grad_(c,-344,-124,688,240,'D6E6EC','A3C0CE');[pit(c,x,y,r,back((u-.25-.2*i)/.4)) for i,(x,y,r) in enumerate(((-210,-40,16),(40,-66,11),(-60,40,20),(190,10,13),(280,-70,8)))];c.restore();label(c,'ENLARGED VIEW',0,134,9.,42);c.restore();c.restore()
     T_(c,'UNIVERSITY OF WASHINGTON',t-.2 if T<b else -1,70);T_(c,'BOVEE AND KUSIAN LOOK CLOSER',T-b if u<0 else -1,66);T_(c,'ORDINARY MARKS FROM SMALL, HARD THINGS',u,60,bg=YE);rl(c)
 @shot(v(11)-.2)
 def looking(c,t,T):
@@ -206,11 +217,12 @@ def why7(c,t,T):
     T<b and label(c,'A SIGN FROM THE BIBLE?',600,250 if 0 else 330,T-wd(32,'a sign'),60);label(c,'SMOKE FROM FAR AWAY?',1330,330,T-d,60,bg=YE);T_(c,'WHAT IS HAPPENING?',t-.2 if T<v(34)-.1 else -1,74);T_(c,'AN IDEA IS NOT PROOF',T-v(34)+.1,78,bg=YE);rl(c)
 @shot(v(35)-.2)
 def scar7(c,t,T):
-    b=v(36)-.1;d=v(37)-.1;c.drawPaint(pt('4E6A6E'));[rect(c,-20,i*170,1960,7,'466064') for i in range(8)];ringslab(c,620,610,350,back((t-.05)/.4),sm((T-wd(35,'scars'))/.8))
-    q=(620+350*.96*11/17*cos(-.3),610+350*.96*11/17*sin(-.3))
-    if T<d:label(c,'A SCAR FROM A FIRE',1330,330,T-wd(35,'scars')-.5,66,bg=YE);T>wd(35,'scars')+.4 and arrow(c,(1080,350),(q[0]+30,q[1]-10),'FFFFFF',sm((T-wd(35,'scars')-.4)/.5),14);label(c,'1 RING = 1 YEAR',1330,520,T-wd(36,'date')+.1,66);label(c,'COUNT THE RINGS: 1780',1330,650,T-wd(36,'those')+.2,66,bg=YE)
-    else:u=T-d;tpaper(c,1370,600,640,560,[('May 19, 1780',66),None,('It is dark at noon.',58),('People light candles.',58),('Some smell smoke.' if 0 else 'Birds go quiet.' if 0 else 'Is it smoke?',58,None,'FFE38A','Is it smoke?',1.6)],u-.2,back(u/.35),1.2);label(c,'THE TREES',620,1006,u,56);label(c,'THE OLD STORIES',1370,250 if 0 else 270,u-.3,56)
-    pp(c,'rs7',t,1790,1014,1.2,cl('E8ECF0','3A4666','4A3226','E9B592'),-1,curious=.6,arm=((40,-20),(1.2,.5,(76,-120)),(3.,.5,(50,-50)),(4.6,.5,(78,-116)),(d-T+t+.3,.5,(44,-30)),(d-T+t+1.6,.5,(70,-104))),head=(0.,(2.2,.5,.07),(3.6,.5,-.03),(5.4,.5,.05)));T_(c,'SOME TREES REMEMBER A FIRE',t-.2 if T<d else -1,70);T_(c,'2007: RESEARCHERS COMPARE THE TWO',T-d,64,bg=YE);T<d and rl(c,s='OUR OWN DIAGRAM',x=1330)
+    a=wd(35,'scars');r_=ve(35)-.9;b=v(36)-.35;d=v(37)-.1;c.drawPaint(pt('4E6A6E'));[rect(c,-20,i*170,1960,7,'466064') for i in range(8)];rr(c,212,202,790,808,30,pt(NV,.28));rr(c,200,190,790,808,30,pt('F4EBD6'))
+    X,Y,R=595,585,322;ringslab(c,X,Y,R,1.,sm((T-a)/.8));q=(X+R*.96*11/17*cos(-.3),Y+R*.96*11/17*sin(-.3))
+    if T<d:label(c,'A SCAR FROM A FIRE',1330,330,T-a-.3,66,bg=YE);T>a+.3 and arrow(c,(1080,350),(q[0]+30,q[1]-10),NV,sm((T-a-.3)/.5),14);label(c,'1780',1330,590,T-b,150,bg=YE)
+    else:u=T-d;tpaper(c,1370,600,620,560,[('May 19, 1780',66),None,('It is dark at noon.',58),('People light candles.',58),('Is it smoke?',58,None,'FFE38A','Is it smoke?',1.6)],u-.2,back(u/.35),1.2);label(c,'THE TREES: 1780',595,215,u,56);label(c,'THE OLD STORIES',1370,270,u-.3,56)
+    label(c,'ENLARGED DIAGRAM · DRAWN BY US',595,990,9.,42)
+    pp(c,'rs7',t,1790,1014,1.2,cl('E8ECF0','3A4666','4A3226','E9B592'),-1,curious=.6,arm=((40,-20),(1.2,.5,(76,-120)),(3.,.5,(50,-50)),(4.6,.5,(78,-116)),(d-T+t+.3,.5,(44,-30)),(d-T+t+1.6,.5,(70,-104))),head=(0.,(2.2,.5,.07),(3.6,.5,-.03),(5.4,.5,.05)));T_(c,'SOME TREES REMEMBER A FIRE',t-.2 if T<r_ else -1,70);T_(c,'TREE RINGS CAN DATE FIRE SCARS',T-r_ if T<d else -1,68);T_(c,'2007: RESEARCHERS COMPARE THE TWO',T-d,64,bg=YE)
 @shot(v(38)-.2)
 def ont7(c,t,T):
     b=wd(38,'and some of')-.1;e=v(39)-.1;m=Mp(-76.2,43.6,74.,900,590);usmap(c,m,'D9C79A','7FA9B8','CFCBA8')

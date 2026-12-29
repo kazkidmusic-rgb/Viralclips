@@ -19,17 +19,31 @@
 
 **Claude's tokens for production** (this conversation from 15:14 to 17:29, 77 answers, only this video): new 155, stored 856,160, read back 18,812,665, written 159,050. ChatGPT's tokens can't be seen.
 
-## Names, before recording
+## Version 2, after Lui's review
+
+| Step | Start | End | Notes |
+|---|---|---|---|
+| Waiting for Lui | 17:35 | 17:45 | counted apart |
+| New drawings, stills, first grip measurements | 17:46 | 18:04 | 15 scenes. About 3 minutes lost to a script of mine that hung |
+| 15 scenes and 10 number cards again, sound twice | 18:04 | 18:17 | the second time for the name Baychimo |
+| Full check of the final file | 18:17 | 18:33 | flashes, texts, sound, speech recognition, still moments |
+| Lists, package, push | 18:33 | 18:41 | |
+
+**From the start of production to the delivered version 2: about 3 hours and 15 minutes of work**, plus 10 minutes of waiting. Claude's tokens for version 2, from 17:45 to 18:33 (34 answers, as logged): new 77, stored 262,876, read back 8,031,222, written 44,923.
+
+**What went wrong with the new method (S-610):** the scene list had no marks for risky grips and `scene_check.py` didn't run before the first full video. Ten of the points in the review were about exactly that kind of thing: objects that float, vanish or cross a face, and sizes that aren't explained. The method is therefore not proven yet. For the next video the marks and `scenes.json` are made together with the drawings, and no full video is made before the script passes.
+
+## Names
 
 | Name | Say | Based on |
 |---|---|---|
 | Puget | PYOO-jit | Merriam-Webster and Dictionary.com |
 | Mattoon | MAT-toon | Illinois pronunciation guide (Work) |
-| Baychimo | BAY-chih-moh | Scholastic. A 1936 newspaper has "Bay-shimaw", so not fully certain |
+| Baychimo | BAY-chy-moh (new in v2) | Hudson's Bay Company Archives: "Bay chigh mow", see [pronunciation v1](pronunciation-v1.md). In v1 it was BAY-chih-moh |
 | Changanasserry | chung-uh-NAH-shay-ree | Wikipedia's phonetic spelling of the Malayalam name |
 | Trentepohlia | tren-teh-POH-lee-uh | Derived from the Latin species name trentepohlii (LPSN) |
 | Bovee, Kusian, McCurdy | not found | usual American reading: boh-VEE, KOO-zee-un, muh-KUR-dee |
 
 No person has listened to these names in our voice yet.
 
-The label in the museum drawer read "Beychimo", according to a search result from the University of Alaska Museum. To be confirmed on the page.
+The label in the museum drawer read "Beychimo", according to a search result from the University of Alaska Museum. Lui opened the museum's page and confirmed it.

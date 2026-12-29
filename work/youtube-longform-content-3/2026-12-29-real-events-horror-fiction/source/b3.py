@@ -1,7 +1,8 @@
 from h14 import *
+from parts import part,spot
 import ending
 from fx import flakes
-from b1 import tenshelf
+from b1 import tenshelf,tenmark
 # ================================================================ 3 Baychimo
 card(ve(67)+.95,3)
 def bay(c,x,y,L,lit=0.,ice=0.,a=1.):
@@ -39,9 +40,17 @@ def plank(c,h1,h2):a=np.array(h1,float);c.save();c.translate(a[0],a[1]);c.rotate
 SHIP3=(540,556,800);HUT3=(1390,900,.62)
 @shot(v(69)-.2)
 def hut3a(c,t,T):
-    b=wd(69,'so they')-.1;B=b-T+t;icef(c,t,500);bay(c,*SHIP3,1.);pressr(c,150,960,560,.8);hut3(c,*HUT3,t,1. if T>b else min(.99,.35+t/3.4))
-    x=lerp(300,700,min(1,t/3.));pp(c,'b1',t,300,1010,.80,ARC[0],1,w=(0,400,0,3.),hold=plank,arm=((60,-104),),arm2=(40,-100)) if T<b else pp(c,'b1b',t,700,1010,.80,ARC[0],-1,curious=.4,focus=.3,arm=((30,-20),(.4,.5,(96,-140))));pp(c,'b2',t,1000,960,.72,ARC[1],1 if T<b else -1,arm=((60,-60),(.6,.3,(84,-110)),(1.1,.3,(74,-80)),(1.6,.3,(84,-110)),(2.1,.3,(74,-80))) if T<b else ((40,-30),),focus=.3)
-    T_(c,'FIFTEEN MEN, ONE HUT ON THE ICE',t-.2 if T<b else -1,66);T_(c,'THEY KEEP AN EYE ON THE SHIP',T-b,70,bg=YE);rl(c)
+    b=wd(69,'so they')-.1;u=T-b
+    if u<0:
+        icef(c,t,500);bay(c,*SHIP3,1.);pressr(c,150,960,560,.8);hut3(c,*HUT3,t,.62);k=sm((t-1.3)/.7);an=lerp(-8,-79,k)
+        def hold(c,h1,h2):
+            spot(c,'hand',h1)
+            with part(c,'plank') as q:q.save();q.translate(float(h1[0]),float(h1[1]));q.rotate(an);rect(q,-226,-9,470,18,'A07850');rect(q,-226,4,470,5,'7A5636');q.restore()
+        with part(c,'man') as q:pp(q,'b1',t,540,914,.66,ARC[0],1,w=(0,535,0,2.),hold=hold,arm=((64,-62),(1.3,.7,(70,-43))),arm2=(30,-52),focus=.3)
+        pp(c,'b2',t,1560,922,.68,ARC[1],1,arm=((60,-60),(.6,.3,(84,-110)),(1.1,.3,(74,-80)),(1.6,.3,(84,-110)),(2.1,.3,(74,-80)),(2.8,.3,(84,-110))),focus=.3)
+    else:
+        icef(c,t,470,seed=3);bay(c,470,520,620,1.);pressr(c,170,780,524,.65);hut3(c,1330,960,.80,t,1.);pp(c,'b1b',u,560,1016,.98,ARC[0],-1,curious=.4,focus=.3,arm=((30,-20),(.4,.5,(96,-140))));pp(c,'b2b',u,790,1000,.94,ARC[1],-1,curious=.3,arm=((40,-30),(1.2,.5,(60,-100))));label(c,'LATER',300,1010,9.,42)
+    T_(c,'FIFTEEN MEN, ONE HUT ON THE ICE',t-.2 if T<b else -1,70);T_(c,'THEY KEEP AN EYE ON THE SHIP',u,72,bg=YE);rl(c)
 @shot(v(70)-.2)
 def storm3(c,t,T):
     c.translate(3*sin(t*11),0);room(c,t,'7E5E42','745538','4A3628',860,96);[c.drawLine(-20,170+i*96,1940,170+i*96,ln('6A4C34',6)) for i in range(8)];window_(c,1220,280,260,220,lambda c:(rect(c,1210,270,280,240,'6A7890'),[c.drawCircle(1210+(i*53+t*900*(1+i%3*.2))%280,280+(i*71+t*160)%230,5,pt('FFFFFF',.9)) for i in range(34)]),'5A4030');q=12*sin(t*2.6);G(c,820,40,1.,q);c.drawLine(0,0,0,210,ln('3A2E28',5));rect(c,-24,210,48,60,'FFD98A');rect(c,-30,200,60,12,'4A4438');rect(c,-30,268,60,12,'4A4438');c.restore();glow(c,820-sin(math.radians(q))*235,40+cos(math.radians(q))*235,520,'FFC86A',.36)
@@ -61,19 +70,34 @@ def hunt3(c,t,T):
 def crate3(c,x,y,s):G(c,x,y,s);rect(c,-60,-90,120,90,'A07850');[c.drawLine(-60,-90+i*30,60,-90+i*30,ln('7A5636',5)) for i in range(4)];c.drawLine(-60,-90,60,0,ln('7A5636',8));c.restore()
 @shot(v(74)-.2)
 def aboard3(c,t,T):
-    b=wd(74,'and took')-.1;d=wd(74,'but they')-.1;B=b-T+t;icef(c,t,470,seed=5);G(c,250,486,.30);bay(c,0,0,700,1.);c.restore();S=1.0;gy=1010;ry=gy-2.62*M*S
+    b=wd(74,'and took')-.1;d=wd(74,'but they')-.1;B=b-T+t;A_=T<b-.1;icef(c,t,470,seed=9 if A_ else 5);A_ or (G(c,250,486,.30),bay(c,0,0,700,1.),c.restore());c.save();A_ and c.translate(-480,0);S=.98;gy=1010;ry=442
     # deck people first, then the hull in front of them
-    pull=sm((T-b-.3)/2.4);cy=lerp(ry+190,gy-14,pull);pp(c,'a1',t,1210,ry+190,S*.98,ARC[1],-1,shade=False,focus=.5,lean=.12,arm=((60,-60),(B-.2,.4,(104,-76))));T>b-.3 and pp(c,'a3',t,1690,ry+190,S*.98,ARC[2],-1,shade=False,curious=.5,arm=((40,-30),(1.,.5,(80,-90))))
-    fill(c,poly([(900,ry),(1980,ry-10),(1980,gy+30),(1010,gy+30),(930,ry+300)]),'33384E',10,.2);rect(c,900,ry-6,1080,20,'C9C0B0');[c.drawLine((914,944,978,1006,1010)[i],ry+110+i*110,1980,ry+104+i*110,ln('2A2E42',5)) for i in range(4)];rect(c,1010,gy-70,970,110,'7A3A36');[c.drawPath(poly([(q,ry+12),(q+22,ry+12),(q+11,ry+50+(q%5)*9)]),pt('EDF4F8')) for q in range(930,1920,64)]
-    if T>b-.4:c.drawLine(1088,ry-40,1088,cy-90,ln('C9A878',7));c.drawLine(1088,ry-40,1112,ry+190-1.1*217,ln('C9A878',5)) if 0 else None;crate3(c,1088,cy,1.)
-    lx=1700;[c.drawLine(q,ry,q,gy,ln('C9A878',7)) for q in(lx-34,lx+34)];[c.drawLine(lx-34,ry+30+i*44,lx+34,ry+30+i*44,ln('A8885E',9)) for i in range(15)]
-    if T<b:g_=lerp(gy-70,ry+190,sm((t-.2)/max(.6,B-.5)));pp(c,'a5',t,lx+30,g_,S*.98,ARC[2],-1,shade=False,focus=.5,gaze=(1,-1),arm=((52,-140),)+tuple((.3+.5*i,.4,((52,-96) if i%2==0 else (54,-146))) for i in range(int(max(1,(B-.6)/.5)))),arm2=(48,-110))
-    pressr(c,940,1960,gy+30,1.5);pp(c,'a4',t,700,gy+14,S,ARC[0],1,smile=.4,curious=.5,arm=((50,-40),(B+.4,.5,(110,-150)),(B+2.4,.5,(116,-70))),gaze=(1,-.7))
-    flakes(c,t,50,130,.7);T_(c,'1933: PEOPLE CLIMB ABOARD',t-.2 if T<b else -1,72);T_(c,'THEY TAKE SOME THINGS WITH THEM',T-b if T<d else -1,66);T_(c,'BUT THE SHIP STAYS IN THE ICE',T-d,70,bg=YE);rl(c,x=300)
+    pull=sm((T-b-.3)/2.4);cy=lerp(ry+190,1046,pull);pp(c,'a1',t,1210,ry+190,S,ARC[1],-1,shade=False,focus=.5,lean=.12,arm=((60,-60),(B-.2,.4,(104,-76))));T>b-.1 and pp(c,'a3',t,1690,ry+190,S,ARC[2],-1,shade=False,curious=.5,arm=((40,-30),(1.,.5,(80,-90))))
+    fill(c,poly([(900,ry),(2600,ry-10),(2600,gy+20),(1010,gy+20),(930,ry+300)]),'33384E',10,.2);rect(c,900,ry-6,1700,20,'C9C0B0');[c.drawLine((914,944,978,1006,1010)[i],ry+110+i*110,2600,ry+104+i*110,ln('2A2E42',5)) for i in range(4)];rect(c,1010,gy-70,1590,96,'7A3A36');[c.drawPath(poly([(q,ry+12),(q+22,ry+12),(q+11,ry+50+(q%5)*9)]),pt('EDF4F8')) for q in range(930,2560,64)]
+    lx=1700;R_=lambda j:ry+30+44*j;[c.drawLine(q,ry,q,gy,ln('C9A878',7)) for q in(lx-34,lx+34)];[c.drawLine(lx-34,R_(i),lx+34,R_(i),ln('A8885E',9)) for i in range(13)]
+    if T<b-.1:
+        # one rung at a time: the hands hold a rung while the body goes up, then one hand takes the next rung
+        L=max(.4,(B-.5)/5)
+        def st_(q):
+            p=min(4.999,max(0.,(q-.3)/L));n=int(p);f=p-n;up=2*sm((f-.6)/.35);g=R_(11.)-44*(n+sm(f/.55));return g,5-2*((n+1)//2)-(up if n%2==0 else 0),4-2*(n//2)-(up if n%2 else 0),(1 if n%2==0 else 0) if f>=.55 else 0
+        G0=st_(0)[0];rel=lambda q,i:(R_(st_(q)[i])-st_(q)[0])/S+182;Q=[.06*i for i in range(1,int((B+.3)/.06))]
+        with part(c,'rung:0') as q:q is not c and [q.drawLine(lx-34,R_(i),lx+34,R_(i),ln('A8885E',9)) for i in range(13)]
+        def hands(c,h1,h2):spot(c,'hand:0',(h1,h2)[st_(t)[3]])          # the hand that holds on while the other one moves
+        c.save();c.translate(0,st_(t)[0]-G0)
+        with part(c,'man') as q:pp(q,'a5',t,lx-30,G0,S,ARC[2],1,shade=False,focus=.5,gaze=(1,-1),hold=hands,arm=((30,rel(0,1)),)+tuple((x-.06,.06,(30,rel(x,1))) for x in Q),arm2=((24,rel(0,2)),)+tuple((x-.06,.06,(24,rel(x,2))) for x in Q))
+        c.restore()
+    pressr(c,940,2580,gy+30,1.5);c.drawPath(smooth([(860,1090),(900,1040),(1010,1022),(1160,1022),(1260,1044),(1300,1090)],60),pt('F2F7FA'))
+    if T>b-.1:
+        e=B+2.9;c.drawPath(ell(1100,1050,86*pull,10*pull),pt(NV,.22*pull));c.drawLine(1100,ry-40,1100,cy-90,ln('C9A878',7))
+        with part(c,'crate') as q:crate3(q,1100,cy,1.)
+        with part(c,'ice') as q:q is not c and rect(q,960,1046,280,30,'FFFFFF')
+    if not A_:
+      with part(c,'man2') as q:pp(q,'a4',t,700,gy+34,S,ARC[0],1,w=(0,266,B+2.9,B+4.3) if t>B+2.8 else None,smile=.4,curious=.5,arm=((50,-40),(B+.4,.5,(110,-150)),(B+2.4,.5,(80,-60)),(B+4.3,.5,(118,-30))),gaze=(1,-.4))
+    c.restore();flakes(c,t,50,130,.7);T_(c,'1933: PEOPLE CLIMB ABOARD',t-.2 if T<b else -1,72);T_(c,'THEY TAKE SOME THINGS WITH THEM',T-b if T<d else -1,66);T_(c,'BUT THE SHIP STAYS IN THE ICE',T-d,70,bg=YE);rl(c,x=300)
 @shot(v(75)-.2)
 def years3(c,t,T):
     b=wd(75,'almost thirty')-.1;L=T0_=9.;u=min(1,max(0,(t-.4)/3.2));icef(c,t,520,seed=7);yr=int(round(lerp(1933,1969,sm(u))));bay(c,960,640,1040,0.,.25+.75*sm(u),a=1.);pressr(c,430,1500,650,1.2);k=sm((T-b)/3.)
-    [fog(c,t,q,.75*k,'E6EEF3') for q in(430,540,640)];cal(c,1600,700,.0001,'1','');G(c,360,330,1.);rr(c,-170,-80,340,150,20,pt(NV));text(c,str(yr),0,40,130,'FFFFFF');c.restore();T_(c,'LAST REPORTED IN 1969',t-.2 if T<b else -1,76);T_(c,'ALMOST 38 YEARS WITHOUT A CREW',T-b,68,bg=YE);rl(c)
+    [fog(c,t,q,.75*k,'E6EEF3') for q in(430,540,640)];cal(c,1600,700,.0001,'1','');G(c,360,330,1.);rr(c,-170,-80,340,150,20,pt(NV));text(c,str(yr),0,40,130,'FFFFFF');c.restore();T_(c,'LAST REPORTED IN 1969',t-.2 if T<b else -1,76);T_(c,'ALMOST 38 YEARS FROM LOSS TO LAST SIGHTING',T-b,60,bg=YE);rl(c,s='SYMBOLIC DRAWING')
 @shot(v(76)-.2)
 def drawer3(c,t,T):
     b=wd(76,'opened')-.1;d=wd(76,'and saw')-.1;e=v(77)-.1;f=wd(77,'and to the')-.1;h=v(78)-.1;B=b-T+t
@@ -85,7 +109,7 @@ def drawer3(c,t,T):
         if K>0:
             G(c,1420,420+5*sin(t*1.6),K,-2.+2.2*sin(t*1.5));c.drawLine(-190,-60,-300,-150,ln('8A6A4A',6));rr(c,-292,-116,600,236,18,pt(NV,.2));rr(c,-300,-126,600,236,18,pt('F0E2C0'));c.drawCircle(-250,-10,18,pt('8A6A4A'));text(c,'Beychimo',20,34,132,'4A3A34');c.restore();label(c,'LABEL REDRAWN BY US',1420,592,T-d-.4,42)
         if T>e:
-            c.drawPath(ell(1420,896,330,50),pt('A9C0D0'));bay(c,1420+7*sin(t*1.1),902+8*sin(t*1.9),470*back((T-e-.1)/.4)+1,0.,.5);arrow(c,(1420,626),(1420,690),NV,sm((T-e-.4)/.4),10)
+            k_=sm((T-e)/.4);c.saveLayerAlpha(None,int(255*k_));rr(c,1138,668,580,282,26,pt(NV,.25));rr(c,1130,660,580,282,26,pt('FFFFFF'));c.save();c.clipRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(1144,674,552,254),18,18),True);rect(c,1140,670,560,262,'BCD3E0');rect(c,1140,860,560,80,'8FB0C4');bay(c,1420+5*sin(t*1.1),866+4*sin(t*1.9),430,0.,.5);c.restore();label(c,'THE SHIP · SYMBOL',1420,944,9.,40);c.restore();arrow(c,(1420,622),(1420,656),NV,sm((T-e-.4)/.4),10)
         T_(c,'A MUSEUM IN FAIRBANKS, 2015',t-.2 if T<b else -1,70);T_(c,'ONE DRAWER…',T-b if T<d else -1,80);T_(c,'A MISSPELLED NAME',T-d if T<e else -1,80,bg=YE);T_(c,'IT LEADS TO THE GHOST SHIP',T-e if T<f else -1,72);T_(c,'AND TO WHAT PEOPLE TOOK IN 1933',T-f,66,bg=YE)
     else:
         u=T-h;icef(c,u+3,520,seed=7);c.drawPath(ell(960,640,560,32),pt('7FA0B6'));bay(c,960,640,1040,0.,1.,a=max(0,.7-.32*u));[fog(c,u,q,.6,'E6EEF3') for q in(430,540,640)];T_(c,'WHERE IS IT NOW? NOBODY KNOWS',u-.1,70,bg=YE)
@@ -185,15 +209,35 @@ def five1(c,t,T):
     b=wd(98,'and people')-.1;B=b-T+t;room(c,t,'A08A6A','967F60','5E4836',850,160);curt1(c,1270,230,480,640,t)
     if T<b:pp(c,'o1',t,600,1010,1.42,OK[0],1,sad=.3,curious=.3,head=(0.,(1.8,.4,.1),(3.2,.4,-.04)),arm=((60,-60),(1.,.5,(90,-90)),(2.4,.5,(56,-116)),(3.8,.5,(86,-84))));tpaper(c,1010,540,430,440,[('Claimed by:',56),None,('nobody',92,'B8433E')],t-.5,back((t-.5)/.35),1.,head='1911')
     else:
-        [pp(c,'vq%d'%i,t+3,x,1010,1.34,co,1,curious=.6,arm=((40,-20),(4.+.6*i,.4,(84,-70)))) for i,(x,co) in enumerate(((240,NEI[2]),(500,NEI[1]),(760,OK[0])))];table(c,930,1190,800,1010,'8A5A3E');rr(c,1000,712,120,78,8,pt('8E99A8'));rect(c,1030,712,60,8,'3A3E4E');y=min(706,520+260*((t-B)%1.5)**2*2.);y<700 and c.drawPath(ell(1060,y,17,17),pt('C9CDD2'));rr(c,1300,420,400,170,12,pt('FFF3DA'));text(c,'5 CENTS',1500,535,96,'7A2E3A')
+        u=T-b;[pp(c,'vq%d'%i,t+3,x,1010,1.34,co,1,curious=.6,arm=((40,-20),(4.+.6*i,.4,(84,-70)))) for i,(x,co) in enumerate(((240,NEI[2]),(520,NEI[1])))]
+        def coin(c,h1,h2):
+            for a in(1.05,3.35):
+                if a-1.<u<a:
+                    spot(c,'hand',h1)
+                    with part(c,'coin') as q:q.drawCircle(float(h1[0])+9,float(h1[1])+7,12,pt('E3E6E8'));q.drawCircle(float(h1[0])+9,float(h1[1])+7,8,pt('B4BAC2'))
+        table(c,960,1230,800,1010,'8A5A3E')
+        for a in(1.05,3.35):
+            y=649+9*1.34+1500*max(0,u-a)**2
+            if a<=u and y<716:c.drawCircle(1076,y,16,pt('E3E6E8'));c.drawCircle(1076,y,11,pt('B4BAC2'))
+        rr(c,1010,712,132,90,8,pt('8E99A8'));rect(c,1044,712,64,8,'3A3E4E')
+        with part(c,'man') as q:pp(q,'vq9',u,900,1012,1.34,OK[0],1,shade=False,curious=.6,hold=coin,arm=((22,-60),(.25,.55,(118,-90)),(1.45,.5,(22,-60)),(2.5,.6,(118,-90)),(3.75,.5,(50,-40))))
+        rr(c,1300,420,400,170,12,pt('FFF3DA'));text(c,'5 CENTS',1500,535,96,'7A2E3A')
     label(c,'ACCORDING TO THE MUSEUM THAT TELLS HIS STORY',760,222,9.,40);T_(c,'1911: NOBODY CLAIMS HIM',t-.2 if T<b else -1,74);T_(c,'PEOPLE PAY FIVE CENTS TO LOOK',T-b,70,bg=YE);label(c,REC,1690,1024,9.,36)
 @shot(v(99)-.2)
 def two1(c,t,T):
-    b=wd(99,'but they')-.1;B=b-T+t;sky(c,[(0,'9CC4DA'),(320,'C9DEE4'),(560,'EFE2C0')]);wavy(c,620,'C9B27A',12,.004);rect(c,-20,690,1960,460,'D9C08A');k=sm((T-b)/.8)
-    G(c,1430,850,1.);rr(c,-330,-330,640,260,12,pt('A8433E'));rect(c,-350,-352,680,30,'E0B45A');[c.drawPath(poly([(-330+i*64,-330),(-298+i*64,-330),(-298+i*64,-300),(-330+i*64,-300)]),pt('E0B45A')) for i in range(10)];text(c,'CARNIVAL',-10,-160,130,'FFF3DA');[(c.drawCircle(q,-40,66,pt('5E3E2C')),c.drawCircle(q,-40,48,pt('D9C08A')),[c.drawLine(q-50*cos(a),-40-50*sin(a),q+50*cos(a),-40+50*sin(a),ln('5E3E2C',8)) for a in np.linspace(0,pi,5)[:-1]],c.drawCircle(q,-40,14,pt('5E3E2C'))) for q in(-220,200)];c.restore()
-    if k<1:h=lerp(330,0,k);w=sin(t*1.8)*7;c.drawPath(poly([(1078,486),(1764,486),(1770+w,490+h)]+[(1770-i*70+w,490+h+(16 if i%2 else 0)*(1-k)) for i in range(1,10)]+[(1070+w,490+h)]),pt('8E8A6E'));[c.drawLine(q,492,q+w*.8,486+h,ln('7A765C',6)) for q in range(1160,1740,116) if h>20]
-    pp(c,'c1',t,520,1010,1.42,OK[0],1,smile=(.0,(B,.4,.8)),sad=(.5,(B-.3,.3,0.)),arm=((50,-40),(.6,.5,(80,-100)),(B+.3,.5,(90,-70))));pp(c,'c2',t,860,1014,1.40,OK[1],-1,smile=(.0,(B,.4,.7)),sad=(.4,(B-.3,.3,0.)),arm=((50,-40),(1.,.5,(74,-90)),(B+.5,.5,(96,-90))))
-    label(c,'“FAMILY”' if 0 else 'FAMILY?',690,330,(T-wd(99,'they were his')+.1) if T<b else -1,80);T_(c,'1916: TWO MEN COME FOR HIM',t-.2 if T<b else -1,70);T_(c,'THEY ARE CARNIVAL PROMOTERS',T-b,70,bg=YE);rl(c)
+    b=wd(99,'but they')-.1;B=b-T+t;u=T-b
+    def land_():sky(c,[(0,'9CC4DA'),(320,'C9DEE4'),(560,'EFE2C0')]);wavy(c,620,'C9B27A',12,.004);rect(c,-20,690,1960,460,'D9C08A')
+    if u<0:
+        room(c,t,'8E8A78','847F6C','5A4838',850,170);window_(c,1290,240,300,330,lambda c:(rect(c,1280,230,320,360,'BFD9E4'),wavy(c,470,'C9B27A',12,.004)));rr(c,1230,640,440,300,8,pt('6E4E38'));rect(c,1210,622,480,26,'8A6446');rr(c,1350,560,190,62,5,pt('F4EBD6'));text(c,'OFFICE',1445,605,44,'4A3A34')
+        pp(c,'c1',t,560,1010,1.42,OK[0],1,sad=.5,arm=((50,-40),(.6,.5,(80,-100)),(2.2,.5,(50,-50))));pp(c,'c2',t,900,1014,1.40,OK[1],1,sad=.4,arm=((50,-40),(1.,.5,(74,-90))));label(c,'FAMILY?',730,300,T-wd(99,'they were his')+.1,80)
+    else:
+        land_();G(c,1370,905,1.12);[c.drawPath(ell(q,26,96,13),pt('6E5A34',.38)) for q in(-220,200)];rect(c,-330,20,650,9,'8A7446',.35);rr(c,-330,-330,640,260,12,pt('A8433E'));rect(c,-350,-352,680,30,'E0B45A');[c.drawPath(poly([(-330+i*64,-330),(-298+i*64,-330),(-298+i*64,-300),(-330+i*64,-300)]),pt('E0B45A')) for i in range(10)];text(c,'CARNIVAL',-10,-160,130,'FFF3DA')
+        with part(c,'wagon') as k:[(k.drawCircle(q,-40,66,pt('5E3E2C')),k.drawCircle(q,-40,48,pt('D9C08A')),[k.drawLine(q-50*cos(a),-40-50*sin(a),q+50*cos(a),-40+50*sin(a),ln('5E3E2C',8)) for a in np.linspace(0,pi,5)[:-1]],k.drawCircle(q,-40,14,pt('5E3E2C'))) for q in(-220,200)]
+        with part(c,'ground') as k:k is not c and rect(k,-330,26,650,30,'FFFFFF')
+        c.restore()
+        with part(c,'man') as k:pp(k,'c1b',u,400,1000,1.42,OK[0],1,smile=(.3,(.2,.4,.8)),arm=((50,-40),(.3,.5,(90,-70))))
+        pp(c,'c2b',u,740,1004,1.40,OK[1],-1,smile=(.3,(.3,.4,.7)),arm=((50,-40),(.5,.5,(96,-90))))
+    T_(c,'1916: TWO MEN COME FOR HIM',t-.2 if u<0 else -1,70);T_(c,'THEY ARE CARNIVAL PROMOTERS',u,70,bg=YE);rl(c)
 POST=[('SIDESHOW','A8433E'),('ON TOUR','3E5A7A'),('EXHIBITION','5E7A4A'),('NEW SHOW','8A5A8E'),('FUNHOUSE','D9803E')]
 @shot(v(100)-.2)
 def tour1(c,t,T):
@@ -211,8 +255,8 @@ def bury1(c,t,T):
 # ================================================================ ending
 @shot(v(103)-.2)
 def shelf10(c,t,T):
-    b=wd(103,'and some')-.1;d=v(104)-.1;e=v(105)-.1;n=None
-    if T>b and T<d:n=(1,4,5,6,7)[int((T-b)/.5)%5]
-    tenshelf(c,t+.2,n,'McCurdy');T_(c,'TEN STORIES THAT SOUND LIKE FICTION',t-.2 if T<b else -1,64);T_(c,'SOME STILL HAVE NO ENDING',T-b if T<d else -1,74,bg=YE);T_(c,'WHICH ONE WOULD YOU HAVE BELIEVED?',T-d,64,bg=YE)
+    b=wd(103,'and some')-.1;d=v(104)-.1
+    tenshelf(c,t+.2,None,'McCurdy');q=(T-b)/max(.1,d-b)*5;[tenmark(c,n,sm((q-i)/.5)*(1-sm((T-d)/.6))) for i,n in enumerate((1,4,5,6,7)) if T>b]
+    T_(c,'TEN STORIES THAT SOUND LIKE FICTION',t-.2 if T<b else -1,64);T_(c,'SOME STILL HAVE NO ENDING',T-b if T<d else -1,74,bg=YE);T_(c,'WHICH ONE WOULD YOU HAVE BELIEVED?',T-d,64,bg=YE)
 @shot(ending.start(ve(105)+.9+.2+ending.JOIN))
 def outro(c,t,T):ending.draw(c,t)

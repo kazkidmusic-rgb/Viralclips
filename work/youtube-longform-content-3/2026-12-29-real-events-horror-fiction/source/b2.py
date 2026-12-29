@@ -1,4 +1,5 @@
 from h14 import *
+from parts import part,spot
 # ================================================================ 6 Kentucky
 card(ve(39)+.95,6)
 def farm6(c,t):
@@ -35,7 +36,7 @@ def soap6(c,t,T):
 @shot(v(43)-.2)
 def meat6(c,t,T):
     b=wd(43,'pieces')-.1;farm6(c,t+7);[chunk(c,x,g,.95,i*50,i) for i,(x,g,a) in enumerate(CH)]
-    pp(c,'cr7',t,560,1010,1.4,KEN[0],1,awe=.5,curious=.8,lean=(.05,(.3,.5,.34)),gaze=(1,1),arm=((40,-20),(.5,.5,(80,-20))));k=back((t-.35)/.35);lens(c,1240,560,280,lambda c:(rect(c,900,250,700,640,'A9CF7E'),[c.drawPath(poly([(960+i*62,850),(972+i*62,700+20*sin(i)),(990+i*62,850)]),pt('86B45E')) for i in range(10)],chunk(c,1240,590,13,8,0)),k);label(c,'ABOUT 5 CENTIMETERS' ,1240,900,t-.9,54);T_(c,'IT LOOKED LIKE MEAT',t-.15,84,bg=YE);rl(c)
+    pp(c,'cr7',t,560,1010,1.4,KEN[0],1,awe=.5,curious=.8,lean=(.05,(.3,.5,.34)),gaze=(1,1),arm=((40,-20),(.5,.5,(80,-20))));k=back((t-.35)/.35);lens(c,1240,560,280,lambda c:(rect(c,900,250,700,640,'A9CF7E'),[c.drawPath(poly([(960+i*62,850),(972+i*62,700+20*sin(i)),(990+i*62,850)]),pt('86B45E')) for i in range(10)],chunk(c,1240,590,13,8,0)),k);label(c,'ENLARGED VIEW',1240,848,9.,42);label(c,'SOME REPORTED PIECES: ABOUT 5 CM ACROSS',1200,925,t-.45,46);T_(c,'IT LOOKED LIKE MEAT',t-.15,84,bg=YE);rl(c)
 @shot(v(44)-.2)
 def taste6(c,t,T):
     b=wd(44,'and thought')-.1;B=b-T+t;farm6(c,t+12);[chunk(c,x,g,.95,i*50,i) for i,(x,g,a) in enumerate(CH) if x not in(860,1000,1160)]
@@ -65,6 +66,11 @@ def palm(c,x,y,s,t,h='3E8A4E'):
 def yard5(c,t,k=0.):
     """a courtyard in the south of India: tiled roof, palms, red earth"""
     sky(c,[(0,mixc('8FB8C0','6E8088',k)),(260,mixc('A9CCCC','84969A',k)),(480,mixc('C9DED2','9AA8A4',k))]);clouds(c,t,9,100,n=6,h=mixc('E3ECE8','A4AEB0',k));wavy(c,560,'4E8A56',30,.004,.3);[palm(c,x,640,s,t+x) for x,s in((110,1.),(760,.8),(1010,.95),(1840,1.05))];G(c,430,690,1.);rect(c,-250,-230,500,230,'E9D2A0');c.drawPath(poly([(-310,-216),(310,-216),(220,-360),(-220,-360)]),pt('B8573A'));[c.drawLine(-296+i*2,-232-20*i,296-i*2,-232-20*i,ln('9A4630',4)) for i in range(6)];rr(c,-50,-180,100,180,3,pt('4E6A5A'));[rr(c,q,-160,72,80,3,pt('4E6A5A')) for q in(-190,118)];[rect(c,q,-216,16,216,'C9A878') for q in(-240,224)];c.restore();rect(c,-20,680,1960,500,'B87A50');[c.drawPath(ell((i*211)%1900,740+(i*73)%310,46,8),pt('A66A44')) for i in range(14)]
+def yardb(c,t,k=0.,wet=0.):
+    """the same yard from the other side: the house is on the right; the ground gets wet"""
+    c.save();c.translate(1920,0);c.scale(-1,1);G(c,0,-40,1.1);yard5(c,t,k);c.restore();c.restore();rect(c,-20,1020,1960,80,'B87A50')
+    if wet>0:rect(c,-20,712,1960,400,'7E4E36',.34*wet);[(c.drawPath(ell(x,y,w*wet,w*.13*wet),pt('A9B6BC',.75)),c.drawPath(ell(x-w*.2,y-3,w*.5*wet,w*.04*wet),pt('D3DDE0',.7))) for x,y,w in((210,850,120),(690,800,90),(1240,840,130),(1640,930,150),(860,890,110),(1560,790,80))]
+def wetcl(q,k):return {a:(mixc(b,dk(b,.34),k) if a in('jac','jac2','cuff','skirt','tro') and isinstance(b,str) else b) for a,b in q.items()}
 def pot(c,x,g,s,h='AEB9C4',lv=0.,wc='BFE0EC'):
     """a round metal pot, 35 cm wide"""
     G(c,x,g,s);fill(c,smooth([(-26,-66),(-24,-56),(-42,-34),(-34,-8),(-14,0),(14,0),(34,-8),(42,-34),(24,-56),(26,-66)],60),h,8,.24);c.drawPath(ell(0,-66,28,8),pt(dk(h,.4)));lv>0 and c.drawPath(ell(0,-66+4*(1-lv),23*(.6+.4*lv),6),pt(wc));c.restore()
@@ -76,8 +82,8 @@ def tap5(c,t,T):
 POTS=[(540,1000,1.6),(745,1036,1.8),(960,996,1.6),(1170,1040,1.8),(1385,1004,1.6)]
 @shot(v(49)-.2)
 def rain5(c,t,T):
-    b=v(50)-.1;d=wd(50,'was red')-.2;yard5(c,t,.8);k=sm((T-d+.25)/.7);[pot(c,x,g,s,lv=sm((t-.4)/3.),wc=mixc('BFE0EC','C2452E',k) if i in(1,3) else 'BFE0EC') for i,(x,g,s) in enumerate(POTS)]
-    pp(c,'in3',t,330,1020,1.36,IND[1],1,smile=.5,curious=(0.,(d-T+t,.4,1.)),awe=(0.,(d-T+t+.3,.4,.8)),lean=(.02,(d-T+t,.5,.12)),arm=((60,-60),(.6,.5,(90,-110)),(2.,.5,(50,-40)),(d-T+t+.2,.5,(84,-90))));rain(c,t,.55*sm((t-.1)/.8),h='DCEBF0')
+    b=v(50)-.1;d=wd(50,'was red')-.2;yardb(c,t,.8,sm((t-.6)/5.)*.7);k=sm((T-d+.25)/.7);[pot(c,x,g,s,lv=sm((t-.4)/3.),wc=mixc('BFE0EC','C2452E',k) if i in(1,3) else 'BFE0EC') for i,(x,g,s) in enumerate(POTS)]
+    pp(c,'in3',t,330,1020,1.36,wetcl(IND[1],round(sm((t-.6)/5.)*7)/10),1,smile=.5,curious=(0.,(d-T+t,.4,1.)),awe=(0.,(d-T+t+.3,.4,.8)),lean=(.02,(d-T+t,.5,.12)),arm=((60,-60),(.6,.5,(90,-110)),(2.,.5,(50,-40)),(d-T+t+.2,.5,(84,-90))));rain(c,t,.55*sm((t-.1)/.8),h='DCEBF0')
     if T>d:
         z=back((T-d-.3)/.35);lens(c,1420,480,210,lambda c:(rect(c,1200,260,440,440,'8A96A4'),c.drawPath(ell(1420,480,185,185),pt('AEB9C4')),c.drawPath(ell(1420,480,150,150),pt('C2452E')),[c.drawPath(ell(1420+70*sin(i*2.),470+60*cos(i*2.9),26+18*((t*1.2+i*.3)%1),(26+18*((t*1.2+i*.3)%1))*.6),ln('E0705A',5,1-(t*1.2+i*.3)%1)) for i in range(4)]),z)
     T_(c,'POTS CATCH THE RAIN',t-.2 if T<b else -1,76);T_(c,'JULY 25, 2001',T-b if T<d else -1,76);T_(c,'IN SOME POTS, THE RAIN IS RED',T-d,70,bg=YE);rl(c)
@@ -104,7 +110,7 @@ def alga5(c,t,T):
     if u<0:
         dots(c,'3E6A5E','477468',t);lens(c,620,600,330,lambda c:(rect(c,280,260,700,700,'EAF0D8'),[(lambda x,y,i:[c.drawPath(ell(x+q*46*cos(.5*i),y+q*46*sin(.5*i),27,21,.5*i),pt('D9803E' if (q+i)%2 else 'C2602E')) or c.drawPath(ell(x+q*46*cos(.5*i),y+q*46*sin(.5*i),10,8),pt('F0B46A')) for q in range(6)])(400+110*i+6*sin(t+i),430+(i%3)*140,i) for i in range(5)]),back((t-.05)/.35));label(c,'ENLARGED DRAWING',620,985,9.,42);label(c,'AN ALGA',1390,520,T-wd(56,'alga')+.15,92);label(c,'TRENTEPOHLIA',1390,680,T-wd(56,'Trente')+.1,100,bg=YE)
     else:
-        yard5(c,u,.8);[pot(c,x,g,s,lv=1.,wc='C2452E' if i in(1,3) else 'BFE0EC') for i,(x,g,s) in enumerate(POTS)];pp(c,'in5',u,330,1020,1.36,IND[3],1,curious=1.,head=(0.,(.4,.5,-.14)),gaze=(1,-1),arm=((40,-20),(.7,.5,(52,-124))));rain(c,u,.5,h='DCEBF0');question(c,1080,400,330,(u-.3)/.4);T_(c,'HOW DID IT GET INTO THE RAIN?',u-.1,70,bg=YE);rl(c)
+        yardb(c,u+8,.8,1.);[pot(c,x,g,s,lv=1.,wc='C2452E' if i in(1,3) else 'BFE0EC') for i,(x,g,s) in enumerate(POTS)];pp(c,'in5',u,330,1020,1.36,wetcl(IND[1],1.),1,curious=1.,head=(0.,(.4,.5,-.14)),gaze=(1,-1),arm=((40,-20),(.7,.5,(52,-124))));rain(c,u,.5,h='DCEBF0');question(c,1080,400,330,(u-.3)/.4);T_(c,'HOW DID IT GET INTO THE RAIN?',u-.1,70,bg=YE);rl(c)
 # ================================================================ 4 Mattoon
 card(ve(57)+.95,4)
 def bedr4(c,t,cur=1.):

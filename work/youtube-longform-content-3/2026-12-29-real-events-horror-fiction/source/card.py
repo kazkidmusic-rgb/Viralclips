@@ -31,9 +31,9 @@ class Card2:
     def draw(s,c,t,i):
         n,name,place,cr=s.a;c.drawPaint(pt(YE))
         for j in range(-3,16):c.drawPath(poly([(j*190+t*26,-20),(j*190+80+t*26,-20),(j*190-420+t*26,1100),(j*190-500+t*26,1100)]),pt('F9BE28'))
-        k=back((t-.15)/.35)
+        k=1.          # already on the page when it turns: calmer, and fewer light changes
         if k>0:c.save();c.translate(410,470);c.scale(k,k);c.rotate(-4);text(c,n,20,300,860 if n!='10' else 800,dk(YE,.5),.45);text(c,n,0,280,860 if n!='10' else 800,NV);c.restore()
-        e=sm((t-.2)/.4)
+        e=1.
         if e>0:
             c.save();c.translate(1330,452+(1-e)*900);c.rotate(3.2+(1-e)*14+.4*sin(t*1.2));w,h=960,620;c.drawRect(skia.Rect.MakeXYWH(-w/2+14,-h/2+18,w,h+60),pt(NV,.25));c.drawRect(skia.Rect.MakeXYWH(-w/2,-h/2,w,h+60),pt('FFFFFF'));aw,ah=w-48,h-40;box=skia.Rect.MakeXYWH(-aw/2,-h/2+24,aw,ah)
             if not s.photo or s.im is None:c.drawRect(box,pt(NV));question(c,0,-h/2+24+ah/2,430,(t-1.0)/.4)
