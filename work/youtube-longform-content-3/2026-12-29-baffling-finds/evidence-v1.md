@@ -35,3 +35,33 @@ Outcome: blubber identified. Do not infer a species from appearance. Use non-gra
 
 ## Remaining
 Lavoisier, museum tooth, Garfield phones, coded pigeon, Saddle Ridge, Toronto and Winchcombe need full six-to-eight-step source passages. Three reserves, metric checks, pronunciation, full internal overlap and bounded public comparison remain open. No recording or script authorized.
+
+## Lavoisier portrait
+[Met conservation account](https://www.metmuseum.org/es/press-releases/lavoisier-portrait-discoveries-2021-news)
+1. Conservator Dorothy Mahon removed varnish from David's portrait.
+2. She noticed irregularities and fine cracks.
+3. The museum examined the painting with infrared reflectography.
+4. Macro X-ray fluorescence mapping provided additional material evidence.
+5. The images revealed an underlying composition.
+6. Curators interpreted the earlier arrangement in the context of the sitters' history.
+Outcome: underlying composition established; avoid inventing the painter's private motives. Use original diagrams of layers.
+
+## Museum tooth
+[Smithsonian collection account](https://www.si.edu/collections/snapshot/tell-tooth)
+1. Warren Addicott collected the fossil in the field.
+2. It entered the museum collection.
+3. In summer 2021 Kumiko Matsui encountered it in a cabinet.
+4. Its column-like teeth suggested a desmostylian.
+5. Matsui and Nicholas Pyenson examined the handwritten label and a dig-site photograph.
+6. They linked it to Desmostylus, extending the known history of its distinctive teeth.
+Outcome: identification and archival context; verify accession and collection date before final script. Original diagram of tooth columns.
+
+## Garfield phones
+[Contemporary account with local witnesses](https://www.euronews.com/2019/03/29/locals-solve-mystery-of-garfield-phones-washing-up-on-french-beach-for-30-years)
+1. Orange phone fragments began appearing on Brittany beaches in the 1980s.
+2. Beach cleaners repeatedly collected them.
+3. Volunteers suspected lost cargo.
+4. A local resident recalled finding a container after a storm.
+5. Volunteers located remains in a coastal cave in 2019.
+6. They found complete handsets among the debris.
+Outcome: probable cargo source; ship and number of containers remain unknown. Avoid reproducing character artwork; use generic original diagrams. Seek permission for branded photographs.
