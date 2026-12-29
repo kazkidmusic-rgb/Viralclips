@@ -72,6 +72,10 @@ Gevraagd en goedgekeurd door de eigenaar op 28 december 2026 (S-605). Elke video
 - De drie plekken staan minstens 5 seconden volledig in beeld.
 - In het bericht staat dat de eigenaar de knoppen zelf in YouTube Studio op de plekken zet.
 
+## 8. Originaliteit
+
+- Elke nieuwe of nog open video doorloopt de [vaste originaliteitscontrole](../2026-12-29-originality-monetization-check/originality-check-v1.md) op drie momenten: het idee, het script en de gemaakte video. (Eigenaar, S-615.)
+
 ## Volgorde van werken
 
 **Goedgekeurd door de eigenaar op 29 december 2026 (S-610).** De [hele werkwijze](../2026-12-28-faster-production-fewer-tokens/way-v1/README.md) geldt vanaf de volgende nieuwe video, met de [lijst per scène](../2026-12-28-faster-production-fewer-tokens/way-v1/scene-list.md). Alle kwaliteitseisen hierboven blijven gelden.

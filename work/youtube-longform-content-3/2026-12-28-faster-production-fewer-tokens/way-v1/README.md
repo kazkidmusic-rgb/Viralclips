@@ -13,4 +13,6 @@ Schrijf na elke versie een regel in het [logboek](../production-log.md).
 
 **"Niet getest" is nooit "goed".** Zegt een controle dat iets niet getest is, dan moet iemand het bekijken en opschrijven wat er te zien was. Zegt een meting "goed", dan kijkt er toch iemand naar de uitvergrote beelden.
 
+**Originaliteit hoort erbij (S-615).** Vul de [originaliteitscontrole](../../2026-12-29-originality-monetization-check/originality-check-v1.md) in: moment 1 vóór het script, moment 2 vóór de opname van de stem, en moment 3 samen met stap 6.
+
 Afgeronde video's veranderen we niet.
