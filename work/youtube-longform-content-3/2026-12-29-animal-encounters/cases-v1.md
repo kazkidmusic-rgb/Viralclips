@@ -25,3 +25,6 @@ Editorial candidates for Lui's review. Events are described from records, with u
 Three response/rescue stories at most in the main ten (raccoon, whales, penguin). The beavers are a managed relocation. Rotate settings and outcomes. Pandora and Larry provide light moments. Avoid depicting suffering or presenting unverified animal motives. No dolphin lead. Delta and Dawn count once.
 
 Lui's decision is needed on the selection before the detailed source ledger and rights work. No script is assigned to Work.
+
+## Selection update
+Hvaldimir replaces Jack and Elwood in the selected ten. See [sources-v4.md](sources-v4.md). Keep whale and penguin chapters separated. AP reports the harness inscription; its purpose and origin remain unproven. Elwood remains a reserve. Final rights and unsupported details must be reviewed before production.
