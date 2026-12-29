@@ -13,7 +13,8 @@ Eén regel per versie, voor elke Top 10 Flipbook-video. Tijden zijn UTC. Wat nie
 | S-600 | 2 tot 5 | niet gemeten | niet gemeten | niet gemeten |
 | S-600 | 6 | hele video 22:47–23:01 (13 min), daarna 2 scènes opnieuw (1,5 min); totale tijd niet gemeten | 6 | 3 door Claude; goedgekeurd door de eigenaar op 29 december |
 | S-606 | 1 | controles klaar om 01:34; 2 hele video's, daarna 23 scènes en kaarten opnieuw; begin niet gemeten | ongeveer 20 bijna stille momenten en 2 labels | 5 soorten door Claude, daarna 10 door Lui |
-| S-606 | 2 | 01:39 tot ongeveer 02:00; 10 scènes en 3 kaarten opnieuw | 5 in de proefbeelden | wacht op de eigenaar |
+| S-606 | 2 | 01:39 tot ongeveer 02:00; 10 scènes en 3 kaarten opnieuw | 5 in de proefbeelden | 3 door de eigenaar (afgekeurd) |
+| S-606 | 3 | 11:10 tot ongeveer 12:15, met andere taken ertussen; 47 scènes opnieuw (11 min) en daarna 3 kleine reparaties | 3 in de proefbeelden | 5 door Claude; Lui kijkt nog |
 
 ## Tokens
 

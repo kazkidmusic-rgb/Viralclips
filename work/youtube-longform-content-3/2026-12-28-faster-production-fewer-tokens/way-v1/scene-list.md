@@ -24,9 +24,11 @@ Aantal beelden: verwacht … · bekeken … · overgeslagen … (waarom: …)
 | **Voor en achter:** wat staat voor wat, en is elke overlap bedoeld? | | |
 | **Tekst:** is alles leesbaar, en bedekt niets de tekst? | | |
 | **Maten:** kloppen ze met een mens ernaast? Welke bron? | | |
+| **Personen:** is iedereen te herkennen als wie het is (man, vrouw, leeftijd, tijd)? | | |
+| **Eenheden:** staat alles in meters, kilo's en liters? | | |
 | **Gevolgen:** vuil, nat, sneeuw, scheuren: blijft het zichtbaar? | | |
 | **Geluid:** meet de overgang in en uit de scène in de hele mix. Hoeveel dB verschil, op welke tijd? | | |
-| **Stem:** klopt het beeld met wat je dan hoort? | | |
+| **Stem:** klopt het beeld met wat je dan hoort? Is geen woord afgebroken? | | |
 
 Bewegingen door een deur of met een voorwerp: elke 0,1 tot 0,25 seconde een beeld. Tijden: …
 
