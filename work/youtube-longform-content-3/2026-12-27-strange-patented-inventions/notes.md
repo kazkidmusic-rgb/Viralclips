@@ -30,3 +30,4 @@ The voice and subtitles have not changed since version 2.
 
 - Version 6: full render 22:47 to 23:01 UTC (13 minutes). Two scenes were drawn again afterwards and spliced in: 1.5 minutes. Fifth version since version 2.
 - Found before the full render: 6 faults. Found after it: 3 (bush in front of the window frame, text and envelope touching their cards). All corrected.
+- 29 December 2026: the owner approved version 6 ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8183685664)). This video stays as it is.
