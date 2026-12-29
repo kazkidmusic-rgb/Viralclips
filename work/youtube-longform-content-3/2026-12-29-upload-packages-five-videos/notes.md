@@ -2,6 +2,8 @@
 
 **Current: version 2 (`…-v2.zip`).** Version 1 stays in `v1/` for comparison only.
 
+**29 December 2026: the owner approved version 2** ([comment](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8187333138)), with the new lines in the descriptions. These packages stay as they are.
+
 One ZIP per approved video, with exactly the approved file. No render, no change to a video, subtitles or thumbnail. Nothing is uploaded or published.
 
 | ZIP | Story | Approved file | Owner's approval | Thumbnail | YouTube's buttons start |
