@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "folder": "2026-12-29-animal-encounters",
+ "key": "f65246c3bcbf544e",
+ "approved": {
+  "key": "f65246c3bcbf544e",
+  "yes": "8191099738",
+  "at": "2026-12-29T15:48:56Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Project:** Youtube longform content\n**Feature:** Youtube\n\n# 10 Animal Encounters That Sound Invented\n\n**Story:** As a Top10Flipbook viewer, I want ten distinct, documented animal encounters told through the people and places involved, so that I can enjoy surprising true stories and understand their limits.\n\n**Acceptance criteria**\n- Ten dated, independently documented encounters each have a person or observer, place, first strange sign, action, outcome and clear uncertainty.\n- Each factual claim has a direct authoritative source and passage. Measured sizes and distances are metric, with original values retained in the source ledger.\n- Compare actual earlier longforms and Shorts, particularly S-581/S-590 Animal Superpowers and S-606 emus. Apply S-615's bounded public YouTube comparison and record queries, date, results actually viewed, links and limits.\n- Provide source and rights records for any proposed photos, including creator and license, or original drawing plans. Include pronunciation guidance and flag unverified names.\n- Deliver an original 10–12-minute English narration, unique title, thumbnail concept and metadata after research review. Avoid repeated distress framing and generic templates.\n- Lui checks accuracy, distinctness, clarity and rights. Owner content and separate production approval remain required. No rendering, spending or publication.\n\n**Size:** L\n\n**Tasks**\nT1 · ChatGPT: Work: Research and document ten distinct cases, source passages, sizes, rights, pronunciation and overlap/YouTube comparison. Retain the skyscraper raccoon, parachuted beavers, Rakus and Delta/Dawn as candidates subject to verification. Treat Delta/Dawn as one encounter. Exclude the vague dolphin lead.\nT2 · Claude: Write the narration from verified T1 findings and align the metadata and chapter estimates.\nT3 · ChatGPT: Lui: Independently review the research and script for accuracy, originality, humane treatment and rights before the owner's content decision.\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185635927)\n\n**Status:** Story draft awaiting formal owner approval. No research or production started. Routed from [Lui's B request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8189766470). C–E remain queued.",
+ "parts": {
+  "title": "Acceptance criteria",
+  "story": "As a Top10Flipbook viewer, I want ten distinct, documented animal encounters told through the people and places involved, so that I can enjoy surprising true stories and understand their limits.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "# 10 Animal Encounters That Sound Invented",
+   "- Ten dated, independently documented encounters each have a person or observer, place, first strange sign, action, outcome and clear uncertainty.",
+   "- Each factual claim has a direct authoritative source and passage. Measured sizes and distances are metric, with original values retained in the source ledger.",
+   "- Compare actual earlier longforms and Shorts, particularly S-581/S-590 Animal Superpowers and S-606 emus. Apply S-615's bounded public YouTube comparison and record queries, date, results actually viewed, links and limits.",
+   "- Provide source and rights records for any proposed photos, including creator and license, or original drawing plans. Include pronunciation guidance and flag unverified names.",
+   "- Deliver an original 10–12-minute English narration, unique title, thumbnail concept and metadata after research review. Avoid repeated distress framing and generic templates.",
+   "- Lui checks accuracy, distinctness, clarity and rights. Owner content and separate production approval remain required. No rendering, spending or publication.",
+   "**Size:** L",
+   "**Tasks**",
+   "T1 · ChatGPT: Work: Research and document ten distinct cases, source passages, sizes, rights, pronunciation and overlap/YouTube comparison. Retain the skyscraper raccoon, parachuted beavers, Rakus and Delta/Dawn as candidates subject to verification. Treat Delta/Dawn as one encounter. Exclude the vague dolphin lead.",
+   "T2 · Claude: Write the narration from verified T1 findings and align the metadata and chapter estimates.",
+   "T3 · ChatGPT: Lui: Independently review the research and script for accuracy, originality, humane treatment and rights before the owner's content decision.",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185635927)",
+   "**Status:** Story draft awaiting formal owner approval. No research or production started. Routed from [Lui's B request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8189766470). C–E remain queued."
+  ]
+ }
+}
