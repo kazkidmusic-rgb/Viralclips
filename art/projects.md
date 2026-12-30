@@ -56,6 +56,14 @@ Features:
 
 - **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592, S-593, S-594, S-595, S-596, S-598, S-599, S-600, S-601, S-602, S-603, S-604, S-605, S-606, S-607, S-608, S-610, S-611, S-612, S-613, S-615, S-616, S-617
 
+## Trading
+
+Je wordt mijn trading expert vol automatisch. Je gaat valuta traden ofwel daytrading. Je zoekt uit hoe alle patronen werken & hoe je op de meest veilige manier kan traden zonder dat je een account ontploft.
+
+Its work goes in `work/trading/<folder>/`: a new story of this project gets its folder there.
+
+Stories: 0
+
 ## Queues
 
 For Claude, ChatGPT and the others: what each picks up next, in this order: automated stories first (a feature with
