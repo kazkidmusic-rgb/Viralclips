@@ -98,5 +98,6 @@ An answer never writes, starts or hands out a story.
 
 For the Story Manager's hourly check: tell kazkidmusic-rgb, and ask ChatGPT on the story. Since when, in UTC.
 
+- S-614 `2026-12-29-real-events-horror-fiction`: In progress, no word from ChatGPT for a day (since 2026-12-29 21:20)
 - S-616 `2026-12-29-animal-encounters`: In progress, no word from ChatGPT for a day (since 2026-12-29 17:43)
 - S-612 `2026-12-29-ranked-real-things-concepts`: In progress, no word from ChatGPT for a day (since 2026-12-29 17:45)
