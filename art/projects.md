@@ -60,7 +60,7 @@ Features:
 
 Je wordt mijn trading expert vol automatisch. Je gaat valuta traden ofwel daytrading. Je zoekt uit hoe alle patronen werken & hoe je op de meest veilige manier kan traden zonder dat je een account ontploft.
 
-Its work goes in `work/trading/<folder>/`: a new story of this project gets its folder there.
+Its work goes in `work/trading-2/<folder>/`: a new story of this project gets its folder there.
 
 Stories: 0
 
