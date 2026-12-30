@@ -88,4 +88,3 @@ For the Story Manager's hourly check: tell kazkidmusic-rgb, and ask ChatGPT on t
 
 - S-589 `2026-12-27-conspiracy-evidence`: In progress, no word from ChatGPT for a day (since 2026-12-27 13:40)
 - S-587 `2026-12-27-true-survival-stories`: In progress, no word from ChatGPT for a day (since 2026-12-27 13:40)
-- S-588 `2026-12-27-mind-tricks`: In progress, no word from ChatGPT for a day (since 2026-12-27 13:17)
