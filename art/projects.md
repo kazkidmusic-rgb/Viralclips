@@ -81,10 +81,3 @@ If it hasn't answered a question within 2 minutes, AI-duo hands it to Claude wit
 question, as above under its own name (``Claude (Story Manager) → <name>: …``, with the link), and ChatGPT leaves it be.
 Only the first answer to a question counts.
 An answer never writes, starts or hands out a story.
-
-## ChatGPT stories that stalled
-
-For the Story Manager's hourly check: tell kazkidmusic-rgb, and ask ChatGPT on the story. Since when, in UTC.
-
-- S-589 `2026-12-27-conspiracy-evidence`: In progress, no word from ChatGPT for a day (since 2026-12-27 13:40)
-- S-587 `2026-12-27-true-survival-stories`: In progress, no word from ChatGPT for a day (since 2026-12-27 13:40)
