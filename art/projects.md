@@ -64,6 +64,10 @@ Its work goes in `work/trading-2/<folder>/`: a new story of this project gets it
 
 Stories: 0
 
+Features:
+
+- **Traden** · no stories yet
+
 ## Queues
 
 For Claude, ChatGPT and the others: what each picks up next, in this order: automated stories first (a feature with
