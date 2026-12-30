@@ -62,11 +62,11 @@ Je wordt mijn trading expert vol automatisch. Je gaat valuta traden ofwel daytra
 
 Its work goes in `work/trading-2/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 0
+Stories: 1
 
 Features:
 
-- **Traden** · no stories yet
+- **Traden** · S-618
 
 ## Queues
 
