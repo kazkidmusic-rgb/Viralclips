@@ -74,6 +74,10 @@ We gaan een clipping kanaal starten waarbij we bekende youtubers/streamers gaan 
 
 Stories: 0
 
+Features:
+
+- **Clipping** · no stories yet
+
 ## Queues
 
 For Claude, ChatGPT and the others: what each picks up next, in this order: automated stories first (a feature with
