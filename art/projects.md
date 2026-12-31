@@ -68,6 +68,12 @@ Features:
 
 - **Traden** · S-618
 
+## Clipping
+
+We gaan een clipping kanaal starten waarbij we bekende youtubers/streamers gaan clippen om daar geld mee te verdienen.
+
+Stories: 0
+
 ## Queues
 
 For Claude, ChatGPT and the others: what each picks up next, in this order: automated stories first (a feature with
