@@ -87,7 +87,7 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-29-baffling-finds` (now) · `2026-12-29-real-events-horror-fiction` (now) · `2026-12-29-animal-encounters` (now) · `2026-12-29-ranked-real-things-concepts` (now) · 1. `2026-12-26-top10flipbook-alien-places` · 2. `2026-12-27-mind-tricks` · 3. `style` (waits) · 4. `2026-12-27-three-original-video-ideas-wake-test` · 5. `2026-12-27-fitting-emotions` · 6. `2026-12-27-ranked-top10flipbook-concept-research` · 7. `2026-12-28-final-quality-check` · 8. `2026-12-27-true-survival-stories` · 9. `2026-12-27-open-work-coordination` · 10. `2026-12-27-impossible-historical-fact-test` · 11. `2026-12-27-conspiracy-evidence` · 12. `2026-12-28-youtube-end-screens` · 13. `2026-12-30-trading-expert`
+- **Claude:** `2026-12-29-baffling-finds` (now) · `2026-12-29-real-events-horror-fiction` (now) · `2026-12-29-animal-encounters` (now) · 1. `2026-12-26-top10flipbook-alien-places` · 2. `2026-12-27-mind-tricks` · 3. `style` (waits) · 4. `2026-12-27-three-original-video-ideas-wake-test` · 5. `2026-12-27-fitting-emotions` · 6. `2026-12-27-ranked-top10flipbook-concept-research` · 7. `2026-12-28-final-quality-check` · 8. `2026-12-27-true-survival-stories` · 9. `2026-12-27-open-work-coordination` · 10. `2026-12-27-impossible-historical-fact-test` · 11. `2026-12-27-conspiracy-evidence` · 12. `2026-12-28-youtube-end-screens` · 13. `2026-12-29-ranked-real-things-concepts` · 14. `2026-12-30-trading-expert`
 - **ChatGPT:** nothing
 
 ## Ask the Story Manager
@@ -109,5 +109,4 @@ An answer never writes, starts or hands out a story.
 For the Story Manager's hourly check: tell kazkidmusic-rgb, and ask ChatGPT on the story. Since when, in UTC.
 
 - S-614 `2026-12-29-real-events-horror-fiction`: In progress, no word from ChatGPT for a day (since 2026-12-29 21:20)
-- S-616 `2026-12-29-animal-encounters`: In progress, no word from ChatGPT for a day (since 2026-12-29 17:43)
 - S-612 `2026-12-29-ranked-real-things-concepts`: In progress, no word from ChatGPT for a day (since 2026-12-29 17:45)
