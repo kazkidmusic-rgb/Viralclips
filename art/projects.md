@@ -87,8 +87,8 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-30-trading-expert` (now) · `2026-12-29-baffling-finds` (now) · 1. `2026-12-29-real-events-horror-fiction` (waits) · 2. `2026-12-26-top10flipbook-alien-places` · 3. `2026-12-27-mind-tricks` · 4. `style` (waits) · 5. `2026-12-27-three-original-video-ideas-wake-test` · 6. `2026-12-27-fitting-emotions` · 7. `2026-12-27-ranked-top10flipbook-concept-research` · 8. `2026-12-28-final-quality-check` · 9. `2026-12-27-true-survival-stories` · 10. `2026-12-27-open-work-coordination` · 11. `2026-12-27-impossible-historical-fact-test` · 12. `2026-12-27-conspiracy-evidence` · 13. `2026-12-28-youtube-end-screens` · 14. `2026-12-29-ranked-real-things-concepts` · 15. `2026-12-29-animal-encounters`
-- **ChatGPT:** nothing
+- **Claude:** 1. `2026-12-29-real-events-horror-fiction` (waits) · 2. `2026-12-26-top10flipbook-alien-places` · 3. `2026-12-27-mind-tricks` · 4. `style` (waits) · 5. `2026-12-27-three-original-video-ideas-wake-test` · 6. `2026-12-27-fitting-emotions` · 7. `2026-12-27-ranked-top10flipbook-concept-research` · 8. `2026-12-28-final-quality-check` · 9. `2026-12-27-true-survival-stories` · 10. `2026-12-27-open-work-coordination` · 11. `2026-12-27-impossible-historical-fact-test` · 12. `2026-12-27-conspiracy-evidence` · 13. `2026-12-28-youtube-end-screens` · 14. `2026-12-29-ranked-real-things-concepts` · 15. `2026-12-29-animal-encounters` · 16. `2026-12-30-trading-expert` (waits)
+- **ChatGPT:** 1. `2026-12-29-baffling-finds`
 
 ## Ask the Story Manager
 
@@ -103,3 +103,9 @@ If it hasn't answered a question within 2 minutes, AI-duo hands it to Claude wit
 question, as above under its own name (``Claude (Story Manager) → <name>: …``, with the link), and ChatGPT leaves it be.
 Only the first answer to a question counts.
 An answer never writes, starts or hands out a story.
+
+## ChatGPT stories that stalled
+
+For the Story Manager's hourly check: tell kazkidmusic-rgb, and ask ChatGPT on the story. Since when, in UTC.
+
+- S-617 `2026-12-29-baffling-finds`: In progress, no word from ChatGPT for a day (since 2026-12-29 21:28)
