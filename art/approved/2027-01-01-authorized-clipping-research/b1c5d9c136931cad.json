@@ -1,0 +1,57 @@
+{
+ "v": 1,
+ "folder": "2027-01-01-authorized-clipping-research",
+ "key": "b1c5d9c136931cad",
+ "approved": {
+  "key": "b1c5d9c136931cad",
+  "yes": "8290446244",
+  "at": "2027-01-01T20:40:06Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Research an Authorized YouTube Clipping Channel**\n\n**Project:** Trading\n**Feature:** Traden\n**Story:** As a User, I want to evaluate a rights-cleared clipping workflow so that I can decide whether to test an original YouTube channel.\n\n**Acceptance criteria**\n- Verify Everygen.ai documented functions and limitations with direct sources.\n- Identify source creators only where commercial clipping permission is documented. Record gaps explicitly.\n- Compare manual and automated workflows and costs without purchases.\n- Outline hook, selection, editing, captions, title and thumbnail for three distinct pilot concepts.\n- Check current YouTube copyright, reused-content and monetization rules using official sources.\n- Define measurable pilot KPIs and recommendations. No unauthorized copying or publication.\n\n**Size:** L\n**Tasks**\n- T1 · ChatGPT (Work): research sources, rights, tools and pilot design.\n- T2 · ChatGPT (Lui): independently review evidence and scope.\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8290369123)\n\nDraft only, awaiting formal owner approval.",
+ "parts": {
+  "title": "Research an Authorized YouTube Clipping Channel",
+  "story": "As a User, I want to evaluate a rights-cleared clipping workflow so that I can decide whether to test an original YouTube channel.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "Verify Everygen.ai documented functions and limitations with direct sources."
+   },
+   {
+    "n": null,
+    "text": "Identify source creators only where commercial clipping permission is documented. Record gaps explicitly."
+   },
+   {
+    "n": null,
+    "text": "Compare manual and automated workflows and costs without purchases."
+   },
+   {
+    "n": null,
+    "text": "Outline hook, selection, editing, captions, title and thumbnail for three distinct pilot concepts."
+   },
+   {
+    "n": null,
+    "text": "Check current YouTube copyright, reused-content and monetization rules using official sources."
+   },
+   {
+    "n": null,
+    "text": "Define measurable pilot KPIs and recommendations. No unauthorized copying or publication."
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Trading",
+   "**Feature:** Traden",
+   "**Acceptance criteria**",
+   "**Size:** L",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): research sources, rights, tools and pilot design.",
+   "- T2 · ChatGPT (Lui): independently review evidence and scope.",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8290369123)",
+   "Draft only, awaiting formal owner approval."
+  ]
+ }
+}
