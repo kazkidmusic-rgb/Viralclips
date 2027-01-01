@@ -1,0 +1,26 @@
+== check_video
+file video-v1.mp4  sha256 d9f6cea1a959f51d8a04a7bf93f175f1a0719029010b156de0dc7171542a13ec
+607.88 s, 14589 frames, 24 fps, voice starts 3.25 s into the video
+
+## Pauses in the voice track longer than 1.5 s (the kind is a guess: a person decides whether each one belongs there)
+0:28.9  4.0 s  number card  after:  one is a telephone, and it looks like a cat.
+1:10.7  1.6 s  CHECK  after: ere he and his brother had seen those phones.
+1:29.1  4.0 s  number card  after:  one man's memory for more than thirty years.
+2:32.2  4.0 s  number card  after: in a drawer, waiting for somebody to open it.
+3:21.2  4.0 s  number card  after: ceans may have come from, but it isn't proof.
+4:14.3  4.0 s  number card  after: The message is still a mystery.
+5:11.1  4.0 s  number card  after: ale this one was, nobody can say for certain.
+6:18.1  4.0 s  number card  after: the first one, and nobody knows for sure why.
+7:05.5  4.0 s  number card  after: t, or why that person never came back for it.
+7:52.3  4.0 s  number card  after: ears, and then it landed in somebody's house.
+8:32.2  4.0 s  number card  after: lice, they'd just wanted a place to hang out.
+9:43.1  2.2 s  number card  after: It had found what the creature left behind.
+
+## Texts that cover each other
+1209 moments with text checked, one every 12 frames or closer, from 0:00.0 to 10:07.5
+none among the moments checked
+
+## Nearly empty picture for longer than 1 s (rough screen, 4 pictures a second)
+none in 2432 pictures
+d9f6cea1a959f51d8a04a7bf93f175f1a0719029010b156de0dc7171542a13ec  video-v1.mp4
+ALLDONE
