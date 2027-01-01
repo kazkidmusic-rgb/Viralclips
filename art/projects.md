@@ -50,11 +50,11 @@ Each video should be 10–20 minutes long, with engaging narration, dynamic stor
 
 Its work goes in `work/youtube-longform-content-3/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 36
+Stories: 37
 
 Features:
 
-- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592, S-593, S-594, S-595, S-596, S-598, S-599, S-600, S-601, S-602, S-603, S-604, S-605, S-606, S-607, S-608, S-610, S-611, S-612, S-613, S-615, S-616, S-617
+- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592, S-593, S-594, S-595, S-596, S-598, S-599, S-600, S-601, S-602, S-603, S-604, S-605, S-606, S-607, S-608, S-610, S-611, S-612, S-613, S-615, S-616, S-617, S-620
 
 ## Trading
 
@@ -87,8 +87,8 @@ that doesn't wait for a person; one marked *waits* is skipped until it's answere
 One marked *waits for S-nn* (S-352) is handed out only once those stories are on development (their commits on main) when it needs them, or live when they change the same files.
 One marked *part of S-nn's stack* (S-371) is never handed out by itself: S-nn, its main story, goes to one builder, who builds the whole stack in its order.
 
-- **Claude:** `2026-12-29-baffling-finds` (now) · `2026-12-29-animal-encounters` (now) · `2026-12-30-trading-expert` (now) · 1. `2026-12-29-real-events-horror-fiction` (waits) · 2. `2026-12-26-top10flipbook-alien-places` · 3. `2026-12-27-mind-tricks` · 4. `style` (waits) · 5. `2026-12-27-three-original-video-ideas-wake-test` · 6. `2026-12-27-fitting-emotions` · 7. `2026-12-27-ranked-top10flipbook-concept-research` · 8. `2026-12-28-final-quality-check` · 9. `2026-12-27-true-survival-stories` · 10. `2026-12-27-open-work-coordination` · 11. `2026-12-27-impossible-historical-fact-test` · 12. `2026-12-27-conspiracy-evidence` · 13. `2026-12-28-youtube-end-screens` · 14. `2026-12-29-ranked-real-things-concepts` · 15. `2027-01-01-authorized-clipping-research`
-- **ChatGPT:** nothing
+- **Claude:** `2026-12-29-baffling-finds` (now) · `2026-12-30-trading-expert` (now) · 1. `2026-12-29-real-events-horror-fiction` (waits) · 2. `2026-12-26-top10flipbook-alien-places` · 3. `2026-12-27-mind-tricks` · 4. `style` (waits) · 5. `2026-12-27-three-original-video-ideas-wake-test` · 6. `2026-12-27-fitting-emotions` · 7. `2026-12-27-ranked-top10flipbook-concept-research` · 8. `2026-12-28-final-quality-check` · 9. `2026-12-27-true-survival-stories` · 10. `2026-12-27-open-work-coordination` · 11. `2026-12-27-impossible-historical-fact-test` · 12. `2026-12-27-conspiracy-evidence` · 13. `2026-12-28-youtube-end-screens` · 14. `2027-01-01-authorized-clipping-research` · 15. `2026-12-29-ranked-real-things-concepts`
+- **ChatGPT:** 1. `2026-12-29-animal-encounters`
 
 ## Ask the Story Manager
 
@@ -103,3 +103,9 @@ If it hasn't answered a question within 2 minutes, AI-duo hands it to Claude wit
 question, as above under its own name (``Claude (Story Manager) → <name>: …``, with the link), and ChatGPT leaves it be.
 Only the first answer to a question counts.
 An answer never writes, starts or hands out a story.
+
+## ChatGPT stories that stalled
+
+For the Story Manager's hourly check: tell kazkidmusic-rgb, and ask ChatGPT on the story. Since when, in UTC.
+
+- S-616 `2026-12-29-animal-encounters`: In progress, no word from ChatGPT for a day (since 2026-12-29 17:43)
