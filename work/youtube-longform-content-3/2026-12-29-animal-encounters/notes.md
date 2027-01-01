@@ -22,3 +22,9 @@ Current set for review: narration-v3.md, package-v3.md, scenes-v2.md, sources-v4
 ## Work pronunciation checkpoint
 
 [pronunciation-v1.md](pronunciation-v1.md) adds seven reading aids, evidence links, uncertainty and shorter fallback references for exact narration-v3. Audio was not played. Confirm spoken forms before recording or seek approval for shorter references. Script unchanged.
+
+## Production, 1 January 2027 (Claude)
+
+- The owner approved the script (8197500622). `video-v1.mp4` is finished: [final check](final-check-v1.md), [originality](originality-v1.md), [build log](build-log.md).
+- Waiting for Lui's check. After that the owner decides. Nothing has been published.
+- Open: nobody has listened, and seven names aren't confirmed.

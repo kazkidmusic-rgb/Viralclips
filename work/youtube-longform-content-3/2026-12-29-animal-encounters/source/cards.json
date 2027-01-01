@@ -1,0 +1,165 @@
+{
+ "video": "s616",
+ "cards": {
+  "10": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "THE BEAVERS WITH PARACHUTES",
+   "place": "Idaho \u00b7 1948",
+   "photo": "card10.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "fd1b98cf40012a423980b3e3ab8b744d3a0f892f345260c61ac7bcf566ccf958"
+  },
+  "9": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "THE OCTOPUS THAT GOT OUT",
+   "place": "Napier, New Zealand \u00b7 2016",
+   "photo": "card9.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "632207d56f4bc96a76b646ee5d1a461472a4fad2d77b236d86cfdacbd27fa5f9"
+  },
+  "8": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "HAPPY FEET",
+   "place": "New Zealand \u00b7 2011",
+   "photo": "card8.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "2480207a6d28bf7f5fcf15ab6b11d8bd83fc81cb197ff7d0d9749f1029c9b4f5"
+  },
+  "7": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "THE ORANGUTAN AND THE PLANT",
+   "place": "Sumatra \u00b7 2022",
+   "photo": "card7.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "80fe824620dcb42149f685efac35e89caa66dd5a998200e6dc9ca20062639f2a"
+  },
+  "6": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "DELTA AND DAWN",
+   "place": "Sacramento River, California \u00b7 2007",
+   "photo": "card6.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "fb39bb123f9e28e9dd2e4f1e0815fc717c3fc8197d9f2f8dc821e2092c6846db"
+  },
+  "5": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "SIR NILS OLAV",
+   "place": "Edinburgh, Scotland",
+   "photo": "card5.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "7379ae5d6fb6aa39335d28481dba8c0789b15297d94606f736a282f7c9305c77"
+  },
+  "4": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "THE CROWS THAT KNOW A FACE",
+   "place": "Seattle, Washington",
+   "photo": "card4.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "21c958a0bb4e3b6fd1c3e254a91eef9dfd85dc346362a5994905e93049febe7b"
+  },
+  "3": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "THE WHALE IN A HARNESS",
+   "place": "Northern Norway \u00b7 2019",
+   "photo": "card3.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "8bfaffab1183c412fb5e7e08be66b25ef2b2f2033c68f920f66d6ab4a14d285b"
+  },
+  "2": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "THE LEOPARD SEAL AND THE DIVER",
+   "place": "Antarctica",
+   "photo": "card2.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "58dcc95d0f9632e4dce838e080d89d9aad1ccd9e149b6b445906ff79991d10e5"
+  },
+  "1": {
+   "kind": "ORIGINAL ILLUSTRATION",
+   "name": "THE RACCOON ON THE TOWER",
+   "place": "St. Paul, Minnesota \u00b7 2018",
+   "photo": "card1.jpg",
+   "maker": "Top10Flipbook",
+   "licence": "own drawing",
+   "source": "own drawing",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "b175fbe81c858a68e650d2eef7137332d6219c7d2311b285135feffcf403b8e6"
+  }
+ }
+}
