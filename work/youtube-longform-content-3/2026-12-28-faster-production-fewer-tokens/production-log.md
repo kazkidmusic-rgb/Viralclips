@@ -21,7 +21,8 @@ Eén regel per versie, voor elke Top 10 Flipbook-video. Tijden zijn UTC. Wat nie
 | S-614 | 4 | 20:13–21:20 (67 min), deels tegelijk met S-616; 15 scènes opnieuw; daarvoor 65 min wachten | 2 personen met de kleren van iemand anders | 0 door Lui; ligt bij de eigenaar |
 | S-616 | 1 | 29 dec 19:36–21:25 en 1 jan 20:21–20:55, waarvan ongeveer een uur aan S-614; eerste hele video 21:10–21:19 (9 min); daarna 22, 3 en 3 scènes opnieuw. Tussen 29 dec 21:30 en 1 jan 20:20 gebeurde er niets (vastgelopen opdracht, daarna weeklimiet) | niet geteld | 14 bijna stille scènes en 4 andere door Claude, daarna 20 scènes en 1 kaart na Lui |
 | S-616 | 2 | 21:08–22:19 (71 min), deels tegelijk met S-617; 20 scènes en 1 kaart, daarna 2 en 2 scènes opnieuw; 3 keer volledig gecontroleerd | 2 delen en 1 dier | 0 door Lui; ligt bij de eigenaar |
-| S-617 | 1 | 1 jan 20:56–22:42 (106 min), deels tegelijk met S-616; eerste hele video 21:55–22:06 (11 min); daarna 22 scènes en 1 scène opnieuw | niet geteld | 16 bijna stille scènes, 8 tekenfouten en 1 persoon die ineens verscheen door Claude; ligt bij Lui |
+| S-617 | 1 | 1 jan 20:56–22:42 (106 min), deels tegelijk met S-616; eerste hele video 21:55–22:06 (11 min); daarna 22 scènes en 1 scène opnieuw | niet geteld | 16 bijna stille scènes, 8 tekenfouten en 1 persoon die ineens verscheen door Claude, daarna 6 punten van Lui |
+| S-617 | 2 | 22:49–23:43 (54 min); 21 scènes opnieuw, daarna 1 scène nog 4 keer; controle 3 keer herstart, 1 keer helemaal af | 0 | telefoons, glazen pot en mouw door Claude, 1 tekst buiten de marge door de automatische test; ligt bij Lui |
 
 ## Tokens
 
@@ -67,3 +68,5 @@ S-614 was de eerste video met deze werkwijze. Totaal ongeveer 3 uur en 30 minute
 - S-614: nummer en foto staan nu al op de kaart als de bladzijde omslaat. Dat bracht de drukste bladwissels van 3 naar hooguit 2 flitsen per seconde.
 - S-616 en S-617: in beide eerste hele video's stonden weer te veel scènes bijna stil (14 en 16). Test dat voortaan op een kleine, snelle versie, vóór de eerste hele video.
 - S-616: maak de lijst van alle mensen en dieren per scène vóór de eerste volledige controle. Bij versie 2 kwam die te laat, en moest de controle drie keer.
+- S-617: reken van elk voorwerp naast een mens of machine de echte maat uit, en zoek op hoe het echt gedaan is. Doe dat op kleine proefbeelden, vóór de eerste hele video. De bol was te groot, en de robot gebruikte een grijper in plaats van een zuigslang.
+- S-617: test de teksten van een nieuwe scène meteen op de marge, vóór de volledige controle. Nu moest die opnieuw.
