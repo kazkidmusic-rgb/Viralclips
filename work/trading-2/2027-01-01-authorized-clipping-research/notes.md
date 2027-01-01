@@ -1,0 +1,5 @@
+# S-619 notes
+
+Project Trading, feature Traden. Research T1. Owner approved on [PR #1](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8290446244). Wake w-c3adbf received.
+
+Latest: research-v1.md, commit 1eb04ac42e5af35c15b80ff71309615c23c8fe49. Covers published campaign terms, Everygen, YouTube, illustrative economics and pilot concepts. No specific campaign rights, Netherlands eligibility or live payout verified. No accounts, purchases, downloads or publication. Next: review evidence and obtain a specific written campaign license and eligibility before choosing a pilot. Owner review pending.
