@@ -10,6 +10,18 @@
 | Full check of the final file | 22:28 | 22:41 | |
 | Lists, package, handoff | 22:41 | 22:42 | |
 
-**What went wrong:** the small pictures before the first full video didn't show enough movement. 16 scenes were too still again, just as in S-616. Next time the still-moment test runs on a fast, small version first.
+**Version 2**
+
+| Step | Start | End | Notes |
+|---|---|---|---|
+| Lui's review came in | 22:48 | | six points to repair |
+| Repairs, 21 scenes again | 22:49 | 23:08 | sizes calculated in pixels per metre |
+| 1 scene again: the pot at 2:51 | 23:08 | 23:10 | the sleeve ran behind the logo |
+| Check, stopped halfway | 23:10 | 23:27 | one label was outside the margin |
+| Same scene again, full check of the final file | 23:27 | 23:42 | |
+
+**What we learned from version 2:** work out the real size of each object next to a person or machine, and look up how it was really done, on a small preview before the first full video.
+
+**What went wrong in version 1:** the small pictures before the first full video didn't show enough movement. 16 scenes were too still again, just as in S-616. Next time the still-moment test runs on a fast, small version first.
 
 **Claude's tokens** aren't measured for this video alone: in the same hours the same conversation repaired S-616.

@@ -3,19 +3,20 @@ from h17 import *
 def bedrock(c,t,x=1290,s=1.,o=True):deep(c,t);orbrock(c,x,905,s,t,o);c.drawCircle(x-20,690,330*s,skia.Paint(AntiAlias=True,Shader=skia.GradientShader.MakeRadial(skia.Point(float(x-20),690.),330*s,[col('FFF3C8',.26),col('FFF3C8',0)])))
 @shot(0.)
 def rov0(c,t,T):
-    b=wd(0,'and its camera')-.1;B=b-T+t;X=lerp(-60,520,sm(t/max(1.,B)));deep(c,t,X*.25);orbrock(c,1390,905,.9,t);rov(c,X,520,1.,t,ang=lerp(34,9,sm((T-b+.6)/1.2)));T_(c,'THE SEA FLOOR NEAR ALASKA',t+1 if T<b else -1,76);T_(c,'THE CAMERA STOPS AT A ROCK',T-b,76,bg=YE);rl(c)
+    b=wd(0,'and its camera')-.1;B=b-T+t;wideview(c,t,lerp(-260,560,sm(t/max(1.,B))),430,lerp(40,21,sm((T-b+.6)/1.2)));T_(c,'THE SEA FLOOR NEAR ALASKA',t+1 if T<b else -1,76);T_(c,'THE CAMERA STOPS AT A ROCK',T-b,76,bg=YE);rl(c)
 @shot(v(1)-.2)
 def gold0(c,t,T):
     b=wd(1,'and nobody')-.1;u=T-b
-    if u<0:z=1+.05*t;cam_(c,1.52*z,1290,690);bedrock(c,t,1290);c.resetMatrix();T_(c,'SOMETHING GOLDEN',t-.15,92,bg=YE);rl(c)
+    if u<0:z=1+.05*t;cam_(c,1.52*z,1290,690);bedrock(c,t,1290);c.resetMatrix();T_(c,'SOMETHING GOLDEN',t-.15,92,bg=YE);rl(c);label(c,'ENLARGED CAMERA VIEW',330,1010,9.,38)
     else:
         ctrlroom(c,t,lambda c:(c.translate(1065-1290,470-690),bedrock(c,t,1290,1.)));pp(c,'ct1',u,300,1030,1.36,CREW8[0],1,curious=.9,arm=((50,-40),(.9,.6,(70,-150))),head=(0.,(1.6,.4,.07)));pp(c,'ct2',u,1740,1030,1.36,SCI[0],-1,awe=(.2,(.6,.5,.8)),arm=((50,-40),(.4,.6,(120,-130)),(2.4,.5,(60,-60))));T_(c,'NOBODY CAN SAY WHAT IT IS',u,76);rl(c,960,1022)
 @shot(v(2)-.2)
 def wait0(c,t,T):
     lab(c,t);
-    with part(c,'tab') as q:table(q,500,1420,800,1070,'A9B9C4')
-    with part(c,'tank') as q:q is not c and rect(q,790,500,340,286,'FFFFFF')
-    G(c,960,786,1.);rr(c,-170,-330,340,330,26,pt('DFF1F4',.55));rect(c,-170,-250,340,250,'BFE0E6',.55);orb(c,0,-60,.62);c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-170,-330,340,330),26,26),ln('8FB0BA',8));rr(c,-186,-366,372,48,12,pt('5E7A88'));c.restore()
+    with part(c,'tab') as q:table(q,500,1160,800,1070,'A9B9C4')
+    with part(c,'tank') as q:q is not c and rect(q,770,624,120,170,'FFFFFF')
+    G(c,830,793,1.);rr(c,-60,-160,120,160,14,pt('DFF1F4',.6));rect(c,-60,-120,120,120,'BFE0E6',.55);orb(c,0,-15,.15);c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-60,-160,120,160),14,14),ln('8FB0BA',6));rr(c,-68,-180,136,24,8,pt('5E7A88'));c.restore()
+    lens(c,1400,620,170,lambda c:(c.drawPaint(pt('D3EAEE')),orb(c,1400,640,1.25,2*sin(t*.8),t)),back((t-.3)/.4));label(c,'ENLARGED',1400,850,t-.5,46)
     for i,y in enumerate((2023,2024,2025,2026)):
         k=sm((t-.4-.75*i)/.35)
         if k>0:G(c,700+i*290,290,k);rr(c,-120,-84,240,168,18,pt('FFFFFF'));rect(c,-120,-84,240,40,RD);text(c,str(y),0,46,92,NV if y<2026 else 'C2382E');c.restore();i<3 and arrow(c,(828+i*290,290),(862+i*290,290),NV,sm((t-.9-.75*i)/.3),10)
@@ -24,16 +25,16 @@ def wait0(c,t,T):
 def ten0(c,t,T):tenshelf(c,t);T_(c,'TEN REAL FINDS',t-.15,88)
 @shot(v(4)-.2)
 def cat0(c,t,T):
-    coastbr(c,t,tide=46);x=980+34*sin(t*1.1);c.save();phone(c,x,905,2.0,-9+5*sin(t*1.1),t);c.restore();y=905;c.drawPath(poly([(q,y-14+16*sin(t*.9)+10*sin(q*.01+t*1.6)) for q in range(-20,1980,40)]+[(q,y+70+12*sin(q*.01+t*1.2)) for q in range(1960,-60,-40)]),pt('F2F7F4',.72));T_(c,'NUMBER 10: A TELEPHONE',t-.15,80,bg=YE);IL(c)
+    coastbr(c,t,tide=46);x=980+34*sin(t*1.1);c.save();phone(c,x,905,2.0,-9+5*sin(t*1.1),t);c.restore();y=905;c.drawPath(poly([(q,y-14+16*sin(t*.9)+10*sin(q*.01+t*1.6)) for q in range(-20,1980,40)]+[(q,y+70+12*sin(q*.01+t*1.2)) for q in range(1960,-60,-40)]),pt('F2F7F4',.72));T_(c,'NUMBER 10: A TELEPHONE',t-.15,80,bg=YE);label(c,'SIMPLIFIED ILLUSTRATION · NOT THE REAL SHAPE',1310,1000,9.,50)
 # ================================================================ 10 the orange phones
 card(ve(4)+1.0,10)
 @shot(v(5)-.2)
 def beach10(c,t,T):
-    coastbr(c,t);bits(c,t,8,4);phone(c,1330,930,.62,-16,t);pp(c,'be1',t,300,980,1.15,SUR[0],1,w=(0,389.5,.1,4.2),curious=(.2,(3.2,.6,.9)),head=(0.,(4.2,.5,.10)),arm=(None,(4.5,.5,(96,-60))));T_(c,'BRITTANY, FRANCE · 1980s',t+1,76);rl(c)
+    coastbr(c,t);bits(c,t,8,4);phone(c,1330,930,.30,-16,t);pp(c,'be1',t,300,980,1.15,SUR[0],1,w=(0,389.5,.1,4.2),curious=(.2,(3.2,.6,.9)),head=(0.,(4.2,.5,.10)),arm=(None,(4.5,.5,(96,-60))));T_(c,'BRITTANY, FRANCE · 1980s',t+1,76);rl(c)
 @shot(v(6)-.2)
 def phone10(c,t,T):
     b=wd(6,'and every')-.1;rect(c,-20,-20,1960,1200,'D9C49A');g=np.random.default_rng(7);[c.drawPath(ell(g.uniform(0,1920),g.uniform(0,1080),g.uniform(4,12),g.uniform(3,6)),pt(('C4AC7E','E6D5B0','B39A6E')[i%3])) for i in range(150)];z=sin(t*.7);c.drawPath(poly([(x,150+36*z+16*sin(x*.006+t*.5)) for x in range(-20,1980,40)]+[(1980,-40),(-20,-40)]),pt('EAF3F0',.95));c.drawPath(poly([(x,110+36*z+16*sin(x*.006+t*.5)) for x in range(-20,1980,40)]+[(1980,-40),(-20,-40)]),pt('7FB4C4'))
-    c.drawPath(ell(990,806,440,40),pt('A88E62',.5));phone(c,990,800,4.0,-5,t);TT(c,t,T,b+.4,'ORANGE PLASTIC','TELEPHONES SHAPED LIKE GARFIELD',88,66);IL(c,s='ILLUSTRATION · NOT THE REAL SHAPE',x=1540)
+    c.drawPath(ell(990,806,440,40),pt('A88E62',.5));phone(c,990,800,4.0,-5,t);TT(c,t,T,b+.4,'ORANGE PLASTIC','TELEPHONES SHAPED LIKE GARFIELD',88,66);label(c,'SIMPLIFIED ILLUSTRATION · NOT THE REAL SHAPE',1310,1000,9.,50)
 @shot(v(7)-.2)
 def years10(c,t,T):
     n=min(3,int(t/1.75));e=sm((t-n*1.75)/.5) if n else 1.
@@ -60,8 +61,8 @@ def storm10(c,t,T):
     if u<0:
         sky(c,[(0,'3A465C'),(200,'4E5C72'),(400,'6A7688')]);clouds(c,t,70,120,'5E6A80',n=8,s0=230);[c.drawPath(poly([(x,520+i*110+(44-3*i)*sin(x*.0052+i*1.9+t*(1.3+.1*i))+12*sin(x*.017+t*2+i)) for x in range(-20,1980,30)]+[(1980,1200),(-20,1200)]),pt(('4A6A7E','3E5E74','34546A','2A485E','203C52')[i])) for i in range(5)];[c.drawPath(poly([(x,520+i*110+(44-3*i)*sin(x*.0052+i*1.9+t*(1.3+.1*i))+12*sin(x*.017+t*2+i)) for x in range(-20,1980,30)],False),ln('C9DAE2',5,.5)) for i in range(5)];rain(c,t,.8) if 0 else rainf(c,t,80,.35);c.drawPath(poly([(1960,1100),(1960,260),(1820,300),(1700,420),(1660,620),(1580,760),(1560,1100)]),pt('2E3644'));T_(c,'A STORM, LONG AGO',t-.15,84)
     else:
-        caves(c,t);scrap(c,1420,800,1.,-14,7);phone(c,1130,960,.62,-12,t);phone(c,1300,1010,.62,14,t);phone(c,860,1000,.62,5,t,False);pp(c,'st1',u,250,1000,1.14,BRO[0],1,w=(0,199.5,.0,1.6),awe=(.2,(1.5,.4,.9)),arm=(None,(1.8,.5,(110,-70))),head=(0.,(1.6,.4,.10)));pp(c,'st2',u,60,1030,1.14,BRO[1],1,w=(0,199.5,.2,1.9),curious=1.,head=.06);T_(c,'AND A CAVE WITH ORANGE PHONES',u,70,bg=YE)
-    label(c,'HIS MEMORY · EARLY 1980s',815,205,9.,38);rl(c)
+        caves(c,t);scrap(c,1420,800,1.,-14,7);phone(c,1130,930,.28,-12,t);phone(c,1230,950,.28,14,t);phone(c,1010,945,.28,5,t,False);phone(c,1090,965,.28,-24,t,False);phone(c,930,925,.28,9,t);pp(c,'st1',u,250,1000,1.14,BRO[0],1,w=(0,199.5,.0,1.6),awe=(.2,(1.5,.4,.9)),arm=(None,(1.8,.5,(110,-70))),head=(0.,(1.6,.4,.10)));pp(c,'st2',u,60,1030,1.14,BRO[1],1,w=(0,199.5,.2,1.9),curious=1.,head=.06);T_(c,'AND A CAVE WITH ORANGE PHONES',u,70,bg=YE)
+    label(c,'HIS MEMORY · EARLY 1980s',815,205,9.,38);rl(c) if u<0 else label(c,'SIMPLIFIED ILLUSTRATION · NOT THE REAL SHAPE',1310,1022,9.,50)
 @shot(v(11)-.2)
 def way10(c,t,T):
     b=wd(11,'and there')-.1;u=T-b
@@ -79,7 +80,7 @@ def empty10(c,t,T):
     TT(c,t,T,v(13)+.3,'IT IS EMPTY','THE PHONES HAD ALREADY LEFT',92,70);rl(c)
 @shot(v(14)-.2)
 def memory10(c,t,T):
-    b=wd(14,'for more')-.1;dune(c,t+6);pp(c,'me1',t,560,1020,1.5,MORV,1,smile=.8,arm=((50,-40),(.8,.7,(62,-150)),(3.4,.6,(50,-60))),head=(0.,(1.,.5,-.06)),gaze=(1,-.5));[c.drawCircle(720+i*62,500-i*26,12+6*i,pt('FFFFFF',.9)) for i in range(3)];lens(c,1230,500,270,lambda c:(c.translate(1230-960,500-640),caves(c,t),phone(c,960,850,1.1,-8,t)),back((t-.3)/.4));chip(c,'MORE THAN 30 YEARS',1230,850,(T-b)/.3,64,YE);T_(c,'THE BEST CLUE: ONE MEMORY',t-.15,74);rl(c)
+    b=wd(14,'for more')-.1;dune(c,t+6);pp(c,'me1',t,560,1020,1.5,MORV,1,smile=.8,arm=((50,-40),(.8,.7,(62,-150)),(3.4,.6,(50,-60))),head=(0.,(1.,.5,-.06)),gaze=(1,-.5));[c.drawCircle(720+i*62,500-i*26,12+6*i,pt('FFFFFF',.9)) for i in range(3)];lens(c,1230,500,270,lambda c:(c.translate(1230-960,500-640),caves(c,t),phone(c,960,850,1.1,-8,t)),back((t-.3)/.4));chip(c,'MORE THAN 30 YEARS',1230,850,(T-b)/.3,64,YE);T_(c,'THE BEST CLUE: ONE MEMORY',t-.15,74);label(c,'SIMPLIFIED ILLUSTRATION · NOT THE REAL SHAPE',1310,1000,9.,50)
 # ================================================================ 9 the forgotten tooth
 card(ve(14)+1.0,9)
 @shot(v(15)-.2)
@@ -103,14 +104,13 @@ def label9(c,t,T):
 def clue9(c,t,T):
     a,b=wd(20,'to a layer')-.1,wd(20,'where a geologist')-.1
     if T<a:
-        storage(c,t+4,lit=1);table(c,560,1360,800,1060,'8A6A48');rect(c,760,772,220,16,'F7F3E8');tooth(c,1130,770,.16);pp(c,'cl1',t,420,1020,1.36,MATS,1,focus=.6,arm=((60,-60),(1.,.6,(120,-62))),head=.08);pp(c,'cl2',t,1510,1020,1.36,PYEN,-1,curious=.8,arm=((50,-50),(1.8,.6,(110,-66))),head=.06);T_(c,'TWO RESEARCHERS FOLLOW THE CLUES',t-.15,66)
+        storage(c,t+4,lit=1);table(c,560,1360,800,1060,'8A6A48');rect(c,760,772,220,16,'F7F3E8');tooth(c,1000,789,.028);lens(c,960,490,150,lambda c:(c.drawPaint(pt('5A6B86')),tooth(c,960,490,.36,3*sin(t*.8))),back((t-.3)/.4));label(c,'ENLARGED',960,700,t-.5,46);pp(c,'cl1',t,420,1020,1.36,MATS,1,focus=.6,arm=((60,-60),(1.,.6,(120,-62))),head=.08);pp(c,'cl2',t,1510,1020,1.36,PYEN,-1,curious=.8,arm=((50,-50),(1.8,.6,(110,-66))),head=.06);T_(c,'TWO RESEARCHERS FOLLOW THE CLUES',t-.15,66)
     else:
-        q=T-a;strata(c,t,hl=4,k=sm((q-.5)/.5));rect(c,-20,985,1960,200,'B89468')
+        q=T-a;strata(c,t,hl=4,k=sm((q-.5)/.5));rect(c,-20,985,1960,200,'B89468');fill(c,smooth([(600,706),(628,682),(668,690),(684,716),(656,738),(618,734)],30),'8A6444',5,.3)
         pp(c,'cl3',q,-180,1010,1.34,GEOL,1,w=(0,484.5,.5,3.6),focus=.6,arm=((40,-20),(3.5,.45,(84,-120)),(4.1,.2,(92,-70)),(4.5,.35,(84,-120)),(5.0,.2,(92,-70)),(5.5,.35,(84,-120)),(6.,.2,(92,-70))),hold=lambda c,h1,h2:(c.save(),c.translate(float(h1[0]),float(h1[1])),c.rotate(20),c.drawLine(-16,16,16,-34,ln('8A5E3C',8)),rr(c,-4,-46,46,16,3,pt('6A7486')),c.restore()))
-        fill(c,smooth([(580,985),(590,800),(630,720),(700,700),(790,740),(830,985)],50),'B98E62',16,.24);tooth(c,630,812,.16,20)
-        if T<b:arrow(c,(900,470),(1060,690),YE,sm((q-.7)/.5),16);T_(c,'A LAYER OF ROCK IN CALIFORNIA',q,68)
-        else:T_(c,'COLLECTED IN 1965',T-b,84,bg=YE)
-    rl(c,960 if T<a else 1690,1022)
+        if T<b:arrow(c,(1000,470),(1130,690),YE,sm((q-.7)/.5),16);T_(c,'A LAYER OF ROCK IN CALIFORNIA',q,68)
+        else:lens(c,1420,480,170,lambda c:(c.drawPaint(pt('E0C48E')),tooth(c,1420,480,.42,3*sin(t*.8))),back((T-b-.3)/.4));label(c,'THE TOOTH, ENLARGED',1420,712,T-b-.5,46);T_(c,'COLLECTED IN 1965',T-b,84,bg=YE)
+    rl(c,960,1022) if T<a else label(c,'ILLUSTRATION · EXACT SPOT NOT SHOWN',1480,1022,9.,42)
 @shot(v(21)-.2)
 def layers9(c,t,T):
     strata(c,t+20);b=wd(21,'than most')-.1
@@ -121,7 +121,7 @@ def same9(c,t,T):
     b=wd(22,'for more')-.1;c.drawPaint(pt('3E4A5E'));c.drawCircle(960,540,640,pt('4A586E'));tooth(c,510,500+7*sin(t*.9),.95,-4);tooth(c,1410,500+7*sin(t*.9+1),.95,4,'D9BC90');label(c,'EARLIER ANIMAL',510,760,9.,48);label(c,'LATER ANIMAL',1410,760,9.,48);k=sm((t-.5)/1.);arrow(c,(840,500),(lerp(850,1080,k),500),YE,1.,18) if k>0 else None;chip(c,'MORE THAN 15 MILLION YEARS',960,880,(T-b)/.3,70,YE);T_(c,'ALMOST THE SAME',t-.15,88);SC(c)
 @shot(v(23)-.2)
 def open9(c,t,T):
-    b=wd(23,'waiting')-.1;B=b-T+t;storage(c,t+2);k=sm((t-B-.6)/.9);x,y=1008,500;c.drawPath(ell(x+160,y-20,300,220),pt('FFE9B0',.16*k));rr(c,x+4-16*k,y-22,312+32*k,70+26*k,6,pt('8FAAA6'));rr(c,x+120,y+6+14*k,80,16,5,pt('D9C48A'));k>.3 and tooth(c,x+160,y-26,.14*k,-6);pp(c,'op1',t,560,1010,1.34,MATS,1,smile=(.2,(B+1.2,.5,1.)),arm=((50,-40),(B,.6,(132,-210)),(B+.7,.8,(112,-196))),head=(-.02,(B,.5,-.10)),w=(0,199.5,.0,1.6));T_(c,'WAITING IN A DRAWER',t-.15,84,bg=YE);rl(c)
+    b=wd(23,'waiting')-.1;B=b-T+t;storage(c,t+2);k=sm((t-B-.6)/.9);x,y=1008,500;c.drawPath(ell(x+160,y-20,300,220),pt('FFE9B0',.16*k));rr(c,x+4-16*k,y-22,312+32*k,70+26*k,6,pt('8FAAA6'));rr(c,x+120,y+6+14*k,80,16,5,pt('D9C48A'));k>.3 and (tooth(c,x+160,y-16,.03*k,-6),lens(c,1580,470,150,lambda c:(c.drawPaint(pt('8A6A48')),tooth(c,1580,470,.36,3*sin(t*.8))),back((k-.3)/.6)),label(c,'ENLARGED',1580,680,(k-.5)/.5,46));pp(c,'op1',t,560,1010,1.34,MATS,1,smile=(.2,(B+1.2,.5,1.)),arm=((50,-40),(B,.6,(132,-210)),(B+.7,.8,(112,-196))),head=(-.02,(B,.5,-.10)),w=(0,199.5,.0,1.6));T_(c,'WAITING IN A DRAWER',t-.15,84,bg=YE);rl(c)
 # ================================================================ 8 the black dust
 card(ve(23)+1.0,8)
 @shot(v(24)-.2)
@@ -136,11 +136,12 @@ def drive8(c,t,T):
 @shot(v(26)-.2)
 def pot8(c,t,T):
     b=wd(26,'and collected')-.1;B=b-T+t;c.drawPaint(pt('8E8A88'));g=np.random.default_rng(8);[c.drawPath(ell(g.uniform(0,1920),g.uniform(0,1080),g.uniform(5,16),g.uniform(4,10)),pt(('7E7A78','9C9896')[i%2])) for i in range(160)]
-    blackdust(c,560,870,2.0,seed=5);G(c,1290,900,1.);rr(c,-210,-300,420,320,40,pt('E6F2F6'));lv=sum(sm((t-.7-2.3*(j+.64))/.25) for j in range(4));lv>0 and c.drawPath(smooth([(-180,4),(-150,-16*lv),(-40,-38*lv),(70,-34*lv),(150,-14*lv),(180,4),(0,8)],40),pt('3A3638'));c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-210,-300,420,320),40,40),ln('A9C4D0',9));c.drawPath(ell(0,-300,214,40),ln('A9C4D0',10));label(c,'CLEAN POT',0,-190,9.,42);c.restore()
-    cyc=2.3;u=max(0,t-.7);q=(u%cyc)/cyc;e=sm(q/.36) if q<.5 else 1-sm((q-.58)/.36);x,y=lerp(600,1290,e),lerp(800,520,sin(pi*e*.5))-60*sin(pi*e);loaded=q<.5 and u>0
+    blackdust(c,410,870,2.0,seed=5);G(c,1130,900,1.);rr(c,-210,-300,420,320,40,pt('E6F2F6'));lv=sum(sm((t-.7-2.3*(j+.64))/.25) for j in range(4));lv>0 and c.drawPath(smooth([(-180,4),(-150,-16*lv),(-40,-38*lv),(70,-34*lv),(150,-14*lv),(180,4),(0,8)],40),pt('3A3638'));c.restore()
+    cyc=2.3;u=max(0,t-.7);q=(u%cyc)/cyc;e=sm(q/.36) if q<.5 else 1-sm((q-.58)/.36);x,y=lerp(450,1130,e),lerp(800,520,sin(pi*e*.5))-60*sin(pi*e);loaded=q<.5 and u>0
     loaded and fill(c,smooth([(x-34,y+4),(x-18,y-22),(x+14,y-24),(x+34,y+2),(x+12,y+20),(x-20,y+18)],24),'2A282C',8,.3)
     if .46<q<.66:yy=lerp(y,820,((q-.46)/.2)**2);fill(c,smooth([(x-34,yy+4),(x-18,yy-22),(x+14,yy-24),(x+34,yy+2),(x+12,yy+20),(x-20,yy+18)],24),'2A282C',8,.3)
-    gbig(c,x,y-10,1.35);TT(c,t,T,b+.4,'CLEAN GLOVES','AND A CLEAN POT',92,92);label(c,'ENLARGED',300,1010,9.,38);rl(c)
+    G(c,1130,900,1.);rr(c,-210,-300,420,320,40,pt('E6F2F6',.28));c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(-210,-300,420,320),40,40),ln('A9C4D0',9));c.drawPath(ell(0,-300,214,40),ln('A9C4D0',10));c.restore();label(c,'SEE-THROUGH POT',1130,985,9.,42)
+    gbig(c,x,y-10,1.35);TT(c,t,T,b+.4,'CLEAN GLOVES','AND A CLEAN POT',92,92);label(c,'ENLARGED',300,1010,9.,38);rl(c,1684,1010)
 @shot(v(27)-.2)
 def rare8(c,t,T):
     b=wd(27,"one that's")-.1;c.drawPaint(pt('26304E'));c.drawCircle(960,560,520,pt('303C5E'));G(c,960,560+8*sin(t*.8),1.,2*sin(t*.5));fill(c,smooth([(-330,40),(-280,-150),(-120,-250),(80,-240),(260,-150),(330,20),(260,180),(60,240),(-160,220),(-300,150)],80),'2C2A30',44,.34);g=np.random.default_rng(5);[c.drawCircle(g.normal(0,130),g.normal(0,90),g.uniform(5,15),pt(('6E6A72','8A8078','4A474E')[i%3])) for i in range(50)];c.restore();TT(c,t,T,b,'A RARE KIND OF METEORITE','RICH IN CARBON',72,92);label(c,'ENLARGED',300,1010,9.,38);IL(c)
@@ -156,11 +157,11 @@ def water8(c,t,T):
     T_(c,'WATER, LOCKED IN THE MINERALS',t-.15,70,bg=YE);SC(c,s='SCHEMATIC · STRONGLY ENLARGED',x=400)
 @shot(v(30)-.2)
 def sig8(c,t,T):
-    c.drawPaint(pt('E6EEF0'));[c.drawLine(200,300+i*130,1720,300+i*130,ln('CBD8DC',4)) for i in range(5)];k=sm((t-.3)/2.)
-    for dy,h in((0,'3A3638'),(26,'2E86C0')):P_=[(200+i*15.2,560+dy+120*sin(i*.16)*exp_(-((i-50)/38)**2)-150*exp_(-((i-(50 if h=='3A3638' else 51.5))/7)**2)) for i in range(int(100*k)+1)];len(P_)>1 and c.drawPath(poly(P_,False),ln(h,12))
-    u=sm((t-2.4)/2.6)*100;ya=lambda i,dy,q:560+dy+120*sin(i*.16)*exp_(-((i-50)/38)**2)-150*exp_(-((i-q)/7)**2);x=200+u*15.2;t>2.3 and (c.drawLine(x,290,x,830,ln('8AA0AE',5)),c.drawCircle(x,ya(u,0,50),17,pt('3A3638')),c.drawCircle(x,ya(u,26,51.5),17,pt('2E86C0')))
-    rr(c,300,850,560,90,24,pt('FFFFFF'));c.drawLine(330,895,420,895,ln('3A3638',14));text(c,'WATER IN THE STONE',640,912,46,NV);rr(c,1060,850,560,90,24,pt('FFFFFF'));c.drawLine(1090,895,1180,895,ln('2E86C0',14));text(c,'WATER ON EARTH',1400,912,46,NV);T_(c,'A CLOSE CHEMICAL SIGNATURE',t-.15,72);SC(c,s='SCHEMATIC · NO REAL MEASUREMENTS',x=430)
-exp_=math.exp
+    c.drawPaint(pt('DCE9EE'));[rect(c,i*160,-10,80,1100,'E4EFF3') for i in range(12)];k1,k2,k=back((t-.2)/.4),back((t-.9)/.4),back((t-1.7)/.35)
+    if k1>0:G(c,520,520+12*sin(t*1.5),k1);drop(c,0,0,170,'5E88A8');c.restore()
+    if k2>0:G(c,1400,520+12*sin(t*1.5+.9),k2);drop(c,0,0,170,'5E9AC8');c.restore()
+    if k>0:G(c,960,520,k);[c.drawPath(poly([(x,y+16*sin(x*.045+t*1.5)) for x in range(-100,101,8)],False),ln(NV,26)) for y in(-36,36)];c.restore()
+    label(c,'WATER IN THE STONE',520,800,t-.3,56);label(c,'WATER ON EARTH',1400,800,t-1.,56);chip(c,'SIMILAR, NOT IDENTICAL',960,900,(t-1.9)/.3,64,YE);T_(c,'A CLOSE CHEMICAL SIGNATURE',t-.15,72);SC(c,s='IDEA ONLY · NO MEASUREMENTS',x=400)
 @shot(v(31)-.2)
 def ocean8(c,t,T):
     b=wd(31,'but it')-.1;sky(c,[(0,'7FB8DC'),(260,'B5DAE6'),(520,'F0EAD0')]);clouds(c,t,12,120,n=6,s0=150);rect(c,-20,560,1960,620,'3E86AE');[c.drawPath(poly([(x,590+i*84+(6+3*i)*sin(x*(.009-.0008*i)+i*2+t*(.9+.1*i))) for x in range(-20,1980,30)]+[(1980,1200),(-20,1200)]),pt(('4590B6','3A82AA','31749C','29668E','225A80','1B4C70')[i])) for i in range(6)];G(c,960,400+10*sin(t*1.1),1.);drop(c,0,0,120,'9FDCF2');c.restore();chip(c,'A CLUE',560,420,(t-.6)/.3,92,YE);chip(c,'NOT PROOF',1370,420,(T-b)/.3,92);T_(c,'WHERE DID OUR OCEANS COME FROM?',t-.15,68);SC(c)

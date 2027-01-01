@@ -39,6 +39,15 @@ def orbrock(c,x,y,s,t=0.,o=True):
         with part(c,'orb') as q:orb(q,-20,-253,.95,0,t)
     with part(c,'rock') as q:q is not c and q.drawPath(smooth([(-420,30),(-390,-90),(-270,-190),(-120,-214),(40,-210),(200,-236),(340,-150),(430,-40),(450,40)],90),pt('FFFFFF'))
     c.restore()
+def wideview(c,t,X,Y=430,ang=14,o=True):
+    """the whole robot (3.2 m = 450 px) and the rock. The thing of 10 cm is 14 px here"""
+    deep(c,t);fill(c,smooth([(1060,930),(1100,840),(1190,770),(1310,742),(1420,752),(1530,810),(1590,880),(1620,930)],80),'2A3A54',30,.3);[c.drawPath(poly(spline(q,10),False),ln('1E2C44',7)) for q in([(1160,820),(1200,850),(1190,890)],[(1450,790),(1480,840),(1470,890)])]
+    c.drawCircle(1330,720,120,skia.Paint(AntiAlias=True,Shader=skia.GradientShader.MakeRadial(skia.Point(1330,720),120,[col('FFF3C8',.34),col('FFF3C8',0)])));orbrock(c,1330,748,.074,t,o);rov(c,X,Y,1.5,t,ang=ang)
+def sampler(c,ox,oy,off,l,t,name='orb'):
+    """a see-through suction hose. off = distance still to go, l = how far the thing is inside (0..1)"""
+    G(c,ox,oy,1.,-120);x0=78+off;rect(c,x0,-140,1700,280,'BFD8E4',.20);[c.drawCircle(x0+90+((i*170-t*420*(1 if l>0 else 0))%1500),-60+(i*53)%120,4,pt('DCEAF2',.5)) for i in range(9)]
+    with part(c,name) as q:orb(q,l*900,0,.95,120,t,loose=l>.02)
+    rect(c,x0,-140,1700,280,'DCEFF6',.16);[c.drawLine(x0,y,x0+1700,y,ln('9DB6C6',10)) for y in(-140,140)];[c.drawLine(x0+150+i*150,-140,x0+150+i*150,140,ln('9DB6C6',5,.55)) for i in range(10)];rr(c,x0-6,-154,40,308,14,pt('5E7488',.55));spot(c,'grip',np.array((x0,0.)));c.restore()
 def anemone(c,x,y,s,t,k=1.,dotted=False):
     """a big deep-sea anemone; only a dotted outline when it is inferred"""
     G(c,x,y,s);a=1.
@@ -52,7 +61,7 @@ def anemone(c,x,y,s,t,k=1.,dotted=False):
     c.restore()
 def ctrlroom(c,t,fn,who2=True):
     """on board the ship: people look at one big screen"""
-    room(c,t,'26324E','222C46','3A3F58',880,160);rr(c,560,170,1010,600,22,pt('10182C'));c.save();clipr(c,590,200,950,540);fn(c);c.restore();c.drawRect(skia.Rect.MakeXYWH(590,200,950,540),ln('4A5A80',8));text(c,'LIVE PICTURE',610,246,34,'FFFFFF',.9,'l');c.drawCircle(820,234,8,pt('FF6A5A'))
+    room(c,t,'26324E','222C46','3A3F58',880,160);rr(c,560,170,1010,600,22,pt('10182C'));c.save();clipr(c,590,200,950,540);fn(c);c.restore();c.drawRect(skia.Rect.MakeXYWH(590,200,950,540),ln('4A5A80',8));text(c,'LIVE CLOSE-UP',610,246,34,'FFFFFF',.9,'l');c.drawCircle(840,234,8,pt('FF6A5A'))
 # ---------------------------------------------------------------- 10 the beach
 def coastbr(c,t,sk=('9CC4DA','C9DEE2','EFE6D2'),sea='4E8CA6',sand='D9C49A',gray=0.,tide=0.):
     f=lambda a:mixc(a,'7A8596',gray);sky(c,[(0,f(sk[0])),(190,f(sk[1])),(350,f(sk[2]))]);clouds(c,t,12,100,f('FFFFFF'),.9,n=5,s0=140)
@@ -134,7 +143,7 @@ def blackdust(c,x,y,s,k=1.,seed=3):
     G(c,x,y,s);g=np.random.default_rng(seed);c.drawPath(smooth([(-120,10),(-90,-10),(-30,-18),(40,-16),(100,-6),(126,10),(60,20),(-50,22)],50),pt('3A3638',.75));[fill(c,smooth([(a-r,b),(a-r*.5,b-r*.8),(a+r*.4,b-r*.9),(a+r,b-r*.1),(a+r*.4,b+r*.5),(a-r*.6,b+r*.5)],24),'2A282C',r*.25,.3) for a,b,r in((-46,-4,24),(4,-12,30),(52,0,20),(-88,6,12),(92,8,11),(20,10,13))];[c.drawCircle(g.normal(0,86),g.normal(4,14),g.uniform(2,5),pt('2A282C')) for _ in range(60)];c.restore()
 def gbig(c,x,y,s,f=1,r=0.,h='BFD8EE',cf='5E7A9A'):
     """a big gloved hand from the side: thumb and fingers hold something at 0,0"""
-    G(c,x,y,s,r);c.scale(f,1);fill(c,tube([(260,-300),(190,-190),(120,-130)],[78,70,66],20),cf,14,.22);fill(c,smooth([(168,-206),(64,-190),(20,-120),(36,-50),(110,-34),(190,-90),(216,-160)],50),h,14,.22)
+    G(c,x,y,s,r);c.scale(f,1);fill(c,tube([(250,-980),(250,-640),(232,-310),(190,-190),(120,-130)],[92,86,78,70,66],30),cf,14,.22);fill(c,smooth([(168,-206),(64,-190),(20,-120),(36,-50),(110,-34),(190,-90),(216,-160)],50),h,14,.22)
     for P_,w in(([(100,-60),(54,-10),(14,2)],22),([(70,-90),(20,-40),(6,-8)],22),([(48,-130),(-26,-100),(-20,-22)],23)):fill(c,tube(P_,[w,w*.9,w*.72],18),h,6,.2)
     c.drawPath(tube([(168,-214),(212,-150)],[13,13],8),pt(lt(h,.4)));c.restore()
 def dish17(c,x,y,s,fn=None):G(c,x,y,s);c.drawPath(ell(0,0,230,70),pt('F6F9FB'));c.drawPath(ell(0,-6,208,58),pt('DCE6EC'));fn and fn(c);c.drawPath(ell(0,0,230,70),ln('A9BCC8',8));c.restore()
@@ -172,7 +181,7 @@ def books(c,x,y,w,n,gap=None,seed=2,h0=150):
         bw=w/n;h=h0+g.uniform(-26,14);k=('8A3E3A','3E5E8A','4E7A5A','B5853E','6A4A7A')[int(g.integers(5))]
         if i!=gap:rect(c,a+2,y-h,bw-4,h,k);rect(c,a+2,y-h+18,bw-4,7,lt(k,.35));rect(c,a+2,y-40,bw-4,7,lt(k,.35))
         a+=bw
-def gcoffice(c,t):room(c,t,'A9B4BE','A0ABB6','5E6070',860,170);rr(c,620,200,700,300,14,pt('F7F9FA'));[text(c,GRP[i],720+(i%4)*165,290+(i//4)*84,50,'5E6A86') for i in range(9)];c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(620,200,700,300),14,14),ln('7A8696',9))
+def gcoffice(c,t):room(c,t,'A9B4BE','A0ABB6','5E6070',860,170);rr(c,620,200,700,300,14,pt('F7F9FA'));[text(c,GRP[i],720+(i%4)*165,290+(i//4)*84,50,'5E6A86') for i in range(9)];c.drawRRect(skia.RRect.MakeRectXY(skia.Rect.MakeXYWH(620,200,700,300),14,14),ln('7A8696',9));text(c,'LETTERS MADE UP BY US',1020,478,40,'C2382E')
 DAV=cl('7A8A9A','4A4A5A','8A8078','F0BFA0',gl=1);CODE=[cl('5E6E9A','33384A','4A3226','E9B592'),cl('9A5E6E','3A3A4E','2B1D2E','8A5636',man=False),cl('6A8A7A','3E4450','8A8078','F0BFA0',gl=1)]
 # ---------------------------------------------------------------- 6 the beach in Tasmania
 def tasbeach(c,t,gray=.35,sand='C9BC98'):coastbr(c,t,sk=('93AEC0','BACAD0','DADCCF'),sea='4A7A8E',sand=sand,gray=gray,tide=-6);g=np.random.default_rng(12);[c.drawPath(poly(spline([(x,y),(x+4+4*sin(t*1.5+x),y-18),(x+12+7*sin(t*1.5+x),y-34)],6),False),ln('8E9A6A',5)) for x,y in zip(g.uniform(0,420,40),g.uniform(1010,1080,40))]

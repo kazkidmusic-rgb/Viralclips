@@ -17,7 +17,7 @@ def eight4(c,t,T):
     pp(c,'ei1',t,170,1020,1.22,COUP[1],1,awe=(.2,(1.8,.5,.9)),arm=((50,-40),(1.2,.6,(100,-60)),(4.,.6,(56,-130))),head=(.05,));T_(c,'EIGHT CANS IN THE END',t-.15,84,bg=YE);label(c,'DIFFERENT SIZES, DRAWN ALIKE',1610,1040 if 0 else 1022,9.,38)
 @shot(v(64)-.2)
 def coins4(c,t,T):
-    b=wd(64,'with dates')-.15;c.drawPaint(pt('33406A'));[rect(c,i*160,-10,80,1100,'384673') for i in range(12)];n=min(1400,int(1400*sm((t-.3)/2.6)));g=np.random.default_rng(10);[coin(c,140+(i%12)*149+g.uniform(-8,8),560+(i//12)*130,56,0,'',0,.94) for i in range(int(36*n/1400))];text(c,f'{n:,}',960,420,220,YE) if T<b else None
+    b=wd(64,'with dates')-.15;c.drawPaint(pt('33406A'));[rect(c,i*160,-10,80,1100,'384673') for i in range(12)];n=min(1400,int(1400*sm((t-.3)/2.6)));g=np.random.default_rng(10);[coin(c,140+(i%12)*149+g.uniform(-8,8),560+(i//12)*130,56,0,'',0,.94) for i in range(int(36*n/1400))];(G(c,960,350,max(.01,back((t-.2)/.35))),text(c,'1,400+',0,70,220,YE),c.restore()) if T<b and t>.2 else None
     if T>=b:k=sm((T-b)/.35);coin(c,lerp(960,560,k),340,140,0,'1847');coin(c,lerp(960,1360,k),340,140,0,'1894');arrow(c,(760,340),(1160,340),'FFFFFF',sm((T-b-.4)/1.5),16)
     TT(c,t,T,b,'MORE THAN 1,400 COINS','DATES FROM 1847 TO 1894',84,80);IL(c)
 @shot(v(65)-.2)
@@ -106,7 +106,7 @@ def hang2(c,t,T):
 # ================================================================ 1 the golden orb
 card(ve(82)+1.0,1)
 @shot(v(83)-.2)
-def back1(c,t,T):z=1.32+.04*t;cam_(c,z,1180,700);bedrock_(c,t,1180,.95);c.resetMatrix();T_(c,'BACK TO THAT ROCK',t-.15,88);rl(c)
+def back1(c,t,T):z=1.32+.04*t;cam_(c,z,1180,700);bedrock_(c,t,1180,.95);c.resetMatrix();T_(c,'BACK TO THAT ROCK',t-.15,88);rl(c);label(c,'ENLARGED CAMERA VIEW',330,1010,9.,38)
 def bedrock_(c,t,x=1290,s=1.,o=True,base=False):
     deep(c,t);orbrock(c,x,905,s,t,o);c.drawCircle(x-20,690,330*s,skia.Paint(AntiAlias=True,Shader=skia.GradientShader.MakeRadial(skia.Point(float(x-20),690.),330*s,[col('FFF3C8',.26),col('FFF3C8',0)])))
 @shot(v(84)-.2)
@@ -128,14 +128,12 @@ def guess1(c,t,T):
             if i==1:fill(c,smooth([(-50,90),(-70,-20),(-52,-84),(52,-84),(70,-20),(50,90)],50),'E0C27A',12,.24);c.drawPath(ell(0,-82,50,16),pt('7A5E34'));[c.drawCircle(a,b_,7,pt('B5935A')) for a,b_ in((-30,-30),(10,-10),(34,-44),(-20,30),(24,40))]
             if i==2:[c.drawPath(tube(q,[13,10,7],12),pt('E07A6A')) for q in([(0,100),(0,30),(0,-90)],[(0,40),(-40,0),(-60,-60)],[(0,20),(44,-20),(62,-70)],[(-40,0),(-70,-4),(-90,-30)])]
             c.restore();label(c,s,x,620,9.,50)
-    T_(c,'WHAT COULD IT BE?',t-.15,90);SC(c)
+    T_(c,'WHAT COULD IT BE?',t-.15,90);SC(c,s='SCHEMATIC · ENLARGED',x=330)
 @shot(v(87)-.2)
 def pick1(c,t,T):
     b=wd(87,'it only')-.1;u=T-b
     if u<0:
-        L=b-v(87)+.2;q=sm(t/1.);l=sm((t-1.15)/1.1);X,Y=520,560;ox,oy=1180-20*.95,905-253*.95;hx,hy=lerp(980,ox-80,q),lerp(700,oy+6,q)-l*110;bedrock_(c,t,1180,.95,False);
-        with part(c,'orb') as q_:orb(q_,ox,oy-l*110,.90,-6*l,t,loose=l>.3)
-        rov(c,X+250*1,Y-20,1.,t,1,arm=(hx-770,hy-540),ang=12);T_(c,'THE ROBOT PICKS IT UP',t-.15,80)
+        bedrock_(c,t,1180,.95,False);sampler(c,1161,665,lerp(620,0,sm(t/1.)),sm((t-1.3)/1.3),t);T_(c,'THE ROBOT PICKS IT UP',t-.15,80);label(c,'ENLARGED · SUCTION HOSE, SIMPLIFIED',430,1010,9.,38)
     else:c.drawPaint(pt('1E2A4A'));c.drawCircle(960,560,520,pt('26355C'));orb(c,960+6*sin(u*.8),540,3.6,3*sin(u*.6),u,True);question(c,1560,420,200,back((u-.4)/.35));T_(c,'UP CLOSE, IT GETS STRANGER',u,76,bg=YE);label(c,'ENLARGED',300,1010,9.,38)
     rl(c)
 @shot(v(88)-.2)
@@ -161,10 +159,14 @@ def whole1(c,t,T):
 def not1(c,t,T):c.drawPaint(pt('1E2A4A'));[rect(c,i*160,-10,80,1100,'22305A') for i in range(12)];orb(c,500,560,1.7,2*sin(t*.7),t);k=back((t-.5)/.3);k>0 and (c.save(),c.translate(930,560),c.scale(k,k),text(c,'≠',0,80,260,'FF7A6A') if 0 else (rect(c,-90,-46,180,26,'FF7A6A'),rect(c,-90,22,180,26,'FF7A6A'),c.drawLine(56,-110,-56,110,ln('FF7A6A',24))),c.restore());anemone(c,1400,830,.84,t);label(c,'THE ORB',500,760,9.,50);label(c,'THE ANIMAL',1400,905,9.,50);T_(c,'NOT THE ANIMAL ITSELF',t-.15,84);IL(c,1690,1022)
 @shot(v(93)-.2)
 def base1(c,t,T):
-    b=wd(93,'the part')-.1;bedrock_(c,t,960,1.,True);anemone(c,940,672,.66,t,sm((T-b+.6)/.8),True);arrow(c,(1420,760),(1060,668),YE,sm((t-.6)/.4),14);chip(c,'WHAT REMAINED',1560,790,(t-.4)/.3,54,YE);chip(c,'THE ANIMAL, INFERRED',440,420,(T-b)/.3,50);TT(c,t,T,b+.35,'A REMNANT OF ITS BASE','IT HELD ON TO THE ROCK',84,80);SC(c)
+    b=wd(93,'the part')-.1;bedrock_(c,t,960,1.,True);anemone(c,940,672,.66,t,sm((T-b+.6)/.8),True);arrow(c,(1420,760),(1060,668),YE,sm((t-.6)/.4),14);chip(c,'WHAT REMAINED',1560,790,(t-.4)/.3,54,YE);chip(c,'THE ANIMAL, INFERRED',440,420,(T-b)/.3,50);TT(c,t,T,b+.35,'A REMNANT OF ITS BASE','IT HELD ON TO THE ROCK',84,80);SC(c,s='SCHEMATIC · ENLARGED',x=330)
 @shot(v(94)-.2)
 def behind1(c,t,T):
-    b=v(95)-.1;X=lerp(560,300,sm(t/6.));bedrock_(c,t,1290,1.,False);rov(c,X,470,1.,t,1,ang=12);p=ln('F6D48A',6);p.setPathEffect(skia.DashPathEffect.Make([5,16],0));p.setStrokeCap(skia.Paint.kRound_Cap);G(c,1270,655,.95);c.drawPath(smooth([(-94,34),(-103,-14),(-72,-72),(-8,-94),(58,-80),(100,-22),(92,36),(44,52),(-38,50)],90),p);c.restore();TT(c,t,T,b,'NOT THE CREATURE','WHAT IT LEFT BEHIND',90,90);rl(c)
+    b=v(95)-.1
+    if T<b:wideview(c,t,lerp(600,430,sm(t/2.4)),430,21,False)
+    else:
+        z=1.32+.04*(T-b);cam_(c,z,1180,700);bedrock_(c,t,1180,1.,False);p=ln('F6D48A',6);p.setPathEffect(skia.DashPathEffect.Make([5,16],14*t));p.setStrokeCap(skia.Paint.kRound_Cap);G(c,1160,655,.95);c.drawPath(smooth([(-94,34),(-103,-14),(-72,-72),(-8,-94),(58,-80),(100,-22),(92,36),(44,52),(-38,50)],90),p);c.restore();c.resetMatrix();label(c,'ENLARGED CAMERA VIEW',330,1010,9.,38)
+    TT(c,t,T,b,'NOT THE CREATURE','WHAT IT LEFT BEHIND',90,90);rl(c)
 # ================================================================ ending
 @shot(v(96)-.2)
 def shelf10(c,t,T):

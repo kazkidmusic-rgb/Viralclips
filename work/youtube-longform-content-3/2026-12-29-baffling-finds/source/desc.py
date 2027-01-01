@@ -1,5 +1,5 @@
 import json,re,textwrap,math,urllib.parse as U
-V='video-v1';OFF=3.25;J=json.load(open('vo.json'));end=lambda i:J[i]['end'];f=lambda t:'%d:%02d'%(int(t)//60,int(t)%60)
+V='video-v2';OFF=3.25;J=json.load(open('vo.json'));end=lambda i:J[i]['end'];f=lambda t:'%d:%02d'%(int(t)//60,int(t)%60)
 C=[(10,4,'The orange phones'),(9,14,'The forgotten tooth'),(8,23,'The black dust'),(7,31,'The last message'),(6,40,'The sea monster'),(5,49,'The other portrait'),(4,60,'The eight cans'),(3,67,'The hole in the roof'),(2,74,'The tunnel'),(1,82,'The golden orb')]
 P=open('pk.md').read();SRC=re.search(r'Sources\n(.*?)\n\nArtwork',P,re.S)[1]
 d="""Something golden is stuck to a rock, deep under the sea, and nobody can say what it is. Ten real finds that somebody had to explain, told with the evidence behind them. Most have an answer. One is still waiting for somebody who can read it.

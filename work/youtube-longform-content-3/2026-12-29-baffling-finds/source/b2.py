@@ -23,7 +23,7 @@ def gchq7(c,t,T):
 def code7(c,t,T):
     b=wd(38,'and without')-.1;B=b-T+t;room(c,t,'6A5A5E','645458','4E3E3A',900,160)
     for j in range(3):rect(c,620,330+j*210,1120,22,'3A2A2A');books(c,640,330+j*210,1080,18,9 if j==1 else None,seed=2+j)
-    k=sm((T-b)/.5);k>0 and c.drawRect(skia.Rect.MakeXYWH(640+9*60-12,540-170,84,182),ln(YE,9,k));pp(c,'co7',t,150,1030,1.36,CODE[2],1,w=(0,199.5,.1,1.7),curious=(.3,(B,.5,1.)),arm=(None,(2.,.6,(100,-110)),(B,.5,(124,-150)),(B+1.5,.6,(90,-60)),(B+2.7,.6,(128,-140)),(B+4.,.6,(80,-90))),head=(0.,(B,.5,-.06),(B+1.5,.5,.06),(B+2.7,.5,-.06)));TT(c,t,T,b,'MADE WITH A CODEBOOK','THE RIGHT BOOK IS MISSING',80,76);rl(c)
+    k=sm((T-b)/.5);k>0 and c.drawRect(skia.Rect.MakeXYWH(640+9*60-12,540-170,84,182),ln(YE,9,k));pp(c,'co7',t,150,1030,1.36,CODE[2],1,w=(0,199.5,.1,1.7),curious=(.3,(B,.5,1.)),arm=(None,(2.,.6,(100,-110)),(B,.5,(124,-150)),(B+1.5,.6,(90,-60)),(B+2.7,.6,(128,-140)),(B+4.,.6,(80,-90))),head=(0.,(B,.5,-.06),(B+1.5,.5,.06),(B+2.7,.5,-.06)));TT(c,t,T,b,'PROBABLY A CODEBOOK','THE RIGHT BOOK IS MISSING',80,76);rl(c)
 @shot(v(39)-.2)
 def still7(c,t,T):
     b=v(40)-.1;parlor(c,t,.55);chimney(c,1290,900,1.,t);rect(c,-20,-20,1960,1200,'141A34',.30);table(c,430,1060,790,1050,'6E4E34');c.drawLine(560,780,560,610,ln('3A4256',12));c.drawPath(poly([(480,620),(640,620),(600,540),(520,540)]),pt('E8B24A'));glow(c,560,690,300+8*sin(t*1.7),'FFE2A0',.5);rect(c,700,770,120,10,'F3E8CC');k=back((T-b)/.35);question(c,760,600+10*sin(t*1.5),200,k);TT(c,t,T,b,'THE BIRD WAS FOUND','THE MESSAGE IS STILL A MYSTERY',82,66);rl(c)

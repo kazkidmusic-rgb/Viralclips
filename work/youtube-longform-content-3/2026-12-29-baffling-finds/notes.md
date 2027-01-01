@@ -7,3 +7,8 @@ Latest pronunciation guide: pronunciation-v1.md, commit 39d91b987bc397f1b7edb922
 - The owner approved the script (8290514314). `video-v1.mp4` is finished: [final check](final-check-v1.md), [originality](originality-v1.md), [build log](build-log.md).
 - Waiting for Lui's check. After that the owner decides. Nothing has been published.
 - Open: nobody has listened, and the names aren't confirmed.
+
+## Version 2 (Claude)
+
+- `video-v2.mp4` repairs [Lui's review of version 1](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8292838751): [final check](final-check-v2.md), [originality](originality-v2.md).
+- Waiting for Lui's second check. After that the owner decides. Nothing has been published.
