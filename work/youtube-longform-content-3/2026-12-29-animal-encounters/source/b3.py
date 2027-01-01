@@ -86,11 +86,11 @@ def mouth2(c,t,T):
 @shot(v(84)-.2)
 def back2(c,t,T):
     b=wd(84,'she started')-.1;polar(c,t);u=T-b
-    if u<0:lseal(c,lerp(900,1500,sm(t/2.)),lerp(640,430,sm(t/2.)),1.15,t,1,r=-14);T_(c,'THEN SHE LETS GO',t-.15,82)
-    else:lseal(c,lerp(1750,1200,sm(u/2.)),560,1.15,t,-1);swimpeng(c,lerp(1180,640,sm(u/2.))+0,600+8*sin(t*2),1.15,t,0,-1);T_(c,'AND BRINGS HIM PENGUINS',u,80,bg=YE)
+    if u<0:q=(t/(b-T+t))**1.5;lseal(c,lerp(900,2400,q),lerp(640,300,q),1.15,t,1,r=-14);T_(c,'THEN SHE LETS GO',t-.15,82)
+    else:lseal(c,lerp(2350,1200,sm(u/2.6)),560,1.15,t,-1);swimpeng(c,lerp(1790,640,sm(u/2.6)),600+8*sin(t*2),1.15,t,0,-1);T_(c,'AND BRINGS HIM PENGUINS',u,80,bg=YE)
     camdiver(c,330,800,.92,t,1);rl(c)
 @shot(v(85)-.2)
-def alive2(c,t,T):polar(c,t+4);lseal(c,1330,600,1.25,t,-1);swimpeng(c,660-20*t,560+10*sin(t*2.),1.45,t,-4,-1);T_(c,'THE FIRST ONES WERE ALIVE',t-.15,74,bg=YE);rl(c)
+def alive2(c,t,T):polar(c,t+4);lseal(c,1480,620,1.9,t,-1);swimpeng(c,560-20*t,580+10*sin(t*2.),2.1,t,-4,-1);T_(c,'THE FIRST ONES WERE ALIVE',t-.15,74,bg=YE);rl(c)
 @shot(v(86)-.2)
 def dead2(c,t,T):polar(c,t+8,.6);lseal(c,1000+20*t,560,1.0,t,1);T_(c,'LATER ON, DEAD ONES',t-.15,74);rl(c)
 @shot(v(87)-.2)
@@ -123,31 +123,33 @@ PA,PB=(390,952),(1000,505)
 @shot(v(94)-.2)
 def plank1(c,t,T):
     niche(c,t,1330,470,.58);street(c,930,t);racfront(c,1330,470,.74,t,look=-.9);L=6.1*M*.74          # 6.1 m at the size of the people here
-    e=sm((t-.5)/2.2);A=(348,952);an_=lerp(-3,math.degrees(math.atan2(484-952,1206-348)),e);B_=(A[0]+L*cos(math.radians(an_)),A[1]+L*sin(math.radians(an_)))
-    pp(c,'pl2',t,1010,985,.74,WORK[1],-1,curious=.6,arm=((50,-40),(2.6,.5,(70,-140)),(3.7,.4,(56,-110)),(4.2,.4,(74,-150)),(5.4,.5,(50,-60)),(6.6,.5,(72,-140))),gaze=(1,-1),head=(0.,(3.,.4,-.08),(5.4,.4,.05),(6.6,.4,-.06)))
+    A=(348,952);R_=math.degrees(math.atan2(484-952,1206-348));an_=lambda q:lerp(-18,R_,sm((q-.5)/2.2));P_=lambda q,d:(A[0]+d*cos(math.radians(an_(q))),A[1]+d*sin(math.radians(an_(q))));B_=P_(t,L);X0=605
+    def grip_(d):o=lambda q:((P_(q,d)[0]-X0)/.74-8,(P_(q,d)[1]+6-985)/.74+182);return (o(0),)+tuple((.5+.1*i,.1,o(.6+.1*i)) for i in range(22))
+    pp(c,'pl2',t,190,985,.74,WORK[1],1,curious=.6,arm=((50,-40),(1.,.5,(84,-130)),(2.6,.5,(70,-140)),(3.7,.4,(56,-110)),(4.2,.4,(74,-150)),(5.4,.5,(50,-60)),(6.6,.5,(72,-140))),gaze=(1,-1),head=(0.,(3.,.4,-.08),(5.4,.4,.05),(6.6,.4,-.06)))
     with part(c,'plank') as k:plank(k,A,B_,11,'F0C98A')
     pass
     with part(c,'street') as k:k is not c and rect(k,-20,955,1960,40,'E6D3BA')
-    with part(c,'man') as k:pp(k,'pl1',t,470,985,.74,WORK[0],1,focus=.7,arm=((54,-22),(.5,2.2,(66,-92)),(4.6,.6,(44,-24)),(5.8,.5,(70,-150)),(7.,.5,(50,-60))),arm2=None)
+    with part(c,'man') as k:pp(k,'pl1',t,X0,985,.74,WORK[0],1,focus=.7,lean=(.12,(.8,1.6,.03)),arm=grip_(330)+((4.,.6,(44,-24)),(5.8,.5,(70,-150)),(7.,.5,(50,-60))),arm2=grip_(372)+((4.2,.6,(30,-20)),))
     label(c,'ABOUT 6 METERS',700,560,t-2.4,50);T_(c,'A PLANK, SO IT CAN WALK DOWN',t-.15,70,bg=YE);rl(c)
 @shot(v(95)-.2)
 def roof1(c,t,T):
     b=wd(95,'and from there')-.1;B=b-T+t;sky(c,[(0,'7F9CC8'),(260,'A9B4D0'),(520,'D9BFC0'),(760,'F0CDA8')]);m=70;clouds(c,t,34,190,'E6D3DC',.8,n=6,s0=130);cityb(c,t,420,440)
-    c.save();c.translate(1000,0);c.save();c.clipRect(skia.Rect.MakeLTRB(0,-20,1000,1100));Y=tower(c,t,6.,150,.12,edge=960,wx=360,sky_=False);c.restore();c.restore();rect(c,-20,700,1080,500,'C9A78A');[c.drawLine(-20,752+i*52,1060,752+i*52,ln('B8967A',4)) for i in range(8)];rect(c,-20,676,1100,30,'E6D3BA');rect(c,-20,706,1100,10,'A88A70')
-    if t<B:x=lerp(180,960,min(1,t/max(.5,B)));raccoon(c,x,676,.92,t,1,wk=t*9.)
-    else:u=T-b;racwall(c,1360-0*u,lerp(690,330,min(1,u/3.4)),.76,t,u*8)
+    c.save();c.translate(1000,0);c.save();c.clipRect(skia.Rect.MakeLTRB(0,-20,1000,1100));Y=tower(c,t,6.,150,.12,edge=960,wx=360,sky_=False);c.restore();c.restore();rect(c,-20,700,1500,500,'C9A78A');[c.drawLine(-20,752+i*52,1480,752+i*52,ln('B8967A',4)) for i in range(8)];rect(c,-20,676,1520,30,'E6D3BA');rect(c,-20,706,1520,10,'A88A70')
+    u=T-b;k=sm((u+.5)/.7)
+    if k<.5:x=lerp(470,1350,min(1,t/max(.5,B-.5)));c.save();c.translate(x+10,0);c.scale(1-1.3*k,1);c.translate(-x-10,0);raccoon(c,x,676,.80,t,1,wk=t*9. if u<-.5 else 0.);c.restore()
+    else:racpiv(c,1360,676-max(0,u-.2)*105,.76,t,max(0,u)*8,k)
     T_(c,'IT GOES UP TO THE ROOF INSTEAD',t-.15 if T<b else -1,66);T_(c,'AND STARTS ON THE TOWER',T-b,76,bg=YE);rl(c,300)
 def movecam(c,t,h,ph,mv,n,m=150,dn=False,rng=range(1,26)):
-    Y=tower(c,t,h+.6,m,n,wx=930);y=Y(h);fl_(c,Y,rng);glow(c,930,y-40,190,'FFF3C8',.42);(racwall(c,930,y-26*CM*m/217.,m/217.,t,ph,r=180 if dn else 0) if mv else racfront(c,930,y,m/217.,t,look=.8*sin(t)))
-    label(c,FN_,1210 if 0 else 420,1010,9.,38);return Y
+    Y=tower(c,t,h+.6,m,n,wx=930);y=Y(h);fl_(c,Y,rng);glow(c,930,y-40,190,'FFF3C8',.42);racpiv(c,930,y,m/217.,t,ph,float(mv),dn,.8*sin(t))
+    label(c,FN_,420,1010,9.,38);label(c,'FLOOR %d'%int((h-1.)/ST_+.03),1010,1010,9.,52,bg=YE);return Y
 @shot(v(96)-.2)
 def up23(c,t,T):
-    b=wd(96,'until')-.1;B=b-T+t+.9;q=min(1,t/B);h=lerp(18.6,23,sm(q)*.35+q*.65)*ST_+1.;movecam(c,t,h,t*11,q<1,.18);T_(c,'FLOOR AFTER FLOOR',t-.15 if T<b+.7 else -1,82);T_(c,'A STOP AT THE 23RD FLOOR',T-b-.7,76,bg=YE);rl(c)
+    b=wd(96,'until')-.1;B=b-T+t+.9;q=min(1,t/B);h=lerp(18.6,23,sm(q)*.35+q*.65)*ST_+1.;movecam(c,t,h,t*11,1-sm((t-B)/.7),.18);T_(c,'FLOOR AFTER FLOOR',t-.15 if T<b+.7 else -1,82);T_(c,'A STOP AT THE 23RD FLOOR',T-b-.7,76,bg=YE);rl(c)
 @shot(v(97)-.2)
 def down17(c,t,T):
-    a=.7;b=wd(97,'as far')-.1;B=max(b-T+t+1.6,2.);q=min(1,max(0,t-a)/(B-a));h=lerp(23,17,sm(q))*ST_+1.;movecam(c,t,h,t*10,0<q<1,.32,dn=True);T_(c,'THEN IT TURNS AROUND',t-.15 if T<b else -1,78);T_(c,'DOWN TO THE 17TH',T-b,82,bg=YE);rl(c)
+    a=.7;b=wd(97,'as far')-.1;B=max(b-T+t+1.6,2.);q=min(1,max(0,t-a)/(B-a));h=lerp(23,17,sm(q))*ST_+1.;movecam(c,t,h,t*10,sm((t-a+.6)/.6)*(1-sm((t-B)/.7)),.32,dn=True);T_(c,'THEN IT TURNS AROUND',t-.15 if T<b else -1,78);T_(c,'DOWN TO THE 17TH',T-b,82,bg=YE);rl(c)
 @shot(v(98)-.2)
-def again1(c,t,T):h=17*ST_+1.+max(0,t-.4)*2.6;movecam(c,t,h,t*11,t>.4,.45);T_(c,'AND UP AGAIN',t-.15,88,bg=YE);rl(c)
+def again1(c,t,T):h=17*ST_+1.+max(0,t-.6)*2.6;movecam(c,t,h,t*11,sm(t/.6),.45);T_(c,'AND UP AGAIN',t-.15,88,bg=YE);rl(c)
 @shot(v(99)-.2)
 def roof99(c,t,T):
     b=wd(99,'where a trap')-.1;night1(c,t);q=min(1,t/3.6);trap(c,1330,880,1.9,1.,True,False);raccoon(c,lerp(300,900,q),880,1.55,t,1,wk=t*8. if q<1 else 0.,head=6*sin(t*2) if q==1 else 0.);trap(c,1330,880,1.9,1.,False,True);label(c,'CAT FOOD',1400,670,T-wd(99,'with cat')+.1,50);T_(c,'2:45 IN THE MORNING',t-.15 if T<b else -1,82);T_(c,'A TRAP WITH CAT FOOD',T-b,80,bg=YE);rl(c)

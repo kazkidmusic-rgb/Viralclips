@@ -1,0 +1,79 @@
+up0 racfront start [(930, 885)] end [(930, 258)] biggest step 0 | join -
+up0 racpiv start [(930, 885)] end [(930, 258)] biggest step 78 | join -
+help0 racfront start [(1250, 370)] end [(1250, 370)] biggest step 0 | join 432
+higher0 racfront start [(930, 1008)] end [(930, 583)] biggest step 0 | join 958
+higher0 racpiv start [(930, 1008)] end [(930, 275)] biggest step 92 | join -
+move10 beaver start [(120, 1046)] end [(886, 1046)] biggest step 13 | join -
+box10 beaver start [(900, 1006)] end [(900, 916)] biggest step 19 | join -
+test10 beaver start [(1140, 990)] end [(1163, 990)] biggest step 12 | join 314
+flight10 beaver start [(440, 917)] end [(434, 905), (739, 905), (1044, 905)] biggest step 311 | join 796
+colony10 beaver start [(1240, 812), (200, 1010), (560, 786)] end [(1240, 812), (400, 1010), (636, 786)] biggest step 14 | join -
+inky9 octopus start [(814, 726)] end [(814, 726), (300, 644)] biggest step 596 | join -
+second9 octopus start [(814, 726)] end [(814, 726)] biggest step 0 | join -
+beach8 penguin start [(1080, 930)] end [(1080, 930)] biggest step 0 | join -
+rare8 penguin start [(640, 810), (782, 846), (864, 810)] end [(640, 810), (782, 846), (864, 810)] biggest step 510 | join 560
+well8 penguin start [(700, 930)] end [(1020, 930)] biggest step 18 | join 166
+sick8 penguin start [(960, 940)] end [(960, 940)] biggest step 0 | join 70
+idea8 penguin start [(560, 960)] end [(560, 960)] biggest step 0 | join 420
+zoo8 penguin start [(940, 842)] end [(940, 842)] biggest step 0 | join 498
+ride8 penguin start [(953, 953)] end [(953, 953)] biggest step 0 | join 124
+crew8 penguin start [(953, 955)] end [(953, 955)] biggest step 0 | join -
+slide8a penguin start [(640, 614)] end [(640, 614)] biggest step 0 | join -
+down8 penguin start [(640, 614)] end [(1469, 1046)] biggest step 144 | join 0
+follow7 orang start [(1430, 556)] end [(1430, 556)] biggest step 0 | join -
+wound7 orang start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 464
+wound7 orang_ start [(1200, 790)] end [(1200, 790)] biggest step 0 | join -
+pick7 orang start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+pick7 orang_ start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+juice7 orang start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+juice7 orang_ start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+cover7 orang start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+cover7 orang_ start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+five7 orang start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+five7 orang_ start [(1200, 790)] end [(1200, 790)] biggest step 0 | join 0
+first7 orang start [(1430, 556)] end [(1430, 556)] biggest step 0 | join -
+edin5 penguin start [(760, 830), (1010, 800), (1290, 850)] end [(760, 830), (1010, 800), (1290, 850)] biggest step 0 | join -
+notice5 penguin start [(760, 830), (1010, 800), (1290, 850)] end [(932, 830), (1182, 800), (1462, 850)] biggest step 8 | join 0
+adopt5 penguin start [(1010, 900)] end [(1010, 900)] biggest step 0 | join -
+named5 penguin start [(960, 870)] end [(960, 870)] biggest step 0 | join 80
+promo5 penguin start [(620, 900)] end [(1300, 680)] biggest step 128 | join 370
+next5 penguin start [(700, 870), (1500, 870)] end [(440, 870), (960, 870)] biggest step 59 | join 790
+third5 penguin start [(520, 880)] end [(520, 880), (960, 880), (1400, 880)] biggest step 440 | join 90
+army5 penguin start [(860, 960)] end [(860, 960)] biggest step 0 | join 180
+catch4 crow start [(1290, 960), (1500, 930), (1700, 990)] end [(1290, 960), (1500, 930), (1700, 990)] biggest step 0 | join -
+bands4 crow start [(244, 504)] end [(960, 949)] biggest step 630 | join 1502
+walk4a crow start [(1265, 392), (1550, 355), (1210, 594)] end [(1265, 392), (1550, 355), (1210, 594)] biggest step 0 | join -
+scold4 crow start [(1265, 392), (1550, 355), (1210, 594)] end [(655, 392), (370, 355), (710, 594)] biggest step 932 | join 0
+others4 crow start [(1136, 484), (1265, 392), (1550, 355)] end [(1136, 484), (1265, 392), (1550, 355)] biggest step 0 | join 536
+young4 crow start [(740, 632), (360, 634)] end [(1300, 632)] biggest step 560 | join 508
+spread4 crow start [(760, 461)] end [(760, 470), (560, 415), (850, 690)] biggest step 294 | join 711
+never4 crow start [(784, 484), (655, 392), (535, 281)] end [(784, 484), (655, 392), (535, 281)] biggest step 0 | join 38
+visit3 beluga start [(1479, 934)] end [(1420, 853)] biggest step 23 | join -
+beluga3 beluga start [(1560, 860)] end [(1400, 862)] biggest step 12 | join 147
+wear3 beluga start [(880, 620)] end [(900, 625)] biggest step 3 | join 762
+harn3 beluga start [(840, 640)] end [(842, 634)] biggest step 2 | join 75
+who3 beluga start [(980, 800)] end [(980, 795)] biggest step 1 | join -
+spy3 beluga start [(561, 595)] end [(562, 604), (1332, 614), (942, 594)] biggest step 774 | join 619
+name3 beluga start [(960, 820)] end [(952, 823)] biggest step 2 | join 244
+coast3 beluga start [(1169, 1002)] end [(1169, 1004)] biggest step 2 | join 396
+enter2 lseal start [(1700, 470)] end [(1260, 470)] biggest step 21 | join -
+back2 lseal start [(900, 640)] end [(1234, 560)] biggest step 249 | join -
+alive2 lseal start [(1480, 620)] end [(1480, 620)] biggest step 0 | join 306
+dead2 lseal start [(1000, 560)] end [(1055, 560)] biggest step 3 | join 540
+days2 lseal start [(1200, 800)] end [(1143, 800)] biggest step 3 | join 385
+feed2 lseal start [(1290, 520)] end [(1290, 520)] biggest step 0 | join 427
+guess2 lseal start [(1100, 650)] end [(876, 650)] biggest step 6 | join 320
+back1 racfront start [(930, 885)] end [(930, 258)] biggest step 0 | join -
+back1 racpiv start [(930, 885)] end [(930, 258)] biggest step 90 | join -
+monday1 racfront start [(1370, 630)] end [(1370, 630)] biggest step 0 | join 812
+expect1 racfront start [(1250, 370)] end [(1250, 370)] biggest step 0 | join 380
+still1 racfront start [(1250, 370)] end [(1250, 370)] biggest step 0 | join 0
+plank1 racfront start [(1330, 470)] end [(1330, 470)] biggest step 0 | join 180
+roof1 racpiv start [(1360, 676)] end [(1360, 213)] biggest step 14 | join -
+up23 racfront start [(930, 630)] end [(930, 630)] biggest step 0 | join -
+up23 racpiv start [(930, 630)] end [(930, 630)] biggest step 0 | join 847
+down17 racfront start [(930, 630)] end [(930, 630)] biggest step 0 | join 0
+down17 racpiv start [(930, 630)] end [(930, 630)] biggest step 0 | join 0
+again1 racfront start [(930, 630)] end [(930, 630)] biggest step 0 | join 0
+again1 racpiv start [(930, 630)] end [(930, 630)] biggest step 0 | join 0
+top1 racfront start [(1250, 370)] end [(930, 500)] biggest step 450 | join -

@@ -1,0 +1,25 @@
+== check_video
+file video-v2.mp4  sha256 2637347a0a7d2ea23cfc489932f675b4b24b355bfc6f66a1414a5380d39bec90
+619.00 s, 14856 frames, 24 fps, voice starts 3.25 s into the video
+
+## Pauses in the voice track longer than 1.5 s (the kind is a guess: a person decides whether each one belongs there)
+0:20.3  4.0 s  number card  after: The first one involves a parachute.
+1:27.1  4.0 s  number card  after:  and his new companions established a colony.
+2:15.0  4.0 s  number card  after: d they'd be keeping a closer eye on that one.
+3:24.1  4.0 s  number card  after: Nobody knows what happened to him after that.
+4:15.0  4.0 s  number card  after: ith a plant that has active substances in it.
+5:16.6  4.0 s  number card  after: dy can say for sure why they finally took it.
+6:06.6  4.0 s  number card  after: y, so there's no army waiting for his orders.
+6:59.6  4.0 s  number card  after: t had never been caught reacted to that face.
+8:04.3  4.0 s  number card  after: put it there, and why, was never established.
+8:44.5  4.0 s  number card  after: t him those penguins is still anyone's guess.
+9:56.1  2.2 s  number card  after:  the end, it had to go to the very top first.
+
+## Texts that cover each other
+1233 moments with text checked, one every 12 frames or closer, from 0:00.0 to 10:18.9
+7:28.1-7:32.6  A SPY WHALE?  /  A SPY WHALE?
+
+## Nearly empty picture for longer than 1 s (rough screen, 4 pictures a second)
+none in 2476 pictures
+2637347a0a7d2ea23cfc489932f675b4b24b355bfc6f66a1414a5380d39bec90  video-v2.mp4
+ALLDONE

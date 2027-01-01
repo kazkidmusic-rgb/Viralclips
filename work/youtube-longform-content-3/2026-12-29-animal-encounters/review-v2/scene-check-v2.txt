@@ -1,0 +1,18 @@
+pass        box10 support (crate, ground): gap between -4.6% and +0.0% of a person; expected 65 moments, tested 65, excepted 0
+      look: overlap on purpose: the lids lie on the grass, a few pixels in it
+pass        down8 touch (peng, chute): largest distance 0.0% of a person; expected 36 moments, tested 36, excepted 0
+pass        wound7 touch (orang, bough): largest distance 0.0% of a person; expected 82 moments, tested 82, excepted 0
+pass        pick7 touch (orang, bough): largest distance 0.0% of a person; expected 138 moments, tested 138, excepted 0
+pass        juice7 touch (orang, bough): largest distance 0.0% of a person; expected 158 moments, tested 158, excepted 0
+pass        cover7 touch (orang, bough): largest distance 0.0% of a person; expected 96 moments, tested 96, excepted 0
+pass        five7 touch (orang, bough): largest distance 0.0% of a person; expected 67 moments, tested 67, excepted 0
+pass        table3 support (harn, tab): gap between -1.3% and -1.3% of a person; expected 147 moments, tested 147, excepted 0
+      look: overlap on purpose: the clip lies flat on the table top
+pass        expect1 support (rac, sill): gap between -3.4% and -3.3% of a person; expected 73 moments, tested 73, excepted 0
+      look: overlap on purpose: it sits on the ledge, its paws and tail hang a few pixels over the front edge
+pass        still1 support (rac, sill): gap between -3.4% and -3.4% of a person; expected 75 moments, tested 75, excepted 0
+      look: overlap on purpose: it sits on the ledge, its paws and tail hang a few pixels over the front edge
+pass        plank1 touch (plank, sill): largest distance 0.0% of a person; expected 133 moments, tested 133, excepted 0
+pass        plank1 touch (plank, street): largest distance 0.0% of a person; expected 133 moments, tested 133, excepted 0
+pass        plank1 touch (man, plank): largest distance 0.0% of a person; expected 93 moments, tested 93, excepted 0
+0 failed, 0 not tested. A pass here doesn't replace looking at the enlarged pictures.

@@ -318,6 +318,23 @@ def jungle(c,t,seed=1,floor=930):
 def bough(c,x0,x1,y,w=30,h='6A4E3A'):
     with part(c,'bough') as k:k.drawPath(tube([(x0,y+16),((x0+x1)/2,y),(x1,y+22)],[w*1.2,w,w*.8],30),pt(h))
     c.drawPath(poly(spline([(x0,y+4),((x0+x1)/2,y-12),(x1,y+10)],20),False),ln(lt(h,.15),6))
+def limbtree(c,x0,xt,y,w=30,h='6A4E3A',tw=70,g=1100,lf=True):
+    """a branch that grows out of a trunk at xt and gets thinner towards x0"""
+    c.drawPath(poly([(xt-tw*.8,-20),(xt+tw*.8,-20),(xt+tw,g-60),(xt+tw*1.9,g+20),(xt-tw*1.9,g+20),(xt-tw,g-60)]),pt(dk(h,.06)));[c.drawPath(poly(spline([(xt+q,-20),(xt+q+8,g*.45),(xt+q*1.15,g)],14),False),ln(dk(h,.26),5)) for q in(-tw*.42,tw*.05,tw*.5)]
+    with part(c,'bough') as k:k.drawPath(tube([(x0,y+6),(lerp(x0,xt,.3),y),(lerp(x0,xt,.62),y+2),(xt-tw*.5,y+16),(xt,y+40)],[w*.34,w*.8,w,w*1.25,w*1.9],44),pt(h))
+    c.drawPath(poly(spline([(x0+20,y-w*.2),(lerp(x0,xt,.45),y-w*.55),(xt-tw,y-w*.4)],20),False),ln(lt(h,.15),6))
+    for px,a in((x0+8,-28),(x0+70,24),(x0+150,-20)):
+        q=np.array([px,y+4.]);u=np.array([-cos(math.radians(a)),sin(math.radians(a))])*92;c.drawPath(tube([q,q+u*.6,q+u],[7,5,2.5],10),pt(h))
+        if lf:[leaf(c,*(q+u*z+np.array([0,12*(-1)**i])),.62,200+a+50*(-1)**i,('4E8A4A','5E9A52')[i%2]) for i,z in enumerate((.5,.8,1.05))]
+def racpiv(c,x,y,s,t,ph,k,dn=False,look=0.):
+    """sits on a ledge (k 0) or climbs on the wall (k 1). In between it turns on its feet: y is where the feet are"""
+    k=min(1,max(0,k))
+    if k<=0:racfront(c,x,y,s,t,look=look);return
+    if k>=1:racwall(c,x,y-26*CM*s,s,t,ph,r=180 if dn else 0);return
+    c.save();c.translate(x,y)
+    if k<.5:c.scale(1-1.3*k,1+.5*k);c.translate(-x,-y);racfront(c,x,y,s,t,look=look*(1-2*k))
+    else:q=(k-.5)*2;c.scale(.35+.65*q,1);c.translate(-x,-y);racwall(c,x,y-26*CM*s,s,t,ph*q,r=180*sm(q) if dn else 0)
+    c.restore()
 def binoc(c,h1,h2):a=np.array(h1,float);rr(c,a[0]-4,a[1]-24,34,13,5,pt('23283A'));rr(c,a[0]-2,a[1]-10,34,12,5,pt('2E3448'))
 # ---- 6
 def bay6(c,m,t=0.):

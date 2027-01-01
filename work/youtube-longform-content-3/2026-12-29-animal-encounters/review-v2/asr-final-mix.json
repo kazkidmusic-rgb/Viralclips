@@ -1,0 +1,1120 @@
+[
+ {
+  "sentence": 0,
+  "start": 3.87,
+  "end": 7.26,
+  "ratio": 1.0,
+  "script": "A raccoon is stranded high above a street in Minnesota.",
+  "heard": "A raccoon is stranded high above a street in Minnesota.",
+  "differences": []
+ },
+ {
+  "sentence": 1,
+  "start": 7.9,
+  "end": 9.34,
+  "ratio": 1.0,
+  "script": "People try to help it down.",
+  "heard": "People try to help it down.",
+  "differences": []
+ },
+ {
+  "sentence": 2,
+  "start": 9.99,
+  "end": 12.26,
+  "ratio": 1.0,
+  "script": "Instead, it climbs even higher.",
+  "heard": "Instead, it climbs even higher.",
+  "differences": []
+ },
+ {
+  "sentence": 3,
+  "start": 12.88,
+  "end": 17.59,
+  "ratio": 0.917,
+  "script": "And that's just one of ten real animal encounters that sound invented.",
+  "heard": "And that's just one of 10 real animal encounters that sound invented.",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ]
+  ]
+ },
+ {
+  "sentence": 4,
+  "start": 18.3,
+  "end": 20.33,
+  "ratio": 1.0,
+  "script": "The first one involves a parachute.",
+  "heard": "The first one involves a parachute.",
+  "differences": []
+ },
+ {
+  "sentence": 5,
+  "start": 24.3,
+  "end": 31.2,
+  "ratio": 1.0,
+  "script": "In 1948, new neighbors were moving in near McCall, Idaho, and the beavers were already living there.",
+  "heard": "In 1948, new neighbors were moving in near McCall, Idaho, and the beavers were already living there.",
+  "differences": []
+ },
+ {
+  "sentence": 6,
+  "start": 32.09,
+  "end": 38.68,
+  "ratio": 0.947,
+  "script": "Elmo Heter, from the state's Fish and Game department, knew a better place for them, deep in the wilderness.",
+  "heard": "Elmo Heater from the state's fish and game department knew a better place for them, deep in the wilderness.",
+  "differences": [
+   [
+    "replace",
+    "heter",
+    "heater"
+   ]
+  ]
+ },
+ {
+  "sentence": 7,
+  "start": 39.8,
+  "end": 45.75,
+  "ratio": 1.0,
+  "script": "But there was no road to it, and carrying beavers there on pack animals was a problem of its own.",
+  "heard": "But there was no road to it, and carrying beavers there on pack animals was a problem of its own.",
+  "differences": []
+ },
+ {
+  "sentence": 8,
+  "start": 46.57,
+  "end": 49.87,
+  "ratio": 1.0,
+  "script": "Then he thought of the parachutes that were left over from the war.",
+  "heard": "Then he thought of the parachutes that were left over from the war.",
+  "differences": []
+ },
+ {
+  "sentence": 9,
+  "start": 50.57,
+  "end": 55.94,
+  "ratio": 1.0,
+  "script": "A box made of willow wouldn't do, because a beaver could chew its way out too early.",
+  "heard": "A box made of willow wouldn't do, because a beaver could chew its way out too early.",
+  "differences": []
+ },
+ {
+  "sentence": 10,
+  "start": 56.96,
+  "end": 60.43,
+  "ratio": 1.0,
+  "script": "So he designed a wooden box that opened when it hit the ground.",
+  "heard": "So he designed a wooden box that opened when it hit the ground.",
+  "differences": []
+ },
+ {
+  "sentence": 11,
+  "start": 61.28,
+  "end": 67.08,
+  "ratio": 1.0,
+  "script": "He tested it with weights, and then, again and again, with a beaver named Geronimo.",
+  "heard": "He tested it with weights, and then, again and again, with a beaver named Geronimo.",
+  "differences": []
+ },
+ {
+  "sentence": 12,
+  "start": 67.86,
+  "end": 73.92,
+  "ratio": 1.0,
+  "script": "When the real flights began, Geronimo went along to his new home, together with three females.",
+  "heard": "When the real flights began, Geronimo went along to his new home together with three females.",
+  "differences": []
+ },
+ {
+  "sentence": 13,
+  "start": 74.94,
+  "end": 82.77,
+  "ratio": 0.914,
+  "script": "Idaho public radio later reported that seventy-six beavers made the trip by parachute, with only one lost.",
+  "heard": "Idaho Public Radio later reported that 76 beavers made the trip by parachute, with only one lost.",
+  "differences": [
+   [
+    "replace",
+    "seventy six",
+    "76"
+   ]
+  ]
+ },
+ {
+  "sentence": 14,
+  "start": 83.44,
+  "end": 87.06,
+  "ratio": 1.0,
+  "script": "And Geronimo and his new companions established a colony.",
+  "heard": "and Geronimo and his new companions established a colony.",
+  "differences": []
+ },
+ {
+  "sentence": 15,
+  "start": 91.03,
+  "end": 97.7,
+  "ratio": 0.947,
+  "script": "Inky the octopus came to an aquarium in Napier, New Zealand, after somebody found him in a crayfish pot.",
+  "heard": "Inky the octopus came to an aquarium in Napier, New Zealand after somebody found him in a crayfish pond.",
+  "differences": [
+   [
+    "replace",
+    "pot",
+    "pond"
+   ]
+  ]
+ },
+ {
+  "sentence": 16,
+  "start": 98.48,
+  "end": 101.18,
+  "ratio": 1.0,
+  "script": "About two years later, he wasn't in his tank anymore.",
+  "heard": "About two years later, he wasn't in his tank anymore.",
+  "differences": []
+ },
+ {
+  "sentence": 17,
+  "start": 101.89,
+  "end": 104.68,
+  "ratio": 1.0,
+  "script": "The staff found a small gap in the enclosure.",
+  "heard": "The staff found a small gap in the enclosure.",
+  "differences": []
+ },
+ {
+  "sentence": 18,
+  "start": 105.38,
+  "end": 109.5,
+  "ratio": 1.0,
+  "script": "They also found a wet trail on the floor, and it led to a drain.",
+  "heard": "They also found a wet trail on the floor, and it led to a drain.",
+  "differences": []
+ },
+ {
+  "sentence": 19,
+  "start": 110.82,
+  "end": 113.48,
+  "ratio": 0.857,
+  "script": "The pipe was about fifteen centimeters wide.",
+  "heard": "The pipe was about 15 centimeters wide.",
+  "differences": [
+   [
+    "replace",
+    "fifteen",
+    "15"
+   ]
+  ]
+ },
+ {
+  "sentence": 20,
+  "start": 114.38,
+  "end": 120.08,
+  "ratio": 1.0,
+  "script": "The manager believed Inky had squeezed out, and made his way toward the sea through that drain.",
+  "heard": "The manager believed Inky had squeezed out and made his way toward the sea through that drain.",
+  "differences": []
+ },
+ {
+  "sentence": 21,
+  "start": 120.89,
+  "end": 127.95,
+  "ratio": 1.0,
+  "script": "It was the best explanation for the trail, but nobody witnessed the journey, and nobody knows where he ended up.",
+  "heard": "It was the best explanation for the trail, but nobody witnessed the journey, and nobody knows where he ended up.",
+  "differences": []
+ },
+ {
+  "sentence": 22,
+  "start": 128.97,
+  "end": 135.01,
+  "ratio": 1.0,
+  "script": "But the aquarium still had another octopus, and they said they'd be keeping a closer eye on that one.",
+  "heard": "But the aquarium still had another octopus, and they said they'd be keeping a closer eye on that one.",
+  "differences": []
+ },
+ {
+  "sentence": 23,
+  "start": 138.98,
+  "end": 144.87,
+  "ratio": 1.0,
+  "script": "On June 20, 2011, an emperor penguin was standing on a beach in New Zealand.",
+  "heard": "On June 20, 2011, an Emperor Penguin was standing on a beach in New Zealand.",
+  "differences": []
+ },
+ {
+  "sentence": 24,
+  "start": 145.71,
+  "end": 152.26,
+  "ratio": 1.0,
+  "script": "Emperor penguins breed around Antarctica, and this was only the second one ever recorded in New Zealand.",
+  "heard": "Emperor penguins breed around Antarctica, and this was only the second one ever recorded in New Zealand.",
+  "differences": []
+ },
+ {
+  "sentence": 25,
+  "start": 153.06,
+  "end": 155.55,
+  "ratio": 1.0,
+  "script": "At first, he seemed to be doing well.",
+  "heard": "At first, he seemed to be doing well.",
+  "differences": []
+ },
+ {
+  "sentence": 26,
+  "start": 156.57,
+  "end": 162.62,
+  "ratio": 1.0,
+  "script": "But four days later, his condition had worsened, and he'd been seen swallowing sand and driftwood.",
+  "heard": "But four days later, his condition had worsened, and he'd been seen swallowing sand and driftwood.",
+  "differences": []
+ },
+ {
+  "sentence": 27,
+  "start": 163.36,
+  "end": 166.77,
+  "ratio": 0.8,
+  "script": "One idea was that he'd mistaken the sand for ice.",
+  "heard": "One idea was that heat mistaken the sand for eyes.",
+  "differences": [
+   [
+    "replace",
+    "hed",
+    "heat"
+   ],
+   [
+    "replace",
+    "ice",
+    "eyes"
+   ]
+  ]
+ },
+ {
+  "sentence": 28,
+  "start": 167.41,
+  "end": 173.78,
+  "ratio": 1.0,
+  "script": "Wellington Zoo looked after him for about two months, and by then, everybody knew him as Happy Feet.",
+  "heard": "Wellington Zoo looked after him for about two months and by then, everybody knew him as happy feet.",
+  "differences": []
+ },
+ {
+  "sentence": 29,
+  "start": 174.8,
+  "end": 178.65,
+  "ratio": 1.0,
+  "script": "In the end, he got his own travel crate, and a ride on a research ship.",
+  "heard": "In the end, he got his own travel crate and a ride on a research ship.",
+  "differences": []
+ },
+ {
+  "sentence": 30,
+  "start": 179.41,
+  "end": 182.28,
+  "ratio": 1.0,
+  "script": "The crew fed him fish and kept his ice fresh.",
+  "heard": "The crew fed him fish and kept his ice fresh.",
+  "differences": []
+ },
+ {
+  "sentence": 31,
+  "start": 182.85,
+  "end": 187.16,
+  "ratio": 1.0,
+  "script": "The plan was to let him go from a small boat, but the sea was too rough.",
+  "heard": "The plan was to let him go from a small boat, but the sea was too rough.",
+  "differences": []
+ },
+ {
+  "sentence": 32,
+  "start": 187.89,
+  "end": 190.1,
+  "ratio": 1.0,
+  "script": "So they put a slide at the back of the ship.",
+  "heard": "so they put a slide at the back of the ship.",
+  "differences": []
+ },
+ {
+  "sentence": 33,
+  "start": 191.12,
+  "end": 195.65,
+  "ratio": 0.917,
+  "script": "On September 4, Happy Feet went down it backward, and dived away.",
+  "heard": "On September 4th, Happy Feet went down it backward and dived away.",
+  "differences": [
+   [
+    "replace",
+    "4",
+    "4th"
+   ]
+  ]
+ },
+ {
+  "sentence": 34,
+  "start": 196.55,
+  "end": 200.97,
+  "ratio": 1.0,
+  "script": "His tracker followed him for five days, and then the signal disappeared.",
+  "heard": "His tracker followed him for five days, and then the signal disappeared.",
+  "differences": []
+ },
+ {
+  "sentence": 35,
+  "start": 201.67,
+  "end": 204.13,
+  "ratio": 1.0,
+  "script": "Nobody knows what happened to him after that.",
+  "heard": "Nobody knows what happened to him after that.",
+  "differences": []
+ },
+ {
+  "sentence": 36,
+  "start": 208.1,
+  "end": 215.94,
+  "ratio": 1.0,
+  "script": "In June 2022, researchers on the island of Sumatra were following a wild orangutan named Rakus.",
+  "heard": "In June 2022, researchers on the island of Sumatra were following a wild orangutan named Raku's.",
+  "differences": []
+ },
+ {
+  "sentence": 37,
+  "start": 216.57,
+  "end": 219.38,
+  "ratio": 1.0,
+  "script": "One day, they saw a wound on his face.",
+  "heard": "One day, they saw a wound on his face.",
+  "differences": []
+ },
+ {
+  "sentence": 38,
+  "start": 219.99,
+  "end": 224.76,
+  "ratio": 1.0,
+  "script": "Three days later, he picked the leaves of a climbing plant, and started to chew them.",
+  "heard": "Three days later, he picked the leaves of a climbing plant and started to chew them.",
+  "differences": []
+ },
+ {
+  "sentence": 39,
+  "start": 225.78,
+  "end": 231.83,
+  "ratio": 1.0,
+  "script": "But instead of just eating them, he put the juice on his wound, and he kept doing that for several minutes.",
+  "heard": "But instead of just eating them, he put the juice on his wound, and he kept doing that for several minutes.",
+  "differences": []
+ },
+ {
+  "sentence": 40,
+  "start": 232.42,
+  "end": 235.76,
+  "ratio": 1.0,
+  "script": "After that, he covered the wound with the chewed leaves.",
+  "heard": "After that, he covered the wound with the chewed leaves.",
+  "differences": []
+ },
+ {
+  "sentence": 41,
+  "start": 236.46,
+  "end": 238.55,
+  "ratio": 1.0,
+  "script": "Five days later, it had closed.",
+  "heard": "Five days later, it had closed.",
+  "differences": []
+ },
+ {
+  "sentence": 42,
+  "start": 239.25,
+  "end": 244.76,
+  "ratio": 1.0,
+  "script": "The researchers can't prove that the plant healed him, or that Rakus knew what it could do.",
+  "heard": "The researchers can't prove that the plant healed him, or that Raku's knew what it could do.",
+  "differences": []
+ },
+ {
+  "sentence": 43,
+  "start": 245.78,
+  "end": 254.97,
+  "ratio": 1.0,
+  "script": "But they described it as the first documented case of a wild animal treating a wound with a plant that has active substances in it.",
+  "heard": "but they described it as the first documented case of a wild animal treating, a wound, with a plant that has active substances in it.",
+  "differences": []
+ },
+ {
+  "sentence": 44,
+  "start": 258.94,
+  "end": 264.97,
+  "ratio": 1.0,
+  "script": "In May 2007, two humpback whales swam into San Francisco Bay, and kept going.",
+  "heard": "In May 2007, two humpback whales swam into San Francisco Bay and kept going.",
+  "differences": []
+ },
+ {
+  "sentence": 45,
+  "start": 265.77,
+  "end": 269.5,
+  "ratio": 0.909,
+  "script": "They were a mother and her calf, nicknamed Delta and Dawn.",
+  "heard": "They were a mother in her calf, nicknamed Delta and Dawn.",
+  "differences": [
+   [
+    "replace",
+    "and",
+    "in"
+   ]
+  ]
+ },
+ {
+  "sentence": 46,
+  "start": 270.62,
+  "end": 279.68,
+  "ratio": 0.875,
+  "script": "Within a week of the first sighting, they'd reached the Port of Sacramento, about a hundred and thirty-three kilometers inland from the Golden Gate Bridge.",
+  "heard": "Within a week of the first sighting, they'd reached the port of Sacramento, about 133 kilometers inland from the Golden Gate Bridge.",
+  "differences": [
+   [
+    "replace",
+    "a hundred and thirty three",
+    "133"
+   ]
+  ]
+ },
+ {
+  "sentence": 47,
+  "start": 280.31,
+  "end": 284.62,
+  "ratio": 1.0,
+  "script": "That's fresh water, and day by day, their skin was getting worse.",
+  "heard": "That's fresh water and day by day, their skin was getting worse.",
+  "differences": []
+ },
+ {
+  "sentence": 48,
+  "start": 285.74,
+  "end": 289.74,
+  "ratio": 0.857,
+  "script": "Rescuers played sounds under water, and that didn't reliably move them.",
+  "heard": "Rescuers played sounds underwater and that didn't reliably move them.",
+  "differences": [
+   [
+    "replace",
+    "under water",
+    "underwater"
+   ]
+  ]
+ },
+ {
+  "sentence": 49,
+  "start": 290.53,
+  "end": 295.03,
+  "ratio": 1.0,
+  "script": "They tried water and boats, and they gave the whales antibiotics with a dart.",
+  "heard": "They tried water and boats, and they gave the whales antibiotics with a dart.",
+  "differences": []
+ },
+ {
+  "sentence": 50,
+  "start": 295.83,
+  "end": 302.38,
+  "ratio": 0.867,
+  "script": "Then, after eleven days of observations, the pair moved downstream, into water with more salt.",
+  "heard": "Then, after 11 days of observation, the pair moved downstream into water with more salt.",
+  "differences": [
+   [
+    "replace",
+    "eleven",
+    "11"
+   ],
+   [
+    "replace",
+    "observations",
+    "observation"
+   ]
+  ]
+ },
+ {
+  "sentence": 51,
+  "start": 303.2,
+  "end": 305.93,
+  "ratio": 1.0,
+  "script": "A day later, their skin already looked better.",
+  "heard": "A day later, their skin already looked better.",
+  "differences": []
+ },
+ {
+  "sentence": 52,
+  "start": 307.15,
+  "end": 309.97,
+  "ratio": 1.0,
+  "script": "They followed the channel all the way to the ocean.",
+  "heard": "They followed the channel all the way to the ocean.",
+  "differences": []
+ },
+ {
+  "sentence": 53,
+  "start": 310.73,
+  "end": 316.63,
+  "ratio": 1.0,
+  "script": "Everybody had tried to show them the way, and nobody can say for sure why they finally took it.",
+  "heard": "Everybody had tried to show them the way, and nobody can say for sure why they finally took it.",
+  "differences": []
+ },
+ {
+  "sentence": 54,
+  "start": 320.6,
+  "end": 328.61,
+  "ratio": 1.0,
+  "script": "In 1961, the Norwegian King's Guard came to Edinburgh to perform, and one of the officers visited the zoo.",
+  "heard": "In 1961, the Norwegian Kings Guard came to Edinburgh to perform, and one of the officers visited the zoo.",
+  "differences": []
+ },
+ {
+  "sentence": 55,
+  "start": 329.39,
+  "end": 333.93,
+  "ratio": 0.929,
+  "script": "His name was Nils, and he couldn't help noticing how the king penguins walked.",
+  "heard": "His name was Niels, and he couldn't help noticing how the King Penguin's walked.",
+  "differences": [
+   [
+    "replace",
+    "nils",
+    "niels"
+   ]
+  ]
+ },
+ {
+  "sentence": 56,
+  "start": 334.81,
+  "end": 340.18,
+  "ratio": 1.0,
+  "script": "In 1972, he arranged for the guard to adopt a penguin as its mascot.",
+  "heard": "In 1972, he arranged for the guard to adopt a penguin as its mascot.",
+  "differences": []
+ },
+ {
+  "sentence": 57,
+  "start": 341.2,
+  "end": 345.94,
+  "ratio": 0.933,
+  "script": "The penguin was named Nils Olav, and that was the start of a remarkable career.",
+  "heard": "The penguin was named Neil's Olav, and that was the start of a remarkable career.",
+  "differences": [
+   [
+    "replace",
+    "nils",
+    "neils"
+   ]
+  ]
+ },
+ {
+  "sentence": 58,
+  "start": 346.73,
+  "end": 350.21,
+  "ratio": 1.0,
+  "script": "Over the years, the mascot was promoted, and promoted again.",
+  "heard": "Over the years, the mascot was promoted and promoted again.",
+  "differences": []
+ },
+ {
+  "sentence": 59,
+  "start": 350.91,
+  "end": 353.84,
+  "ratio": 1.0,
+  "script": "And when it was time, the title passed to another penguin.",
+  "heard": "and when it was time, the title passed to another penguin.",
+  "differences": []
+ },
+ {
+  "sentence": 60,
+  "start": 354.57,
+  "end": 361.45,
+  "ratio": 0.857,
+  "script": "In 2023, the third bird to carry the name, Sir Nils Olav the Third, became a major general.",
+  "heard": "In 2023, the third bird to carry the name Sir Neil Olav III became a major general.",
+  "differences": [
+   [
+    "replace",
+    "nils",
+    "neil"
+   ],
+   [
+    "replace",
+    "the third",
+    "iii"
+   ]
+  ]
+ },
+ {
+  "sentence": 61,
+  "start": 362.15,
+  "end": 366.63,
+  "ratio": 1.0,
+  "script": "The rank is only honorary, so there's no army waiting for his orders.",
+  "heard": "The rank is only honorary, so there's no army waiting for his orders.",
+  "differences": []
+ },
+ {
+  "sentence": 62,
+  "start": 370.6,
+  "end": 376.06,
+  "ratio": 1.0,
+  "script": "Near Seattle, a group of researchers put on a mask, and went out to catch some crows.",
+  "heard": "Near Seattle, a group of researchers put on a mask and went out to catch some crows.",
+  "differences": []
+ },
+ {
+  "sentence": 63,
+  "start": 376.63,
+  "end": 383.6,
+  "ratio": 0.905,
+  "script": "They caught between seven and fifteen birds in each of five places, put bands on their legs, and let them go.",
+  "heard": "They caught between 7 and 15 birds in each of five places, put bands on their legs and let them go.",
+  "differences": [
+   [
+    "replace",
+    "seven",
+    "7"
+   ],
+   [
+    "replace",
+    "fifteen",
+    "15"
+   ]
+  ]
+ },
+ {
+  "sentence": 64,
+  "start": 384.42,
+  "end": 387.32,
+  "ratio": 1.0,
+  "script": "Then they put the mask on again, and went for a walk.",
+  "heard": "Then they put the mask on again and went for a walk.",
+  "differences": []
+ },
+ {
+  "sentence": 65,
+  "start": 388.34,
+  "end": 394.12,
+  "ratio": 1.0,
+  "script": "The crows they'd caught started scolding right away, and they could tell that mask from other ones.",
+  "heard": "The crows they'd caught started scolding right away, and they could tell that mask from other ones.",
+  "differences": []
+ },
+ {
+  "sentence": 66,
+  "start": 394.72,
+  "end": 398.65,
+  "ratio": 0.933,
+  "script": "But some of the noise came from crows that had never been caught at all.",
+  "heard": "But some of the gnawies came from crows that had never been caught at all.",
+  "differences": [
+   [
+    "replace",
+    "noise",
+    "gnawies"
+   ]
+  ]
+ },
+ {
+  "sentence": 67,
+  "start": 399.42,
+  "end": 404.72,
+  "ratio": 1.0,
+  "script": "Young crows had learned it from their parents, and later they scolded the mask on their own.",
+  "heard": "Young crows had learned it from their parents and later they scolded the mask on their own.",
+  "differences": []
+ },
+ {
+  "sentence": 68,
+  "start": 405.74,
+  "end": 415.06,
+  "ratio": 0.917,
+  "script": "At one site, over five years, the scolding became twice as frequent, and it reached at least one point two kilometers beyond the starting point.",
+  "heard": "At one site, over five years, the scolding became twice as frequent, and it reached at least 1.2 kilometers beyond the starting point.",
+  "differences": [
+   [
+    "replace",
+    "one point two",
+    "12"
+   ]
+  ]
+ },
+ {
+  "sentence": 69,
+  "start": 415.9,
+  "end": 419.56,
+  "ratio": 1.0,
+  "script": "Even crows that had never been caught reacted to that face.",
+  "heard": "even crows that had never been caught reacted to that face.",
+  "differences": []
+ },
+ {
+  "sentence": 70,
+  "start": 423.54,
+  "end": 428.12,
+  "ratio": 1.0,
+  "script": "In April 2019, fishermen off the north of Norway had a visitor.",
+  "heard": "In April 2019, fishermen off the north of Norway had a visitor.",
+  "differences": []
+ },
+ {
+  "sentence": 71,
+  "start": 428.83,
+  "end": 433.32,
+  "ratio": 1.0,
+  "script": "A white beluga, more than four meters long, came close to their boat.",
+  "heard": "A white beluga, more than four meters long, came close to their boat.",
+  "differences": []
+ },
+ {
+  "sentence": 72,
+  "start": 434.04,
+  "end": 436.11,
+  "ratio": 1.0,
+  "script": "Then they saw that it was wearing something.",
+  "heard": "Then they saw that it was wearing something.",
+  "differences": []
+ },
+ {
+  "sentence": 73,
+  "start": 437.01,
+  "end": 441.91,
+  "ratio": 1.0,
+  "script": "There was a harness around its body, and it looked as if a camera could be attached to it.",
+  "heard": "There was a harness around its body, and it looked as if a camera could be attached to it.",
+  "differences": []
+ },
+ {
+  "sentence": 74,
+  "start": 443.13,
+  "end": 446.25,
+  "ratio": 1.0,
+  "script": "On the buckle were the words, Equipment St. Petersburg.",
+  "heard": "On the buckle were the words, equipment St. Petersburg.",
+  "differences": []
+ },
+ {
+  "sentence": 75,
+  "start": 447.15,
+  "end": 449.6,
+  "ratio": 1.0,
+  "script": "So where had it come from, and who had put that on?",
+  "heard": "So where had it come from and who had put that on?",
+  "differences": []
+ },
+ {
+  "sentence": 76,
+  "start": 450.5,
+  "end": 455.38,
+  "ratio": 1.0,
+  "script": "Newspapers started calling it a spy whale, but that has never been proven.",
+  "heard": "Newspapers started calling it a spy whale, but that has never been proven.",
+  "differences": []
+ },
+ {
+  "sentence": 77,
+  "start": 456.13,
+  "end": 462.56,
+  "ratio": 0.933,
+  "script": "People nicknamed him Hvaldimir, mixing the Norwegian word for whale with Vladimir Putin's first name.",
+  "heard": "People nicknamed him \"Valdimir\", mixing the Norwegian word for \"whale\" with Vladimir Putin's first name.",
+  "differences": [
+   [
+    "replace",
+    "hvaldimir",
+    "valdimir"
+   ]
+  ]
+ },
+ {
+  "sentence": 78,
+  "start": 463.58,
+  "end": 469.96,
+  "ratio": 1.0,
+  "script": "For years, he kept turning up in towns along the coast, and he even responded to hand signals.",
+  "heard": "For years, he kept turning up in towns along the coast, and he even responded to hand signals.",
+  "differences": []
+ },
+ {
+  "sentence": 79,
+  "start": 470.62,
+  "end": 478.52,
+  "ratio": 1.0,
+  "script": "He was found dead in 2024, and Norwegian police later said a bacterial infection was the probable cause.",
+  "heard": "He was found dead in 2024, and Norwegian police later said a bacterial infection was the probable cause.",
+  "differences": []
+ },
+ {
+  "sentence": 80,
+  "start": 479.32,
+  "end": 484.32,
+  "ratio": 1.0,
+  "script": "The harness was real, but who put it there, and why, was never established.",
+  "heard": "The harness was real but who put it there and why was never established.",
+  "differences": []
+ },
+ {
+  "sentence": 81,
+  "start": 488.29,
+  "end": 495.77,
+  "ratio": 0.941,
+  "script": "Paul Nicklen went to Antarctica to photograph leopard seals, for a story that came out in 2006.",
+  "heard": "Paul Nicklin went to Antarctica to photograph leopard seals for a story that came out in 2006.",
+  "differences": [
+   [
+    "replace",
+    "nicklen",
+    "nicklin"
+   ]
+  ]
+ },
+ {
+  "sentence": 82,
+  "start": 496.42,
+  "end": 499.73,
+  "ratio": 1.0,
+  "script": "They're big hunters, and he was getting into the water with one.",
+  "heard": "They're big hunters, and he was getting into the water with one.",
+  "differences": []
+ },
+ {
+  "sentence": 83,
+  "start": 500.46,
+  "end": 504.25,
+  "ratio": 1.0,
+  "script": "He says she opened her mouth around his camera, and around his head.",
+  "heard": "He says she opened her mouth around his camera and around his head.",
+  "differences": []
+ },
+ {
+  "sentence": 84,
+  "start": 505.57,
+  "end": 509.27,
+  "ratio": 1.0,
+  "script": "Then she let go, and after that, she started bringing him penguins.",
+  "heard": "Then she let go, and after that she started bringing him penguins.",
+  "differences": []
+ },
+ {
+  "sentence": 85,
+  "start": 509.87,
+  "end": 511.24,
+  "ratio": 1.0,
+  "script": "The first ones were alive.",
+  "heard": "The first ones were alive.",
+  "differences": []
+ },
+ {
+  "sentence": 86,
+  "start": 512.04,
+  "end": 514.27,
+  "ratio": 1.0,
+  "script": "Later on, she brought him dead ones.",
+  "heard": "Later on, she brought him dead ones.",
+  "differences": []
+ },
+ {
+  "sentence": 87,
+  "start": 514.87,
+  "end": 517.13,
+  "ratio": 1.0,
+  "script": "This went on over four days of diving.",
+  "heard": "This went on over four days of diving.",
+  "differences": []
+ },
+ {
+  "sentence": 88,
+  "start": 517.76,
+  "end": 520.03,
+  "ratio": 0.889,
+  "script": "Nicklen took it as an attempt to feed him.",
+  "heard": "Nicklin took it as an attempt to feed him.",
+  "differences": [
+   [
+    "replace",
+    "nicklen",
+    "nicklin"
+   ]
+  ]
+ },
+ {
+  "sentence": 89,
+  "start": 520.64,
+  "end": 524.45,
+  "ratio": 1.0,
+  "script": "Why she really brought him those penguins is still anyone's guess.",
+  "heard": "Why she really brought him those penguins is still anyone's guess.",
+  "differences": []
+ },
+ {
+  "sentence": 90,
+  "start": 528.42,
+  "end": 530.49,
+  "ratio": 1.0,
+  "script": "Back to that raccoon in Minnesota.",
+  "heard": "Back to that raccoon in Minnesota.",
+  "differences": []
+ },
+ {
+  "sentence": 91,
+  "start": 531.13,
+  "end": 540.82,
+  "ratio": 1.0,
+  "script": "It had started on a Monday in June 2018, in St. Paul, when people at a radio station saw an animal sitting in a niche in the wall of a low building.",
+  "heard": "It had started on a Monday in June 2018 in St. Paul, when people at a radio station saw an animal sitting in a niche in the wall of a low building.",
+  "differences": []
+ },
+ {
+  "sentence": 92,
+  "start": 541.59,
+  "end": 543.82,
+  "ratio": 1.0,
+  "script": "They expected it to come down by itself.",
+  "heard": "They expected it to come down by itself.",
+  "differences": []
+ },
+ {
+  "sentence": 93,
+  "start": 544.64,
+  "end": 546.78,
+  "ratio": 1.0,
+  "script": "The next day, it was still there.",
+  "heard": "The next day, it was still there.",
+  "differences": []
+ },
+ {
+  "sentence": 94,
+  "start": 547.8,
+  "end": 554.99,
+  "ratio": 0.923,
+  "script": "So maintenance workers joined some boards together, into a plank about six meters long, to give it a way down.",
+  "heard": "So maintenance workers joined some boards together into a plank about six meters long to give it away down.",
+  "differences": [
+   [
+    "replace",
+    "a way",
+    "away"
+   ]
+  ]
+ },
+ {
+  "sentence": 95,
+  "start": 556.09,
+  "end": 563.24,
+  "ratio": 1.0,
+  "script": "Instead of coming down, the raccoon got onto the roof, and from there, it started climbing the tower next door.",
+  "heard": "Instead of coming down, the raccoon got onto the roof, and from there, it started climbing the tower next door.",
+  "differences": []
+ },
+ {
+  "sentence": 96,
+  "start": 564.46,
+  "end": 568.95,
+  "ratio": 0.903,
+  "script": "It went up floor after floor, until it stopped on a ledge at the twenty-third.",
+  "heard": "It went up floor after floor until it stopped on a ledge at the 23rd.",
+  "differences": [
+   [
+    "replace",
+    "twenty third",
+    "23rd"
+   ]
+  ]
+ },
+ {
+  "sentence": 97,
+  "start": 569.95,
+  "end": 574.5,
+  "ratio": 0.923,
+  "script": "Then, finally, it turned around, and came down as far as the seventeenth.",
+  "heard": "Then, finally, it turned around and came down as far as the 17th.",
+  "differences": [
+   [
+    "replace",
+    "seventeenth",
+    "17th"
+   ]
+  ]
+ },
+ {
+  "sentence": 98,
+  "start": 575.24,
+  "end": 576.26,
+  "ratio": 1.0,
+  "script": "And then it went up again.",
+  "heard": "and then it went up again.",
+  "differences": []
+ },
+ {
+  "sentence": 99,
+  "start": 577.36,
+  "end": 583.6,
+  "ratio": 1.0,
+  "script": "At around a quarter to three in the morning, it reached the roof, where a trap was waiting with cat food in it.",
+  "heard": "At around a quarter to three in the morning, it reached the roof, where a trap was waiting with cat food in it.",
+  "differences": []
+ },
+ {
+  "sentence": 100,
+  "start": 584.62,
+  "end": 585.28,
+  "ratio": 1.0,
+  "script": "That worked.",
+  "heard": "That worked.",
+  "differences": []
+ },
+ {
+  "sentence": 101,
+  "start": 585.88,
+  "end": 589.37,
+  "ratio": 1.0,
+  "script": "The raccoon was caught, and it was set free on private land.",
+  "heard": "The raccoon was caught and it was set free on private land.",
+  "differences": []
+ },
+ {
+  "sentence": 102,
+  "start": 590.17,
+  "end": 596.12,
+  "ratio": 1.0,
+  "script": "All those people had been trying to help it down, and in the end, it had to go to the very top first.",
+  "heard": "All those people had been trying to help it down and in the end it had to go to the very top first.",
+  "differences": []
+ },
+ {
+  "sentence": 103,
+  "start": 598.35,
+  "end": 601.75,
+  "ratio": 0.889,
+  "script": "Ten animals, and most of them never explained themselves.",
+  "heard": "Ten animals and most of them never explain themselves.",
+  "differences": [
+   [
+    "replace",
+    "explained",
+    "explain"
+   ]
+  ]
+ },
+ {
+  "sentence": 104,
+  "start": 602.27,
+  "end": 604.37,
+  "ratio": 1.0,
+  "script": "Which one would you have refused to believe?",
+  "heard": "which one would you have refused to believe?",
+  "differences": []
+ },
+ {
+  "sentence": 105,
+  "start": 604.99,
+  "end": 606.45,
+  "ratio": 1.0,
+  "script": "Tell us in the comments.",
+  "heard": "Tell us in the comments.",
+  "differences": []
+ }
+]

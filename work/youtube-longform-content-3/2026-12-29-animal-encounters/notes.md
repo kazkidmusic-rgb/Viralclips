@@ -28,3 +28,9 @@ Current set for review: narration-v3.md, package-v3.md, scenes-v2.md, sources-v4
 - The owner approved the script (8197500622). `video-v1.mp4` is finished: [final check](final-check-v1.md), [originality](originality-v1.md), [build log](build-log.md).
 - Waiting for Lui's check. After that the owner decides. Nothing has been published.
 - Open: nobody has listened, and seven names aren't confirmed.
+
+## Version 2, 1 January 2027 (Claude)
+
+- All picture points from Lui's review of version 1 are repaired: [final check v2](final-check-v2.md). The sound is unchanged, bit for bit.
+- Waiting for Lui's second check. After that the owner decides. Nothing has been published.
+- Open: nobody has listened, seven names aren't confirmed, and the end screen hasn't been tried in Studio.

@@ -4,10 +4,10 @@ card(ve(35)+.95,7)
 from parts import part,spot
 def orang_(c,*a,**k):
     with part(c,'orang') as q:return orang(q,*a,**k)
-def seat7(c,x=1250,y=800):bough(c,x-520,x+560,y)
+def seat7(c,x=1250,y=800):limbtree(c,x-500,x+600,y)
 @shot(v(36)-.2)
 def follow7(c,t,T):
-    jungle(c,t,2);bough(c,1080,1760,560,24);c.drawPath(poly(spline([(1346,-20),(1356,180),(1346,372),(1352,540)],20),False),ln('5E6A3A',9));orang(c,1430,556,.72,t,-1,hand=(48+3*sin(t*.8),-13),hand2=(46,-118))
+    jungle(c,t,2);limbtree(c,1060,1800,560,24,tw=58,g=1000);c.drawPath(poly(spline([(1346,-20),(1356,180),(1346,372),(1352,540)],20),False),ln('5E6A3A',9));orang(c,1430,556,.72,t,-1,hand=(48+3*sin(t*.8),-13),hand2=(46,-118))
     pp(c,'fo1',t,430,1010,1.34,RES7[0],1,focus=.6,hold=binoc,arm=((40,-30),(.7,.6,(66,-148)),(5.,.5,(60,-90)),(6.2,.5,(66,-148))),arm2=(56,-60),gaze=(1,-.3));pp(c,'fo2',t,760,1040,1.30,RES7[1],1,curious=.7,arm=((50,-50),(2.,.6,(110,-140)),(4.5,.6,(56,-60))),gaze=(1,-.4))
     k=back((T-wd(36,'named'))/.4);k>0 and (rr(c,1310,620,240,2,1,pt(NV,0)),label(c,'RAKUS',1420,660,T-wd(36,'named'),56,bg=YE));T_(c,'SUMATRA · JUNE 2022',t+1,76);rl(c)
 @shot(v(37)-.2)
@@ -15,21 +15,24 @@ def wound7(c,t,T):jungle(c,t,3,1010);seat7(c);orang_(c,1200,790,1.75,t,1,hand=(4
 LI=(1560,360)
 def pick_(t,a,x=1200,y=790,s=1.75):
     """hand positions for picking leaves, starting at a"""
-    k=[(0.,(48,-13)),(a,(48,-13)),(a+.9,(76,-108)),(a+1.5,(76,-104)),(a+2.4,(30,-76)),(a+3.0,(28,-76)),(a+3.8,(76,-100)),(a+4.4,(76,-104)),(a+5.3,(30,-76))]
+    k=[(0.,(48,-13)),(a,(48,-13)),(a+.9,(76,-108)),(a+1.5,(76,-104)),(a+2.4,(30,-76)),(a+3.0,(28,-76)),(a+3.8,(76,-95)),(a+4.4,(76,-95)),(a+5.3,(30,-76))]
     for (p,A),(q,B) in zip(k,k[1:]):
         if t<q:e=sm((t-p)/max(.01,q-p));return (lerp(A[0],B[0],e),lerp(A[1],B[1],e))
     return k[-1][1]
 @shot(v(38)-.2)
 def pick7(c,t,T):
     b=wd(38,'and started')-.1;jungle(c,t,3,1010);seat7(c);liana(c,1520,330,1.5,t,8);h=pick_(t,.8);p=orang_(c,1200,790,1.75,t,1,hand=h,hand2=(58,-14),wound=1.,chew=sm((T-b)/.5));lf=(1.7<t<3.6)or(4.9<t<6.4)
-    if lf and h[0]>32:c.save();c.translate(1200+1.75*CM*(p[0]+9),790+1.75*CM*(p[1]-6));leaf(c,18,-6,.55,-25,'5E9A4A');c.restore()
+    for i,(t0,t1) in enumerate(((1.7,3.6),(5.,6.5))):          # the same two leaves: first on the stem, then in the hand, then in the mouth
+        q0=(1200+1.75*CM*85,790+1.75*CM*(-110+9*i))
+        if t<t0:c.drawLine(q0[0]+30,q0[1]-12,q0[0]-4,q0[1],ln('6E7A3E',4));leaf(c,*q0,.62,-25,'5E9A4A')
+        elif t<t1:u_=sm((t-t1+.5)/.5);leaf(c,1200+1.75*CM*(p[0]+9),790+1.75*CM*(p[1]-6),.62*(1-.8*u_),-25,'5E9A4A')
     T_(c,'THREE DAYS LATER',t-.15 if T<b else -1,78);T_(c,'HE CHEWS THE LEAVES',T-b,78,bg=YE);rl(c,300)
 @shot(v(39)-.2)
 def juice7(c,t,T):
-    b=wd(39,'and he kept')-.1;jungle(c,t,3,1010);seat7(c);liana(c,1520,330,1.5,t,6);q=sin(t*2.1);h=(lerp(34,18.4+1.2*q,sm((t-.4)/.9)),lerp(-50,-71+1.4*q,sm((t-.4)/.9)));orang_(c,1200,790,1.75,t,1,hand=h,hand2=(58,-14),wound=1.,chew=.8);T_(c,'HE PUTS THE JUICE ON THE WOUND',t-.15 if T<b else -1,70);T_(c,'FOR SEVERAL MINUTES',T-b,78,bg=YE);rl(c,300)
+    b=wd(39,'and he kept')-.1;jungle(c,t,3,1010);seat7(c);liana(c,1520,330,1.5,t,6);q=sin(t*2.1);h=(lerp(34,18.4+1.2*q,sm((t-.4)/.9)),lerp(-50,-75+1.4*q,sm((t-.4)/.9)));orang_(c,1200,790,1.75,t,1,hand=h,hand2=(58,-14),wound=1.,chew=.8);T_(c,'HE PUTS THE JUICE ON THE WOUND',t-.15 if T<b else -1,70);T_(c,'FOR SEVERAL MINUTES',T-b,78,bg=YE);rl(c,300)
 @shot(v(40)-.2)
 def cover7(c,t,T):
-    jungle(c,t,3,1010);seat7(c);liana(c,1520,330,1.5,t,6);a=sm((t-.2)/.7);z=sm((t-1.7)/.8);h=(lerp(lerp(30,18.4,a),48,z),lerp(lerp(-60,-71,a),-13,z));orang_(c,1200,790,1.75,t,1,hand=h,hand2=(58,-14),wound=1.,cover=sm((t-.9)/.4));T_(c,'THEN THE CHEWED LEAVES',t-.15,76,bg=YE);rl(c,300)
+    jungle(c,t,3,1010);seat7(c);liana(c,1520,330,1.5,t,6);a=sm((t-.2)/.7);z=sm((t-1.7)/.8);h=(lerp(lerp(30,18.4,a),48,z),lerp(lerp(-60,-75,a),-13,z));orang_(c,1200,790,1.75,t,1,hand=h,hand2=(58,-14),wound=1.,cover=sm((t-.9)/.4));T_(c,'THEN THE CHEWED LEAVES',t-.15,76,bg=YE);rl(c,300)
 @shot(v(41)-.2)
 def five7(c,t,T):
     jungle(c,t,3,1010);seat7(c);orang_(c,1200,790,1.75,t+3,1,hand=(48+2*sin(t*.9),-13));b=wd(41,'it had')-.1
@@ -46,7 +49,7 @@ def prove7(c,t,T):
     T_(c,"NOBODY CAN PROVE IT",t-.15,76);rl(c)
 @shot(v(43)-.2)
 def first7(c,t,T):
-    jungle(c,t,2);bough(c,1080,1760,560,24);c.drawPath(poly(spline([(1346,-20),(1356,180),(1346,372),(1352,540)],20),False),ln('5E6A3A',9));orang(c,1430,556,.72,t,-1,hand=(48+3*sin(t*.8),-13),hand2=(46,-118));L=[('A WILD ANIMAL',wd(43,'a wild')),('A WOUND',wd(43,'a wound')),('A PLANT WITH ACTIVE SUBSTANCES',wd(43,'a plant'))]
+    jungle(c,t,2);limbtree(c,1060,1800,560,24,tw=58,g=1000);c.drawPath(poly(spline([(1346,-20),(1356,180),(1346,372),(1352,540)],20),False),ln('5E6A3A',9));orang(c,1430,556,.72,t,-1,hand=(48+3*sin(t*.8),-13),hand2=(46,-118));L=[('A WILD ANIMAL',wd(43,'a wild')),('A WOUND',wd(43,'a wound')),('A PLANT WITH ACTIVE SUBSTANCES',wd(43,'a plant'))]
     for i,(s,a) in enumerate(L):
         k=back((T-a)/.35)
         if k>0:w=font(56).measureText(s)+150;G(c,190,330+i*150,k);rr(c,0,-54,w,108,24,pt('FFFFFF'));check(c,62,0,24,1);text(c,s,112,20,56,NV,al='l');c.restore()
@@ -152,7 +155,7 @@ def bands4(c,t,T):
         c.drawPaint(pt('CFDDC0'));[c.drawPath(poly(spline([(-20,y),(500,y+30*sin(y)),(1100,y-30),(1960,y+20)],30),False),ln('E9EEDC',26)) for y in(300,620,900)];[rect(c,x,-20,22,1140,'E9EEDC') for x in(420,1010,1580)];P_=[(250,460),(720,300 if 0 else 420),(1290,480),(760,790),(1600,760)]
         for i,(x,y) in enumerate(P_):k=back((t-.4-.35*i)/.35);k>0 and (c.drawCircle(x,y,78*k,pt('FFFFFF')),crow(c,x-6,y+44,.95*k,t+i,1),label(c,'PLACE %d'%(i+1),x,y+116,t-.6-.35*i,40))
         label(c,'7 TO 15 BIRDS IN EACH PLACE',960,980,t-2.3,56,bg=YE);T_(c,'FIVE PLACES',t-.15,84);label(c,'SCHEMATIC',1720,1010,9.,38)
-    else:lawn(c,t);fl=T-b;(crow(c,960,960,3.6,t,1,bandk='E0453A') if fl<.2 else crowfly(c,960+520*(fl-.2),820-330*(fl-.2),3.2,t,1,r=-14));fl<.2 and arrow(c,(1200,800),(1040,900),YE,sm((u-.3)/.4),13);T_(c,'BANDS ON THEIR LEGS',u if fl<0 else -1,78);T_(c,'AND FREE AGAIN',fl,84,bg=YE);rl(c)
+    else:fl=T-b;c.save();cam_(c,2.7,1230,905,960,760);lawn(c,t);(crow(c,1230,975,1.33,t,1,bandk='E0453A') if fl<.2 else crowfly(c,1230+190*(fl-.2),924-122*(fl-.2),1.19,t,1,r=-14));c.restore();label(c,'CLOSE-UP',300,1010,9.,42);fl<.2 and arrow(c,(1200,800),(1040,900),YE,sm((u-.3)/.4),13);T_(c,'BANDS ON THEIR LEGS',u if fl<0 else -1,78);T_(c,'AND FREE AGAIN',fl,84,bg=YE);rl(c)
 def walk4(c,t,cols,key,x0=150,w=700,D=5.,s=1.30,g=1020):return pmask(c,key,t,x0,g,s,cols,1,w=(0,w,.1,D),arm=None)
 @shot(v(64)-.2)
 def walk4a(c,t,T):lawn(c,t);P_=bigtree(c,1440,870,.92,t);[crow(c,*P_[i],1.15,t+i,-1) for i in(1,3,6)];walk4(c,t,WALKA,'wa');T_(c,'THE MASK GOES FOR A WALK',t-.15,76,bg=YE);rl(c)
@@ -168,8 +171,8 @@ def others4(c,t,T):
 @shot(v(67)-.2)
 def young4(c,t,T):
     b=wd(67,'and later')-.1;u=T-b;c.save();u<0 and (c.translate(1920,0),c.scale(-1,1));lawn(c,t+12)
-    if u<0:bough(c,860,1980,640,34,'5E4A40');crow(c,1180,632,2.6,t,-1,caw=1.);crow(c,1560,634,2.0,t+1,-1,look=-8);echo(c,1050,470,(t*.7)%1,240,'FFFFFF',9,2,120,240);walk4(c,t,WALKA,'yo1',60,360,3.6,1.0,1000);c.restore();label(c,'PARENT',720,730,9.,46);label(c,'YOUNG CROW',360,730,9.,46);T_(c,'LEARNED FROM THEIR PARENTS',t-.15,72)
-    else:bough(c,860,1980,640,34,'5E4A40');crow(c,1300,632,2.3,t+1,-1,caw=1.);echo(c,1180,490,(t*.7)%1,240,'FFFFFF',9,2,120,240);walk4(c,u,WALKA,'yo2',60,360,3.6,1.0,1000);c.restore();label(c,'A YEAR OF ITS OWN' if 0 else 'NOW ON ITS OWN',1310,730,9.,46);T_(c,'LATER THEY DO IT THEMSELVES',u,72,bg=YE)
+    if u<0:limbtree(c,880,1925,640,34,'5E4A40',tw=80,g=1010);crow(c,1180,632,2.6,t,-1,caw=1.);crow(c,1560,634,2.0,t+1,-1,look=-8);echo(c,1050,470,(t*.7)%1,240,'FFFFFF',9,2,120,240);walk4(c,t,WALKA,'yo1',150,360,3.6,.5,800);c.restore();label(c,'PARENT',720,730,9.,46);label(c,'YOUNG CROW',360,730,9.,46);T_(c,'LEARNED FROM THEIR PARENTS',t-.15,72)
+    else:limbtree(c,880,1925,640,34,'5E4A40',tw=80,g=1010);crow(c,1300,632,2.3,t+1,-1,caw=1.);echo(c,1180,490,(t*.7)%1,240,'FFFFFF',9,2,120,240);walk4(c,u,WALKA,'yo2',150,360,3.6,.5,800);c.restore();label(c,'A YEAR OF ITS OWN' if 0 else 'NOW ON ITS OWN',1310,730,9.,46);T_(c,'LATER THEY DO IT THEMSELVES',u,72,bg=YE)
     rl(c)
 @shot(v(68)-.2)
 def spread4(c,t,T):
@@ -179,7 +182,7 @@ def spread4(c,t,T):
         T_(c,'SCOLDING: TWICE AS FREQUENT',t-.15,70,bg=YE)
     else:
         o=(620,600);c.drawCircle(*o,24,pt(RD));label(c,'STARTING POINT',o[0],o[1]+70,9.,44);P_=[(760,470),(560,430),(850,690),(980,520),(1130,566),(430,500),(1290,470),(1420,600)];[(lambda k:k>0 and crow(c,x,y-16*max(0,sin(t*3.1+i*1.9)),.8*back(k),t+i,-1 if x>620 else 1,caw=1. if i!=3 else 0))((u-.3-.22*i)/.3) for i,(x,y) in enumerate(P_)];q=sm((u-1.2)/1.);c.drawLine(o[0],o[1],lerp(o[0],1420,q),600,ln_(RD,9,(22,16)));label(c,'AT LEAST 1.2 KM',1060,790,u-1.9,72,bg=YE);T_(c,'AND FARTHER AWAY',u,80)
-    label(c,'SCHEMATIC',300,1010,9.,38)
+    label(c,'SCHEMATIC · AT THE STUDIED SITE',420,1010,9.,38)
 @shot(v(69)-.2)
 def never4(c,t,T):
     c.save();c.translate(1920,0);c.scale(-1,1);lawn(c,t+16);P_=bigtree(c,1440,870,.92,t);[crow(c,*P_[i],1.15,t+i,-1,caw=1. if i not in(2,7) else 0,look=4*sin(t+i)) for i in range(8)];[crow(c,x,g,1.05,t+x,-1,caw=1.) for x,g in((1080,960),)];walk4(c,t,WALKA,'ne',260,440,4.);c.restore();T_(c,'EVEN CROWS THAT WERE NEVER CAUGHT',t-.15,64,bg=YE);rl(c)

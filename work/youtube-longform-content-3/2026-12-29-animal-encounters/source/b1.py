@@ -6,11 +6,10 @@ def climb(t,a,q0,n,hold=1.15,mv=1.55):
     """height in metres of the ledge it is on; it climbs from ledge to ledge with a rest on each. returns (height, phase of the climb, moving)"""
     u=max(0,t-a);k=int(u//(hold+mv));r=u-k*(hold+mv);k_=min(k,n);
     if k>=n:return (q0+n)*ST_+1.,0.,0.
-    e=sm(max(0,r-hold)/mv);return (q0+k_+e)*ST_+1.,max(0,r-hold)*7.5,1. if r>hold else 0.
+    e=sm(max(0,r-hold-.25)/max(.1,mv-.5));z=max(0,r-hold)/mv;return (q0+k_+e)*ST_+1.,max(0,r-hold)*7.5,min(1.,z*mv/.35,(1-z)*mv/.35) if r>hold else 0.
 def towrac(c,t,cy,m,h,ph,mvg,x=930,n=0.,s=None):
     Y=tower(c,t,cy,m,n,wx=x);s=s or m/217.;y=Y(h)
-    if mvg:racwall(c,x,y-26*CM*s,s,t,ph)
-    else:racfront(c,x,y,s,t,look=.7*sin(t*.8))
+    racpiv(c,x,y,s,t,ph,mvg,False,.7*sin(t*.8))
     return Y
 @shot(0.)
 def up0(c,t,T):
@@ -223,7 +222,7 @@ def chute8_(c,front=False):
     if not front:c.drawPath(poly([(a[0]-20,a[1]+6),(b[0],b[1]+6),(b[0]-8,b[1]+44),(a[0]-24,a[1]+44)]),pt('C9D3DC'));c.drawPath(poly([(a[0]-20,a[1]),(b[0],b[1]),(b[0],b[1]+12),(a[0]-20,a[1]+12)]),pt('F6F8FA'))
     else:c.drawPath(poly([(a[0]-20,a[1]+4),(b[0],b[1]+4),(b[0]-8,b[1]+44),(a[0]-24,a[1]+44)]),pt('AEBBC8',.9))
 @shot(v(32)-.2)
-def slide8a(c,t,T):sternv(c,t);chute8(c);chute8(c,True);pp(c,'sl1',t,470,616,1.02,CREW8[0],1,focus=.4,arm=((60,-20),(.7,.6,(108,-70)),(2.2,.5,(60,-30))),lean=(.02,(.6,.6,.10)));pp(c,'sl2',t,250,616,1.02,CREW8[1],1,curious=.6,arm=(44,-30));T_(c,'SO THEY PUT OUT A SLIDE',t-.15,80,bg=YE);rl(c)
+def slide8a(c,t,T):sternv(c,t);chute8(c);penguin(c,640,614,.92,t,-1,wk=0.,look=0);chute8(c,True);pp(c,'sl1',t,470,616,1.02,CREW8[0],1,focus=.4,arm=((60,-20),(.7,.6,(108,-70)),(2.2,.5,(60,-30))),lean=(.02,(.6,.6,.10)));pp(c,'sl2',t,250,616,1.02,CREW8[1],1,curious=.6,arm=(44,-30));T_(c,'SO THEY PUT OUT A SLIDE',t-.15,80,bg=YE);rl(c)
 @shot(v(33)-.2)
 def down8(c,t,T):
     b=wd(33,'and dived')-.1;B=b-T+t;a0=wd(33,'went down')-T+t;sternv(c,t);chute8(c);q=min(1,max(0,(t-a0)/max(.6,B-a0)));q=q*q*.6+q*.4;x,y=lerp(SL[0][0]+40,SL[1][0],q),lerp(SL[0][1]+17,SL[1][1],q)+8;u=T-b
