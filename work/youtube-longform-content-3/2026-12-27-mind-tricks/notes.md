@@ -9,3 +9,8 @@ Latest narration-v3.md, claims-v3.md, interaction-plan-v3.md, qa-corrections-v3.
 
 ## Content recheck complete
 Lui passed narration v3. description.md now says ten effects and several interactive demonstrations. No narration changes. Original demonstrations, rights/crops, encoded pixel equality and recorded timing remain production preflight. SAME SIZE? is a thumbnail concept only.
+
+
+## Checkpoint w-dee982
+Narration and claims v3, interaction plan v3 and description re-read. Ten effects, several demonstrations; original demo implementation, pixel equality and actual runtime require production checks in S-593.
+PR #1 receipt blocked by GitHub's 2,500-comment limit. Existing content unchanged; relay this checkpoint when commenting is available.
