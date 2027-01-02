@@ -50,11 +50,11 @@ Each video should be 10–20 minutes long, with engaging narration, dynamic stor
 
 Its work goes in `work/youtube-longform-content-3/<folder>/`: a new story of this project gets its folder there.
 
-Stories: 37
+Stories: 38
 
 Features:
 
-- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592, S-593, S-594, S-595, S-596, S-598, S-599, S-600, S-601, S-602, S-603, S-604, S-605, S-606, S-607, S-608, S-610, S-611, S-612, S-613, S-615, S-616, S-617, S-620
+- **Youtube** · S-577, S-578, S-579, S-581, S-582, S-584, S-586, S-587, S-588, S-589, S-590, S-591, S-592, S-593, S-594, S-595, S-596, S-598, S-599, S-600, S-601, S-602, S-603, S-604, S-605, S-606, S-607, S-608, S-610, S-611, S-612, S-613, S-615, S-616, S-617, S-620, S-621
 
 ## Trading
 
