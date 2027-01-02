@@ -52,9 +52,9 @@ Artwork, animation and sound: Top 10 Flipbook
 
 ## Files
 
-- Video: `video-v2.mp4`
+- Video: `video-v3.mp4`
 - Thumbnail: `thumbnail-v1.jpg`
-- Subtitles: `video-v2.srt` (English)
+- Subtitles: `video-v3.srt` (English)
 
 ## In Studio
 
