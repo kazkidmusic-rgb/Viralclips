@@ -9,3 +9,8 @@ Latest narration: narration-v3.md. qa-corrections-v3.md records Lui's requested 
 
 ## Revision 4
 Latest narration-v4.md includes the seven approved humanizer edits. claims-v4.md and shot-plan-v4.md reflect the current text. description.md points to v4. The shot timings are provisional. Original image inspection, final rights and crops, thumbnail asset and recorded timing remain production preflight. Content approval requested separately.
+
+
+## Checkpoint w-dee982
+Narration v4, claims v4, shot plan v4 and thumbnail brief v3 re-read. Ten places; original image/crop rights and recorded timing remain production preflight. Existing production S-592 owns final checks.
+PR #1 receipt blocked by GitHub's 2,500-comment limit. Existing content unchanged; relay this checkpoint when commenting is available.
