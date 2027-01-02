@@ -16,3 +16,8 @@ Photo-rights-review-v2.md and thumbnail-brief-v3.md remain the current visual pl
 
 ## Revision 6
 Latest narration-v6.md and claims-v6.md apply Lui's Rainier phone-call precision correction. See qa-corrections-v6.md. Other content is unchanged. Await owner content review; production preflight remains open.
+
+
+## Checkpoint w-dee982
+Narration and claims v6 and photo-rights review v2 re-read. Rainier phone precision and Sol Duc chronology retained. Final image rights and recorded timing remain preflight; S-595 owns production.
+PR #1 receipt blocked by GitHub's 2,500-comment limit. Existing content unchanged; relay this checkpoint when commenting is available.
