@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "folder": "2026-12-28-historical-events-that-sound-made-up",
+ "key": "1f0877fb648d5442",
+ "approved": {
+  "key": "1f0877fb648d5442",
+  "yes": "8153965434",
+  "at": "2026-12-28T14:45:11Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "# 10 Historical Events That Sound Made Up\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8153775099) · Owner chose A in S-604. Draft for formal owner approval.\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook viewer, I want to discover ten extraordinary real historical events through accurate, vivid storytelling so that I can enjoy the surprise and understand what actually happened.\n\n**Acceptance criteria**\n- Each of ten distinct events has a dated primary or authoritative direct source, supported claims and explicit uncertainty.\n- Screen actual prior longform scripts and all 72 Shorts for semantic overlap; replace repeated or weak cases.\n- Deliver an English 10–12-minute narration, original scene-by-scene visual plan, truthful title and thumbnail concept.\n- Document optional photo rights and credits, use accurate scale and labels, and include a claim/source ledger.\n- Lui reviews the package and gaps before any separately authorized production.\n\n**Size:** L\n**Tasks**\n- T1 · ChatGPT: Work: verify sources, overlap and prepare research, narration and visual brief after approval.\n- T2 · Claude: build only after separate authorization and Lui's review.\n\nNo production, spending or publication authorized.",
+ "parts": {
+  "title": "Acceptance criteria",
+  "story": "As a Top10Flipbook viewer, I want to discover ten extraordinary real historical events through accurate, vivid storytelling so that I can enjoy the surprise and understand what actually happened.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "# 10 Historical Events That Sound Made Up",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8153775099) · Owner chose A in S-604. Draft for formal owner approval.",
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "- Each of ten distinct events has a dated primary or authoritative direct source, supported claims and explicit uncertainty.",
+   "- Screen actual prior longform scripts and all 72 Shorts for semantic overlap; replace repeated or weak cases.",
+   "- Deliver an English 10–12-minute narration, original scene-by-scene visual plan, truthful title and thumbnail concept.",
+   "- Document optional photo rights and credits, use accurate scale and labels, and include a claim/source ledger.",
+   "- Lui reviews the package and gaps before any separately authorized production.",
+   "**Size:** L",
+   "**Tasks**",
+   "- T1 · ChatGPT: Work: verify sources, overlap and prepare research, narration and visual brief after approval.",
+   "- T2 · Claude: build only after separate authorization and Lui's review.",
+   "No production, spending or publication authorized."
+  ]
+ }
+}

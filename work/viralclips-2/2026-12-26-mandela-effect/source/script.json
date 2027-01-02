@@ -1,0 +1,62 @@
+[
+[
+"Do you remember Pikachu having a black tip on his tail?",
+"tell",
+0.91
+],
+[
+"A surprising number of people say they do.",
+"tell",
+0.81
+],
+[
+"But the original character has never had that distinctive black tip.",
+"tell",
+0.91
+],
+[
+"This strange phenomenon is called the Mandela Effect.",
+"tell",
+0.81
+],
+[
+"It got its name because some people remembered Nelson Mandela dying in prison during the 1980s.",
+"tell",
+0.81
+],
+[
+"In reality, he was released in 1990 and died in 2013.",
+"tell",
+0.91
+],
+[
+"Some internet theorists believe these shared memories prove we have moved between parallel universes.",
+"tell",
+0.81
+],
+[
+"Psychologists offer another explanation.",
+"tell",
+0.71
+],
+[
+"Our brains reconstruct memories, sometimes filling gaps with details that feel completely familiar.",
+"tell",
+0.81
+],
+[
+"And when people share those details, the mistake can spread.",
+"tell",
+0.81
+],
+[
+"The frightening part is that a false memory doesn't necessarily feel false.",
+"tell",
+0.91
+],
+[
+"What do you remember about Pikachu?",
+"tell",
+0
+]
+]

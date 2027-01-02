@@ -1,0 +1,65 @@
+# S-593 — narration v3 draft
+For Lui's review before drawing. All demonstrations are proposed original graphics. Timing and visual effects require testing on the actual phone-sized render.
+
+## Opening
+Your eyes are open. The picture is right there. Yet the thing you're looking for can disappear while you're still staring at it. In this countdown, you'll try ten visual tricks yourself. Each time, make your choice before we explain what happened. Some effects may be subtle, and you might see something different. That's part of the experiment. Keep the screen comfortable, and stop if you feel uncomfortable. Let's start with a pair of shapes.
+
+## 10 — Color words
+Look at the row of color names. Try saying the ink color of each word out loud. Don't read the word itself. Start at the left and work across. Ready? 
+[Hold the word grid for 12 seconds.]
+How many did you get? Reading is so practiced that the word can compete with the color you're trying to name. This is a version of the Stroop task. Try a second row where the words and ink colors match. The task is exactly the same, but the competing information has changed.
+
+## 9 — Size contrast
+Which center circle looks bigger? Look at the circles in the middle, not the ones around them. Choose left or right.
+[Hold 12 seconds; reveal the equal-size centers with guides.]
+The centers are equal. Surround one with larger circles and the other with smaller ones, and their apparent sizes can shift. You can check the answer by moving the centers together. Nothing grew or shrank while you were watching.
+
+## 8 — Brightness and context
+Look at these two gray patches. Which looks lighter? Take a moment before we uncover the answer.
+[Hold 10 seconds, then connect the patches with a strip of the same gray.]
+The patches have the same displayed gray value. Their surroundings suggest different lighting conditions, and the visual system uses that context when interpreting brightness. Edward Adelson's checker shadow demonstration makes this especially striking.
+
+## 7 — Flash lag, illustrated
+Watch the moving marker and the brief reference mark. Where does the moving marker seem to be when the reference appears? Watch the marked replay.
+[Use a slow, nonflashing explanatory animation; pause at the reference position for 10 seconds.]
+In a flash-lag demonstration a moving object can appear ahead of a briefly presented aligned object. Our slowed drawing explains the arrangement. It may not produce the perceptual effect itself. Timing and display refresh matter, so don't treat the drawing as a measurement.
+
+## 6 — Color afterimage
+Look at the small central dot on the colored shape. Keep your gaze there for about twenty seconds, then look at the dot on the neutral gray panel.
+[Hold colored panel 20 seconds, then gray panel 8 seconds.]
+You may see a faint patch of a different color. Responses in the visual system adapt during sustained viewing, and the neutral field can reveal that adaptation. If you saw nothing, that's fine. Don't stare at a bright light to make the effect stronger.
+
+## 5 — Blind spot
+Close your left eye. With your right eye, look at the cross on the left. Keep looking at the cross while you slowly move the screen closer and farther away. The dot on the right may disappear at a particular distance. Keep both marks visible at the start.
+[Allow 20 seconds. Offer an adjustable separation in the illustration; test right-eye geometry and mirror for left eye.]
+The place where the optic nerve leaves the retina has no light-sensitive receptors. Your other eye usually covers the gap. With one eye closed, a small target can fall into it. The distance varies with screen size and viewing geometry, so move slowly rather than following a fixed number of centimeters.
+
+## 4 — Motion aftereffect
+Watch the center of the slowly moving pattern, then look at the stationary pattern beside it. You can skip the moving section if you prefer.
+[Hold gentle continuous motion 15 seconds, then the still panel 8 seconds.]
+A stationary pattern may briefly seem to move in the opposite direction. Motion-sensitive responses adapt while you watch the movement. This is called a motion aftereffect. A drawing can illustrate it, though the strength varies. Avoid rapid motion and abrupt brightness changes.
+
+## 3 — Troxler fading
+Look at the center dot. Keep your gaze steady while the softer shapes sit around it. Don't chase the shapes with your eyes.
+[Hold 20 seconds.]
+Some peripheral shapes may fade or seem to vanish. Small eye movements can bring them back. This is related to adaptation during steady fixation, particularly for low-contrast peripheral details. If the shapes stayed visible, compare how the experience changes when you look directly at one.
+
+## 2 — Change blindness
+Here are two drawings of the same room. One object changes. Look for it while the pictures alternate. You can also compare the two still pictures side by side.
+[Use slow transitions and a pause; avoid high contrast flashes. Hold for 20 seconds.]
+Did you find it? The lamp moved. When a visual interruption masks the signal that normally draws attention to a change, it can take longer to spot. We often remember the gist of a scene without retaining every detail.
+
+## 1 — Count the passes
+Follow the yellow team's ball in this original animation. Count each completed pass. Ignore the blue team for now. There may be something else happening in the scene, but keep your count.
+[Play a tested, counted sequence for 15 seconds. Leave 5 seconds to answer. Reveal only after the count.]
+How many passes did you count? Replay the scene with a marker on each completed pass. The final count must match the verified animation. Now watch again without counting. Did you notice the unexpected visitor? Focused attention can make a conspicuous event easy to miss. The result depends on the scene and the task, so test the sequence before making a claim about viewers.
+
+## Outro
+Which result surprised you most? The most useful lesson is how much context and attention shape what we experience. Try another demonstration another day, and remember that a visual trick isn't a diagnosis or a test of intelligence.
+
+## Research and review
+- Brightness: https://persci.mit.edu/gallery/checkershadow/
+- Afterimages: https://www.exploratorium.edu/snacks/afterimage
+- Change blindness: https://annex.exploratorium.edu/xref/exhibits/change_blindness.html
+- Flash safety: https://www.w3.org/WAI/WCAG21/Understanding/three-flashes-or-below-threshold — evaluate the actual rendered sequence against both general and red flash thresholds. A warning alone does not establish safety. Prefer side-by-side stills if uncertain.
+- Remaining: validate the other demonstrations against primary sources, measure spoken length and viewing holds, test blind-spot geometry on phone, verify pass count and effect strength, and perform owner review before drawing. This is a draft, not a validated 10–12-minute final.

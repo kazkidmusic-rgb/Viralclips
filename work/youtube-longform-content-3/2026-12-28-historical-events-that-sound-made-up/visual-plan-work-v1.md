@@ -1,0 +1,22 @@
+# S-606 · Visual plan v1
+
+Working storyboard for narration-work-v1.md. All scenes are original illustrations. Historical objects are reconstructed from cited dimensions only. No rights claimed for external images.
+
+| Scene | Frame and action | Source / caution |
+|---|---|---|
+| Opening | A measured cheese wheel fills the frame; cut to a pig in a garden and a paper keepsake. | research-check-v2.md; no invented quotations. |
+| 1 | Show diameter and height beside a scale grid. Move a simple route from Cheshire to Washington. | LOC and NARA; weight estimated. |
+| 2 | Garden fence, pig silhouette, then island and competing boundary claims. End with two separate camps. | NPS; disputed boundary predates shooting. No combat. |
+| 3 | River bridges, stalls and a hand-operated press. Zoom onto a dated keepsake. | London Museum object 538157; schematic layout. |
+| 4 | Archive shelves, fire transition, missing ledger entries, then reconstructed records. | NARA; 2,845 restored patents. |
+| 5 | Orbit line, slow tumble, broad ocean-to-Australia corridor. | NASA; not an intentional Australian target. |
+| 6 | Empty museum frame, period newspaper columns, Florence location, return. | LOC guide; no fabricated newspaper headlines. |
+| 7 | Digging on a farm, scale ruler beside gypsum figure, cut to carving and burial. | 1869 broadside transcription; shoulder width is not pit width. |
+| 8 | Side view of aircraft, clock from 0 to 12 seconds, three additional test markers. | NARA; avoid unsupported flight path detail. |
+| 9 | HOLD. Moon Hoax overlaps S-589. Replace before recording. | No artwork production. |
+| 10 | HOLD. Local weather record needed before choosing a location and date. | No uniform global freeze. |
+| Closing | Return to cheese, paper and orbit motifs; end on a question. | Keep scenes distinct from earlier videos. |
+
+Title: 10 Historical Events That Sound Made Up. Thumbnail concept: an enormous cheese wheel with a small human scale figure and a simple dimension line. Use the reported size; avoid implying a modern photo. No text needed beyond an optional short question.
+
+Checks outstanding: replace scene 9, verify scene 10, check actual prior scripts for overlap, time the completed narration and document any optional photo licences. No third-party photos selected. No READY yet.

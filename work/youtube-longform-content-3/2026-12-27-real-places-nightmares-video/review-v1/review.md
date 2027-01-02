@@ -1,0 +1,122 @@
+# S-592 version 1: spoken text with times
+
+Times are in the finished video (3.25 s opening included).
+
+- 0:03.9–0:10.0 Imagine waking up in a town where the houses still stand, but almost nobody lives there.
+- 0:10.5–0:18.3 Now picture a cave entrance opening beneath a forest, or a lake bed crossed by tracks with a rock at the end of each one.
+- 0:18.8–0:21.2 All ten stops are in the United States.
+- 0:21.7–0:25.4 Their stories are stranger when you know what actually happened.
+- 0:26.3–0:34.9 We're counting down ten unsettling places, from an island prison to a mountainside where the ground itself seems to breathe.
+- 0:35.4–0:37.3 Our ranking is about atmosphere.
+- 0:37.8–0:41.1 We'll keep the evidence separate from the stories people tell.
+- 0:46.0–0:52.1 Look across San Francisco Bay and you'll see an island with a prison standing above the water.
+- 0:52.6–0:55.2 From the city, it can look close enough to reach.
+- 0:55.7–0:58.1 Inside the cell blocks, the view changes.
+- 0:58.6–1:04.9 Narrow spaces repeat down the corridor, and the walls turn an ordinary footstep into an echo.
+- 1:06.0–1:11.3 Alcatraz served as a military prison before becoming a federal penitentiary.
+- 1:11.8–1:14.8 The federal prison closed in nineteen sixty-three.
+- 1:15.3–1:22.1 Its history didn't end there, and the island is now a place where visitors can learn about incarceration.
+- 1:22.6–1:26.2 Stand in the corridor and look along the rows of doors.
+- 1:26.7–1:31.8 Then imagine what it would mean to have someone else decide when yours could open.
+- 1:36.2–1:41.0 In Alaska, the buildings at Kennecott rise against a mountain landscape.
+- 1:41.5–1:46.3 The old copper mining complex was developed in the early twentieth century.
+- 1:46.8–1:53.1 Some buildings have stood abandoned for decades, leaving a record of the work that once filled this place.
+- 1:54.1–1:56.3 The mill rises fourteen stories.
+- 1:56.8–2:03.1 The mine shut down in nineteen thirty-eight, leaving that enormous industrial structure behind.
+- 2:03.6–2:08.3 The buildings belonged to an industrial system that moved and processed ore.
+- 2:08.8–2:13.7 Their scale makes more sense once you think about the material that passed through them.
+- 2:14.7–2:18.5 The National Park Service works to preserve the historic site.
+- 2:19.0–2:27.8 Old mining areas can contain unstable ground, so don't treat a photograph as an invitation to wander into closed structures.
+- 2:28.3–2:31.9 The view from a safe position tells the story well enough.
+- 2:36.3–2:41.2 A dark opening in the ground can make the landscape feel suddenly much deeper.
+- 2:41.7–2:49.1 At Carlsbad Cavern in New Mexico, the Natural Entrance trail descends around seven hundred and fifty feet.
+- 2:50.3–2:53.7 Beyond the steep entrance lies the enormous Big Room.
+- 2:54.2–3:01.9 The Big Room is the largest single cave chamber by volume in North America, according to the National Park Service.
+- 3:03.0–3:06.6 The names of some formations sound like things from a nightmare.
+- 3:07.1–3:09.4 There's Devil's Spring and the Whale's Mouth.
+- 3:11.1–3:13.8 The names describe shapes people see in the stone.
+- 3:14.9–3:17.2 Try imagining the room without a light.
+- 3:17.7–3:22.5 The ceiling doesn't disappear, but your ability to judge its distance does.
+- 3:23.0–3:28.8 That gap between the rock around you and what you can see is what makes this stop so unsettling.
+- 3:33.2–3:38.6 At number seven, we step from Hawaiian rainforest into a passage made by lava.
+- 3:39.1–3:45.3 Nāhuku, also called Thurston Lava Tube, is a hollow route through cooled volcanic rock.
+- 3:45.8–3:47.7 Molten lava once flowed here.
+- 3:48.2–3:52.7 When the flow stopped and the rock cooled, it left an empty tube behind.
+- 3:53.7–3:56.0 Picture the flow moving through a channel.
+- 3:56.5–4:01.0 The outside cools while hot material continues moving inside.
+- 4:01.5–4:07.0 When the supply ends, lava can drain away and leave a passage you can walk through today.
+- 4:08.0–4:11.1 The entrance makes the change feel especially sudden.
+- 4:11.6–4:13.4 Behind you are plants and daylight.
+- 4:13.9–4:15.6 Ahead is a low, dark ceiling.
+- 4:16.5–4:22.5 This is a delicate environment, so visitors should avoid touching its walls and hanging roots.
+- 4:27.0–4:29.7 Bodie sits in California's Sierra Nevada.
+- 4:30.2–4:34.9 At its peak, the gold mining town was home to nearly ten thousand people.
+- 4:36.3–4:38.4 Only a fraction of its buildings remain.
+- 4:39.2–4:42.6 The surviving town is now a state historic park.
+- 4:43.1–4:47.2 The state describes its preservation approach as arrested decay.
+- 4:48.5–4:51.8 That means the town's appearance tells a story about time.
+- 4:52.3–4:58.5 A street can retain the outline of a community long after the bustle that gave it life has gone.
+- 4:59.0–5:01.7 Buildings stand where people once lived and worked.
+- 5:02.2–5:07.5 The empty spaces between them invite you to imagine the sounds that are missing.
+- 5:08.9–5:12.2 People sometimes call places like this ghost towns.
+- 5:12.7–5:14.9 The word describes the town's decline.
+- 5:19.4–5:24.0 At Death Valley's Racetrack Playa, rocks sit at the ends of long trails.
+- 5:24.5–5:28.1 For years, researchers wondered exactly how they moved.
+- 5:28.6–5:36.3 The answer they observed involved an unusual combination of shallow water, thin floating ice and light wind.
+- 5:37.8–5:43.8 In December twenty thirteen, researchers observed more than sixty rocks moving in one event.
+- 5:44.3–5:50.7 Floating ice just three to six millimeters thick broke into panels that pushed rocks across wet mud.
+- 5:51.2–5:56.0 This explains the events they observed, and may help explain other tracks.
+- 5:56.5–5:58.4 The rocks left tracks behind them.
+- 5:58.9–6:03.5 The movement could be slow enough to miss unless you watched against a fixed point.
+- 6:04.6–6:06.1 The surface is fragile.
+- 6:07.0–6:09.6 Don't move the rocks or drive on the playa.
+- 6:10.7–6:18.1 The next visitor should be able to see the traces of a rare natural event without finding a track made by a vehicle.
+- 6:22.6–6:28.3 Far from the mainland, a huge brick fort sits on Garden Key in the Dry Tortugas.
+- 6:29.4–6:32.0 Construction began in eighteen forty-six.
+- 6:32.9–6:38.5 The fort was never completed, and during the Civil War it served as a military prison.
+- 6:39.5–6:44.4 From above, the structure looks like a geometric shape dropped into the sea.
+- 6:45.0–6:48.8 From inside, the brick walls frame a much smaller piece of sky.
+- 6:50.2–6:56.0 The National Park Service describes the fort's position beside an important shipping route.
+- 6:56.5–7:03.0 Its isolation made sense to the people planning the fort, even as it made the construction project difficult.
+- 7:04.1–7:09.2 There's a particular unease in a place built to hold people so far from shore.
+- 7:09.8–7:14.7 Remember that this was a working site with real people and difficult histories.
+- 7:19.2–7:24.1 Under the ridges of Kentucky lies the world's longest known cave system.
+- 7:24.6–7:32.4 Its passages occupy five levels, with the lowest active river level more than three hundred feet below the surface.
+- 7:33.0–7:37.0 At Mammoth Cave, groundwater slowly dissolved limestone.
+- 7:37.9–7:43.2 Water still moves through parts of the system, continuing the work that formed the cave.
+- 7:44.3–7:48.1 Imagine a passage disappearing beyond the reach of your light.
+- 7:48.6–7:55.1 A turn in the rock hides the next chamber, and the sound of water may travel farther than you expect.
+- 7:55.6–8:01.3 The modern tour routes let visitors see a small part of a much larger underground system.
+- 8:02.7–8:05.8 Water found the same cracks over a very long time.
+- 8:06.3–8:12.4 The result is a landscape beneath the landscape, with routes that don't follow the roads above.
+- 8:16.8–8:21.8 At Yellowstone, a patch of ground can sound like something is stirring underneath it.
+- 8:22.3–8:27.2 In the thermal basins, heated water and steam move through cracks in the rock.
+- 8:27.7–8:32.7 Some acidic fluids help break the rock down into the material that makes a mudpot.
+- 8:33.8–8:40.1 Norris is home to Steamboat Geyser, whose major eruptions are notoriously unpredictable.
+- 8:41.5–8:45.1 A visitor can wait without knowing when the next one will come.
+- 8:45.6–8:48.5 Watch the difference between a mudpot and a geyser.
+- 8:49.0–8:55.4 A geyser can send water and steam into the air when conditions in its underground plumbing allow it.
+- 8:55.9–8:58.5 Some erupt at fairly regular intervals.
+- 8:59.0–9:00.9 Others are much less predictable.
+- 9:01.9–9:04.7 The ground here is part of an active system.
+- 9:05.2–9:08.7 That's why the safest view is from a designated path.
+- 9:09.2–9:15.2 The most unsettling thing about the bubbling surface is how much of the process stays out of sight.
+- 9:19.9–9:26.8 Our final stop is a hydrothermal area in California's Lassen Volcanic National Park.
+- 9:27.3–9:33.1 The name is Bumpass Hell, and the landscape has steam vents, boiling pools and mudpots.
+- 9:34.8–9:38.8 Rain and snow feed water into the system below the surface.
+- 9:39.3–9:41.3 Hot rock heats it underground.
+- 9:42.4–9:45.8 Some of that steam rises through fractures in the ground.
+- 9:46.3–9:51.1 A vent can make a roaring sound, even when the visible opening looks small.
+- 9:51.6–9:57.9 At Big Boiler, steam has been measured as high as one hundred and sixty-one degrees Celsius.
+- 9:58.4–10:02.8 That's a recorded steam temperature, not the temperature of every pool.
+- 10:03.9–10:11.3 The park warns that the ground around these features can be unstable and that acidic water and gases can be harmful.
+- 10:11.8–10:13.3 Stay on marked trails.
+- 10:13.8–10:16.2 The hidden danger earns the top spot.
+- 10:16.7–10:21.6 Ground that looks solid can conceal boiling acidic water or mud beneath it.
+- 10:22.1–10:26.5 You can understand the geology and still feel uneasy looking at it.
+- 10:31.0–10:34.7 Ten places, ten different reasons to stop and look twice.
+- 10:35.2–10:38.9 Some hold the traces of people who once lived or worked there.
+- 10:39.4–10:42.8 Others show water, heat and rock doing their slow work.
+- 10:43.3–10:45.6 Which one would you least like to visit alone?
+- 10:46.1–10:47.3 Tell us in the comments.
+- 10:47.8–10:53.8 For more real places with extraordinary stories, join the next Top10Flipbook countdown.

@@ -1,0 +1,165 @@
+{
+ "video": "s600w",
+ "cards": {
+  "10": {
+   "kind": "REAL PHOTO",
+   "name": "THE SHELF",
+   "place": "An ordinary shelf, not the invention",
+   "photo": "card10.jpg",
+   "maker": "Stewart Butterfield",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Bookshelf.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "1a9ccb90b38ccae9092560026bcb49e5f5584663dae57c766249732cdc7b2f4b"
+  },
+  "9": {
+   "kind": "REAL PHOTO",
+   "name": "THE TINY OUTFIT",
+   "place": "Ordinary laundry, not the outfit",
+   "photo": "card9.jpg",
+   "maker": "Al Silonov",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Drying_clothes.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "76439d7e051e68f442ac4824b5315542d36f7d2786db38e31052980a4c3dd194"
+  },
+  "8": {
+   "kind": "REAL PHOTO",
+   "name": "THE WORST WHEEL",
+   "place": "A normal, round wheel",
+   "photo": "card8.jpg",
+   "maker": "denisbin",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Belalie_North._Old_steel_ringed_wooden_bullock_cart_wheel_from_the_19th_century._(44257616134).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "3963c7e6e985f867e418b6eae236402b6483aba7461d954dde999dbd4071a35d"
+  },
+  "7": {
+   "kind": "REAL PHOTO",
+   "name": "THE CABLE IN THE SLEEVE",
+   "place": "Example photo: steel cable",
+   "photo": "card7.jpg",
+   "maker": "Spring9910",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Stainless_steel_wire_rope.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "ac92b59f4b7cbfe443606f07a45d96d38be2311c067ac2767f4e20f8339cc293"
+  },
+  "6": {
+   "kind": "REAL PHOTO",
+   "name": "NOTHING HOLDING IT UP",
+   "place": "Example photo: empty air",
+   "photo": "card6.jpg",
+   "maker": "Jeffrey Betts",
+   "licence": "CC0",
+   "source": "https://commons.wikimedia.org/wiki/File:Blue_Sky_with_Clouds.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "f910cb26fa972051834f8f1c15cd3a4b46b3715d948416cddb701294cd98b02c"
+  },
+  "5": {
+   "kind": "REAL PHOTO",
+   "name": "THE SHIP",
+   "place": "A steamship from the 1890s",
+   "photo": "card5.jpg",
+   "maker": "Library of Congress, Photochrom Prints Collection",
+   "licence": "Public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:RMS_Campania.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "1ed5d6ea75590f68a551943c53fd80d57162e3efd3b595ed7fe52819b5fbf993"
+  },
+  "4": {
+   "kind": "REAL PHOTO",
+   "name": "THE LONG SHOES",
+   "place": "Normal shoes, for comparison",
+   "photo": "card4.jpg",
+   "maker": "Menswear Market",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Wingtips.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.6,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "f6561a117c1635f82a043091dcb5aff5c4efb50faa5c9cab0fadeed491a4ffd5"
+  },
+  "3": {
+   "kind": "REAL PHOTO",
+   "name": "THE TAIL",
+   "place": "A real tail, not the invention",
+   "photo": "card3.jpg",
+   "maker": "Roswitha Budde",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Siberian_cat_tail.JPG",
+   "crop": {
+    "cx": 0.62,
+    "cy": 0.72,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "4049fd0ee7f2c48f088ee537b721505fd41a215018bdda9b9efed633612b3a1f"
+  },
+  "2": {
+   "kind": "REAL PHOTO",
+   "name": "THE SWING",
+   "place": "An ordinary swing",
+   "photo": "card2.jpg",
+   "maker": "Mateusz Gie\u0142czy\u0144ski",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Filipowice_-_swing_on_a_tree.jpg",
+   "crop": {
+    "cx": 0.62,
+    "cy": 0.7,
+    "z": 1.7,
+    "fit": false
+   },
+   "sha256": "38a75e0e3092d9c744ab8b929dd4a7a4f08daf5c7c665d42ba047339906323c0"
+  },
+  "1": {
+   "kind": "REAL PHOTO",
+   "name": "THE THING WITH FOUR LEGS",
+   "place": "This has four legs too. It isn\u2019t the answer",
+   "photo": "card1.jpg",
+   "maker": "epSos.de",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Beautiful_Chair_from_Wood.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": true
+   },
+   "sha256": "d5fc51361f393ea1fac40c895a509faf57ffcc8a7b13f8a5335b1718f057322e"
+  }
+ }
+}

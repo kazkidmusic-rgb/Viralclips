@@ -1,0 +1,25 @@
+== check_video
+file video-v1.mp4  sha256 2bcc231ae9e1ec2d310b10d9a9dd0aaae26e39ad20d4c0730bb6ffad573011f5
+655.67 s, 15736 frames, 24 fps, voice starts 3.25 s into the video
+
+## Pauses in the voice track longer than 1.5 s (the kind is a guess: a person decides whether each one belongs there)
+0:26.1  4.0 s  number card  after: conversation between two telegraph operators.
+1:24.8  4.0 s  number card  after: id Leland two hundred dollars for the cheese.
+2:16.2  4.0 s  number card  after:  a fair that had existed on the river itself.
+3:14.5  4.0 s  number card  after: The government refused those requests.
+4:11.8  4.0 s  number card  after: holds 2,845 restored patents from the effort.
+5:05.4  4.0 s  number card  after: 16 became known as the Year Without a Summer.
+6:23.7  4.0 s  number card  after: 09, thirty years after the station came down.
+7:01.1  4.0 s  number card  after: turned to the Louvre on January fourth, 1914.
+8:06.7  4.0 s  number card  after: le for the collapse and the losses it caused.
+9:42.7  4.0 s  number card  after: undary dispute in favor of the United States.
+10:35.8  4.0 s  number card  after: ent messages powered by a storm from the Sun.
+
+## Texts that cover each other
+1177 moments with text checked, one every 12 frames or closer, from 0:01.0 to 10:55.4
+none among the moments checked
+
+## Nearly empty picture for longer than 1 s (rough screen, 4 pictures a second)
+none in 2623 pictures
+2bcc231ae9e1ec2d310b10d9a9dd0aaae26e39ad20d4c0730bb6ffad573011f5  video-v1.mp4
+ALLDONE

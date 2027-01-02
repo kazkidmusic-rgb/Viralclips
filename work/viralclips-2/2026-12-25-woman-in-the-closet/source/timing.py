@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+2.4,3);dur=round(end+2.7,2)
+cuts=[('open',0),('never',s(1)),('japan',s(2)),('fridge',s(3)),('one',s(4)),('sure',s(5)),('cams',s(6)),('feed',s(7)),('close',round(q[7]['end']+.35,3)),('phone',s(8)),('police',s(9)),('search',s(10)),('closet',s(11)),('found',s(12)),('bottles',s(13)),('year',s(14)),('thief',s(15)),('inside',s(16)),('end',end)]
+sp=["Imagine|living alone|for a year.","Only to discover|you were never|actually alone.","In Japan,|a 57-year-old man|noticed|something strange.","Food kept disappearing|from his refrigerator.","He lived alone.","And he was sure|nobody had permission|to enter his house.","So he installed|security cameras.","One day,|while he was away,|the cameras captured|someone walking|through his home.","He immediately|called the police.","When officers arrived,|the doors were locked|and the windows|were closed.","They searched|every room.","Then they opened|a closet.","Inside, curled up|on a mattress,|was a 58-year-old woman.","She had even stored|bottles of water there.","And according to police,|she said she had first|entered the house|about a year earlier.","The man had been|looking for a thief.","He never imagined|someone might be sleeping|inside his closet."]
+exec(open('src/chunks.py').read())

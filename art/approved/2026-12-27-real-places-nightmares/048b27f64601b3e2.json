@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-real-places-nightmares",
+ "key": "048b27f64601b3e2",
+ "approved": {
+  "key": "048b27f64601b3e2",
+  "yes": "8117142812",
+  "at": "2026-12-27T09:39:39Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**10 Real Places That Will Give You Nightmares**\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook viewer, I want to explore ten real unsettling places and learn what makes each one remarkable so that I can distinguish documented history and geography from folklore.\n**Size:** L\n\n**Acceptance criteria**\n1. Select ten distinct accessible-to-explain locations, with primary or official evidence for each material claim. Label folklore explicitly and avoid graphic detail.\n2. Deliver an original English 1,300–1,600-word narration with a truthful opening, escalating reveals and a payoff. Allow 10–12 minutes at a natural pace.\n3. Provide a scene plan with real-photo reveal candidates, source URLs, commercial reuse licence terms and exact credits. Flag any unavailable rights.\n4. Provide a distinct truthful thumbnail and title, description and chapter plan, with flat cartoon scenes and readable labels.\n\n**Tasks**\nT1 · ChatGPT (Work): Research locations and build a claim/source ledger, including folklore distinctions.\nT2 · ChatGPT (Work): Write narration and scene plan, verify image rights and credits, and prepare packaging.\nT3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.\n\nDraft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft.",
+ "parts": {
+  "title": "10 Real Places That Will Give You Nightmares",
+  "story": "As a Top10Flipbook viewer, I want to explore ten real unsettling places and learn what makes each one remarkable so that I can distinguish documented history and geography from folklore.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)",
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** L",
+   "**Acceptance criteria**",
+   "1. Select ten distinct accessible-to-explain locations, with primary or official evidence for each material claim. Label folklore explicitly and avoid graphic detail.",
+   "2. Deliver an original English 1,300–1,600-word narration with a truthful opening, escalating reveals and a payoff. Allow 10–12 minutes at a natural pace.",
+   "3. Provide a scene plan with real-photo reveal candidates, source URLs, commercial reuse licence terms and exact credits. Flag any unavailable rights.",
+   "4. Provide a distinct truthful thumbnail and title, description and chapter plan, with flat cartoon scenes and readable labels.",
+   "**Tasks**",
+   "T1 · ChatGPT (Work): Research locations and build a claim/source ledger, including folklore distinctions.",
+   "T2 · ChatGPT (Work): Write narration and scene plan, verify image rights and credits, and prepare packaging.",
+   "T3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.",
+   "Draft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft."
+  ]
+ }
+}

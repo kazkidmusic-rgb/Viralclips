@@ -1,0 +1,1090 @@
+[
+ {
+  "sentence": 0,
+  "start": 3.87,
+  "end": 11.71,
+  "ratio": 1.0,
+  "script": "In December 1976, a television crew was filming inside a funhouse in Long Beach, California.",
+  "heard": "In December 1976, a television crew was filming inside a funhouse in Long Beach, California.",
+  "differences": []
+ },
+ {
+  "sentence": 1,
+  "start": 12.49,
+  "end": 16.77,
+  "ratio": 1.0,
+  "script": "Someone went to move one of the figures out of the way, and the filming stopped.",
+  "heard": "Someone went to move one of the figures out of the way, and the filming stopped.",
+  "differences": []
+ },
+ {
+  "sentence": 2,
+  "start": 17.61,
+  "end": 20.17,
+  "ratio": 1.0,
+  "script": "What they'd found is number one on this list.",
+  "heard": "What they'd found is number one on this list.",
+  "differences": []
+ },
+ {
+  "sentence": 3,
+  "start": 21.19,
+  "end": 28.85,
+  "ratio": 0.955,
+  "script": "These are ten real events that sound like horror fiction, and the first one starts with tiny marks on a car window.",
+  "heard": "These are 10 real events that sound like horror fiction. And the first one starts with tiny marks on a car window.",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ]
+  ]
+ },
+ {
+  "sentence": 4,
+  "start": 32.82,
+  "end": 40.59,
+  "ratio": 1.0,
+  "script": "In the spring of 1954, drivers in Bellingham, Washington, noticed small pits in their windshields.",
+  "heard": "In the spring of 1954, drivers in Bellingham, Washington noticed small pits in their windshields.",
+  "differences": []
+ },
+ {
+  "sentence": 5,
+  "start": 41.22,
+  "end": 45.16,
+  "ratio": 1.0,
+  "script": "The reports spread from town to town, until they reached Seattle.",
+  "heard": "The reports spread from town to town until they reached Seattle.",
+  "differences": []
+ },
+ {
+  "sentence": 6,
+  "start": 45.9,
+  "end": 52.71,
+  "ratio": 0.812,
+  "script": "Sheriff's deputies looked at more than fifteen thousand cars, and found damage on more than three thousand.",
+  "heard": "Sheriff's deputies looked at more than 15,000 cars and found damage on more than 3,000.",
+  "differences": [
+   [
+    "replace",
+    "fifteen thousand",
+    "15000"
+   ],
+   [
+    "replace",
+    "three thousand",
+    "3000"
+   ]
+  ]
+ },
+ {
+  "sentence": 7,
+  "start": 53.73,
+  "end": 57.61,
+  "ratio": 1.0,
+  "script": "The mayor of Seattle even asked President Eisenhower for help.",
+  "heard": "The mayor of Seattle even asked President Eisenhower for help.",
+  "differences": []
+ },
+ {
+  "sentence": 8,
+  "start": 58.32,
+  "end": 61.47,
+  "ratio": 0.909,
+  "script": "But the police had noticed something odd at the car lots.",
+  "heard": "but the police had noticed something odd at the car lines.",
+  "differences": [
+   [
+    "replace",
+    "lots",
+    "lines"
+   ]
+  ]
+ },
+ {
+  "sentence": 9,
+  "start": 62.02,
+  "end": 64.88,
+  "ratio": 1.0,
+  "script": "Used cars had pits, and new ones didn't.",
+  "heard": "Used cars had pits and new ones didn't.",
+  "differences": []
+ },
+ {
+  "sentence": 10,
+  "start": 65.9,
+  "end": 76.75,
+  "ratio": 0.92,
+  "script": "At the University of Washington, Harley Bovee and Ross Kusian examined the damage, and found the ordinary marks that hard little objects leave on glass.",
+  "heard": "At the University of Washington, Harley-Bauvie and Ross Coosian examined the damage and found the ordinary marks that hard little objects leave on glass.",
+  "differences": [
+   [
+    "replace",
+    "bovee",
+    "bauvie"
+   ],
+   [
+    "replace",
+    "kusian",
+    "coosian"
+   ]
+  ]
+ },
+ {
+  "sentence": 11,
+  "start": 77.44,
+  "end": 82.83,
+  "ratio": 1.0,
+  "script": "Most of the marks were simply old, and that spring, people started checking for them.",
+  "heard": "Most of the marks were simply old, and that spring, people started checking for them.",
+  "differences": []
+ },
+ {
+  "sentence": 12,
+  "start": 86.8,
+  "end": 94.2,
+  "ratio": 1.0,
+  "script": "For years, people in North Carolina reported strange lights over a long, dark ridge called Brown Mountain.",
+  "heard": "For years, people in North Carolina reported strange lights over a long, dark ridge called Brown Mountain.",
+  "differences": []
+ },
+ {
+  "sentence": 13,
+  "start": 95.05,
+  "end": 100.47,
+  "ratio": 1.0,
+  "script": "Trains seemed like a good explanation, because their headlights reach a long way at night.",
+  "heard": "Trains seemed like a good explanation, because their headlights reach a long way at night.",
+  "differences": []
+ },
+ {
+  "sentence": 14,
+  "start": 101.49,
+  "end": 107.8,
+  "ratio": 1.0,
+  "script": "Then, in 1916, a flood stopped the trains for weeks, and people said the lights were still there.",
+  "heard": "Then in 1916, a flood stopped the trains for weeks, and people said the lights were still there.",
+  "differences": []
+ },
+ {
+  "sentence": 15,
+  "start": 108.53,
+  "end": 114.54,
+  "ratio": 1.0,
+  "script": "So in 1922, a government scientist came to measure them, with a telescope and a map.",
+  "heard": "So in 1922, a government scientist came to measure them with a telescope and a map.",
+  "differences": []
+ },
+ {
+  "sentence": 16,
+  "start": 115.33,
+  "end": 118.2,
+  "ratio": 1.0,
+  "script": "One night, two people were sure they saw a light move.",
+  "heard": "One night, two people were sure they saw a light move.",
+  "differences": []
+ },
+ {
+  "sentence": 17,
+  "start": 118.88,
+  "end": 121.42,
+  "ratio": 1.0,
+  "script": "In the telescope, it stood perfectly still.",
+  "heard": "In the telescope, it stood perfectly still.",
+  "differences": []
+ },
+ {
+  "sentence": 18,
+  "start": 122.04,
+  "end": 124.61,
+  "ratio": 1.0,
+  "script": "Light by light, the map gave its answers.",
+  "heard": "Light by light, the map gave its answers.",
+  "differences": []
+ },
+ {
+  "sentence": 19,
+  "start": 125.2,
+  "end": 130.11,
+  "ratio": 1.0,
+  "script": "Almost half of the ones he measured were cars, and about a third were trains.",
+  "heard": "Almost half of the ones he measured were cars, and about a third were trains.",
+  "differences": []
+ },
+ {
+  "sentence": 20,
+  "start": 130.71,
+  "end": 133.86,
+  "ratio": 1.0,
+  "script": "The rest were stationary lights and brush fires.",
+  "heard": "The rest were stationary lights and brush fires.",
+  "differences": []
+ },
+ {
+  "sentence": 21,
+  "start": 134.4,
+  "end": 142.16,
+  "ratio": 1.0,
+  "script": "He couldn't explain every light that anyone had ever seen, but the ones he caught had all been made by people, or by fire.",
+  "heard": "He couldn't explain every light that anyone had ever seen, but the ones he caught had all been made by people, or by fire.",
+  "differences": []
+ },
+ {
+  "sentence": 22,
+  "start": 146.14,
+  "end": 152.72,
+  "ratio": 1.0,
+  "script": "One night in February 1942, an air raid alarm woke the people of Los Angeles.",
+  "heard": "One night in February 1942, an air raid alarm woke the people of Los Angeles.",
+  "differences": []
+ },
+ {
+  "sentence": 23,
+  "start": 153.34,
+  "end": 158.76,
+  "ratio": 1.0,
+  "script": "The country had been at war for less than three months, and the city had been practicing for this.",
+  "heard": "The country had been at war for less than three months, and the city had been practicing for this.",
+  "differences": []
+ },
+ {
+  "sentence": 24,
+  "start": 159.43,
+  "end": 163.52,
+  "ratio": 1.0,
+  "script": "Windows went black, and wardens took their places in the streets.",
+  "heard": "Windows went black and wardens took their places in the streets.",
+  "differences": []
+ },
+ {
+  "sentence": 25,
+  "start": 164.54,
+  "end": 168.15,
+  "ratio": 1.0,
+  "script": "Then the searchlights came on, and started moving across the sky.",
+  "heard": "Then the searchlights came on and started moving across the sky.",
+  "differences": []
+ },
+ {
+  "sentence": 26,
+  "start": 168.83,
+  "end": 172.73,
+  "ratio": 1.0,
+  "script": "The city's defenses answered, as if an attack had begun.",
+  "heard": "the city's defenses answered as if an attack had begun.",
+  "differences": []
+ },
+ {
+  "sentence": 27,
+  "start": 173.5,
+  "end": 176.3,
+  "ratio": 1.0,
+  "script": "The Navy later described it as a false alarm.",
+  "heard": "The Navy later described it as a false alarm.",
+  "differences": []
+ },
+ {
+  "sentence": 28,
+  "start": 177.01,
+  "end": 180.46,
+  "ratio": 1.0,
+  "script": "The enemy aircraft the city feared was never confirmed.",
+  "heard": "The enemy aircraft the city feared was never confirmed.",
+  "differences": []
+ },
+ {
+  "sentence": 29,
+  "start": 184.43,
+  "end": 190.37,
+  "ratio": 1.0,
+  "script": "On May 19, 1780, morning came to New England, and then the light began to fade.",
+  "heard": "On May 19, 1780, morning came to New England, and then the light began to fade.",
+  "differences": []
+ },
+ {
+  "sentence": 30,
+  "start": 191.19,
+  "end": 194.7,
+  "ratio": 1.0,
+  "script": "By noon, people were lighting candles so they could keep working.",
+  "heard": "By noon, people were lighting candles so they could keep working.",
+  "differences": []
+ },
+ {
+  "sentence": 31,
+  "start": 195.46,
+  "end": 198.95,
+  "ratio": 1.0,
+  "script": "Chickens went to roost, and night birds started to sing.",
+  "heard": "Chickens went to roost and night birds started to sing.",
+  "differences": []
+ },
+ {
+  "sentence": 32,
+  "start": 199.63,
+  "end": 202.18,
+  "ratio": 1.0,
+  "script": "Some people thought it was a sign from the Bible.",
+  "heard": "Some people thought it was a sign from the Bible.",
+  "differences": []
+ },
+ {
+  "sentence": 33,
+  "start": 203.2,
+  "end": 207.85,
+  "ratio": 1.0,
+  "script": "Others had a simpler idea, that it was smoke from a fire somewhere far away.",
+  "heard": "Others had a simpler idea that it was smoke from a fire somewhere far away.",
+  "differences": []
+ },
+ {
+  "sentence": 34,
+  "start": 208.51,
+  "end": 210.03,
+  "ratio": 1.0,
+  "script": "But an idea isn't proof.",
+  "heard": "but an idea isn't proof.",
+  "differences": []
+ },
+ {
+  "sentence": 35,
+  "start": 210.8,
+  "end": 215.12,
+  "ratio": 1.0,
+  "script": "Some fires leave scars in the growth rings of surviving trees.",
+  "heard": "Some fires leave scars in the growth rings of surviving trees.",
+  "differences": []
+ },
+ {
+  "sentence": 36,
+  "start": 215.64,
+  "end": 217.57,
+  "ratio": 1.0,
+  "script": "Researchers can date those scars.",
+  "heard": "Researchers can date those scars.",
+  "differences": []
+ },
+ {
+  "sentence": 37,
+  "start": 217.93,
+  "end": 222.14,
+  "ratio": 1.0,
+  "script": "In 2007, they put them next to the old stories.",
+  "heard": "In 2007, they put them next to the old stories.",
+  "differences": []
+ },
+ {
+  "sentence": 38,
+  "start": 223.16,
+  "end": 230.69,
+  "ratio": 1.0,
+  "script": "Trees from several places had burned in 1780, and some of them stood in southern Ontario, in Canada.",
+  "heard": "Trees from several places had burned in 1780, and some of them stood in southern Ontario in Canada.",
+  "differences": []
+ },
+ {
+  "sentence": 39,
+  "start": 231.41,
+  "end": 234.31,
+  "ratio": 1.0,
+  "script": "So the people who'd guessed smoke were most likely right.",
+  "heard": "So the people who'd guessed smoke were most likely right.",
+  "differences": []
+ },
+ {
+  "sentence": 40,
+  "start": 238.28,
+  "end": 245.98,
+  "ratio": 1.0,
+  "script": "In March 1876, newspapers printed a report from Bath County, Kentucky, that was hard to believe.",
+  "heard": "In March 1876, newspapers printed a report from Bath County, Kentucky that was hard to believe.",
+  "differences": []
+ },
+ {
+  "sentence": 41,
+  "start": 246.8,
+  "end": 252.08,
+  "ratio": 1.0,
+  "script": "A woman named Mrs. Crouch said she'd been making soap in her yard, under a clear sky.",
+  "heard": "A woman named Mrs. Crouch said she'd been making soap in her yard under a clear sky.",
+  "differences": []
+ },
+ {
+  "sentence": 42,
+  "start": 252.81,
+  "end": 254.95,
+  "ratio": 1.0,
+  "script": "Then something started falling around her.",
+  "heard": "Then something started falling around her.",
+  "differences": []
+ },
+ {
+  "sentence": 43,
+  "start": 255.5,
+  "end": 257.13,
+  "ratio": 1.0,
+  "script": "It looked like pieces of meat.",
+  "heard": "It looked like pieces of meat.",
+  "differences": []
+ },
+ {
+  "sentence": 44,
+  "start": 257.66,
+  "end": 261.94,
+  "ratio": 1.0,
+  "script": "Two men reportedly tasted it, and thought it was mutton or venison.",
+  "heard": "Two men reportedly tasted it and thought it was mutton or venison.",
+  "differences": []
+ },
+ {
+  "sentence": 45,
+  "start": 262.69,
+  "end": 268.94,
+  "ratio": 1.0,
+  "script": "The same issue of a newspaper carried a serious report, and a joke about the weather forecast.",
+  "heard": "The same issue of a newspaper carried a serious report and a joke about the weather forecast.",
+  "differences": []
+ },
+ {
+  "sentence": 46,
+  "start": 269.62,
+  "end": 274.93,
+  "ratio": 1.0,
+  "script": "The samples were examined, but the accounts don't establish where the material came from.",
+  "heard": "The samples were examined, but the accounts don't establish where the material came from.",
+  "differences": []
+ },
+ {
+  "sentence": 47,
+  "start": 275.95,
+  "end": 281.58,
+  "ratio": 1.0,
+  "script": "One sample that's said to come from that day still exists, at a university in Kentucky.",
+  "heard": "One sample that's said to come from that day still exists at a university in Kentucky.",
+  "differences": []
+ },
+ {
+  "sentence": 48,
+  "start": 285.55,
+  "end": 292.97,
+  "ratio": 0.938,
+  "script": "In July 2001, the water supply had broken down in Changanasserry, a town in southern India.",
+  "heard": "In July 2001, the water supply had broken down in Changanashiri, a town in southern India.",
+  "differences": [
+   [
+    "replace",
+    "changanasserry",
+    "changanashiri"
+   ]
+  ]
+ },
+ {
+  "sentence": 49,
+  "start": 293.57,
+  "end": 296.35,
+  "ratio": 1.0,
+  "script": "So people put pots outside to catch the rain.",
+  "heard": "so people put pots outside to catch the rain.",
+  "differences": []
+ },
+ {
+  "sentence": 50,
+  "start": 297.13,
+  "end": 300.67,
+  "ratio": 0.88,
+  "script": "On the twenty-fifth, the rain in some of those pots was red.",
+  "heard": "On the 25th, the rain in some of those pots was red.",
+  "differences": [
+   [
+    "replace",
+    "twenty fifth",
+    "25th"
+   ]
+  ]
+ },
+ {
+  "sentence": 51,
+  "start": 301.39,
+  "end": 305.09,
+  "ratio": 1.0,
+  "script": "That particular shower covered about two square kilometers.",
+  "heard": "That particular shower covered about two square kilometers.",
+  "differences": []
+ },
+ {
+  "sentence": 52,
+  "start": 306.11,
+  "end": 311.16,
+  "ratio": 1.0,
+  "script": "Researchers took some of the water to a laboratory, and found tiny particles in it.",
+  "heard": "Researchers took some of the water to a laboratory and found tiny particles in it.",
+  "differences": []
+ },
+ {
+  "sentence": 53,
+  "start": 311.92,
+  "end": 316.25,
+  "ratio": 1.0,
+  "script": "They put some of them in a dish that's made for growing things, and waited.",
+  "heard": "They put some of them in a dish that's made for growing things and waited.",
+  "differences": []
+ },
+ {
+  "sentence": 54,
+  "start": 317.15,
+  "end": 318.8,
+  "ratio": 1.0,
+  "script": "The particles started to grow.",
+  "heard": "The particles started to grow.",
+  "differences": []
+ },
+ {
+  "sentence": 55,
+  "start": 319.5,
+  "end": 323.52,
+  "ratio": 1.0,
+  "script": "The red particles in those samples were living microorganisms.",
+  "heard": "The red particles in those samples were living microorganisms.",
+  "differences": []
+ },
+ {
+  "sentence": 56,
+  "start": 324.54,
+  "end": 328.71,
+  "ratio": 0.889,
+  "script": "The researchers identified them as an alga called Trentepohlia.",
+  "heard": "The researchers identified them as an alga called trentipolia.",
+  "differences": [
+   [
+    "replace",
+    "trentepohlia",
+    "trentipolia"
+   ]
+  ]
+ },
+ {
+  "sentence": 57,
+  "start": 329.39,
+  "end": 332.6,
+  "ratio": 1.0,
+  "script": "But how they got into the rain is still an open question.",
+  "heard": "But how they got into the rain is still an open question.",
+  "differences": []
+ },
+ {
+  "sentence": 58,
+  "start": 336.57,
+  "end": 344.0,
+  "ratio": 0.929,
+  "script": "In September 1944, people in Mattoon, Illinois, reported a sweet smell inside their homes.",
+  "heard": "In September 1944, people in Matun, Illinois reported a sweet smell inside their homes.",
+  "differences": [
+   [
+    "replace",
+    "mattoon",
+    "matun"
+   ]
+  ]
+ },
+ {
+  "sentence": 59,
+  "start": 344.57,
+  "end": 348.08,
+  "ratio": 1.0,
+  "script": "Some of them felt sick, and some said they had trouble moving.",
+  "heard": "Some of them felt sick, and some said they had trouble moving.",
+  "differences": []
+ },
+ {
+  "sentence": 60,
+  "start": 348.8,
+  "end": 351.27,
+  "ratio": 1.0,
+  "script": "Then came the part that kept the town awake.",
+  "heard": "Then came the part that kept the town awake.",
+  "differences": []
+ },
+ {
+  "sentence": 61,
+  "start": 352.0,
+  "end": 354.87,
+  "ratio": 1.0,
+  "script": "A few people said they'd seen a figure outside.",
+  "heard": "A few people said they'd seen a figure outside.",
+  "differences": []
+ },
+ {
+  "sentence": 62,
+  "start": 355.89,
+  "end": 359.16,
+  "ratio": 1.0,
+  "script": "Police patrolled the streets, and residents kept watch at night.",
+  "heard": "Police patrolled the streets and residents kept watch at night.",
+  "differences": []
+ },
+ {
+  "sentence": 63,
+  "start": 359.88,
+  "end": 363.16,
+  "ratio": 0.706,
+  "script": "In twelve days, thirty-three people reported the smell.",
+  "heard": "In 12 days, 33 people reported the smell.",
+  "differences": [
+   [
+    "replace",
+    "twelve",
+    "12"
+   ],
+   [
+    "replace",
+    "thirty three",
+    "33"
+   ]
+  ]
+ },
+ {
+  "sentence": 64,
+  "start": 363.85,
+  "end": 367.92,
+  "ratio": 0.824,
+  "script": "The police chief, C. E. Cole, had another explanation.",
+  "heard": "The police chief, C.E. Cole, had another explanation.",
+  "differences": [
+   [
+    "replace",
+    "c e",
+    "ce"
+   ]
+  ]
+ },
+ {
+  "sentence": 65,
+  "start": 368.94,
+  "end": 376.56,
+  "ratio": 1.0,
+  "script": "He thought the wind was carrying fumes from a factory into the houses, and that fear could explain some of the other reports.",
+  "heard": "He thought the wind was carrying fumes from a factory into the houses, and that fear could explain some of the other reports.",
+  "differences": []
+ },
+ {
+  "sentence": 66,
+  "start": 377.16,
+  "end": 378.78,
+  "ratio": 0.8,
+  "script": "No attacker was ever caught.",
+  "heard": "No attacker was ever called.",
+  "differences": [
+   [
+    "replace",
+    "caught",
+    "called"
+   ]
+  ]
+ },
+ {
+  "sentence": 67,
+  "start": 379.51,
+  "end": 387.29,
+  "ratio": 1.0,
+  "script": "So the town was left with two frightening possibilities, that someone had been out there in the dark, or that nobody had.",
+  "heard": "So the town was left with two frightening possibilities. That someone had been out there in the dark, or that nobody had.",
+  "differences": []
+ },
+ {
+  "sentence": 68,
+  "start": 391.26,
+  "end": 397.51,
+  "ratio": 0.909,
+  "script": "In October 1931, the cargo ship Baychimo got stuck in the sea ice off northern Alaska.",
+  "heard": "In October 1931, the cargo ship Beitcheim will got stuck in the sea ice off northern Alaska.",
+  "differences": [
+   [
+    "replace",
+    "baychimo",
+    "beitcheim will"
+   ]
+  ]
+ },
+ {
+  "sentence": 69,
+  "start": 398.2,
+  "end": 403.52,
+  "ratio": 0.95,
+  "script": "The captain and fourteen men built a hut on the ice, so they could keep an eye on the ship.",
+  "heard": "the captain and 14 men built a hut on the ice, so they could keep an eye on the ship.",
+  "differences": [
+   [
+    "replace",
+    "fourteen",
+    "14"
+   ]
+  ]
+ },
+ {
+  "sentence": 70,
+  "start": 404.27,
+  "end": 406.73,
+  "ratio": 1.0,
+  "script": "About a month later, a storm came through.",
+  "heard": "About a month later, a storm came through.",
+  "differences": []
+ },
+ {
+  "sentence": 71,
+  "start": 407.52,
+  "end": 411.55,
+  "ratio": 0.917,
+  "script": "When it was over, a ship about seventy meters long was gone.",
+  "heard": "When it was over, a ship about 70 meters long was gone.",
+  "differences": [
+   [
+    "replace",
+    "seventy",
+    "70"
+   ]
+  ]
+ },
+ {
+  "sentence": 72,
+  "start": 412.57,
+  "end": 418.64,
+  "ratio": 1.0,
+  "script": "They thought it had sunk, but then hunters reported that it was still floating, with nobody on board.",
+  "heard": "They thought it had sunk, but then hunters reported that it was still floating with nobody on board.",
+  "differences": []
+ },
+ {
+  "sentence": 73,
+  "start": 419.46,
+  "end": 420.74,
+  "ratio": 1.0,
+  "script": "Other sightings followed.",
+  "heard": "Other sightings followed.",
+  "differences": []
+ },
+ {
+  "sentence": 74,
+  "start": 421.43,
+  "end": 430.61,
+  "ratio": 0.923,
+  "script": "In 1933, people from a trading ship climbed aboard and took some of the things they found, but they couldn't free the Baychimo from the ice.",
+  "heard": "In 1933, people from a trading ship climbed aboard and took some of the things they found. But they couldn't free the bechaimo from the eyes.",
+  "differences": [
+   [
+    "replace",
+    "baychimo",
+    "bechaimo"
+   ],
+   [
+    "replace",
+    "ice",
+    "eyes"
+   ]
+  ]
+ },
+ {
+  "sentence": 75,
+  "start": 431.63,
+  "end": 438.06,
+  "ratio": 0.903,
+  "script": "The last reported sighting was in 1969, almost thirty-eight years after the crew lost it.",
+  "heard": "The last reported sighting was in 1969, almost 38 years after the crew lost it.",
+  "differences": [
+   [
+    "replace",
+    "thirty eight",
+    "38"
+   ]
+  ]
+ },
+ {
+  "sentence": 76,
+  "start": 438.81,
+  "end": 446.64,
+  "ratio": 0.952,
+  "script": "Then, in 2015, an archaeologist at a museum in Fairbanks opened a drawer, and saw a label with a misspelled name.",
+  "heard": "Then, in 2015, an archeologist at a museum in Fairbanks opened a drawer and saw a label with a misspelled name.",
+  "differences": [
+   [
+    "replace",
+    "archaeologist",
+    "archeologist"
+   ]
+  ]
+ },
+ {
+  "sentence": 77,
+  "start": 447.42,
+  "end": 452.33,
+  "ratio": 1.0,
+  "script": "It led to the ghost ship, and to the things that were carried off in 1933.",
+  "heard": "It led to the ghost ship and to the things that were carried off in 1933.",
+  "differences": []
+ },
+ {
+  "sentence": 78,
+  "start": 453.16,
+  "end": 457.12,
+  "ratio": 1.0,
+  "script": "What finally happened to the ship itself, nobody knows.",
+  "heard": "What finally happened to the ship itself? Nobody knows.",
+  "differences": []
+ },
+ {
+  "sentence": 79,
+  "start": 461.1,
+  "end": 466.75,
+  "ratio": 1.0,
+  "script": "The Brown family of Rhode Island lost their mother in 1883, and a daughter the next year.",
+  "heard": "The Brown family of Rhode Island lost their mother in 1883 and a daughter the next year.",
+  "differences": []
+ },
+ {
+  "sentence": 80,
+  "start": 467.49,
+  "end": 471.44,
+  "ratio": 1.0,
+  "script": "Then the son, Edwin, got sick too, and he went to Colorado.",
+  "heard": "Then the son, Edwin, got sick too and he went to Colorado.",
+  "differences": []
+ },
+ {
+  "sentence": 81,
+  "start": 472.12,
+  "end": 476.77,
+  "ratio": 1.0,
+  "script": "While he was away, his sister Mercy died, in January 1892.",
+  "heard": "while he was away, his sister Mercy died in January 1892.",
+  "differences": []
+ },
+ {
+  "sentence": 82,
+  "start": 477.51,
+  "end": 479.71,
+  "ratio": 1.0,
+  "script": "Edwin came home, and he was still sick.",
+  "heard": "Edwin came home and he was still sick.",
+  "differences": []
+ },
+ {
+  "sentence": 83,
+  "start": 480.74,
+  "end": 486.75,
+  "ratio": 1.0,
+  "script": "The family's illness was tuberculosis, and at that time, there was no medicine that could cure it.",
+  "heard": "The family's illness was tuberculosis, and at that time there was no medicine that could cure it.",
+  "differences": []
+ },
+ {
+  "sentence": 84,
+  "start": 487.51,
+  "end": 492.89,
+  "ratio": 1.0,
+  "script": "But some of the neighbors believed in something older, that the dead could draw life from the living.",
+  "heard": "But some of the neighbors believed in something older, that the dead could draw life from the living.",
+  "differences": []
+ },
+ {
+  "sentence": 85,
+  "start": 493.69,
+  "end": 498.93,
+  "ratio": 1.0,
+  "script": "They pressed Edwin's father to have the graves opened, and in the end, he agreed.",
+  "heard": "They pressed Edwin's father to have the graves opened, and in the end he agreed.",
+  "differences": []
+ },
+ {
+  "sentence": 86,
+  "start": 499.65,
+  "end": 502.11,
+  "ratio": 1.0,
+  "script": "Mercy had been dead for only two months.",
+  "heard": "Mercy had been dead for only two months.",
+  "differences": []
+ },
+ {
+  "sentence": 87,
+  "start": 502.64,
+  "end": 507.02,
+  "ratio": 1.0,
+  "script": "Afterward, a folk remedy was reportedly tried, to save her brother.",
+  "heard": "Afterward, a folk remedy was reportedly tried to save her brother.",
+  "differences": []
+ },
+ {
+  "sentence": 88,
+  "start": 507.68,
+  "end": 510.19,
+  "ratio": 1.0,
+  "script": "It didn't work, and Edwin died in May.",
+  "heard": "It didn't work and Edwin died in May.",
+  "differences": []
+ },
+ {
+  "sentence": 89,
+  "start": 511.09,
+  "end": 515.98,
+  "ratio": 1.0,
+  "script": "The neighbors were looking for someone to blame, while the family was fighting a disease.",
+  "heard": "The neighbors were looking for someone to blame while the family was fighting a disease.",
+  "differences": []
+ },
+ {
+  "sentence": 90,
+  "start": 519.95,
+  "end": 522.3,
+  "ratio": 1.0,
+  "script": "Back to that funhouse in Long Beach.",
+  "heard": "Back to that funhouse in Long Beach.",
+  "differences": []
+ },
+ {
+  "sentence": 91,
+  "start": 522.82,
+  "end": 527.24,
+  "ratio": 1.0,
+  "script": "The figure was hanging in the dark, covered in paint, like any other prop.",
+  "heard": "The figure was hanging in the dark, covered in paint like any other prop.",
+  "differences": []
+ },
+ {
+  "sentence": 92,
+  "start": 528.02,
+  "end": 533.56,
+  "ratio": 1.0,
+  "script": "When the crew moved it, a piece came loose, and they realized it wasn't an artificial figure.",
+  "heard": "When the crew moved it, a piece came loose, and they realized it wasn't an artificial figure.",
+  "differences": []
+ },
+ {
+  "sentence": 93,
+  "start": 534.51,
+  "end": 535.8,
+  "ratio": 1.0,
+  "script": "It was a real person.",
+  "heard": "It was a real person.",
+  "differences": []
+ },
+ {
+  "sentence": 94,
+  "start": 536.9,
+  "end": 539.54,
+  "ratio": 1.0,
+  "script": "Now somebody had to find out who he was.",
+  "heard": "Now somebody had to find out who he was.",
+  "differences": []
+ },
+ {
+  "sentence": 95,
+  "start": 540.56,
+  "end": 547.59,
+  "ratio": 1.0,
+  "script": "The clues led back to Oklahoma, to photographs and records that a mortuary had made in 1911.",
+  "heard": "The clues led back to Oklahoma to photographs and records that a mortuary had made in 1911.",
+  "differences": []
+ },
+ {
+  "sentence": 96,
+  "start": 548.35,
+  "end": 553.94,
+  "ratio": 1.0,
+  "script": "They matched, and in April 1977, the man from the funhouse had a name.",
+  "heard": "They matched, and in April 1977, the man from the funhouse had a name.",
+  "differences": []
+ },
+ {
+  "sentence": 97,
+  "start": 554.75,
+  "end": 556.03,
+  "ratio": 1.0,
+  "script": "He was Elmer McCurdy.",
+  "heard": "He was Elmer McCurdy.",
+  "differences": []
+ },
+ {
+  "sentence": 98,
+  "start": 557.25,
+  "end": 566.08,
+  "ratio": 1.0,
+  "script": "According to the museum that tells his story, nobody had claimed his body in 1911, and people paid five cents to look at it.",
+  "heard": "According to the museum that tells his story, nobody had claimed his body in 1911, and people paid five cents to look at it.",
+  "differences": []
+ },
+ {
+  "sentence": 99,
+  "start": 566.89,
+  "end": 573.33,
+  "ratio": 1.0,
+  "script": "In 1916, two men said they were his family, but they were really carnival promoters.",
+  "heard": "In 1916, two men said they were his family, but they were really carnival promoters.",
+  "differences": []
+ },
+ {
+  "sentence": 100,
+  "start": 574.35,
+  "end": 581.54,
+  "ratio": 1.0,
+  "script": "After that he was shown in one exhibition after another, for years, until he ended up in the dark in California.",
+  "heard": "After that, he was shown in one exhibition after another for years, until he ended up in the dark in California.",
+  "differences": []
+ },
+ {
+  "sentence": 101,
+  "start": 582.34,
+  "end": 589.17,
+  "ratio": 0.903,
+  "script": "That same month, about sixty-five years after his death, Elmer McCurdy was buried in Oklahoma.",
+  "heard": "That same month, about 65 years after his death, Elmer McCurdy was buried in Oklahoma.",
+  "differences": [
+   [
+    "replace",
+    "sixty five",
+    "65"
+   ]
+  ]
+ },
+ {
+  "sentence": 102,
+  "start": 589.97,
+  "end": 592.38,
+  "ratio": 1.0,
+  "script": "This time, it was under his own name.",
+  "heard": "This time, it was under his own name.",
+  "differences": []
+ },
+ {
+  "sentence": 103,
+  "start": 594.6,
+  "end": 599.04,
+  "ratio": 0.933,
+  "script": "Ten stories that sound like fiction, and some of them still don't have an ending.",
+  "heard": "10 stories that sound like fiction, and some of them still don't have an ending.",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ]
+  ]
+ },
+ {
+  "sentence": 104,
+  "start": 599.67,
+  "end": 601.25,
+  "ratio": 1.0,
+  "script": "Which one would you have believed?",
+  "heard": "Which one would you have believed?",
+  "differences": []
+ },
+ {
+  "sentence": 105,
+  "start": 601.72,
+  "end": 603.09,
+  "ratio": 1.0,
+  "script": "Tell us in the comments.",
+  "heard": "Tell us in the comments.",
+  "differences": []
+ }
+]

@@ -1,0 +1,92 @@
+[
+[
+"Imagine choosing between two jars of jam.",
+"tell",
+0.5
+],
+[
+"You taste both.",
+"tell",
+0.6
+],
+[
+"You pick your favorite.",
+"tell",
+0.5
+],
+[
+"But someone secretly switches them.",
+"tell",
+0.7
+],
+[
+"Now you're tasting the one you rejected.",
+"tell",
+0.6
+],
+[
+"Would you know?",
+"tell",
+0.8
+],
+[
+"Researchers tested this with shoppers at a supermarket.",
+"tell",
+0.5
+],
+[
+"Participants tasted different jams and selected the one they preferred.",
+"tell",
+0.5
+],
+[
+"Then the researchers secretly switched the samples.",
+"tell",
+0.7
+],
+[
+"They asked the shoppers to taste their chosen jam again.",
+"tell",
+0.4
+],
+[
+"And explain why they liked it.",
+"tell",
+0.7
+],
+[
+"Most of the switches went unnoticed.",
+"tell",
+0.7
+],
+[
+"Some participants even explained why they preferred the jam they had originally rejected.",
+"tell",
+0.7
+],
+[
+"This is called choice blindness.",
+"tell",
+0.5
+],
+[
+"It happens when people fail to notice a difference between their choice and the outcome they're shown.",
+"tell",
+0.7
+],
+[
+"And here's the unsettling part.",
+"tell",
+0.7
+],
+[
+"Sometimes, you can give a convincing explanation for a decision,",
+"tell",
+0.6
+],
+[
+"that you never actually made.",
+"tell",
+0
+]
+]

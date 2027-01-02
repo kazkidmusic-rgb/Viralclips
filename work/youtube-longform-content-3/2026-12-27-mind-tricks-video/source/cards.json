@@ -1,0 +1,155 @@
+{
+ "video": "s593",
+ "cards": {
+  "10": {
+   "name": "TWO VOICES AT ONCE",
+   "place": "Example photo: headphones",
+   "photo": "card10.jpg",
+   "maker": "Lirazelf",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Headphones_on_desk.jpg",
+   "crop": {
+    "cx": 0.45,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "c82d84d95937dcf9bf5900ba0ea767a6957574073984a15d5c9da097d3a7c621"
+  },
+  "9": {
+   "name": "WHICH IS BIGGER?",
+   "place": "Example photo: buttons of different sizes",
+   "photo": "card9.jpg",
+   "maker": "Jorge Barrios",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Botones.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "a807841d9f792307153b0d8a4a674f9220acd443d1ab048e0d60b458045217a0"
+  },
+  "8": {
+   "name": "WHICH IS LIGHTER?",
+   "place": "Example photo: a chessboard with shadows",
+   "photo": "card8.jpg",
+   "maker": "che",
+   "licence": "CC BY-SA 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Chess_board_0957.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "8f70a8940587735d2d6afe9a2512d59e67dea94976e7aa699ae3bd5173ced8be"
+  },
+  "7": {
+   "name": "WHERE IS THE FLASH?",
+   "place": "Example photo: a moving train",
+   "photo": "card7.jpg",
+   "maker": "DeltaS4no7",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Moving_Train_in_White_Rock,_B.C.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "5cec8cbaa0ac58101992c8314e00b0ebf741c12906fe0ecc07b43bd9f0343c8a"
+  },
+  "6": {
+   "name": "THE RUBBER HAND",
+   "place": "Example photo: a 3D-printed hand, not from the study",
+   "photo": "card6.jpg",
+   "maker": "M.R.Nuckels",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:ZPFC_Hand.jpg",
+   "crop": {
+    "cx": 0.55,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "e0983a034bdefdf86e3cbdb730ecd53f313a4196cb2d841b05e68883c94082bf"
+  },
+  "5": {
+   "name": "WHAT DO YOU HEAR?",
+   "place": "Example photo: a studio microphone",
+   "photo": "card5.jpg",
+   "maker": "Lucasbosch",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AKG_C214_condenser_microphone_with_shock_mount_and_pop_filter.jpg",
+   "crop": {
+    "cx": 0.4,
+    "cy": 0.62,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "cc3b2c028f690c624fd109914186ceea20820013ab3cddb841128f777f6f63f5"
+  },
+  "4": {
+   "name": "SAY THE COLOR",
+   "place": "Example photo: colored pencils",
+   "photo": "card4.jpg",
+   "maker": "Evan-Amos",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Colored-Pencils.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.7,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "3a8d9eb35f37da537d127d9ceb85febbcf4712bb49d7f243cceb186c5c84e61f"
+  },
+  "3": {
+   "name": "WHAT DID YOU SEE?",
+   "place": "Example photo: city traffic, not from the study",
+   "photo": "card3.jpg",
+   "maker": "Tbatb",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Traffic_at_an_Intersection_in_downtown_Taichung_after_People_Getting_off_work.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.6,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "f90e8d449ae7b3534046e9f54d90cd3e3d8cafd9860d4745d8c5c98b6a72473e"
+  },
+  "2": {
+   "name": "TWO PEOPLE TALKING",
+   "place": "Example photo: a hallway, not from the study",
+   "photo": "card2.jpg",
+   "maker": "Luckytent",
+   "licence": "CC BY 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hallway_05-03-2025.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.6,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "a15f2984f37852ac35d98752571e1b5aaa7113db12126df8065d08af802eaf7b"
+  },
+  "1": {
+   "name": "COUNT THE PASSES",
+   "place": "Example photo: a basketball court, not from the study",
+   "photo": "card1.jpg",
+   "maker": "Aphaxia",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Basketball_court_view.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.6,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "d07606fb106f0d67ca5b5ea0c49b49a4d734b03a69be96ea8d6afcb54b64696e"
+  }
+ }
+}

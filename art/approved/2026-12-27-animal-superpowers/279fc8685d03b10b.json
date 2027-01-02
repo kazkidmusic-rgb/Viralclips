@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-animal-superpowers",
+ "key": "279fc8685d03b10b",
+ "approved": {
+  "key": "279fc8685d03b10b",
+  "yes": "8105858164",
+  "at": "2026-12-26T23:07:49Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Top10Flipbook — 10 Animals With Real-Life Superpowers**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook viewer, I want to discover extraordinary animal adaptations through an illustrated countdown so that I understand how real biology produces seemingly impossible abilities.\n\n**Acceptance criteria**\n- Ten distinct animals are ranked with explicit editorial reasoning. Each adaptation and any scale comparison are supported by credible scientific sources linked in a source list. Separate established findings from hypotheses.\n- An original English narration of 1,300–1,600 words targets 10–12 minutes. It opens with a compelling hook, counts down from 10 to 1 and explains each mechanism with a surprising payoff. No invented measurements or exaggerated claims.\n- A timed shot plan demonstrates each ability with original, species-specific animation and clear labels. Use visual comparisons only where evidence supports them. Avoid recycled expedition scenes.\n- An original 16:9 thumbnail integrates the Top10Flipbook logo and a truthful curiosity hook such as IMPOSSIBLE POWER? Include an editable design brief.\n- Include title, description and source credits. Keep the work at research, script, visual plan and thumbnail scope pending approval.\n\n**Size:** L\n\n**Tasks**\n- T1 · ChatGPT (Work): Research and rank ten adaptations with primary scientific sources.\n- T2 · ChatGPT (Work): Write the English narration and timed visual plan.\n- T3 · ChatGPT (Work): Design the thumbnail and prepare the title, description and credits.\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8105745794) · [Approved episode plan](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8105673038)\n\nDraft awaiting Justin's approval. No full video production or publication authorized.",
+ "parts": {
+  "title": "Top10Flipbook — 10 Animals With Real-Life Superpowers",
+  "story": "As a Top10Flipbook viewer, I want to discover extraordinary animal adaptations through an illustrated countdown so that I understand how real biology produces seemingly impossible abilities.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "Ten distinct animals are ranked with explicit editorial reasoning. Each adaptation and any scale comparison are supported by credible scientific sources linked in a source list. Separate established findings from hypotheses."
+   },
+   {
+    "n": null,
+    "text": "An original English narration of 1,300–1,600 words targets 10–12 minutes. It opens with a compelling hook, counts down from 10 to 1 and explains each mechanism with a surprising payoff. No invented measurements or exaggerated claims."
+   },
+   {
+    "n": null,
+    "text": "A timed shot plan demonstrates each ability with original, species-specific animation and clear labels. Use visual comparisons only where evidence supports them. Avoid recycled expedition scenes."
+   },
+   {
+    "n": null,
+    "text": "An original 16:9 thumbnail integrates the Top10Flipbook logo and a truthful curiosity hook such as IMPOSSIBLE POWER? Include an editable design brief."
+   },
+   {
+    "n": null,
+    "text": "Include title, description and source credits. Keep the work at research, script, visual plan and thumbnail scope pending approval."
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Acceptance criteria**",
+   "**Size:** L",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): Research and rank ten adaptations with primary scientific sources.",
+   "- T2 · ChatGPT (Work): Write the English narration and timed visual plan.",
+   "- T3 · ChatGPT (Work): Design the thumbnail and prepare the title, description and credits.",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8105745794) · [Approved episode plan](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8105673038)",
+   "Draft awaiting Justin's approval. No full video production or publication authorized."
+  ]
+ }
+}

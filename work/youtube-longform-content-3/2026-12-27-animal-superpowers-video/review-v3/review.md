@@ -1,0 +1,177 @@
+# S-584 version 3: spoken text with times
+
+Times are in the finished video (3.25 s opening included).
+
+- 0:03.9–0:11.6 Somewhere on Earth right now, there's an animal that can turn most of the water in its body to ice, and then hop away.
+- 0:12.0–0:15.8 There's another that can get old, and then start its life again.
+- 0:16.2–0:21.8 And there's one so tough that scientists put it in open space, and it came back alive.
+- 0:22.2–0:23.1 No magic.
+- 0:23.5–0:24.9 No special effects.
+- 0:25.3–0:26.5 Just biology.
+- 0:26.9–0:30.0 These are ten animals with real-life superpowers.
+- 0:30.5–0:32.6 And the smallest one is saved for last.
+- 0:36.5–0:37.3 Number ten.
+- 0:37.7–0:39.0 The tokay gecko.
+- 0:39.4–0:41.0 Watch it run up a window.
+- 0:41.5–0:44.5 There's no glue on its feet, and no suction cups.
+- 0:44.9–0:46.3 So why doesn't it fall?
+- 0:46.8–0:48.5 Let's zoom in on one toe.
+- 0:48.9–0:52.8 It's covered in tiny hairs, hundreds of thousands on each foot.
+- 0:53.2–0:58.2 Zoom in again, and every hair splits into hundreds of even smaller tips.
+- 0:58.7–1:03.5 Those tips get so close to the glass that a very weak force starts to matter.
+- 1:03.9–1:09.8 The main force is called the van der Waals force, and it pulls on things that almost touch.
+- 1:10.2–1:11.9 One tip does next to nothing.
+- 1:12.3–1:16.0 But add up millions of them, and they can hold a whole lizard.
+- 1:16.5–1:18.0 And here's the clever part.
+- 1:18.5–1:23.7 To let go, the gecko simply changes the angle, and peels its toes away.
+- 1:24.2–1:27.6 Stick, peel, stick, peel, many times in a single run.
+- 1:31.4–1:32.2 Number nine.
+- 1:32.7–1:33.8 The electric eel.
+- 1:34.2–1:42.7 In Brazil, scientists measured one eel, of a species called Electrophorus voltai, at eight hundred and sixty volts.
+- 1:43.1–1:46.1 No other living animal has been measured higher.
+- 1:47.0–1:49.7 But the voltage isn't the strangest part.
+- 1:50.1–1:55.7 The eel's body is packed with special cells that work like a long row of tiny batteries.
+- 1:56.1–2:02.4 When they all fire together, the pulse travels through the water and reaches the nerves of a nearby fish.
+- 2:02.8–2:04.9 Those nerves control its muscles.
+- 2:05.4–2:08.0 So the fish goes stiff, without wanting to.
+- 2:08.4–2:10.0 And what if the fish is hiding?
+- 2:10.5–2:12.8 The eel sends two or three quick pulses.
+- 2:13.2–2:18.5 The hidden fish twitches, the water moves, and the eel knows exactly where to look.
+- 2:19.0–2:20.6 It doesn't just shock its dinner.
+- 2:21.0–2:23.1 It makes its dinner give itself away.
+- 2:27.4–2:28.3 Number eight.
+- 2:28.7–2:29.9 The bombardier beetle.
+- 2:30.3–2:35.0 It's small, it looks harmless, and it carries a chemistry lab in its body.
+- 2:35.4–2:37.7 Two chemicals wait in a storage chamber.
+- 2:38.1–2:42.1 When the beetle is attacked, it squeezes them into a second chamber.
+- 2:42.5–2:46.1 There, they meet enzymes that set off a violent reaction.
+- 2:46.5–2:50.3 Out comes a burning spray of about one hundred degrees Celsius.
+- 2:50.8–2:52.6 That's as hot as boiling water.
+- 2:54.3–2:56.1 And it isn't one long jet.
+- 2:56.5–2:59.2 It's hundreds of tiny pulses every second.
+- 2:59.7–3:05.1 In one laboratory test in Japan, toads swallowed beetles of one species whole.
+- 3:05.6–3:07.3 That should be the end of the story.
+- 3:08.4–3:10.7 But inside the toads, the beetles fired.
+- 3:11.1–3:19.1 And up to one hour and forty-seven minutes later, almost half of the toads opened their mouths, and the beetles came back out.
+- 3:19.5–3:22.0 Every one of those beetles was still alive.
+- 3:26.2–3:27.1 Number seven.
+- 3:27.6–3:28.6 The octopus.
+- 3:29.0–3:30.1 Look at this rock.
+- 3:30.5–3:31.5 Now look again.
+- 3:31.9–3:35.3 An octopus can change its colours in less than a second.
+- 3:36.5–3:39.6 Its skin is filled with tiny elastic bags of colour.
+- 3:40.3–3:42.5 Around each bag are little muscles.
+- 3:42.9–3:45.0 Pull, and the dot of colour grows.
+- 3:45.4–3:46.9 Relax, and it shrinks.
+- 3:47.7–3:52.1 The brain controls them through nerves, a bit like pixels on a screen.
+- 3:53.3–3:54.9 Then it changes its shape too.
+- 3:55.4–4:00.7 Other muscles push up bumps, so smooth skin suddenly looks like coral or seaweed.
+- 4:01.1–4:02.2 Now for the mystery.
+- 4:02.6–4:06.3 As far as we know, most octopuses are colour blind.
+- 4:06.8–4:10.1 So how can an animal match colours it may not even see?
+- 4:10.5–4:14.5 Scientists have ideas, but nobody has the full answer yet.
+- 4:18.4–4:19.2 Number six.
+- 4:19.7–4:21.1 The bar-tailed godwit.
+- 4:21.5–4:23.5 It doesn't look like a record breaker.
+- 4:24.0–4:33.7 But in October 2022, a young bird known as B6 left Alaska with a tiny tracker, and flew out over the Pacific Ocean.
+- 4:34.2–4:35.3 One day passed.
+- 4:36.1–4:36.9 Then three.
+- 4:38.1–4:39.0 Then seven.
+- 4:40.4–4:43.0 The tracker didn't record a single landing.
+- 4:43.4–4:47.2 Eleven days later, it landed in Tasmania, Australia.
+- 4:47.7–4:53.9 It had travelled about thirteen thousand, five hundred and sixty kilometres, in one flight.
+- 4:54.3–4:54.8 How?
+- 4:55.2–4:57.7 Before the trip, a godwit eats and eats.
+- 4:58.2–5:03.0 Some departing godwits were measured with about half of their body weight in fat.
+- 5:03.4–5:04.4 That's the fuel.
+- 5:04.8–5:10.6 And its digestive organs shrink, because you don't need a big stomach if you're not going to eat.
+- 5:11.0–5:14.8 It basically rebuilds itself into a long-distance aircraft.
+- 5:15.2–5:19.6 How it sleeps on the way, or if it sleeps at all, is still a mystery.
+- 5:23.5–5:24.4 Number five.
+- 5:24.8–5:25.9 The pistol shrimp.
+- 5:26.4–5:30.7 It's only a few centimetres long, and one claw is much too big.
+- 5:31.1–5:32.6 That claw is its weapon.
+- 5:34.4–5:36.4 But it never has to touch its target.
+- 5:37.8–5:39.0 Let's slow it down.
+- 5:39.5–5:40.7 The claw snaps shut.
+- 5:41.6–5:45.0 A small plunger pushes water out in a very fast jet.
+- 5:45.6–5:48.9 Behind that jet, the pressure drops, and a bubble appears.
+- 5:50.6–5:52.3 Then the sea crushes the bubble.
+- 5:52.7–5:58.8 That collapse is the loud snap you hear, and it sends out a shock wave that can stun small prey.
+- 6:00.4–6:03.7 For a tiny moment, it even makes a flash of light.
+- 6:05.1–6:13.8 From that flash, scientists estimated that the inside of the bubble reaches at least four thousand, seven hundred degrees Celsius.
+- 6:14.2–6:16.6 That's getting close to the surface of the Sun.
+- 6:17.0–6:20.8 It's far too small and too short to heat the water around it.
+- 6:21.8–6:24.5 But it's real, and it was made by a shrimp.
+- 6:28.3–6:29.2 Number four.
+- 6:29.7–6:35.1 The axolotl, a salamander from Mexico with a face that always seems to smile.
+- 6:35.6–6:39.7 If you lose a leg, your body closes the wound and leaves a scar.
+- 6:41.3–6:43.4 An axolotl does something else.
+- 6:43.8–6:49.4 Skin quickly covers the wound, and under it, a small bump of cells begins to grow.
+- 6:49.8–6:53.4 Those cells keep a kind of memory of the tissue they came from.
+- 6:53.8–6:58.0 Step by step, they build bone, muscle, skin, and finally, toes.
+- 7:00.1–7:02.9 A new leg, in the right place, with the right shape.
+- 7:03.3–7:09.3 Depending on the injury, it can also repair parts of its heart, and even parts of its brain.
+- 7:10.9–7:13.8 That's why laboratories all over the world study it.
+- 7:14.3–7:15.7 But there's a sad twist.
+- 7:16.1–7:19.3 In the wild, the axolotl is critically endangered.
+- 7:19.7–7:23.4 The animal that can rebuild itself can't rebuild its home.
+- 7:27.3–7:28.2 Number three.
+- 7:28.6–7:29.6 The wood frog.
+- 7:30.0–7:31.4 It's winter in Alaska.
+- 7:31.8–7:34.9 Under the leaves lies a frog as hard as a stone.
+- 7:37.0–7:38.1 It isn't breathing.
+- 7:38.5–7:40.0 Its heart isn't beating.
+- 7:40.5–7:44.3 Around two thirds of the water in its body has turned to ice.
+- 7:44.8–7:47.5 For almost any animal, that would be the end.
+- 7:49.3–7:51.4 Ice cuts and crushes living cells.
+- 7:52.1–7:53.7 But this frog has a plan.
+- 7:54.2–7:58.5 When it starts to freeze, its liver pumps out huge amounts of sugar.
+- 7:59.9–8:05.9 The sugar protects the cells, and the ice forms in the spaces around them, not inside.
+- 8:06.3–8:11.3 In one study in Alaska, wild frogs stayed frozen for about six months.
+- 8:12.6–8:14.2 Every one of them survived.
+- 8:14.9–8:15.9 And then, spring.
+- 8:16.3–8:17.4 The ice melts.
+- 8:17.8–8:19.5 For a while, nothing happens.
+- 8:19.9–8:21.3 Then, one heartbeat.
+- 8:21.7–8:22.6 Then another.
+- 8:23.0–8:29.5 The frog takes a breath, stretches its legs, and hops off to find a partner, as if nothing happened.
+- 8:33.3–8:34.2 Number two.
+- 8:34.7–8:39.0 A jellyfish smaller than your fingernail, called Turritopsis dohrnii.
+- 8:39.8–8:42.6 Most people know it as the immortal jellyfish.
+- 8:43.1–8:48.9 A normal jellyfish starts as a small polyp, a bit like a tiny plant on the sea floor.
+- 8:49.3–8:51.4 It grows up, has young, and dies.
+- 8:53.5–8:55.7 This one has an emergency exit.
+- 8:57.1–9:02.1 When it's hurt, starving, or old, it sinks down and shrinks into a little ball.
+- 9:02.5–9:04.3 Its cells change their jobs.
+- 9:04.7–9:07.0 And from that ball grows a new polyp.
+- 9:07.4–9:10.6 Imagine a butterfly turning back into a caterpillar.
+- 9:11.6–9:16.9 In the laboratory, no limit has been seen so far to how often it can do this.
+- 9:17.3–9:19.4 But immortal doesn't mean invincible.
+- 9:19.8–9:22.0 Plenty of sea animals can still eat it.
+- 9:22.4–9:24.0 It can escape old age.
+- 9:25.8–9:27.1 It can't escape lunch.
+- 9:31.5–9:32.3 And number one.
+- 9:32.8–9:34.6 You may have walked past it today.
+- 9:35.0–9:41.1 It lives in wet moss, it has eight chubby legs, and it's usually smaller than one millimetre.
+- 9:41.5–9:44.6 Meet the tardigrade, also called the water bear.
+- 9:45.0–9:52.8 When its world dries out, it pulls in its legs, loses almost all its water, and curls up into a tiny barrel.
+- 9:53.2–9:54.8 Its life switches to pause.
+- 9:55.3–9:56.7 And that pause can last.
+- 9:57.1–10:02.7 Scientists once took a piece of moss that had been stored frozen for thirty and a half years.
+- 10:03.2–10:06.9 They thawed it, added water, and two tardigrades woke up.
+- 10:08.7–10:11.6 But the wildest test was in 2007.
+- 10:12.0–10:16.5 Scientists sent dried tardigrades into orbit, and opened the box.
+- 10:16.9–10:17.6 No air.
+- 10:18.0–10:18.9 No pressure.
+- 10:19.4–10:20.3 Just space.
+- 10:20.8–10:22.5 Back on Earth, they added water.
+- 10:23.0–10:25.0 And the tardigrades began to walk.
+- 10:27.0–10:31.0 Only a few survived the full, unfiltered sunlight as well.
+- 10:31.4–10:33.5 So no, they aren't indestructible.
+- 10:34.4–10:39.7 But of all the animals on our list, this is the one we'd pick for a trip into space.
+- 10:43.6–10:46.7 Ten animals, and not one of them needed a cape.
+- 10:47.1–10:49.2 Just millions of years of evolution.
+- 10:49.6–10:53.2 So, if you could have one of these powers, which would you choose?
+- 10:59.6–11:00.9 Tell us in the comments.
+- 11:02.5–11:09.3 And if you like real things that sound impossible, subscribe, and turn the page with us next time.

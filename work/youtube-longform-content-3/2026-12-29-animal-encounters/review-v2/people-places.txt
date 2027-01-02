@@ -1,0 +1,70 @@
+help0 role01 h1 (440, 1000) -> (534, 1000) biggest step in 0.125 s: 13 | first
+help0 role02 h2 (840, 1006) -> (840, 1006) biggest step in 0.125 s: 0 | first
+-- card10
+move10 role03 mv1 (1188, 806) -> (1264, 806) biggest step in 0.125 s: 7 | first
+heter10 role04 he1 (1317, 1016) -> (1051, 1016) biggest step in 0.125 s: 29 | first
+noroad10 role04 nr2 (1500, 1010) -> (1500, 1010) biggest step in 0.125 s: 0 | join 455 px
+war10 role04 wa1 (275, 1010) -> (680, 1010) biggest step in 0.125 s: 26 | join 1225 px
+willow10 role04 wi1 (1390, 1000) -> (1390, 1000) biggest step in 0.125 s: 0 | join 720 px
+test10 role04 te1 (430, 1000) -> (430, 1000) biggest step in 0.125 s: 0 | first
+-- card9
+inky9 role05 in1 (1400, 1010) -> (1400, 1010) biggest step in 0.125 s: 0 | first
+gone9 role05 go1 (1400, 1010) -> (1400, 1010) biggest step in 0.125 s: 0 | join 0 px
+trail9 role06 tr1 (940, 830) -> (940, 830) biggest step in 0.125 s: 0 | first
+squeeze9 role07 sq1 (1540, 750) -> (1540, 750) biggest step in 0.125 s: 0 | first
+second9 role05 se2 (280, 1010) -> (280, 1010) biggest step in 0.125 s: 0 | first
+second9 role06 se1 (1400, 1010) -> (1400, 1010) biggest step in 0.125 s: 0 | first
+-- card8
+beach8 role08 be1 (330, 812) -> (330, 812) biggest step in 0.125 s: 0 | first
+zoo8 role09 zo1 (430, 1030) -> (430, 1030) biggest step in 0.125 s: 0 | first
+zoo8 role10 zo2 (1500, 1030) -> (1500, 1030) biggest step in 0.125 s: 0 | first
+ride8 role09 ri1 (460, 1016) -> (460, 1016) biggest step in 0.125 s: 0 | join 44 px
+crew8 role11 cr1 (500, 1030) -> (500, 1030) biggest step in 0.125 s: 0 | first
+crew8 role12 cr2 (1420, 1030) -> (1420, 1030) biggest step in 0.125 s: 0 | first
+slide8a role11 sl1 (470, 616) -> (470, 616) biggest step in 0.125 s: 0 | first
+slide8a role12 sl2 (250, 616) -> (250, 616) biggest step in 0.125 s: 0 | first
+down8 role11 dn1 (470, 616) -> (470, 616) biggest step in 0.125 s: 0 | join 0 px
+down8 role12 dn2 (250, 616) -> (250, 616) biggest step in 0.125 s: 0 | join 0 px
+-- card7
+follow7 role13 fo2 (760, 1040) -> (760, 1040) biggest step in 0.125 s: 0 | first
+follow7 role14 fo1 (430, 1010) -> (430, 1010) biggest step in 0.125 s: 0 | first
+prove7 role13 pr2 (1590, 1020) -> (1590, 1020) biggest step in 0.125 s: 0 | first
+prove7 role14 pr1 (330, 1010) -> (330, 1010) biggest step in 0.125 s: 0 | first
+first7 role14 fi1 (1240, 1050) -> (1240, 1050) biggest step in 0.125 s: 0 | join 950 px
+-- card6
+-- card5
+edin5 role15 gu1 (402, 1010) -> (1103, 1010) biggest step in 0.125 s: 19 | first
+edin5 role15 gu2 (672, 1010) -> (1373, 1010) biggest step in 0.125 s: 19 | first
+edin5 role15 gu3 (942, 1010) -> (1643, 1010) biggest step in 0.125 s: 19 | first
+edin5 role15 gu0 (132, 1010) -> (833, 1010) biggest step in 0.125 s: 19 | first
+edin5 role16 of1 (-100, 1050) -> (417, 1050) biggest step in 0.125 s: 32 | first
+notice5 role16 of2 (417, 1050) -> (417, 1050) biggest step in 0.125 s: 0 | join 0 px
+adopt5 role05 zk5 (1560, 1050) -> (1560, 1050) biggest step in 0.125 s: 0 | first
+adopt5 role16 of3 (480, 1050) -> (480, 1050) biggest step in 0.125 s: 0 | join 63 px
+-- card4
+catch4 role17 ca1 (760, 1020) -> (760, 1020) biggest step in 0.125 s: 0 | first
+catch4 role18 ca2 (420, 1010) -> (420, 1010) biggest step in 0.125 s: 0 | first
+walk4a role17 wa (162, 1020) -> (852, 1020) biggest step in 0.125 s: 25 | first
+scold4 role17 sc1 (864, 1020) -> (1065, 1020) biggest step in 0.125 s: 9 | join 12 px
+scold4 role19 sc2 (1968, 1020) -> (1366, 1020) biggest step in 0.125 s: 27 | first
+others4 role17 ot (372, 1020) -> (866, 1020) biggest step in 0.125 s: 18 | join 693 px
+young4 role17 yo1 (1765, 800) -> (1614, 800) biggest step in 0.125 s: 8 | join 1119 px
+young4 role17 yo2 (155, 800) -> (343, 800) biggest step in 0.125 s: 9999 | join 931 px
+never4 role17 ne (1648, 1020) -> (1030, 1020) biggest step in 0.125 s: 23 | first
+-- card3
+visit3 role20 ('fm2', True) (730, 750) -> (730, 748) biggest step in 0.125 s: 1 | first
+visit3 role21 ('fm1', True) (470, 750) -> (470, 748) biggest step in 0.125 s: 1 | first
+beluga3 role20 ('fm2', True) (730, 750) -> (730, 748) biggest step in 0.125 s: 1 | join 2 px
+beluga3 role21 ('fm1', True) (470, 750) -> (470, 748) biggest step in 0.125 s: 1 | join 2 px
+coast3 role08 hs1 (470, 802) -> (470, 802) biggest step in 0.125 s: 9999 | first
+-- card2
+ant2 role22 pn1 (900, 820) -> (900, 819) biggest step in 0.125 s: 1 | first
+-- card1
+monday1 role01 mo1 (620, 1030) -> (620, 1030) biggest step in 0.125 s: 0 | first
+expect1 role01 ex1 (740, 1000) -> (740, 1000) biggest step in 0.125 s: 0 | join 150 px
+plank1 role02 pl1 (605, 985) -> (605, 985) biggest step in 0.125 s: 0 | first
+plank1 role23 pl2 (190, 985) -> (190, 985) biggest step in 0.125 s: 0 | first
+top1 role01 tp0 (380, 1000) -> (380, 1000) biggest step in 0.125 s: 0 | first
+top1 role02 tp2 (900, 1008) -> (900, 1008) biggest step in 0.125 s: 0 | first
+top1 role08 tp1 (640, 1004) -> (640, 1004) biggest step in 0.125 s: 0 | first
+-- outro

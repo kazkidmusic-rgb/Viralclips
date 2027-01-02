@@ -1,0 +1,112 @@
+[
+[
+"On Christmas morning, a boy found an extra present under the tree.",
+"tell",
+0.447
+],
+[
+"It was wrapped in black paper.",
+"tell",
+0.5
+],
+[
+"His parents didn't remember putting it there.",
+"tell",
+0.5
+],
+[
+"As he reached for it, he heard a faint whisper.",
+"tell",
+0.5
+],
+[
+"Please... don't open it.",
+"whisper",
+0.6
+],
+[
+"He froze.",
+"tell",
+0.6
+],
+[
+"The voice was coming from inside the box.",
+"tell",
+0.6
+],
+[
+"He ran to his parents' bedroom, but their bed was empty.",
+"tell",
+0.5
+],
+[
+"Then he heard his mother's voice, downstairs.",
+"tell",
+0.45
+],
+[
+"Come back, sweetheart. Open your present.",
+"whisper",
+0.6
+],
+[
+"He slowly returned to the Christmas tree.",
+"tell",
+0.45
+],
+[
+"The box was bigger now.",
+"tell",
+0.5
+],
+[
+"And something inside was scratching.",
+"tell",
+0.8
+],
+[
+"He grabbed the ribbon, and pulled.",
+"tell",
+0.7
+],
+[
+"Inside, was a tiny photograph of his family.",
+"tell",
+0.5
+],
+[
+"Except his parents had no faces.",
+"tell",
+0.6
+],
+[
+"And standing behind them, was a tall, smiling figure.",
+"tell",
+0.6
+],
+[
+"He dropped the photograph.",
+"tell",
+0.5
+],
+[
+"A hand reached out of the box, and grabbed his wrist.",
+"tell",
+1.5
+],
+[
+"The next morning, his parents found a new present under the tree.",
+"tell",
+0.45
+],
+[
+"It was wrapped in black paper.",
+"tell",
+0.6
+],
+[
+"And this time, it was breathing.",
+"tell",
+0
+]
+]

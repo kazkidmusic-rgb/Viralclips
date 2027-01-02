@@ -1,0 +1,33 @@
+== check_video
+9:19.6  4.5 s  number card  after: t and its contents need separate examination.
+10:41.8  4.5 s  number card  after:  ask what result would ever count against it.
+
+## Texts that cover each other
+1240 moments with text checked, one every 12 frames or closer, from 0:00.5 to 11:04.1
+4:07.5-4:12.0  THE NEWS  /  THE NEWS
+4:11.0-4:12.0  GONE!  /  THE NEWS
+8:26.1-8:27.6  “Constantinopolitanam”  /  “Constantinopolitanam”
+8:26.1-8:28.1  Constantinople  /  the church seat of
+8:26.1-8:28.1  the church seat of  /  “Constantinopolitanam”
+8:28.6-8:30.6  Constantinople  /  Constantinople
+8:28.6-8:30.6  “Constantinopolitanam”  /  “Constantinopolitanam”
+8:28.6-8:30.6  “satrapis”  /  officials called satraps
+8:28.6-8:30.6  “satrapis”  /  “satrapis”
+8:29.1-8:30.6  officials called satraps  /  officials called satraps
+8:29.1-8:30.6  the church seat of  /  the church seat of
+8:46.1-8:47.6  Words in the text:  /  Words in the text:
+8:46.1-8:50.1  officials called satraps  /  officials called satraps
+8:46.1-8:50.1  “satrapis”  /  “satrapis”
+8:46.6-8:47.6  Constantinople  /  the church seat of
+8:46.6-8:47.6  the church seat of  /  “Constantinopolitanam”
+8:47.6-8:50.1  “Constantinopolitanam”  /  “Constantinopolitanam”
+8:48.1-8:50.1  Constantinople  /  Constantinople
+8:48.1-8:50.1  the church seat of  /  the church seat of
+8:48.1-8:50.1  “satrapis”  /  officials called satraps
+9:05.1-9:05.1  The new bridge opened  /  today. We all walked
+9:10.1-9:10.1  The new bridge opened  /  today. We all walked
+
+## Nearly empty picture for longer than 1 s (rough screen, 4 pictures a second)
+none in 2656 pictures
+e2dfedd0db0b1be409882aae15c1bf68f60313a0c60a5531a92f96dc30f6409a  video-v9.mp4
+ALLDONE

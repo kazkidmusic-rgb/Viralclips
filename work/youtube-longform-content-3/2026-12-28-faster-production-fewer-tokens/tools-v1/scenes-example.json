@@ -1,0 +1,65 @@
+{
+ "card3": {
+  "none": "number card without people",
+  "looked": "Claude looked at stills of the scratch scene"
+ },
+ "dug": [
+  {
+   "rule": "touch",
+   "object": "spade",
+   "on": "hand",
+   "person": "digger",
+   "from": 0,
+   "until": "end"
+  }
+ ],
+ "show": [
+  {
+   "rule": "door",
+   "opening": "opening",
+   "through": "visitor",
+   "from": 0,
+   "until": "end"
+  }
+ ],
+ "bury": [
+  {
+   "rule": "support",
+   "object": "figure",
+   "on": "bench",
+   "person": "carver",
+   "from": 0,
+   "until": 2.0,
+   "overlap": "the figure is drawn a little in front of the bench, as in the approved scene"
+  }
+ ],
+ "october": {
+  "none": "the figure lies in the ground",
+  "looked": "Claude looked at stills of the scratch scene"
+ },
+ "guide_": {
+  "none": "a sheet in a frame",
+  "looked": "Claude looked at stills of the scratch scene"
+ },
+ "press": [
+  {
+   "rule": "front",
+   "front": "paper",
+   "behind": "examples",
+   "from": 1.5,
+   "until": 4.5
+  }
+ ],
+ "saying": {
+  "none": "papers on a plain background",
+  "looked": "Claude looked at stills of the scratch scene"
+ },
+ "lines2": {
+  "none": "a timeline with dots",
+  "looked": "Claude looked at stills of the scratch scene"
+ },
+ "outro": {
+  "none": "the fixed end screen",
+  "looked": "Claude looked at stills of the scratch scene"
+ }
+}

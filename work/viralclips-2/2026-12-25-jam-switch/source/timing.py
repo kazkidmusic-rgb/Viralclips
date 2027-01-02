@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+1.3,3);dur=round(end+2.7,2)
+cuts=[('open',0)]+[(n,s(i+1)) for i,n in enumerate('taste pick swap rejected know market choose flip again explain unnoticed prefer term differ unset reason never'.split())]+[('end',end)]
+sp=["Imagine choosing|between two jars of jam.","You taste both.","You pick|your favorite.","But someone|secretly switches them.","Now you're tasting|the one you rejected.","Would you know?","Researchers tested this|with shoppers|at a supermarket.","Participants tasted|different jams|and selected the one|they preferred.","Then the researchers|secretly switched|the samples.","They asked the shoppers|to taste|their chosen jam again.","And explain|why they liked it.","Most of the switches|went unnoticed.","Some participants|even explained|why they preferred the jam|they had originally rejected.","This is called|choice blindness.","It happens when people|fail to notice a difference|between their choice|and the outcome|they're shown.","And here's|the unsettling part.","Sometimes, you can give|a convincing explanation|for a decision,","that you never|actually made."]
+exec(open('src/chunks.py').read())

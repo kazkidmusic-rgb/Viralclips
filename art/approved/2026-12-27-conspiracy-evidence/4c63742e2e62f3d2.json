@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-conspiracy-evidence",
+ "key": "4c63742e2e62f3d2",
+ "approved": {
+  "key": "4c63742e2e62f3d2",
+  "yes": "8117144394",
+  "at": "2026-12-27T09:39:45Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**10 Famous Conspiracy Theories vs. What Really Happened**\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook viewer, I want to compare popular claims with documented evidence so that I can understand how evidence supports or disproves particular assertions.\n**Size:** L\n\n**Acceptance criteria**\n1. Choose ten distinct claims with primary records and reliable corroboration. State what is established, uncertain or disproven without presenting speculation as fact.\n2. Deliver an original English 1,300–1,600-word narration for 10–12 minutes with a truthful opening and evidence-based payoffs.\n3. Provide a scene plan, claim-level citations and real-photo reveal options with verified commercial reuse licences and exact credits. Avoid gratuitous imagery.\n4. Provide a distinct truthful title and thumbnail, description and chapters with clear labels distinguishing claims from evidence.\n\n**Tasks**\nT1 · ChatGPT (Work): Build a claim-by-claim evidence ledger and assess uncertainty.\nT2 · ChatGPT (Work): Write the narration and scene plan, verify rights and prepare packaging.\nT3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.\n\nDraft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft.",
+ "parts": {
+  "title": "10 Famous Conspiracy Theories vs. What Really Happened",
+  "story": "As a Top10Flipbook viewer, I want to compare popular claims with documented evidence so that I can understand how evidence supports or disproves particular assertions.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)",
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** L",
+   "**Acceptance criteria**",
+   "1. Choose ten distinct claims with primary records and reliable corroboration. State what is established, uncertain or disproven without presenting speculation as fact.",
+   "2. Deliver an original English 1,300–1,600-word narration for 10–12 minutes with a truthful opening and evidence-based payoffs.",
+   "3. Provide a scene plan, claim-level citations and real-photo reveal options with verified commercial reuse licences and exact credits. Avoid gratuitous imagery.",
+   "4. Provide a distinct truthful title and thumbnail, description and chapters with clear labels distinguishing claims from evidence.",
+   "**Tasks**",
+   "T1 · ChatGPT (Work): Build a claim-by-claim evidence ledger and assess uncertainty.",
+   "T2 · ChatGPT (Work): Write the narration and scene plan, verify rights and prepare packaging.",
+   "T3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.",
+   "Draft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft."
+  ]
+ }
+}

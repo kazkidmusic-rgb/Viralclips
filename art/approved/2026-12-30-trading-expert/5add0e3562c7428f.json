@@ -1,0 +1,36 @@
+{
+ "v": 1,
+ "folder": "2026-12-30-trading-expert",
+ "key": "5add0e3562c7428f",
+ "approved": {
+  "key": "5add0e3562c7428f",
+  "yes": "8232960196",
+  "at": "2026-12-30T19:59:11Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Trading expert**\n\n**Project:** Trading (Je wordt mijn trading expert vol automatisch. Je gaat valuta traden ofwel daytrading. Je zoekt uit hoe alle patronen werken & hoe je op de meest veilige manier kan traden zonder dat je een account ontploft.)\n**Feature:** Traden\n\n**Story:** As an user, I want Dat je gaat uitzoeken hoe de valuta markt werkt & hoe ik jou kan automatiseren met een account zodat je zelf trades kan gaan plaatsen & dat je me resultaten laat zien wat je hebt geleerd, so that Het doel is om van 100.- naar 10k te gaan in een maand.\n\n**Acceptance criteria** (done only when all of them hold):\n- [ ] Je bent een prof\n- [ ] Easy to read\n\nPut it in `work/trading-2/2026-12-30-trading-expert/`, with a `notes.md`, and announce it with READY.",
+ "parts": {
+  "title": "Trading expert",
+  "story": "As an user, I want Dat je gaat uitzoeken hoe de valuta markt werkt & hoe ik jou kan automatiseren met een account zodat je zelf trades kan gaan plaatsen & dat je me resultaten laat zien wat je hebt geleerd, so that Het doel is om van 100.- naar 10k te gaan in een maand.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "Je bent een prof"
+   },
+   {
+    "n": null,
+    "text": "Easy to read"
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Trading (Je wordt mijn trading expert vol automatisch. Je gaat valuta traden ofwel daytrading. Je zoekt uit hoe alle patronen werken & hoe je op de meest veilige manier kan traden zonder dat je een account ontploft.)",
+   "**Feature:** Traden",
+   "**Acceptance criteria** (done only when all of them hold):",
+   "Put it in `work/trading-2/2026-12-30-trading-expert/`, with a `notes.md`, and announce it with READY."
+  ]
+ }
+}

@@ -1,0 +1,54 @@
+{
+ "v": 1,
+ "folder": "2026-12-29-baffling-finds",
+ "key": "ad7b0a42e42f124d",
+ "approved": {
+  "key": "ad7b0a42e42f124d",
+  "yes": "8197510406",
+  "at": "2026-12-29T19:36:30Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**10 Baffling Finds That Investigators Had to Explain**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook viewer, I want to follow the evidence behind ten extraordinary physical discoveries so that I can enjoy the mystery and understand what investigators actually established.\n\n**Acceptance criteria**\n- Ten distinct documented finds each have a finder, place, date, initial clue, investigation and evidence-led outcome. Record six to eight meaningful chronological steps per case with direct authoritative source passages and uncertainty.\n- Exclude the Death Valley moving stones already used in S-592. Limit attribution puzzles and wrecks to one each. Verify the golden orb identification and its limits, and check the beach finds against the original study, accession and Winchcombe overlap.\n- Screen earlier and open longforms and all 72 Shorts for semantic overlap. Record exclusions, replacements and the actual limits of the bounded S-615 external comparison.\n- Deliver an original natural English 10–12-minute narration, scene plan, truthful title and distinct thumbnail concept. Verify material measurements in metric and record pronunciation and image rights or original illustration plans.\n- Keep speculation labeled, avoid sensational or graphic treatment, and preserve source-to-claim traceability. Owner reviews the script separately before any production.\n\n**Size:** L\n\n**Tasks**\n- T1 · ChatGPT (Work): After formal approval, research and select ten cases plus reserves, with chronological evidence and overlap checks. Commit the source ledger and hand it to Claude.\n- T2 · Claude: Draft narration, scenes and packaging from the verified ledger.\n- T3 · ChatGPT (Lui): Independently check the actual script, sources and originality, then present the exact version for the owner's decision.\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185635927)\n\nDraft only. No research or production has started.",
+ "parts": {
+  "title": "10 Baffling Finds That Investigators Had to Explain",
+  "story": "As a Top10Flipbook viewer, I want to follow the evidence behind ten extraordinary physical discoveries so that I can enjoy the mystery and understand what investigators actually established.",
+  "criteria": [
+   {
+    "n": null,
+    "text": "Ten distinct documented finds each have a finder, place, date, initial clue, investigation and evidence-led outcome. Record six to eight meaningful chronological steps per case with direct authoritative source passages and uncertainty."
+   },
+   {
+    "n": null,
+    "text": "Exclude the Death Valley moving stones already used in S-592. Limit attribution puzzles and wrecks to one each. Verify the golden orb identification and its limits, and check the beach finds against the original study, accession and Winchcombe overlap."
+   },
+   {
+    "n": null,
+    "text": "Screen earlier and open longforms and all 72 Shorts for semantic overlap. Record exclusions, replacements and the actual limits of the bounded S-615 external comparison."
+   },
+   {
+    "n": null,
+    "text": "Deliver an original natural English 10–12-minute narration, scene plan, truthful title and distinct thumbnail concept. Verify material measurements in metric and record pronunciation and image rights or original illustration plans."
+   },
+   {
+    "n": null,
+    "text": "Keep speculation labeled, avoid sensational or graphic treatment, and preserve source-to-claim traceability. Owner reviews the script separately before any production."
+   }
+  ],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Acceptance criteria**",
+   "**Size:** L",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): After formal approval, research and select ten cases plus reserves, with chronological evidence and overlap checks. Commit the source ledger and hand it to Claude.",
+   "- T2 · Claude: Draft narration, scenes and packaging from the verified ledger.",
+   "- T3 · ChatGPT (Lui): Independently check the actual script, sources and originality, then present the exact version for the owner's decision.",
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8185635927)",
+   "Draft only. No research or production has started."
+  ]
+ }
+}

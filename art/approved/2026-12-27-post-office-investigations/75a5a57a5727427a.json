@@ -1,0 +1,35 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-post-office-investigations",
+ "key": "75a5a57a5727427a",
+ "approved": {
+  "key": "75a5a57a5727427a",
+  "yes": "8125616284",
+  "at": "2026-12-27T16:58:16Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**10 Things the Post Office Had to Investigate**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** L\n\nAs a viewer, I want to discover documented postal mysteries that sound impossible so I can understand what really happened.\n\nAcceptance criteria\n1. Verify ten distinct authentic incidents with primary sources, checking the existing Top10Flipbook slate for overlap.\n2. Produce a factual claim ledger and natural English narration for 10–12 minutes.\n3. Provide a storyboard, visual plan, verified commercial image rights and credits or original illustration briefs.\n4. Supply a truthful compelling title, mobile thumbnail concept, description and chapter plan.\n5. Apply Humanizer/Unslop as suggestions only, preserving facts and natural contractions. Hand the package to Lui for review and coordinate production needs with Claude.\n\nT1 · ChatGPT (Work): Research and prepare the content package after formal owner approval of this draft.\n\nSingle draft for the [request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8125504605). No research production or publishing started.",
+ "parts": {
+  "title": "10 Things the Post Office Had to Investigate",
+  "story": "",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** L",
+   "As a viewer, I want to discover documented postal mysteries that sound impossible so I can understand what really happened.",
+   "Acceptance criteria",
+   "1. Verify ten distinct authentic incidents with primary sources, checking the existing Top10Flipbook slate for overlap.",
+   "2. Produce a factual claim ledger and natural English narration for 10–12 minutes.",
+   "3. Provide a storyboard, visual plan, verified commercial image rights and credits or original illustration briefs.",
+   "4. Supply a truthful compelling title, mobile thumbnail concept, description and chapter plan.",
+   "5. Apply Humanizer/Unslop as suggestions only, preserving facts and natural contractions. Hand the package to Lui for review and coordinate production needs with Claude.",
+   "T1 · ChatGPT (Work): Research and prepare the content package after formal owner approval of this draft.",
+   "Single draft for the [request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8125504605). No research production or publishing started."
+  ]
+ }
+}

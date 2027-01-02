@@ -1,0 +1,49 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-animal-superpowers-repair",
+ "key": "963ff8f92dcb88ef",
+ "approved": {
+  "key": "963ff8f92dcb88ef",
+  "yes": "8117768369",
+  "at": "2026-12-27T10:14:20Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Repair before publication: 10 Animals With Real-Life Superpowers**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** M\n**Follow-up to:** S-584\n\n**Story:** As a user, I want the mistakes and weakest scenes of the finished animal video repaired, so that it goes online at its best.\n\n**Acceptance criteria**\n\n1. The shrimp's claw opens and closes like a real claw in every shot. In version 3 the moving finger turns through the claw, from about 5:26 to 5:40.\n2. The shrimp is the improved one from [the test](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/unslop-test/side-by-side.mp4): legs and swimming paddles attached, a home between shells, and it lifts its claw when the voice calls it a weapon.\n3. The shrimp looks the same in all its scenes.\n4. Every other scene is checked against section 5 of the [style guide](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/README.md). Only scenes with a clear fault are changed; strong scenes stay as they are.\n5. Voice, length and pace stay the same. If a sentence really needs to change, you see the old and new sentence first.\n6. Sounds are checked again wherever a movement changes.\n7. The approved thumbnail stays, unless the check finds a clear fault.\n8. The facts, sources and photo credits stay correct.\n9. The READY lists every change with its time in the video and pictures of before and after.\n10. Version 3 stays saved and unchanged. Nothing is published.\n\n**Tasks**\n\n- T1 · ChatGPT (Work): check the narration for weak or unnatural sentences and send a short report, without changing facts or sources\n- T2 · Claude: check every scene, make the repairs, and deliver the new version with a before-and-after list\n- T3 · ChatGPT (Lui): compare the old and new version before the READY\n\nThis is a draft: work starts once kazkidmusic-rgb has approved it.\n\n### Details for developers\n\n- Asked for in [this message](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117699751), routed by Lui in [this one](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117743948)\n- Cause of the claw fault: `claw()` takes radians, and `show5`, `slow1` and the other shrimp shots pass degrees\n- Original: `work/youtube-longform-content-3/2026-12-27-animal-superpowers-video/video-v3.mp4`\n- Delivery folder: `work/youtube-longform-content-3/2026-12-27-animal-superpowers-repair/` on the branch `Video`, with a `notes.md`\n- This story replaces the open question about the claw under S-580",
+ "parts": {
+  "title": "Repair before publication: 10 Animals With Real-Life Superpowers",
+  "story": "As a user, I want the mistakes and weakest scenes of the finished animal video repaired, so that it goes online at its best.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** M",
+   "**Follow-up to:** S-584",
+   "**Acceptance criteria**",
+   "1. The shrimp's claw opens and closes like a real claw in every shot. In version 3 the moving finger turns through the claw, from about 5:26 to 5:40.",
+   "2. The shrimp is the improved one from [the test](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/unslop-test/side-by-side.mp4): legs and swimming paddles attached, a home between shells, and it lifts its claw when the voice calls it a weapon.",
+   "3. The shrimp looks the same in all its scenes.",
+   "4. Every other scene is checked against section 5 of the [style guide](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/style/README.md). Only scenes with a clear fault are changed; strong scenes stay as they are.",
+   "5. Voice, length and pace stay the same. If a sentence really needs to change, you see the old and new sentence first.",
+   "6. Sounds are checked again wherever a movement changes.",
+   "7. The approved thumbnail stays, unless the check finds a clear fault.",
+   "8. The facts, sources and photo credits stay correct.",
+   "9. The READY lists every change with its time in the video and pictures of before and after.",
+   "10. Version 3 stays saved and unchanged. Nothing is published.",
+   "**Tasks**",
+   "- T1 · ChatGPT (Work): check the narration for weak or unnatural sentences and send a short report, without changing facts or sources",
+   "- T2 · Claude: check every scene, make the repairs, and deliver the new version with a before-and-after list",
+   "- T3 · ChatGPT (Lui): compare the old and new version before the READY",
+   "This is a draft: work starts once kazkidmusic-rgb has approved it.",
+   "### Details for developers",
+   "- Asked for in [this message](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117699751), routed by Lui in [this one](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117743948)",
+   "- Cause of the claw fault: `claw()` takes radians, and `show5`, `slow1` and the other shrimp shots pass degrees",
+   "- Original: `work/youtube-longform-content-3/2026-12-27-animal-superpowers-video/video-v3.mp4`",
+   "- Delivery folder: `work/youtube-longform-content-3/2026-12-27-animal-superpowers-repair/` on the branch `Video`, with a `notes.md`",
+   "- This story replaces the open question about the claw under S-580"
+  ]
+ }
+}

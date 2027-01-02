@@ -1,0 +1,26 @@
+== check_video
+file video-v6.mp4  sha256 caec4631050333b27188f16c4f5346f31c0a289297be2da49c2fede9ce5743d6
+641.62 s, 15399 frames, 24 fps, voice starts 3.25 s into the video
+
+## Pauses in the voice track longer than 1.5 s (the kind is a guess: a person decides whether each one belongs there)
+0:41.1  4.0 s  number card  after:  uses it to cheat people, they go after them.
+1:40.8  4.0 s  number card  after: ng the future, he didn't see that one coming.
+2:25.3  4.0 s  number card  after:  of George Washington the size of your thumb.
+3:19.3  4.0 s  number card  after: rnment gave him a year in one of its prisons.
+4:04.5  4.0 s  number card  after:  and the thief was the man who'd called them.
+5:03.1  4.0 s  number card  after: will really came from, our sources don't say.
+6:03.0  4.0 s  number card  after: amed his friend, and the friend's fried eggs.
+6:51.0  4.0 s  number card  after: In the end, the main group was broken up.
+7:52.4  4.0 s  number card  after: According to the court, he was one of them.
+8:42.5  4.0 s  number card  after: One post office safe.
+10:10.7  4.0 s  number card  after: They call it "Smart Corpse."
+
+## Texts that cover each other
+1209 moments with text checked, one every 12 frames or closer, from 0:00.0 to 10:41.2
+4:45.4-4:48.4  FAKE  /  5
+4:45.4-4:48.4  Pay to the bearer  /  YEAR
+
+## Nearly empty picture for longer than 1 s (rough screen, 4 pictures a second)
+none in 2567 pictures
+caec4631050333b27188f16c4f5346f31c0a289297be2da49c2fede9ce5743d6  video-v6.mp4
+ALLDONE

@@ -1,0 +1,37 @@
+{
+ "v": 1,
+ "folder": "2026-12-27-mind-tricks",
+ "key": "513faad36ded11da",
+ "approved": {
+  "key": "513faad36ded11da",
+  "yes": "8117143686",
+  "at": "2026-12-27T09:39:42Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**10 Mind Tricks Your Brain Plays on You**\n\n[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Story:** As a Top10Flipbook viewer, I want to experience ten clearly explained perception and memory effects so that I can recognize how attention and memory shape everyday experience.\n**Size:** L\n\n**Acceptance criteria**\n1. Select ten distinct effects supported by original studies or authoritative research, with limitations and reproducibility noted.\n2. Deliver an original English 1,300–1,600-word narration for 10–12 minutes with accurate explanations and safe, optional visual demonstrations.\n3. Provide a scene plan and claim-level citations, plus commercially reusable real-photo options with exact credits and licences. Check demonstration asset rights.\n4. Provide a distinct truthful title and thumbnail, description and chapters. Give viewers enough time to try demonstrations and read labels.\n\n**Tasks**\nT1 · ChatGPT (Work): Research effects and verify study findings and limitations.\nT2 · ChatGPT (Work): Write the narration and demonstrations, then prepare scene, rights and packaging plans.\nT3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.\n\nDraft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft.",
+ "parts": {
+  "title": "10 Mind Tricks Your Brain Plays on You",
+  "story": "As a Top10Flipbook viewer, I want to experience ten clearly explained perception and memory effects so that I can recognize how attention and memory shape everyday experience.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "[Story Request](https://github.com/kazkidmusic-rgb/Viralclips/pull/1#issuecomment-8117085629)",
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** L",
+   "**Acceptance criteria**",
+   "1. Select ten distinct effects supported by original studies or authoritative research, with limitations and reproducibility noted.",
+   "2. Deliver an original English 1,300–1,600-word narration for 10–12 minutes with accurate explanations and safe, optional visual demonstrations.",
+   "3. Provide a scene plan and claim-level citations, plus commercially reusable real-photo options with exact credits and licences. Check demonstration asset rights.",
+   "4. Provide a distinct truthful title and thumbnail, description and chapters. Give viewers enough time to try demonstrations and read labels.",
+   "**Tasks**",
+   "T1 · ChatGPT (Work): Research effects and verify study findings and limitations.",
+   "T2 · ChatGPT (Work): Write the narration and demonstrations, then prepare scene, rights and packaging plans.",
+   "T3 · Lui and Claude: Request Lui’s content QA, then hand the independently approved package to Claude for production planning.",
+   "Draft for separate owner approval. Work can proceed independently after approval, subject to capacity. No publication or video build is authorized by this draft."
+  ]
+ }
+}

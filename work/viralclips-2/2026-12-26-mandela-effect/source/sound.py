@@ -1,0 +1,15 @@
+exec(open('src/sfx.py').read())
+music(523,'warm',.5,0)
+drone([(0,.02),(C['name'],.1),(C['prison'],.09),(C['free'],.01),(C['worlds'],.13),(C['psych'],.01),(C['fright'],.15),(C['ask'],.03),(C['end'],.01),(D,0)])
+scr(0,1.1,.09);[scr(C[k],.35,.045) for k in('many','name','prison','free','psych','share','ask')]
+bell(.9,79);bell(1.6,84);clock(1.8,C['many']-.3,.7)
+[whoosh(C['many']+.3+(i*7%10)*.14,.2,.25) for i in range(10)];murmur(C['many'],2.8,.18)
+bell(C['never']+.9,84,.06);bell(C['never']+1.05,88,.06);scr(C['never']+1.8,.6,.4);thud(C['never']+1.9,.7,80,14)
+swell(C['name']+.1,2,.06);gong(C['name']+1.4,60,.1)
+door(C['prison']+.4,.35,1.2);thud(C['prison']+3,.6,100,16)
+birds([(C['free']+.2,C['worlds']-.4)]);applause(C['free']+.4,3,.14);bell(C['free']+1,76);bell(C['free']+2.4,72)
+whoosh(C['worlds']+2.5,1.5,.6);tone(C['worlds']+.5,4.6,.018,520,620,.06);bell(C['worlds']+3.9,83)
+murmur(C['psych'],2,.14);[tick(C['puzzle']+.2+i*.13,1.6,1500) for i in range(9)];whoosh(C['puzzle']+2.4,.8,.4);tick(C['puzzle']+3.3,3,1100);bell(C['puzzle']+3.8,75)
+[whisper(C['share']+.3+i*.7,.9,.13) for i in range(4)];[bell(C['share']+.45+i*.7,72+i*4,.04) for i in range(4)]
+bow(C['fright']+.3,3,.014,392,370,4);clock(C['fright']+.4,C['ask']-.3,.7);bell(C['ask']+.7,79);bell(C['ask']+1,84)
+done('warm')

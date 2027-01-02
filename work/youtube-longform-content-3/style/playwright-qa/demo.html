@@ -1,0 +1,24 @@
+<!doctype html><meta charset="utf-8"><title>Top 10 Flipbook: own test page</title>
+<style>body{margin:0;background:#BFE3F2}canvas{display:block}#logo{position:absolute;left:1652px;top:3px;width:193px;height:150px;object-fit:contain}</style>
+<canvas id="c" width="1920" height="1080"></canvas><img id="logo" src="../logo/logo.png" alt="">
+<script>
+// Everything is drawn here. ?wrong=size|colour|time|logo makes a faulty version on purpose, to prove that the tests catch it.
+const wrong = new URLSearchParams(location.search).get('wrong'), g = c.getContext('2d');
+const R = 80, ORANGE = '#F28C28', GREY = '#808080', NAVY = '#141E4B', REVEAL = wrong === 'time' ? 1.5 : 4;
+let boxes = [];
+const ball = (x, y, r, f) => { g.fillStyle = f; g.beginPath(); g.arc(x, y, r, 0, 7); g.fill(); };
+const label = (s, x, y, z = 64) => { g.font = `bold ${z}px sans-serif`; const w = g.measureText(s).width + 60; g.fillStyle = '#fff'; g.beginPath(); g.roundRect(x - w / 2, y - z * .75, w, z * 1.5, z * .7); g.fill(); g.fillStyle = NAVY; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(s, x, y + 3); boxes.push({ x: x - w / 2, y: y - z * .75, w, h: z * 1.5 }); };
+function draw(t) {
+  boxes = []; g.fillStyle = '#BFE3F2'; g.fillRect(0, 0, 1920, 1080);
+  const open = t >= REVEAL;
+  if (!open) { for (let i = 0; i < 6; i++) { const a = i * Math.PI / 3; ball(500 + 235 * Math.cos(a), 480 + 235 * Math.sin(a), 105, '#5B6CB0'); }
+    for (let i = 0; i < 10; i++) { const a = i * Math.PI / 5; ball(1300 + 125 * Math.cos(a), 480 + 125 * Math.sin(a), 26, '#5B6CB0'); } }
+  ball(500, 480, R, ORANGE); ball(1300, 480, wrong === 'size' ? R + 3 : R, ORANGE);
+  if (!open) { g.fillStyle = '#222'; g.fillRect(620, 830, 300, 200); g.fillStyle = '#EEE'; g.fillRect(1000, 830, 300, 200); }
+  g.fillStyle = GREY; g.fillRect(710, 870, 120, 120); g.fillStyle = wrong === 'colour' ? '#868686' : GREY; g.fillRect(1090, 870, 120, 120);
+  label(open ? 'SAME SIZE. SAME GREY.' : 'WHICH ONE IS BIGGER?', wrong === 'logo' ? 1500 : 900, wrong === 'logo' ? 110 : 120);
+  document.body.dataset.state = open ? 'answer' : 'question';
+}
+window.seek = draw; window.labelBoxes = () => boxes; draw(0);
+if (new URLSearchParams(location.search).has('play')) { const start = performance.now(); (function f() { draw((performance.now() - start) / 1000); requestAnimationFrame(f); })(); }
+</script>

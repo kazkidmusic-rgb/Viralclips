@@ -1,0 +1,80 @@
+{
+ "10": {
+  "file": "phsrc/10.img",
+  "place": "Another giant cheese: Ingersoll, Canada, 1866",
+  "maker": "Unknown, Library and Archives Canada",
+  "licence": "CC BY 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:“Mammoth_Cheese,”_a_very_large_wheel_of_cheese_made_in_Ingersoll,_Ontario_(39311929014).jpg",
+  "crop": {},
+  "kind": "REAL PHOTO"
+ },
+ "9": {
+  "file": "phsrc/9.img",
+  "place": "The frost fair in London, February 1814",
+  "maker": "Luke Clennell",
+  "licence": "public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Frost_Fair_of_1814_by_Luke_Clenell.jpg",
+  "crop": {
+   "cy": 0.4
+  },
+  "kind": "OLD PRINT"
+ },
+ "8": {
+  "file": "phsrc/8.img",
+  "place": "Example photo: emus in Victoria, Australia",
+  "maker": "John Manger, CSIRO",
+  "licence": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10326_Emus.jpg",
+  "crop": {},
+  "kind": "REAL PHOTO"
+ },
+ "6": {
+  "file": "phsrc/6.img",
+  "place": "Mount Tambora, Indonesia, in 2011",
+  "maker": "Jialiang Gao",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Caldera_Mt_Tambora_Sumbawa_Indonesia.jpg",
+  "crop": {},
+  "kind": "REAL PHOTO"
+ },
+ "5": {
+  "file": "phsrc/5.img",
+  "place": "Skylab above the Earth, 1974",
+  "maker": "NASA",
+  "licence": "public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Skylab_(SL-4).jpg",
+  "crop": {},
+  "kind": "REAL PHOTO"
+ },
+ "4": {
+  "file": "phsrc/4.img",
+  "place": "The empty place in the Louvre, 1911",
+  "maker": "Unknown",
+  "licence": "public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg",
+  "crop": {
+   "cy": 0.42
+  },
+  "kind": "REAL PHOTO"
+ },
+ "3": {
+  "file": "phsrc/3.img",
+  "place": "Boston, January 1919",
+  "maker": "Globe Newspaper Co., Boston Public Library",
+  "licence": "no known restrictions",
+  "source": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
+  "crop": {
+   "cy": 0.45
+  },
+  "kind": "REAL PHOTO"
+ },
+ "2": {
+  "file": "phsrc/2.img",
+  "place": "The English camp on San Juan Island, in 2003",
+  "maker": "Chris Light",
+  "licence": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:San_Juan_Island_NHP_Eng_Camp.JPG",
+  "crop": {},
+  "kind": "REAL PHOTO"
+ }
+}

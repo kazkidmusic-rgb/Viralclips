@@ -1,0 +1,165 @@
+{
+ "video": "s606",
+ "cards": {
+  "10": {
+   "kind": "REAL PHOTO",
+   "name": "THE GIANT CHEESE",
+   "place": "Another giant cheese: Ingersoll, Canada, 1866",
+   "photo": "card10.jpg",
+   "maker": "Unknown, Library and Archives Canada",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:\u201cMammoth_Cheese,\u201d_a_very_large_wheel_of_cheese_made_in_Ingersoll,_Ontario_(39311929014).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "9c7b991dba08881bf34a89426cfd64ba8331514cc4d9c018754e8cb9900eab27"
+  },
+  "9": {
+   "kind": "OLD PRINT",
+   "name": "THE FAIR ON THE RIVER",
+   "place": "The frost fair in London, February 1814",
+   "photo": "card9.jpg",
+   "maker": "Luke Clennell",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Frost_Fair_of_1814_by_Luke_Clenell.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.4,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "443c6fc7b565c915f882653fd8cf37879ee8d276c026aeae811edbcf6392a80b"
+  },
+  "8": {
+   "kind": "REAL PHOTO",
+   "name": "EMUS IN THE WHEAT",
+   "place": "Example photo: emus in Victoria, Australia",
+   "photo": "card8.jpg",
+   "maker": "John Manger, CSIRO",
+   "licence": "CC BY 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_10326_Emus.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "41011d3e97e5bb07f022af64ce26c3dba8384d274c132b6aab04cf31947e8436"
+  },
+  "7": {
+   "kind": "REAL PHOTO",
+   "name": "THE LOST PATENTS",
+   "place": "Example: a later patent model, from 1872",
+   "photo": "card7.jpg",
+   "maker": "Missouri Historical Society",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Patent_Model_Steam-Boiler_Furnace_Patented_By_Michael_A._Foster_-_DPLA_-_36129af1e22ff96a1c4ce6f689592ce1_(page_2).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.42,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "70770d72f39d50d1ad3b9e2147651199973e0a2c195496a83d76c91a17632afd"
+  },
+  "6": {
+   "kind": "REAL PHOTO",
+   "name": "THE YEAR WITHOUT A SUMMER",
+   "place": "Mount Tambora, Indonesia, in 2011",
+   "photo": "card6.jpg",
+   "maker": "Jialiang Gao",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Caldera_Mt_Tambora_Sumbawa_Indonesia.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "415e261c65ea2d4ca66491c8330513abdd9ea168a8b128506c3c811b74470a5f"
+  },
+  "5": {
+   "kind": "REAL PHOTO",
+   "name": "THE LITTERING FINE",
+   "place": "Skylab above the Earth, 1974",
+   "photo": "card5.jpg",
+   "maker": "NASA",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Skylab_(SL-4).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "0151c7a0c432c7f7d44b977d6e4349c3c400f247726645e74ee914bc240969ce"
+  },
+  "4": {
+   "kind": "REAL PHOTO",
+   "name": "THE MISSING MONA LISA",
+   "place": "The empty place in the Louvre, 1911",
+   "photo": "card4.jpg",
+   "maker": "Unknown",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Mona_Lisa_stolen-1911.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.42,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "563e34531061c72189c2b9260c867adac6afd51793e781a4b7151145db7f84ca"
+  },
+  "3": {
+   "kind": "REAL PHOTO",
+   "name": "THE MOLASSES FLOOD",
+   "place": "Boston, January 1919",
+   "photo": "card3.jpg",
+   "maker": "Boston Public Library",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:BostonMolassesDisaster.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.45,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "c1c3201b26319ff96d38b0490bd8d42b4590fb0b88ca1e086991881e3629b0b8"
+  },
+  "2": {
+   "kind": "REAL PHOTO",
+   "name": "THE PIG AND THE BORDER",
+   "place": "The English camp on San Juan Island, in 2003",
+   "photo": "card2.jpg",
+   "maker": "Chris Light",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:San_Juan_Island_NHP_Eng_Camp.JPG",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "218139fd50d0ce13e1dcec86bdd9bc97348ea48b3fc33c207e7f900d995801fd"
+  },
+  "1": {
+   "kind": "OLD DRAWING",
+   "name": "THE TELEGRAPH AND THE SUN",
+   "place": "Carrington\u2019s own drawing of the sun, 1859",
+   "photo": "card1.jpg",
+   "maker": "Richard Carrington",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Carrington_Richard_drawing_of_1859_sunspots.jpeg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "8b0830b20fe8bf32ae2a296640873d009ba5503f2760959cb3fee2e207cac9a3"
+  }
+ }
+}

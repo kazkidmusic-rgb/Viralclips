@@ -1,0 +1,155 @@
+{
+ "video": "s595",
+ "cards": {
+  "10": {
+   "name": "TENAYA CANYON",
+   "place": "The canyon around 1914",
+   "photo": "card10.jpg",
+   "maker": "A. C. Pillsbury",
+   "licence": "public domain in the US",
+   "source": "https://commons.wikimedia.org/wiki/File:TenayaCanyon.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.4,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "fb438bbfaabeed360da67629fb79e2cd508c764308a66954401abc07f601f8a4"
+  },
+  "9": {
+   "name": "LOWER ECHO CANYON",
+   "place": "Echo Canyon, not the exact spot",
+   "photo": "card9.jpg",
+   "maker": "brewbooks",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Echo_Canyon_-_Flickr_-_brewbooks.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "88000504c7e935e05c0d3e7619b67efd141f1256aca4bcfa894ed3640dd0dfaa"
+  },
+  "8": {
+   "name": "BIG BEND",
+   "place": "The park from space",
+   "photo": "card8.jpg",
+   "maker": "Jesse Allen, Robert Simmon / NASA",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Big_Bend_National_Park.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.55,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "2efd64b6576a1f9754e006a54db55b6d448e89c81443b50bf696d37f114fef5d"
+  },
+  "7": {
+   "name": "JOSHUA TREE",
+   "place": "The park, not the rescue site",
+   "photo": "card7.jpg",
+   "maker": "Marcus Winter",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Joshua_Tree_National_Park_(CA).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "4cbb47a1982ae0c97772511608a2dfdebe08321c1c6dcb7a6dafcdba6d431aed"
+  },
+  "6": {
+   "name": "MOUNT RAINIER",
+   "place": "The mountain in better weather",
+   "photo": "card6.jpg",
+   "maker": "Murali Dhanakoti",
+   "licence": "CC BY 2.5",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Rainier_National_Park.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.35,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "6dcd5fd65a5b25467b204c70a049c8462c142f31f9f9e49b220e8149d532c0e6"
+  },
+  "5": {
+   "name": "SOL DUC",
+   "place": "The river, not the rescue site",
+   "photo": "card5.jpg",
+   "maker": "Niagara66",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Olympic_National_Park,_Sol_Duc_River.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "cd88402df314452619e0c9da9350b5184b103b2c9292fe0e1114059151f3772a"
+  },
+  "4": {
+   "name": "SEVEN STREAM",
+   "place": "Same park: Seven Lakes Basin",
+   "photo": "card4.jpg",
+   "maker": "Jason Pratt",
+   "licence": "CC BY 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Seven_Lakes_Basin.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "917ce0f4d821cd1ba94505ed16ae38ef2fc1249369771ce4bfdac0b7f4d2c8af"
+  },
+  "3": {
+   "name": "DENALI",
+   "place": "The mountain",
+   "photo": "card3.jpg",
+   "maker": "Radu Vasilescu",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mount_Denali.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "566d2d8221d3269bfa7efada8ad27cf226477e2f9223bd14dac83d4b669c5be9"
+  },
+  "2": {
+   "name": "DOUGLAS MAWSON",
+   "place": "Douglas Mawson in 1914",
+   "photo": "card2.jpg",
+   "maker": "J. Thompson",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Douglas_Mawson_1914_1.jpeg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": true
+   },
+   "sha256": "56c0273ab9fa80c2e0d5e161db52791b8c90c1db374c5d291f29993140bed2db"
+  },
+  "1": {
+   "name": "ELEPHANT ISLAND",
+   "place": "The real group, 24 April 1916",
+   "photo": "card1.jpg",
+   "maker": "Frank Hurley",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:AllSafeAllWell.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.6,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "2696c8832ac52c8df72f91bea5709f1d9773b5c8aa80097a62ee26b0b3290713"
+  }
+ }
+}

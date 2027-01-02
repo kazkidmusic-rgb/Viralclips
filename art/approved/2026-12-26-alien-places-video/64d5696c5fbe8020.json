@@ -1,0 +1,53 @@
+{
+ "v": 1,
+ "folder": "2026-12-26-alien-places-video",
+ "key": "64d5696c5fbe8020",
+ "approved": {
+  "key": "64d5696c5fbe8020",
+  "yes": "8101620892",
+  "at": "2026-12-26T19:40:19Z",
+  "by": "kazkidmusic-rgb"
+ },
+ "versions": [],
+ "text": "**Top 10 Flipbook, video 1: make the full video \"10 Real Places That Look Like Another Planet\"**\n\n**Project:** Youtube longform content\n**Feature:** Youtube\n**Size:** L\n\n**Story:** As a Top10Flipbook creator, I want the approved script turned into a finished video of 10 to 12 minutes in our flat cartoon style, so that I can put it on YouTube as the first episode.\n\n**How it would go**\n\n1. ChatGPT Work collects one real photo per place that we are allowed to use.\n2. I make the opening and number 10 first, about a minute and a half, with voice, music and sound. You check it.\n3. After your yes I make the other nine places in the same way and deliver the whole video.\n\n**Acceptance criteria**\n\n1. The video lasts 10 to 12 minutes, is landscape and follows the approved script and the ranking from 10 to 1.\n2. It has the flat cartoon style of the approved 30-second test. It really moves: no still pictures that only slide or zoom.\n3. The same explorer travels to all ten places and does something there that fits the story, such as climbing past a stone tower or wading through a lagoon.\n4. Every place has at least three clearly different shots, and one of them shows how the place came to be.\n5. Movement looks natural: hair, clothes and water move, while a backpack stays firmly on the back and feet don't slide.\n6. Every new number starts with a page that turns, the number, the name of the place and a real photo. The photo is marked as real, and its maker is credited. If no usable photo is found for a place, I say so before the final delivery instead of using one without permission.\n7. The Top 10 Flipbook logo is redrawn cleanly from the thumbnail and is small in a corner. Neon light is used only for a few special moments.\n8. The calm male voice from the test reads the script, and place names are pronounced as well as possible. Music and sound effects fit each place and never drown out the voice.\n9. The delivery includes the video, English subtitles, a title, a description with sources and photo credits, and the thumbnail in the same cartoon style with a bigger explorer.\n10. Nothing is put online. You do that yourself.\n\n**Tasks**\n\n- T1 · ChatGPT: Work: put one real, free-to-use photo per place in the delivery folder, with maker, licence and link\n- T2 · Claude: make the opening and number 10 as a sample for you to check\n- T3 · Claude: make the other nine places and the ending\n- T4 · Claude: finish the voice, sound, subtitles, thumbnail and description, and check the whole video\n\nThis is a draft: we start once it has your approval.\n\n### Details for developers\n\n- Follows S-578: [script](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/narration.md), [shot plan](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/shot-plan.md), [research](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/research.md), [thumbnail](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/thumbnail-v1.jpg). The approved script text is not rewritten; spelling hints for the voice may differ from it.\n- Style and code base: S-577 version 4, `work/youtube-longform-content-3/2026-12-26-youtube-video/source/v4/`\n- Why T1 is for Work: photo sites such as Wikimedia Commons, NASA and USGS can't be reached from Claude's workspace. Files go in `photos/` in the delivery folder, at least 1920 pixels wide where possible, with a `credits.md`. Only public domain, CC0, CC BY or CC BY-SA.\n- T2 doesn't have to wait for T1: the photo for number 10 can be added later.\n- Delivery folder: `work/youtube-longform-content-3/2026-12-26-alien-places-video/` on the branch `Video`, with a `notes.md`. 1920 × 1080, 24 fps.",
+ "parts": {
+  "title": "Top 10 Flipbook, video 1: make the full video \"10 Real Places That Look Like Another Planet\"",
+  "story": "As a Top10Flipbook creator, I want the approved script turned into a finished video of 10 to 12 minutes in our flat cartoon style, so that I can put it on YouTube as the first episode.",
+  "criteria": [],
+  "modules": [],
+  "outside": false,
+  "main": false,
+  "rest": [
+   "**Project:** Youtube longform content",
+   "**Feature:** Youtube",
+   "**Size:** L",
+   "**How it would go**",
+   "1. ChatGPT Work collects one real photo per place that we are allowed to use.",
+   "2. I make the opening and number 10 first, about a minute and a half, with voice, music and sound. You check it.",
+   "3. After your yes I make the other nine places in the same way and deliver the whole video.",
+   "**Acceptance criteria**",
+   "1. The video lasts 10 to 12 minutes, is landscape and follows the approved script and the ranking from 10 to 1.",
+   "2. It has the flat cartoon style of the approved 30-second test. It really moves: no still pictures that only slide or zoom.",
+   "3. The same explorer travels to all ten places and does something there that fits the story, such as climbing past a stone tower or wading through a lagoon.",
+   "4. Every place has at least three clearly different shots, and one of them shows how the place came to be.",
+   "5. Movement looks natural: hair, clothes and water move, while a backpack stays firmly on the back and feet don't slide.",
+   "6. Every new number starts with a page that turns, the number, the name of the place and a real photo. The photo is marked as real, and its maker is credited. If no usable photo is found for a place, I say so before the final delivery instead of using one without permission.",
+   "7. The Top 10 Flipbook logo is redrawn cleanly from the thumbnail and is small in a corner. Neon light is used only for a few special moments.",
+   "8. The calm male voice from the test reads the script, and place names are pronounced as well as possible. Music and sound effects fit each place and never drown out the voice.",
+   "9. The delivery includes the video, English subtitles, a title, a description with sources and photo credits, and the thumbnail in the same cartoon style with a bigger explorer.",
+   "10. Nothing is put online. You do that yourself.",
+   "**Tasks**",
+   "- T1 · ChatGPT: Work: put one real, free-to-use photo per place in the delivery folder, with maker, licence and link",
+   "- T2 · Claude: make the opening and number 10 as a sample for you to check",
+   "- T3 · Claude: make the other nine places and the ending",
+   "- T4 · Claude: finish the voice, sound, subtitles, thumbnail and description, and check the whole video",
+   "This is a draft: we start once it has your approval.",
+   "### Details for developers",
+   "- Follows S-578: [script](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/narration.md), [shot plan](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/shot-plan.md), [research](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/research.md), [thumbnail](https://github.com/kazkidmusic-rgb/Viralclips/blob/Video/work/youtube-longform-content-3/2026-12-26-top10flipbook-alien-places/thumbnail-v1.jpg). The approved script text is not rewritten; spelling hints for the voice may differ from it.",
+   "- Style and code base: S-577 version 4, `work/youtube-longform-content-3/2026-12-26-youtube-video/source/v4/`",
+   "- Why T1 is for Work: photo sites such as Wikimedia Commons, NASA and USGS can't be reached from Claude's workspace. Files go in `photos/` in the delivery folder, at least 1920 pixels wide where possible, with a `credits.md`. Only public domain, CC0, CC BY or CC BY-SA.",
+   "- T2 doesn't have to wait for T1: the photo for number 10 can be added later.",
+   "- Delivery folder: `work/youtube-longform-content-3/2026-12-26-alien-places-video/` on the branch `Video`, with a `notes.md`. 1920 × 1080, 24 fps."
+  ]
+ }
+}

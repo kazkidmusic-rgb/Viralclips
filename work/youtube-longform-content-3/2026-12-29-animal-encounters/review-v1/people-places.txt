@@ -1,0 +1,93 @@
+help0 role01 h2 (840, 1006) -> (840, 1006) biggest step in 0.125 s: 0 | first
+help0 role02 h1 (440, 1000) -> (534, 1000) biggest step in 0.125 s: 13 | first
+-- card10
+move10 role03 mv1 (1188, 806) -> (1264, 806) biggest step in 0.125 s: 7 | first
+heter10 role04 he1 (1317, 1016) -> (1051, 1016) biggest step in 0.125 s: 29 | first
+noroad10 role04 nr2 (1500, 1010) -> (1500, 1010) biggest step in 0.125 s: 0 | join 455 px
+war10 role04 wa1 (275, 1010) -> (680, 1010) biggest step in 0.125 s: 26 | join 1225 px
+willow10 role04 wi1 (1390, 1000) -> (1390, 1000) biggest step in 0.125 s: 0 | join 720 px
+test10 role04 te1 (430, 1000) -> (430, 1000) biggest step in 0.125 s: 0 | first
+-- card9
+inky9 role05 in1 (1400, 1010) -> (1400, 1010) biggest step in 0.125 s: 0 | first
+gone9 role05 go1 (1400, 1010) -> (1400, 1010) biggest step in 0.125 s: 0 | join 0 px
+trail9 role06 tr1 (940, 830) -> (940, 830) biggest step in 0.125 s: 0 | first
+squeeze9 role07 sq1 (1540, 750) -> (1540, 750) biggest step in 0.125 s: 0 | first
+second9 role05 se2 (280, 1010) -> (280, 1010) biggest step in 0.125 s: 0 | first
+second9 role06 se1 (1400, 1010) -> (1400, 1010) biggest step in 0.125 s: 0 | first
+-- card8
+beach8 role08 be1 (330, 812) -> (330, 812) biggest step in 0.125 s: 0 | first
+zoo8 role09 zo1 (430, 1030) -> (430, 1030) biggest step in 0.125 s: 0 | first
+zoo8 role10 zo2 (1500, 1030) -> (1500, 1030) biggest step in 0.125 s: 0 | first
+ride8 role09 ri1 (460, 1016) -> (460, 1016) biggest step in 0.125 s: 0 | join 44 px
+crew8 role11 cr2 (1420, 1030) -> (1420, 1030) biggest step in 0.125 s: 0 | first
+crew8 role12 cr1 (500, 1030) -> (500, 1030) biggest step in 0.125 s: 0 | first
+slide8a role11 sl2 (250, 616) -> (250, 616) biggest step in 0.125 s: 0 | first
+slide8a role12 sl1 (470, 616) -> (470, 616) biggest step in 0.125 s: 0 | first
+down8 role11 dn2 (250, 616) -> (250, 616) biggest step in 0.125 s: 0 | join 0 px
+down8 role12 dn1 (470, 616) -> (470, 616) biggest step in 0.125 s: 0 | join 0 px
+-- card7
+follow7 role13 fo1 (430, 1010) -> (430, 1010) biggest step in 0.125 s: 0 | first
+follow7 role14 fo2 (760, 1040) -> (760, 1040) biggest step in 0.125 s: 0 | first
+prove7 role13 pr1 (330, 1010) -> (330, 1010) biggest step in 0.125 s: 0 | first
+prove7 role14 pr2 (1590, 1020) -> (1590, 1020) biggest step in 0.125 s: 0 | first
+first7 role13 fi1 (1240, 1050) -> (1240, 1050) biggest step in 0.125 s: 0 | join 950 px
+-- card6
+-- card5
+edin5 role15 gu2 (672, 1010) -> (1373, 1010) biggest step in 0.125 s: 19 | first
+edin5 role15 gu1 (402, 1010) -> (1103, 1010) biggest step in 0.125 s: 19 | first
+edin5 role15 gu3 (942, 1010) -> (1643, 1010) biggest step in 0.125 s: 19 | first
+edin5 role15 gu0 (132, 1010) -> (833, 1010) biggest step in 0.125 s: 19 | first
+edin5 role16 of1 (-100, 1050) -> (417, 1050) biggest step in 0.125 s: 32 | first
+notice5 role16 of2 (417, 1050) -> (417, 1050) biggest step in 0.125 s: 0 | join 0 px
+adopt5 role05 zk5 (1560, 1050) -> (1560, 1050) biggest step in 0.125 s: 0 | first
+adopt5 role16 of3 (480, 1050) -> (480, 1050) biggest step in 0.125 s: 0 | join 63 px
+-- card4
+catch4 role17 ca2 (420, 1010) -> (420, 1010) biggest step in 0.125 s: 0 | first
+catch4 role18 ca1 (760, 1020) -> (760, 1020) biggest step in 0.125 s: 0 | first
+walk4a role18 wa (162, 1020) -> (852, 1020) biggest step in 0.125 s: 25 | first
+scold4 role18 sc1 (864, 1020) -> (1065, 1020) biggest step in 0.125 s: 9 | join 12 px
+scold4 role19 sc2 (1968, 1020) -> (1366, 1020) biggest step in 0.125 s: 27 | first
+others4 role18 ot (372, 1020) -> (866, 1020) biggest step in 0.125 s: 18 | join 693 px
+young4 role18 yo1 (1850, 1000) -> (1548, 1000) biggest step in 0.125 s: 16 | join 1004 px
+young4 role18 yo2 (70, 1000) -> (447, 1000) biggest step in 0.125 s: 9999 | join 816 px
+never4 role18 ne (1648, 1020) -> (1030, 1020) biggest step in 0.125 s: 23 | first
+-- card3
+visit3 role20 ('fm2', True) (730, 750) -> (730, 748) biggest step in 0.125 s: 1 | first
+visit3 role21 ('fm1', True) (470, 750) -> (470, 748) biggest step in 0.125 s: 1 | first
+beluga3 role20 ('fm2', True) (730, 750) -> (730, 748) biggest step in 0.125 s: 1 | join 2 px
+beluga3 role21 ('fm1', True) (470, 750) -> (470, 748) biggest step in 0.125 s: 1 | join 2 px
+coast3 role08 hs1 (470, 802) -> (470, 802) biggest step in 0.125 s: 9999 | first
+-- card2
+ant2 role22 pn1 (900, 820) -> (900, 819) biggest step in 0.125 s: 1 | first
+-- card1
+monday1 role02 mo1 (620, 1030) -> (620, 1030) biggest step in 0.125 s: 0 | first
+expect1 role02 ex1 (740, 1000) -> (740, 1000) biggest step in 0.125 s: 0 | join 150 px
+plank1 role01 pl1 (470, 985) -> (470, 985) biggest step in 0.125 s: 0 | first
+plank1 role23 pl2 (1010, 985) -> (1010, 985) biggest step in 0.125 s: 0 | first
+top1 role01 tp2 (900, 1008) -> (900, 1008) biggest step in 0.125 s: 0 | first
+top1 role02 tp0 (380, 1000) -> (380, 1000) biggest step in 0.125 s: 0 | first
+top1 role08 tp1 (640, 1004) -> (640, 1004) biggest step in 0.125 s: 0 | first
+-- outro
+role01 ('E0903A', '3E4A66', '4A3226', 'E9B592', 'F4D24E')
+role02 ('8AA0C4', '4A5470', '4A3226', 'E9B592', '3A3446')
+role03 ('8A6A4A', '4A4650', '4A3226', 'E9B592', '3A3446')
+role04 ('7A8A5A', '5E5A44', '6A5A4A', 'F0BFA0', '6A5E44')
+role05 ('4E8A9A', '3A4656', '8A5636', 'F0BFA0', '3A3446')
+role06 ('3E7A8A', '3A4656', '4A3226', 'E9B592', '3A3446')
+role07 ('2E6474', '34404E', '8A8078', 'F0BFA0', '3A3446')
+role08 ('C27A6A', '4A4A5E', '7A4A32', 'F0BFA0', '3A3446')
+role09 ('5E9A7A', '3E5A5E', '7A4A32', 'F0BFA0', '3A3446')
+role10 ('5E9A7A', '3E5A5E', '2B1D2E', '8A5636', '3A3446')
+role11 ('D9803E', '3A4656', '6B4A34', 'F0BFA0', '8A3E3A')
+role12 ('D9803E', '3A4656', '4A3226', 'E9B592', '3A4A5E')
+role13 ('B5A06A', '6A5E44', '2B1D2E', '8A5636', '8A7A4E')
+role14 ('8A9A6A', '5E5A44', '8A5636', 'F0BFA0', '3A3446')
+role15 ('23304E', '2A3250', '5A4030', 'F0BFA0', '1E2436')
+role16 ('2E3E5E', '2A3250', 'C9A24B', 'F2C9A8', '2E3E5E')
+role17 ('B5803E', '4A4A5E', '7A4A32', 'F0BFA0', '3A3446')
+role18 ('6E7F9A', '3E4660', '4A3226', 'E9B592', '3A3446')
+role19 ('5E8A7A', '3E4A5A', '2B1D2E', '8A5636', '3A3446')
+role20 ('3E6A8A', '2E4A64', '8A5636', 'F0BFA0', '8A3E3A')
+role21 ('E0A03A', 'D98A2E', '4A3226', 'E9B592', '2E4458')
+role22 ('D98A2E', '2E3A5E', '4A3226', 'E9B592', '3A4A5E')
+role23 ('E0903A', '3E4A66', '2B1D2E', '8A5636', 'F4D24E')

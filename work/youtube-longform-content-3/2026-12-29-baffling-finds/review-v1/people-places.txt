@@ -1,0 +1,84 @@
+gold0 role01 ct1 (300, 1030) -> (300, 1030) biggest step in 0.125 s: 9999 | first
+gold0 role02 ct2 (1740, 1030) -> (1740, 1030) biggest step in 0.125 s: 9999 | first
+wait0 role03 wt1 (250, 1030) -> (250, 1030) biggest step in 0.125 s: 0 | first
+-- card10
+beach10 role04 be1 (311, 980) -> (748, 980) biggest step in 0.125 s: 15 | first
+years10 role04 yr0a (560, 985) -> (-1060, 985) biggest step in 0.125 s: 660 | first
+years10 role04 yr2b (3250, 1000) -> (-290, 1000) biggest step in 0.125 s: 660 | first
+years10 role05 yr3a (2480, 985) -> (560, 985) biggest step in 0.125 s: 660 | first
+years10 role05 yr1b (3250, 1000) -> (-290, 1000) biggest step in 0.125 s: 660 | first
+years10 role06 yr3b (3250, 1000) -> (1330, 1000) biggest step in 0.125 s: 660 | first
+years10 role07 yr2a (2480, 985) -> (-1060, 985) biggest step in 0.125 s: 660 | first
+years10 role08 yr0b (1330, 1000) -> (-290, 1000) biggest step in 0.125 s: 660 | first
+years10 role08 yr1a (2480, 985) -> (-1060, 985) biggest step in 0.125 s: 660 | first
+farmer10 role05 fa3 (1540, 1025) -> (1540, 1025) biggest step in 0.125 s: 0 | first
+farmer10 role08 fa2 (1250, 1010) -> (1250, 1010) biggest step in 0.125 s: 0 | first
+farmer10 role09 fa1 (193, 1010) -> (702, 1010) biggest step in 0.125 s: 25 | first
+storm10 role06 st2 (71, 1030) -> (287, 1030) biggest step in 0.125 s: 9999 | first
+storm10 role07 st1 (261, 1000) -> (477, 1000) biggest step in 0.125 s: 9999 | first
+way10 role05 wy0 (-139, 968) -> (125, 968) biggest step in 0.125 s: 19 | first
+way10 role08 re1 (342, 1010) -> (460, 1010) biggest step in 0.125 s: 9999 | first
+way10 role08 wy1 (71, 968) -> (335, 968) biggest step in 0.125 s: 19 | first
+way10 role09 wy2 (341, 968) -> (605, 968) biggest step in 0.125 s: 19 | first
+empty10 role08 em1 (460, 1010) -> (460, 1010) biggest step in 0.125 s: 0 | join 0 px
+memory10 role09 me1 (560, 1020) -> (560, 1020) biggest step in 0.125 s: 0 | first
+-- card9
+hall9 role10 ha1 (183, 1010) -> (947, 1010) biggest step in 0.125 s: 20 | first
+label9 role11 lb1 (2013, 823) -> (1444, 823) biggest step in 0.125 s: 232 | first
+clue9 role10 cl1 (420, 1020) -> (420, 1020) biggest step in 0.125 s: 0 | first
+clue9 role11 cl3 (-167, 1010) -> (469, 1010) biggest step in 0.125 s: 30 | join 1798 px
+clue9 role12 cl2 (1510, 1020) -> (1510, 1020) biggest step in 0.125 s: 0 | first
+open9 role10 op1 (573, 1010) -> (827, 1010) biggest step in 0.125 s: 28 | first
+-- card8
+drive8 role13 dr2 (72, 1010) -> (651, 1010) biggest step in 0.125 s: 20 | first
+drive8 role14 dr1 (312, 985) -> (891, 985) biggest step in 0.125 s: 21 | first
+comp8 role02 co1 (350, 1020) -> (350, 1020) biggest step in 0.125 s: 0 | first
+-- card7
+chim7 role15 ch1 (342, 1000) -> (836, 1000) biggest step in 0.125 s: 26 | first
+gchq7 role16 gc3 (1760, 1040) -> (1760, 1040) biggest step in 0.125 s: 0 | first
+gchq7 role17 gc1 (133, 1020) -> (387, 1020) biggest step in 0.125 s: 28 | first
+gchq7 role18 gc2 (1540, 1020) -> (1540, 1020) biggest step in 0.125 s: 0 | first
+code7 role16 co7 (163, 1030) -> (421, 1030) biggest step in 0.125 s: 29 | join 1607 px
+-- card6
+six6 role19 sx1 (258, 1010) -> (425, 1010) biggest step in 0.125 s: 17 | first
+team6 role19 te2 (-33, 1015) -> (446, 1015) biggest step in 0.125 s: 12 | join 463 px
+team6 role20 te0 (337, 985) -> (816, 985) biggest step in 0.125 s: 12 | first
+team6 role21 te1 (157, 1000) -> (636, 1000) biggest step in 0.125 s: 12 | first
+dull6 role20 du2 (300, 1015) -> (300, 1015) biggest step in 0.125 s: 0 | first
+dull6 role21 du1 (520, 1000) -> (520, 1000) biggest step in 0.125 s: 0 | first
+lab6_ role03 l61 (290, 1025) -> (290, 1025) biggest step in 0.125 s: 0 | first
+-- card5
+hall5 role22 hl2 (1560, 1020) -> (1560, 1020) biggest step in 0.125 s: 0 | first
+hall5 role23 hl1 (130, 1020) -> (429, 1020) biggest step in 0.125 s: 19 | first
+varn5 role24 va1 (658, 1035) -> (787, 1035) biggest step in 0.125 s: 28 | first
+scan5 role24 sn1 (310, 1030) -> (310, 1030) biggest step in 0.125 s: 0 | first
+scan5 role25 sn2 (1790, 1040) -> (1790, 1040) biggest step in 0.125 s: 0 | first
+why5 role24 wy5 (280, 1020) -> (380, 1020) biggest step in 0.125 s: 19 | first
+-- card4
+hill4 role26 hi2 (52, 1015) -> (979, 1015) biggest step in 0.125 s: 21 | first
+hill4 role27 hi1 (262, 990) -> (1189, 990) biggest step in 0.125 s: 22 | first
+eight4 role26 ei1 (170, 1020) -> (170, 1020) biggest step in 0.125 s: 0 | first
+value4 role28 va4 (360, 1020) -> (360, 1020) biggest step in 0.125 s: 0 | first
+night4 role29 ni4 (830, 1000) -> (830, 1000) biggest step in 0.125 s: 0 | first
+-- card3
+exam3 role30 ex3 (350, 1020) -> (350, 1020) biggest step in 0.125 s: 0 | first
+-- card2
+woods2 role31 wo2 (212, 985) -> (953, 985) biggest step in 0.125 s: 21 | first
+cham2_ role31 cm2 (620, 860) -> (620, 860) biggest step in 0.125 s: 0 | join 458 px
+police2 role31 po1 (500, 985) -> (500, 985) biggest step in 0.125 s: 0 | join 245 px
+police2 role32 po2 (1420, 990) -> (1420, 990) biggest step in 0.125 s: 0 | first
+press2 role22 pq1 (1680, 1034) -> (1680, 1034) biggest step in 0.125 s: 0 | first
+press2 role23 pq0 (1400, 1034) -> (1400, 1034) biggest step in 0.125 s: 0 | first
+press2 role32 pr2 (720, 1000) -> (720, 1000) biggest step in 0.125 s: 0 | join 710 px
+days2 role31 da2 (330, 1020) -> (330, 1020) biggest step in 0.125 s: 0 | first
+days2 role33 db1 (1450, 1030) -> (1450, 1030) biggest step in 0.125 s: 9999 | first
+days2 role33 db0 (1190, 1030) -> (1190, 1030) biggest step in 0.125 s: 9999 | first
+check2 role32 ch2 (360, 1020) -> (360, 1020) biggest step in 0.125 s: 0 | first
+hang2 role34 hg2 (1010, 860) -> (1010, 860) biggest step in 0.125 s: 9999 | first
+hang2 role34 hg1 (800, 860) -> (800, 860) biggest step in 0.125 s: 9999 | first
+-- card1
+view1 role01 vi1 (300, 1030) -> (300, 1030) biggest step in 0.125 s: 0 | first
+view1 role02 vi2 (1740, 1030) -> (1740, 1030) biggest step in 0.125 s: 0 | first
+dna1 role02 dn1 (330, 1030) -> (330, 1030) biggest step in 0.125 s: 0 | first
+whole1 role03 wh1 (420, 1030) -> (420, 1030) biggest step in 0.125 s: 0 | first
+-- outro

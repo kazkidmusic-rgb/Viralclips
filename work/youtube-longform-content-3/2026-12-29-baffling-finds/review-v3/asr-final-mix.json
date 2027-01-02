@@ -1,0 +1,1085 @@
+[
+ {
+  "sentence": 0,
+  "start": 3.87,
+  "end": 9.55,
+  "ratio": 1.0,
+  "script": "A robot is moving along the bottom of the sea near Alaska, and its camera stops at a rock.",
+  "heard": "A robot is moving along the bottom of the sea near Alaska and its camera stops at a rock.",
+  "differences": []
+ },
+ {
+  "sentence": 1,
+  "start": 10.4,
+  "end": 15.18,
+  "ratio": 1.0,
+  "script": "Something golden is stuck to it, and nobody watching can say what it is.",
+  "heard": "Something golden is stuck to it, and nobody watching can say what it is.",
+  "differences": []
+ },
+ {
+  "sentence": 2,
+  "start": 16.11,
+  "end": 19.68,
+  "ratio": 1.0,
+  "script": "It would take more than two and a half years before there was an answer.",
+  "heard": "It would take more than two and a half years before there was an answer.",
+  "differences": []
+ },
+ {
+  "sentence": 3,
+  "start": 20.61,
+  "end": 24.97,
+  "ratio": 1.0,
+  "script": "And that's just one of ten real finds that somebody had to explain.",
+  "heard": "And that's just one of ten real finds that somebody had to explain.",
+  "differences": []
+ },
+ {
+  "sentence": 4,
+  "start": 25.75,
+  "end": 28.93,
+  "ratio": 1.0,
+  "script": "The first one is a telephone, and it looks like a cat.",
+  "heard": "The first one is a telephone, and it looks like a cat.",
+  "differences": []
+ },
+ {
+  "sentence": 5,
+  "start": 32.9,
+  "end": 40.27,
+  "ratio": 1.0,
+  "script": "In the 1980s, bright orange pieces of plastic began washing up on the beaches of Brittany, in France.",
+  "heard": "In the 1980s, bright orange pieces of plastic began washing up on the beaches of Brittany in France.",
+  "differences": []
+ },
+ {
+  "sentence": 6,
+  "start": 40.93,
+  "end": 44.58,
+  "ratio": 1.0,
+  "script": "They belonged to telephones, and every one of them was Garfield.",
+  "heard": "They belonged to telephones, and every one of them was Garfield.",
+  "differences": []
+ },
+ {
+  "sentence": 7,
+  "start": 45.45,
+  "end": 51.25,
+  "ratio": 1.0,
+  "script": "Volunteers cleaned the beaches year after year, and year after year, there was more of him.",
+  "heard": "Volunteers cleaned the beaches year after year, and year after year, there was more of him.",
+  "differences": []
+ },
+ {
+  "sentence": 8,
+  "start": 52.57,
+  "end": 57.62,
+  "ratio": 1.0,
+  "script": "They suspected a container that had been lost at sea, but nobody knew where to look.",
+  "heard": "They suspected a container that had been lost at sea, but nobody knew where to look.",
+  "differences": []
+ },
+ {
+  "sentence": 9,
+  "start": 58.55,
+  "end": 63.35,
+  "ratio": 0.909,
+  "script": "Then, in 2019, a farmer named René Morvan helped them out.",
+  "heard": "Then, in 2019, a farmer named Renee Morvan helped them out.",
+  "differences": [
+   [
+    "replace",
+    "ren",
+    "renee"
+   ]
+  ]
+ },
+ {
+  "sentence": 10,
+  "start": 64.13,
+  "end": 70.68,
+  "ratio": 0.9,
+  "script": "He remembered a storm in the early eighties, and a cave where he and his brother had seen those phones.",
+  "heard": "He remembered a storm in the early 80s, and a cave where he and his brother had seen those foams.",
+  "differences": [
+   [
+    "replace",
+    "eighties",
+    "80s"
+   ],
+   [
+    "replace",
+    "phones",
+    "foams"
+   ]
+  ]
+ },
+ {
+  "sentence": 11,
+  "start": 72.25,
+  "end": 77.27,
+  "ratio": 1.0,
+  "script": "He showed the volunteers the way, and there, they found what was left of a container.",
+  "heard": "He showed the volunteers the way, and there, they found what was left of a container.",
+  "differences": []
+ },
+ {
+  "sentence": 12,
+  "start": 78.07,
+  "end": 78.84,
+  "ratio": 1.0,
+  "script": "It was empty.",
+  "heard": "It was empty.",
+  "differences": []
+ },
+ {
+  "sentence": 13,
+  "start": 79.89,
+  "end": 83.75,
+  "ratio": 1.0,
+  "script": "The phones had already left, and the name of the ship is still missing.",
+  "heard": "The phones had already left and the name of the ship is still missing.",
+  "differences": []
+ },
+ {
+  "sentence": 14,
+  "start": 84.53,
+  "end": 89.09,
+  "ratio": 0.933,
+  "script": "But the best clue had been in one man's memory for more than thirty years.",
+  "heard": "But the best clue had been in one man's memory for more than 30 years.",
+  "differences": [
+   [
+    "replace",
+    "thirty",
+    "30"
+   ]
+  ]
+ },
+ {
+  "sentence": 15,
+  "start": 93.06,
+  "end": 101.6,
+  "ratio": 1.0,
+  "script": "In the summer of 2021, a researcher named Kumiko Matsui was looking through a cabinet at the Smithsonian museum in Washington.",
+  "heard": "In the summer of 2021, a researcher named Kumiko Matsui was looking through a cabinet at the Smithsonian Museum in Washington.",
+  "differences": []
+ },
+ {
+  "sentence": 16,
+  "start": 102.39,
+  "end": 105.38,
+  "ratio": 1.0,
+  "script": "In one of the drawers was a forgotten fossil tooth.",
+  "heard": "In one of the drawers was a forgotten fossil tooth.",
+  "differences": []
+ },
+ {
+  "sentence": 17,
+  "start": 106.43,
+  "end": 111.49,
+  "ratio": 0.933,
+  "script": "It was about six centimeters long, and it looked like a bundle of small columns.",
+  "heard": "It was about 6 centimeters long, and it looked like a bundle of small columns.",
+  "differences": [
+   [
+    "replace",
+    "six",
+    "6"
+   ]
+  ]
+ },
+ {
+  "sentence": 18,
+  "start": 112.27,
+  "end": 118.72,
+  "ratio": 0.947,
+  "script": "Teeth like that belonged to a desmostylian, an extinct sea mammal that was built a bit like a hippo.",
+  "heard": "teeth like that belonged to a desmostilium, an extinct sea mammal that was built a bit like a hippo.",
+  "differences": [
+   [
+    "replace",
+    "desmostylian",
+    "desmostilium"
+   ]
+  ]
+ },
+ {
+  "sentence": 19,
+  "start": 119.51,
+  "end": 123.7,
+  "ratio": 0.929,
+  "script": "With it were a handwritten label, and an old photograph of a dig site.",
+  "heard": "With it were a handerton label and an old photograph of a dig site.",
+  "differences": [
+   [
+    "replace",
+    "handwritten",
+    "handerton"
+   ]
+  ]
+ },
+ {
+  "sentence": 20,
+  "start": 124.63,
+  "end": 135.63,
+  "ratio": 0.96,
+  "script": "Matsui and her colleague Nicholas Pyenson followed those clues to a layer of rock in California, where a geologist had collected the tooth in 1965.",
+  "heard": "Matsui and her colleague Nicholas Pyeanson followed those clues to a layer of rock in California, where a geologist had collected the tooth in 1965.",
+  "differences": [
+   [
+    "replace",
+    "pyenson",
+    "pyeanson"
+   ]
+  ]
+ },
+ {
+  "sentence": 21,
+  "start": 136.96,
+  "end": 141.47,
+  "ratio": 1.0,
+  "script": "The rock came from a much earlier period than most known fossils of this animal.",
+  "heard": "The rock came from a much earlier period than most known fossils of this animal.",
+  "differences": []
+ },
+ {
+  "sentence": 22,
+  "start": 142.29,
+  "end": 147.27,
+  "ratio": 0.857,
+  "script": "These strange teeth had stayed almost the same for more than fifteen million years.",
+  "heard": "The strange teeth had stayed almost the same for more than 15 million years.",
+  "differences": [
+   [
+    "replace",
+    "these",
+    "the"
+   ],
+   [
+    "replace",
+    "fifteen",
+    "15"
+   ]
+  ]
+ },
+ {
+  "sentence": 23,
+  "start": 148.32,
+  "end": 152.22,
+  "ratio": 1.0,
+  "script": "All of that was in a drawer, waiting for somebody to open it.",
+  "heard": "All of that was in a drawer waiting for somebody to open it.",
+  "differences": []
+ },
+ {
+  "sentence": 24,
+  "start": 156.2,
+  "end": 163.82,
+  "ratio": 0.941,
+  "script": "On February 28, 2021, just before ten in the evening, a fireball crossed the sky over Britain.",
+  "heard": "On February 28, 2021, just before 10 in the evening, a fireball crossed the sky over Britain.",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ]
+  ]
+ },
+ {
+  "sentence": 25,
+  "start": 164.66,
+  "end": 171.42,
+  "ratio": 1.0,
+  "script": "The next morning, in the small town of Winchcombe, a family found dark stones and dust on their driveway.",
+  "heard": "The next morning in the small town of Winchcombe, a family found dark stones and dust on their driveway.",
+  "differences": []
+ },
+ {
+  "sentence": 26,
+  "start": 172.13,
+  "end": 175.97,
+  "ratio": 1.0,
+  "script": "They put on clean gloves, and collected it in a clean pot.",
+  "heard": "They put on clean gloves and collected it in a clean pot.",
+  "differences": []
+ },
+ {
+  "sentence": 27,
+  "start": 177.29,
+  "end": 181.57,
+  "ratio": 1.0,
+  "script": "It turned out to be a rare kind of meteorite, one that's rich in carbon.",
+  "heard": "It turned out to be a rare kind of meteorite, one that's rich in carbon.",
+  "differences": []
+ },
+ {
+  "sentence": 28,
+  "start": 182.31,
+  "end": 188.01,
+  "ratio": 1.0,
+  "script": "Scientists compared it with samples of the driveway, to be sure which part had come from space.",
+  "heard": "Scientists compared it with samples of the driveway to be sure which part had come from space.",
+  "differences": []
+ },
+ {
+  "sentence": 29,
+  "start": 188.81,
+  "end": 191.96,
+  "ratio": 1.0,
+  "script": "And locked inside its minerals, they found water.",
+  "heard": "and locked inside its minerals. They found water.",
+  "differences": []
+ },
+ {
+  "sentence": 30,
+  "start": 193.01,
+  "end": 196.78,
+  "ratio": 1.0,
+  "script": "The chemical signature of that water was close to the water on Earth.",
+  "heard": "The chemical signature of that water was close to the water on Earth.",
+  "differences": []
+ },
+ {
+  "sentence": 31,
+  "start": 197.58,
+  "end": 201.23,
+  "ratio": 1.0,
+  "script": "It's a clue to where our oceans may have come from, but it isn't proof.",
+  "heard": "It's a clue to where our oceans may have come from, but it isn't proof.",
+  "differences": []
+ },
+ {
+  "sentence": 32,
+  "start": 205.2,
+  "end": 211.6,
+  "ratio": 1.0,
+  "script": "David Martin was working on the chimney of his house in Surrey, England, when he found the bones of a pigeon.",
+  "heard": "David Martin was working on the chimney of his house in Surrey, England, when he found the bones of a pigeon.",
+  "differences": []
+ },
+ {
+  "sentence": 33,
+  "start": 212.35,
+  "end": 217.9,
+  "ratio": 1.0,
+  "script": "Attached to one of the legs was a small red capsule, and inside was a message.",
+  "heard": "Attached to one of the legs was a small red capsule and inside was a message.",
+  "differences": []
+ },
+ {
+  "sentence": 34,
+  "start": 218.95,
+  "end": 225.67,
+  "ratio": 1.0,
+  "script": "Britain used pigeons to carry messages in the Second World War, and this one is believed to be from that time.",
+  "heard": "Britain used pigeons to carry messages in the Second World War, and this one is believed to be from that time.",
+  "differences": []
+ },
+ {
+  "sentence": 35,
+  "start": 227.0,
+  "end": 232.14,
+  "ratio": 0.914,
+  "script": "It was written by hand, in twenty-seven groups of five letters, and none of it made sense.",
+  "heard": "It was written by hand in 27 groups of five letters and none of it made sense.",
+  "differences": [
+   [
+    "replace",
+    "twenty seven",
+    "27"
+   ]
+  ]
+ },
+ {
+  "sentence": 36,
+  "start": 233.07,
+  "end": 240.16,
+  "ratio": 1.0,
+  "script": "In November 2012, it was looked at by GCHQ, the British agency that breaks codes for a living.",
+  "heard": "In November 2012, it was looked at by GCHQ, the British agency that breaks codes for a living.",
+  "differences": []
+ },
+ {
+  "sentence": 37,
+  "start": 240.96,
+  "end": 241.81,
+  "ratio": 1.0,
+  "script": "They couldn't read it.",
+  "heard": "They couldn't read it.",
+  "differences": []
+ },
+ {
+  "sentence": 38,
+  "start": 242.99,
+  "end": 249.03,
+  "ratio": 0.923,
+  "script": "The letters were probably made with a codebook, and without the right book, there's almost nothing to work with.",
+  "heard": "The letters were probably made with a code book, and without the right book, there's almost nothing to work with.",
+  "differences": [
+   [
+    "replace",
+    "codebook",
+    "code book"
+   ]
+  ]
+ },
+ {
+  "sentence": 39,
+  "start": 250.35,
+  "end": 251.53,
+  "ratio": 1.0,
+  "script": "The bird had been found.",
+  "heard": "The bird had been found.",
+  "differences": []
+ },
+ {
+  "sentence": 40,
+  "start": 252.59,
+  "end": 254.29,
+  "ratio": 1.0,
+  "script": "The message is still a mystery.",
+  "heard": "The message is still a mystery.",
+  "differences": []
+ },
+ {
+  "sentence": 41,
+  "start": 258.26,
+  "end": 267.05,
+  "ratio": 1.0,
+  "script": "In 1960, some men who worked with cattle came across something enormous, on a lonely beach on the west coast of Tasmania.",
+  "heard": "In 1960, some men who worked with cattle came across something enormous on a lonely beach on the west coast of Tasmania.",
+  "differences": []
+ },
+ {
+  "sentence": 42,
+  "start": 267.85,
+  "end": 272.5,
+  "ratio": 0.933,
+  "script": "It was reportedly about six meters long, and it wasn't clear what it had been.",
+  "heard": "It was reportedly about 6 meters long, and it wasn't clear what it had been.",
+  "differences": [
+   [
+    "replace",
+    "six",
+    "6"
+   ]
+  ]
+ },
+ {
+  "sentence": 43,
+  "start": 273.43,
+  "end": 278.82,
+  "ratio": 1.0,
+  "script": "It took until March 1962 before a team of scientists went to see it.",
+  "heard": "It took until March 1962 before a team of scientists went to see it.",
+  "differences": []
+ },
+ {
+  "sentence": 44,
+  "start": 280.14,
+  "end": 284.46,
+  "ratio": 0.917,
+  "script": "By that time, newspapers in other countries were writing about a monster.",
+  "heard": "By that time, newspapers and other countries were writing about a monster.",
+  "differences": [
+   [
+    "replace",
+    "in",
+    "and"
+   ]
+  ]
+ },
+ {
+  "sentence": 45,
+  "start": 285.21,
+  "end": 288.02,
+  "ratio": 1.0,
+  "script": "The scientists' answer was a lot less exciting.",
+  "heard": "The scientist's answer was a lot less exciting.",
+  "differences": []
+ },
+ {
+  "sentence": 46,
+  "start": 288.82,
+  "end": 293.27,
+  "ratio": 1.0,
+  "script": "It was blubber, the thick layer of fat that keeps sea animals warm.",
+  "heard": "It was blubber, the thick layer of fat that keeps sea animals warm.",
+  "differences": []
+ },
+ {
+  "sentence": 47,
+  "start": 294.2,
+  "end": 301.81,
+  "ratio": 1.0,
+  "script": "In 2004, researchers in the United States compared a piece of it with samples from other famous sea monsters.",
+  "heard": "In 2004, researchers in the United States compared a piece of it with samples from other famous sea monsters.",
+  "differences": []
+ },
+ {
+  "sentence": 48,
+  "start": 303.13,
+  "end": 306.24,
+  "ratio": 1.0,
+  "script": "And everything they could identify pointed to whales.",
+  "heard": "and everything they could identify pointed to whales.",
+  "differences": []
+ },
+ {
+  "sentence": 49,
+  "start": 307.17,
+  "end": 311.11,
+  "ratio": 0.917,
+  "script": "Which kind of whale this one was, nobody can say for certain.",
+  "heard": "which kind of wail this one was, nobody can say for certain.",
+  "differences": [
+   [
+    "replace",
+    "whale",
+    "wail"
+   ]
+  ]
+ },
+ {
+  "sentence": 50,
+  "start": 315.08,
+  "end": 319.9,
+  "ratio": 0.88,
+  "script": "In the Metropolitan Museum in New York hangs a painting from 1788.",
+  "heard": "In the Metropolitan Museum in New York hangs a painting from 17air yape.",
+  "differences": [
+   [
+    "replace",
+    "1788",
+    "17air yape"
+   ]
+  ]
+ },
+ {
+  "sentence": 51,
+  "start": 320.68,
+  "end": 328.63,
+  "ratio": 1.0,
+  "script": "It shows the chemist Antoine Lavoisier and his wife, Marie-Anne, beside a table with his scientific instruments.",
+  "heard": "It shows the chemist Antoine Lavoisier and his wife, Marie Anne, beside a table with his scientific instruments.",
+  "differences": []
+ },
+ {
+  "sentence": 52,
+  "start": 329.43,
+  "end": 337.34,
+  "ratio": 0.941,
+  "script": "In 2019, the old varnish was coming off, when a conservator named Dorothy Mahon noticed something odd.",
+  "heard": "In 2019, the old varnish was coming off when a conservator named Dorothy Mahan noticed something odd.",
+  "differences": [
+   [
+    "replace",
+    "mahon",
+    "mahan"
+   ]
+  ]
+ },
+ {
+  "sentence": 53,
+  "start": 338.11,
+  "end": 341.89,
+  "ratio": 0.929,
+  "script": "Through tiny cracks in the blue ribbons on the dress, she could see red.",
+  "heard": "Through tiny cracks in the blue ribbons on the dress, you could see red.",
+  "differences": [
+   [
+    "replace",
+    "she",
+    "you"
+   ]
+  ]
+ },
+ {
+  "sentence": 54,
+  "start": 342.94,
+  "end": 349.13,
+  "ratio": 1.0,
+  "script": "So the team looked underneath, with infrared light, and with a scanner that maps the materials in the paint.",
+  "heard": "so the team looked underneath with infrared light and with a scanner that maps the materials in the paint.",
+  "differences": []
+ },
+ {
+  "sentence": 55,
+  "start": 350.33,
+  "end": 352.46,
+  "ratio": 1.0,
+  "script": "Slowly, another portrait appeared.",
+  "heard": "Slowly, another portrait appeared.",
+  "differences": []
+ },
+ {
+  "sentence": 56,
+  "start": 353.76,
+  "end": 357.45,
+  "ratio": 1.0,
+  "script": "In that one, Marie-Anne wore a large hat with feathers.",
+  "heard": "In that one, Marie Anne wore a large hat with feathers.",
+  "differences": []
+ },
+ {
+  "sentence": 57,
+  "start": 358.22,
+  "end": 361.82,
+  "ratio": 1.0,
+  "script": "Under the red tablecloth was a richly decorated desk.",
+  "heard": "Under the red tablecloth was a richly decorated desk.",
+  "differences": []
+ },
+ {
+  "sentence": 58,
+  "start": 362.75,
+  "end": 365.83,
+  "ratio": 1.0,
+  "script": "And the scientific instruments had only been added later.",
+  "heard": "and the scientific instruments had only been added later.",
+  "differences": []
+ },
+ {
+  "sentence": 59,
+  "start": 366.76,
+  "end": 372.83,
+  "ratio": 1.0,
+  "script": "The first version looked like a fashionable couple, and the second one showed a couple devoted to science.",
+  "heard": "The first version looked like a fashionable couple, and the second one showed a couple devoted to science.",
+  "differences": []
+ },
+ {
+  "sentence": 60,
+  "start": 373.63,
+  "end": 378.11,
+  "ratio": 1.0,
+  "script": "The painter had covered up the first one, and nobody knows for sure why.",
+  "heard": "The painter had covered up the first one, and nobody knows for sure why.",
+  "differences": []
+ },
+ {
+  "sentence": 61,
+  "start": 382.08,
+  "end": 389.82,
+  "ratio": 1.0,
+  "script": "In February 2013, a couple in Northern California were walking on their own land, when they noticed something in the ground.",
+  "heard": "In February 2013, a couple in Northern California were walking on their own land when they noticed something in the ground.",
+  "differences": []
+ },
+ {
+  "sentence": 62,
+  "start": 390.69,
+  "end": 394.48,
+  "ratio": 1.0,
+  "script": "It was an old metal can, and it was full of gold coins.",
+  "heard": "It was an old metal can and it was full of gold coins.",
+  "differences": []
+ },
+ {
+  "sentence": 63,
+  "start": 395.66,
+  "end": 401.99,
+  "ratio": 1.0,
+  "script": "They kept looking, and according to the company that graded the coins, there were eight cans in the end.",
+  "heard": "They kept looking, and according to the company that graded the coins, there were eight cans in the end.",
+  "differences": []
+ },
+ {
+  "sentence": 64,
+  "start": 402.76,
+  "end": 409.96,
+  "ratio": 0.889,
+  "script": "The company certified more than fourteen hundred coins, with dates from 1847 to 1894.",
+  "heard": "The company certified more than 1,400 coins, with dates from 1847 to 1894.",
+  "differences": [
+   [
+    "replace",
+    "fourteen hundred",
+    "1400"
+   ]
+  ]
+ },
+ {
+  "sentence": 65,
+  "start": 410.89,
+  "end": 417.44,
+  "ratio": 0.933,
+  "script": "In 2014, the dealer estimated their market value at more than ten million US dollars.",
+  "heard": "In 2014, the dealer estimated their market value at more than 10 million US dollars.",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ]
+  ]
+ },
+ {
+  "sentence": 66,
+  "start": 418.19,
+  "end": 419.39,
+  "ratio": 1.0,
+  "script": "So whose gold was it?",
+  "heard": "So whose gold was it?",
+  "differences": []
+ },
+ {
+  "sentence": 67,
+  "start": 420.69,
+  "end": 425.48,
+  "ratio": 1.0,
+  "script": "Nobody knows who buried it, or why that person never came back for it.",
+  "heard": "Nobody knows who buried it, or why that person never came back for it.",
+  "differences": []
+ },
+ {
+  "sentence": 68,
+  "start": 429.45,
+  "end": 436.35,
+  "ratio": 0.952,
+  "script": "On March 8, 2024, something fell out of the sky, and went through the roof of a house in Naples, Florida.",
+  "heard": "On March 8th, 2024, something fell out of the sky and went through the roof of a house in Naples, Florida.",
+  "differences": [
+   [
+    "replace",
+    "8",
+    "8th"
+   ]
+  ]
+ },
+ {
+  "sentence": 69,
+  "start": 437.28,
+  "end": 443.52,
+  "ratio": 0.848,
+  "script": "It was a piece of metal, about ten centimeters tall, and it weighed around seven hundred grams.",
+  "heard": "It was a piece of metal, about 10 centimeters tall, and it weighed around 700 grams.",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ],
+   [
+    "replace",
+    "seven hundred",
+    "700"
+   ]
+  ]
+ },
+ {
+  "sentence": 70,
+  "start": 444.45,
+  "end": 450.35,
+  "ratio": 1.0,
+  "script": "In March 2021, the International Space Station let go of a pallet with old batteries.",
+  "heard": "In March 2021, the International Space Station let go of a pallet with old batteries.",
+  "differences": []
+ },
+ {
+  "sentence": 71,
+  "start": 451.02,
+  "end": 453.42,
+  "ratio": 1.0,
+  "script": "NASA expected all of it to burn up.",
+  "heard": "NASA expected all of it to burn up.",
+  "differences": []
+ },
+ {
+  "sentence": 72,
+  "start": 454.74,
+  "end": 461.81,
+  "ratio": 1.0,
+  "script": "With the help of the homeowner, NASA got hold of the piece, and examined its size, its shape, and its metal.",
+  "heard": "With the help of the homeowner, NASA got hold of the piece and examined its size, its shape, and its metal.",
+  "differences": []
+ },
+ {
+  "sentence": 73,
+  "start": 462.56,
+  "end": 466.05,
+  "ratio": 1.0,
+  "script": "It was a small support that had held those batteries in place.",
+  "heard": "It was a small support that had held those batteries in place.",
+  "differences": []
+ },
+ {
+  "sentence": 74,
+  "start": 466.98,
+  "end": 472.31,
+  "ratio": 1.0,
+  "script": "It had been going around the Earth for three years, and then it landed in somebody's house.",
+  "heard": "It had been going around the earth for three years, and then it landed in somebody's house.",
+  "differences": []
+ },
+ {
+  "sentence": 75,
+  "start": 476.28,
+  "end": 484.07,
+  "ratio": 1.0,
+  "script": "In January 2015, a conservation officer in Toronto found an opening in the ground, close to a big tennis stadium.",
+  "heard": "In January 2015, a conservation officer in Toronto found an opening in the ground, close to a big tennis stadium.",
+  "differences": []
+ },
+ {
+  "sentence": 76,
+  "start": 484.87,
+  "end": 487.87,
+  "ratio": 0.875,
+  "script": "Underneath was a chamber, about ten meters long.",
+  "heard": "Underneath was a chamber about 10 meters long.",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ]
+  ]
+ },
+ {
+  "sentence": 77,
+  "start": 488.8,
+  "end": 492.58,
+  "ratio": 1.0,
+  "script": "The police had no idea who had made it, or what it was for.",
+  "heard": "the police had no idea who had made it or what it was for.",
+  "differences": []
+ },
+ {
+  "sentence": 78,
+  "start": 493.38,
+  "end": 495.58,
+  "ratio": 1.0,
+  "script": "In February, they told the public about it.",
+  "heard": "In February, they told the public about it.",
+  "differences": []
+ },
+ {
+  "sentence": 79,
+  "start": 496.38,
+  "end": 499.39,
+  "ratio": 1.0,
+  "script": "Three days later, a tip led the police to two men.",
+  "heard": "Three days later, a tip led the police to two men.",
+  "differences": []
+ },
+ {
+  "sentence": 80,
+  "start": 500.16,
+  "end": 505.91,
+  "ratio": 1.0,
+  "script": "The police checked their story, found no danger and no criminal plan, and closed the case.",
+  "heard": "The police checked their story, found no danger and no criminal plan and closed the case.",
+  "differences": []
+ },
+ {
+  "sentence": 81,
+  "start": 506.45,
+  "end": 507.62,
+  "ratio": 1.0,
+  "script": "So what was it for?",
+  "heard": "So what was it for?",
+  "differences": []
+ },
+ {
+  "sentence": 82,
+  "start": 508.8,
+  "end": 512.19,
+  "ratio": 0.917,
+  "script": "According to the police, they'd just wanted a place to hang out.",
+  "heard": "According to the police, they just wanted a place to hang out.",
+  "differences": [
+   [
+    "replace",
+    "theyd",
+    "they"
+   ]
+  ]
+ },
+ {
+  "sentence": 83,
+  "start": 516.16,
+  "end": 517.9,
+  "ratio": 1.0,
+  "script": "Back to that rock near Alaska.",
+  "heard": "Back to that rock near Alaska.",
+  "differences": []
+ },
+ {
+  "sentence": 84,
+  "start": 518.83,
+  "end": 526.38,
+  "ratio": 0.824,
+  "script": "On August 30, 2023, the ship Okeanos Explorer had a robot working more than three kilometers down.",
+  "heard": "On August 30th, 2023, the ship Oceanos Explorer had a robot working more than 3 kilometers down.",
+  "differences": [
+   [
+    "replace",
+    "30",
+    "30th"
+   ],
+   [
+    "replace",
+    "okeanos",
+    "oceanos"
+   ],
+   [
+    "replace",
+    "three",
+    "3"
+   ]
+  ]
+ },
+ {
+  "sentence": 85,
+  "start": 527.17,
+  "end": 530.65,
+  "ratio": 1.0,
+  "script": "When the golden thing came into view, the experts started guessing.",
+  "heard": "When the golden thing came into view, the experts started guessing.",
+  "differences": []
+ },
+ {
+  "sentence": 86,
+  "start": 531.4,
+  "end": 535.81,
+  "ratio": 1.0,
+  "script": "Was it an egg case, or something left by a sponge, or by a coral?",
+  "heard": "Was it an egg case or something left by a sponge or by a coral?",
+  "differences": []
+ },
+ {
+  "sentence": 87,
+  "start": 536.86,
+  "end": 540.66,
+  "ratio": 1.0,
+  "script": "The robot picked it up, but up close, it only got stranger.",
+  "heard": "The robot picked it up, but up close, it only got stranger.",
+  "differences": []
+ },
+ {
+  "sentence": 88,
+  "start": 541.43,
+  "end": 548.85,
+  "ratio": 0.927,
+  "script": "It was only about ten centimeters wide, it was made of fibers, and it didn't look like a complete animal.",
+  "heard": "It was only about 10 centimeters wide, it was made of fibers, and it didn't look like a complete animal. Then...",
+  "differences": [
+   [
+    "replace",
+    "ten",
+    "10"
+   ],
+   [
+    "insert",
+    "",
+    "then"
+   ]
+  ]
+ },
+ {
+  "sentence": 89,
+  "start": 549.65,
+  "end": 556.39,
+  "ratio": 0.97,
+  "script": "Then, under the microscope, they found tiny cells that only corals, sea anemones and their relatives have.",
+  "heard": "Under the microscope, they found tiny cells that only corals, sea anemones, and their relatives have.",
+  "differences": [
+   [
+    "delete",
+    "then",
+    ""
+   ]
+  ]
+ },
+ {
+  "sentence": 90,
+  "start": 557.57,
+  "end": 559.91,
+  "ratio": 1.0,
+  "script": "The first DNA test didn't settle it.",
+  "heard": "The first DNA test didn't settle it.",
+  "differences": []
+ },
+ {
+  "sentence": 91,
+  "start": 560.68,
+  "end": 569.12,
+  "ratio": 0.96,
+  "script": "So the researchers read all of the DNA they could get, and that linked it to a giant sea anemone from the deep, called Relicanthus.",
+  "heard": "So the researchers read all of the DNA they could get, and that linked it to a giant sea anemone from the deep, called relecanthus.",
+  "differences": [
+   [
+    "replace",
+    "relicanthus",
+    "relecanthus"
+   ]
+  ]
+ },
+ {
+  "sentence": 92,
+  "start": 570.05,
+  "end": 572.32,
+  "ratio": 1.0,
+  "script": "But the orb wasn't the animal itself.",
+  "heard": "But the orb wasn't the animal itself.",
+  "differences": []
+ },
+ {
+  "sentence": 93,
+  "start": 573.12,
+  "end": 577.13,
+  "ratio": 1.0,
+  "script": "It was a remnant of its base, the part that had held on to the rock.",
+  "heard": "It was a remnant of its base, the part that had held on to the rock.",
+  "differences": []
+ },
+ {
+  "sentence": 94,
+  "start": 577.89,
+  "end": 579.81,
+  "ratio": 1.0,
+  "script": "The robot hadn't found the creature.",
+  "heard": "The robot hadn't found the creature.",
+  "differences": []
+ },
+ {
+  "sentence": 95,
+  "start": 580.74,
+  "end": 583.05,
+  "ratio": 1.0,
+  "script": "It had found what the creature left behind.",
+  "heard": "It had found what the creature left behind.",
+  "differences": []
+ },
+ {
+  "sentence": 96,
+  "start": 585.27,
+  "end": 590.46,
+  "ratio": 1.0,
+  "script": "Ten finds, and some of them were explained in weeks, while others took decades.",
+  "heard": "Ten finds and some of them were explained in weeks while others took decades.",
+  "differences": []
+ },
+ {
+  "sentence": 97,
+  "start": 591.21,
+  "end": 593.26,
+  "ratio": 1.0,
+  "script": "Which one would you have wanted to find yourself?",
+  "heard": "Which one would you have wanted to find yourself?",
+  "differences": []
+ },
+ {
+  "sentence": 98,
+  "start": 593.94,
+  "end": 595.3,
+  "ratio": 1.0,
+  "script": "Tell us in the comments.",
+  "heard": "Tell us in the comments.",
+  "differences": []
+ }
+]

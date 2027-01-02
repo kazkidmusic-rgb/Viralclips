@@ -1,0 +1,165 @@
+{
+ "video": "s599v",
+ "cards": {
+  "10": {
+   "kind": "REAL PHOTO",
+   "name": "THE PSYCHIC WHO WROTE TO EVERYBODY",
+   "place": "A pile of junk mail",
+   "photo": "card10.jpg",
+   "maker": "Dvortygirl",
+   "licence": "CC BY-SA 3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Pile_of_junk_mail.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "92465bd084831ce99c86548d82bd86022d95194bf15e2a1c068055490e5bdbb6"
+  },
+  "9": {
+   "kind": "REAL STAMP",
+   "name": "THE BARGAIN",
+   "place": "A real two-cent stamp from the 1890s",
+   "photo": "card9.jpg",
+   "maker": "R. A. Nonenmacher (scan)",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:US_stamp_1894_2c_Washington.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": true
+   },
+   "sha256": "b2e9aea9dc8e219bd055873283e33492059d8dfdf44eca205bce7d40700602cc"
+  },
+  "8": {
+   "kind": "OLD COLOR PRINT",
+   "name": "A VERY IMPORTANT LETTER",
+   "place": "Denver, around 1898",
+   "photo": "card8.jpg",
+   "maker": "William Henry Jackson",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Denver_Colorado_1898_LOC_09570u.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "1eaacab887f9241e14504a4acb557ecd2d9091831eea03bd014705837fa30acf"
+  },
+  "7": {
+   "kind": "REAL PHOTO",
+   "name": "THE ROBBERY IN MARBURY",
+   "place": "Another Maryland post office",
+   "photo": "card7.jpg",
+   "maker": "Nyttend",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Snow_Hill_post_office_21863.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "f64a221751729c16f98bb45983b95e289f10eb99ec26c61264342e65beeaa9fa"
+  },
+  "6": {
+   "kind": "REAL PHOTO",
+   "name": "THE WOMAN IN THE WILL",
+   "place": "A Virginia farmhouse, not the real one",
+   "photo": "card6.jpg",
+   "maker": "Nyttend",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:Echols_Farmhouse_from_the_road.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.55,
+    "z": 1.1,
+    "fit": false
+   },
+   "sha256": "615cf124260c5939347eaf122434235dc7446588af77879e62da4de80c840e51"
+  },
+  "5": {
+   "kind": "OLD POSTCARD",
+   "name": "THE DINER ENCOUNTER",
+   "place": "The train station in St. Louis, 1909",
+   "photo": "card5.jpg",
+   "maker": "unknown, 1909",
+   "licence": "public domain in the US",
+   "source": "https://commons.wikimedia.org/wiki/File:PostcardGrandHallOfUnionStationStLouis1909.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.18,
+    "fit": false
+   },
+   "sha256": "1b0c443dd079686facb65c918784938dc3b48413b66ef5ad7c7e6ecaee01c8c6"
+  },
+  "4": {
+   "kind": "OLD COLOR PRINT",
+   "name": "THE FRUIT SELLERS",
+   "place": "A banana cart, not linked to this case",
+   "photo": "card4.jpg",
+   "maker": "Detroit Photographic Co.",
+   "licence": "public domain",
+   "source": "https://commons.wikimedia.org/wiki/File:A_banana_cart-LCCN2008678154.jpg",
+   "crop": {
+    "cx": 0.72,
+    "cy": 0.62,
+    "z": 1.75,
+    "fit": false
+   },
+   "sha256": "8ca6be32689c5cfc5a8c3e2f0305a1077bd5cbfcb12897a876895bc177614c4a"
+  },
+  "3": {
+   "kind": "REAL PHOTO",
+   "name": "THE BEST MAN FOR THE JOB",
+   "place": "A train at Rondout, Illinois, in 1983",
+   "photo": "card3.jpg",
+   "maker": "Tim_kd5urs",
+   "licence": "CC BY-SA 2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Empire_Builder_at_Rondout_station,_July_1983.jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.5,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "299be4513d8c6c9000788867b32e755f1d9f55329228c55b7a2cc46e7b6915cc"
+  },
+  "2": {
+   "kind": "REAL PHOTO",
+   "name": "SOMETHING HEAVY",
+   "place": "A mailbox in California, not from this case",
+   "photo": "card2.jpg",
+   "maker": "Fluffy89502",
+   "licence": "CC BY-SA 4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Old_USPS_Collection_Box.jpg",
+   "crop": {
+    "cx": 0.53,
+    "cy": 0.43,
+    "z": 1.35,
+    "fit": false
+   },
+   "sha256": "41d5e0bb0d66929580f2424b5d9245b29d8b64dabc53341b1f2f12be9da85db7"
+  },
+  "1": {
+   "kind": "REAL PHOTO",
+   "name": "THE COFFIN",
+   "place": "Inside a real mail car, 1905",
+   "photo": "card1.jpg",
+   "maker": "National Postal Museum",
+   "licence": "no known restrictions",
+   "source": "https://commons.wikimedia.org/wiki/File:Interior_of_Railway_Post_Office_Car_(2550262405).jpg",
+   "crop": {
+    "cx": 0.5,
+    "cy": 0.35,
+    "z": 1.0,
+    "fit": false
+   },
+   "sha256": "668eb2e5096549732a0dac92d5e9a3f6621d5d8b21c8613bebc4a0da3eed6d69"
+  }
+ }
+}

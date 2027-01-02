@@ -1,0 +1,29 @@
+== check_video
+file video-v5.mp4  sha256 3fa154b455590b19c2cce472e849be91e2953dac62c0000c67482fb74380bf8e
+602.67 s, 14464 frames, 24 fps, voice starts 3.25 s into the video
+
+## Pauses in the voice track longer than 1.5 s (the kind is a guess: a person decides whether each one belongs there)
+0:18.4  4.0 s  number card  after: Will help come in time?
+1:07.3  4.0 s  number card  after: They're out of water, exhausted, and safe.
+1:54.9  4.0 s  number card  after: After fifteen hours.
+2:43.0  4.0 s  number card  after: He's in good condition.
+3:10.4  1.5 s  CHECK  after: And he starts to write to them, on his hat.
+3:29.7  4.0 s  number card  after: He's alive.
+4:09.9  1.5 s  CHECK  after: That night, nobody finds her.
+4:36.3  4.0 s  number card  after: ks the rest of the way down, with their help.
+5:25.2  4.0 s  number card  after: g, he's lifted out, four days after his fall.
+6:14.1  4.0 s  number card  after:  lifts him out, and he's in stable condition.
+7:05.4  4.0 s  number card  after: And all he saw was something yellow.
+8:17.1  4.0 s  number card  after: as to live on the ice for another ten months.
+9:10.0  1.5 s  CHECK  after: wo days' worth of seal and penguin meat left.
+9:34.5  4.0 s  number card  after: the island, all twenty-two of them are alive.
+
+## Texts that cover each other
+995 moments with text checked, one every 12 frames or closer, from 0:08.5 to 10:02.6
+3:07.7-3:09.7  To my family:  /  I think of you
+3:09.7-3:09.7  I think of you  /  all the time.
+
+## Nearly empty picture for longer than 1 s (rough screen, 4 pictures a second)
+none in 2411 pictures
+3fa154b455590b19c2cce472e849be91e2953dac62c0000c67482fb74380bf8e  video-v5.mp4
+ALLDONE

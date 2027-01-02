@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+2.6,3);dur=round(end+2.7,2)
+cuts=[('open',0),('noch',s(1)),('surv',s(2)),('board',s(3)),('cabin',s(3,-4.3)),('storm',s(4)),('broke',s(5)),('fall',s(6)),('wake',s(7)),('call',s(8)),('quiet',s(9)),('stream',s(10)),('help',s(11)),('detail',s(12)),('lights',s(13)),('one',s(14)),('jungle',s(15)),('end',end)]
+sp=["At seventeen years old,|a girl fell|roughly three kilometers|from the sky.","Without a parachute.","And survived.","On Christmas Eve|in 1971,|Juliane Koepcke|boarded a plane in Peru|with her mother.","During the flight,|the plane entered|a violent thunderstorm.","Then, it broke apart|in midair.","Juliane fell|into the Amazon rainforest,|still strapped|to a row of seats.","When she woke up,|she was injured,|and completely alone.","She called|for her mother.","There was no answer.","For eleven days,|she made her way|through the jungle,|following streams|in the hope|of finding people.","Eventually,|she found help.","But here is the detail|that makes the story|so extraordinary.","There were 92 people|aboard the plane.","Juliane was the only one|who survived.","And the jungle|she had fallen into,|was the very place|that helped|save her life."]
+exec(open('src/chunks.py').read())

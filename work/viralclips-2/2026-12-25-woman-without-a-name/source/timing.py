@@ -1,0 +1,6 @@
+import json
+q=json.load(open('out/t.json'));s=lambda i,o=.2:round(q[i]['start']-o,3)
+end=round(q[-1]['end']+2.4,3);dur=round(end+2.7,2)
+cuts=[('open',0),('labels',s(1)),('tag',s(2)),('erase',s(3)),('cases',s(4)),('inside',s(5)),('trace',s(6)),('hotels',s(7)),('mask',s(8)),('claudia',s(9)),('gen',s(10)),('vera',s(11)),('none',s(12)),('ruling',s(13)),('decades',s(14)),('travel',s(15)),('last',s(16)),('end',end)]
+sp=["In 1970, a woman's body|was discovered|in a remote valley|in Norway.","But when police|tried to identify her,|they found|something disturbing.","Every clothing label|had been removed.","Even identifying marks|on her belongings|had been erased.","Then investigators|discovered two suitcases|at a railway station.","Inside were wigs,|personal items|and notes|written in code.","Police began tracing|her movements.","They discovered|she had stayed|in several hotels.","But each time,|she used|a different name.","One hotel|called her Claudia.","Another knew her|as Genevieve.","Another as Vera.","And none of those names|could establish|who she really was.","Her death was officially|treated as suicide.","But the mystery|surrounding her identity|inspired decades|of investigation.","A woman had traveled|across Norway|leaving behind|multiple identities.","And when she died,|nobody could tell|the world|her real name."]
+exec(open('src/chunks.py').read())

@@ -1,0 +1,62 @@
+[
+[
+"open",
+"It is late.|You are home alone.|And someone|knocks on the door.",
+0.5
+],
+[
+"ordinary",
+"Two children|stand outside.|They are very quiet.|They look at the ground.",
+0.5
+],
+[
+"ask",
+"Can we use your phone?|We want to go home.",
+0.5
+],
+[
+"notices",
+"But something|feels wrong.|Then they look up.",
+0.6
+],
+[
+"black",
+"Their eyes|are completely black.",
+0.9
+],
+[
+"dread",
+"Your heart beats fast.|You want to run,|but you cannot move.",
+0.5
+],
+[
+"enter",
+"And they say:|you must|let us in.",
+0.5
+],
+[
+"bethel",
+"This legend|became famous|in the 1990s.|A reporter in Texas|wrote that two boys|came to his car.|They had black eyes.",
+0.5
+],
+[
+"online",
+"He put his story online.|Soon,|others told|the same story.",
+0.4
+],
+[
+"noev",
+"But there is no proof.|Not one real photo.|Only stories.",
+0.5
+],
+[
+"works",
+"So why|does it scare us?|Because one day,|late at night,|someone will knock.",
+0.5
+],
+[
+"last",
+"And if you hear it tonight,|would you open the door?",
+0
+]
+]
