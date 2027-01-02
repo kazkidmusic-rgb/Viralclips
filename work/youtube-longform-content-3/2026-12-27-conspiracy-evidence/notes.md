@@ -16,3 +16,8 @@ Photo-rights-review-v2.md and thumbnail-brief-v3.md remain the current visual pl
 
 ## Revision 6 ledger checkpoint
 Lui's v5 changed-sentence recheck passed. claims-v6.md corrects the version heading and removes duplicate source entries. narration-v5.md remains the current approved-for-review text, unchanged. Original image rights, NASA comparison assets, thumbnail and recorded timing remain production preflight. Await owner content approval.
+
+
+## Checkpoint w-dee982
+Narration v5, claims v6, photo-rights review v2 and thumbnail brief v3 re-read. Apollo evidence scope and uncertainty retained; image rights and recorded timing require production checks in S-596.
+PR #1 receipt blocked by GitHub's 2,500-comment limit. Existing content unchanged; relay this checkpoint when commenting is available.
